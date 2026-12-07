@@ -6,8 +6,8 @@
 <title>매일 영어 · 수능 독해</title>
 <!-- 홈 화면에 추가(앱처럼 설치) 설정 -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1f2a44" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141826" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1f2a44">
+<meta name="color-scheme" content="only light">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -17,19 +17,12 @@
 <meta name="format-detection" content="telephone=no">
 <style>
   :root {
-    /* 수능 노트 색: 종이 · 남색 · 빨간 펜 */
+    /* 수능 노트 색: 종이 · 남색 · 빨간 펜 (기기가 다크 모드여도 항상 밝게) */
+    color-scheme: only light;
     --bg: #f3efe3; --card: #fffdf7; --text: #1f2a44; --muted: #6b6552;
     --accent: #1f2a44; --accent-soft: #e9e6da; --on-accent: #faf8f1; --edge: #0c1222;
     --pen: #a32d2d; --pen-edge: #6f1c1c; --on-pen: #fff;
     --ok: #1f7a45; --ok-soft: #e4f1e2; --bad: #c23b3b; --bad-soft: #fbe9e4; --line: #ddd5bd; --hl: #fbeeb0;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #141826; --card: #1d2234; --text: #ece8da; --muted: #a39e8c;
-      --accent: #aebbe0; --accent-soft: #2a3150; --on-accent: #141826; --edge: #6d7aa6;
-      --pen: #e07066; --pen-edge: #9c4038; --on-pen: #1c0d0b;
-      --ok: #5cc486; --ok-soft: #1a3226; --bad: #ee7a70; --bad-soft: #3b2023; --line: #343b55; --hl: #463d17;
-    }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text);
@@ -1560,6 +1553,17 @@ if (todayKeys().some(k => S.days[k].source === "review" && !S.days[k].done && lv
 
 // ---------- 핸드폰·태블릿 앱 설정 ----------
 // 오프라인 실행 + 홈 화면 설치 (https 또는 localhost에서만 동작)
+// 앱을 켜 둔 채 날짜가 바뀌었으면 돌아올 때 다시 불러와 오늘 지문을 받음.
+// 새 지문이 없어 복습 지문이 나온 날은, 10분 넘게 나갔다 오면 새 지문이 생겼는지 다시 확인
+if (typeof document.addEventListener === "function") {
+  let leftAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { leftAt = Date.now(); return; }
+    if (document.querySelector("dialog[open]")) return;   // 설정·붙여넣기 중에는 그대로
+    const waiting = todayKeys().some(k => S.days[k].source === "review" && !S.days[k].done && S.days[k].quizPick == null);
+    if (dateKey() !== TODAY || (waiting && leftAt && Date.now() - leftAt > 10 * 60e3)) location.reload();
+  });
+}
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("sw.js").catch(() => {});
 // 앱으로 설치 안내: 아이폰은 '설치' 버튼이 없어서 Safari 공유 → '홈 화면에 추가' 방법을 보여 줌.
 // 안드로이드·PC 크롬은 브라우저가 설치를 허락할 때(beforeinstallprompt) '앱 설치' 버튼을 보여 줌.
