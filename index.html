@@ -264,7 +264,7 @@
   <div class="card">
     <div class="row" style="justify-content:space-between">
       <b>학습 기록</b>
-      <button class="small" id="btnNew">✨ AI로 새 지문 받기</button>
+      <button class="small" id="btnNew" hidden>✨ AI로 새 지문 받기</button>
     </div>
     <div class="row" style="margin-top:8px">
       <button class="small primary" id="btnChat">💬 claude.ai로 지문 만들기 (0원)</button>
@@ -314,12 +314,14 @@
       <option value="short">기본 — 짧은 문장으로 구조 익히기</option>
     </select>
     <p class="meta" id="autoCfg"></p>
+    <div id="keyBox" hidden>
     <label for="apiKey">Claude API 키 (선택)</label>
     <input id="apiKey" type="password" placeholder="sk-ant-..." autocomplete="off">
     <label for="model">AI 모델</label>
     <select id="model"></select>
     <p class="meta" id="usageInfo"></p>
     <p class="meta">기본 지문 26일분을 다 쓴 뒤부터는 이 키로 매일 새 지문을 만듭니다. 키는 이 브라우저(localStorage)에만 저장되고 Anthropic API로만 전송됩니다. 키는 <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a>에서 발급할 수 있어요.</p>
+    </div>
     <label>앱으로 설치</label>
     <div class="row"><button type="button" class="small" id="btnInstallHelp">📲 핸드폰·태블릿에 앱으로 설치하는 방법</button></div>
     <label>백업 · 기기 옮기기</label>
@@ -328,7 +330,7 @@
       <button type="button" class="small" id="btnImport">⬆️ 백업 불러오기</button>
       <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>
-    <p class="meta">학습 기록·내 단어장은 이 기기 브라우저에만 저장돼요. 핸드폰↔태블릿으로 옮기거나 기기를 바꿀 때 백업 파일을 저장해 다른 기기에서 불러오세요. (API 키는 백업에 들어가지 않아요)</p>
+    <p class="meta">학습 기록·내 단어장은 이 기기 브라우저에만 저장돼요. 핸드폰↔태블릿으로 옮기거나 기기를 바꿀 때 백업 파일을 저장해 다른 기기에서 불러오세요.</p>
     <div class="row" style="justify-content:flex-end; margin-top:12px">
       <button value="cancel">닫기</button>
       <button value="save" class="primary" id="saveSettings">저장</button>
@@ -414,6 +416,8 @@ const DEFAULTS = () => ({ days: {}, apiKey: "", level: "고1", lengthMode: "mix"
   model: "claude-opus-5-5", usage: { n: 0, inTok: 0, outTok: 0, usd: 0 } });
 let S = Object.assign(DEFAULTS(), load());
 if (!MODELS[S.model]) S.model = "claude-opus-5-5";
+// 학생용: API 키 관련 화면은 숨김. 선생님은 주소 끝에 ?teacher 를 붙여 열면 보이고, 키를 저장한 기기는 계속 보임
+const TEACHER = !!S.apiKey || /[?&]teacher(?![a-z])/.test(location.search);
 // 저장 공간 아끼기: 기본·자동 생성 지문은 기기 저장소에 제목만 적어 두고(ref), 열 때 지문 파일에서 다시 채움.
 // (브라우저 저장 공간은 약 5MB라 지문 전체를 매일 저장하면 1년쯤 뒤 가득 참) — 백업 파일에는 지문 전체가 들어감
 const BANK_BY_TITLE = new Map(BANK.map(b => [b.title, b]));
@@ -645,7 +649,7 @@ function renderHead() {
   const day = cur(), p = day.passage;
   const n = dayKeys().indexOf(viewKey) + 1;
   const when = d => d ? new Date(d).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
-  const src = { bank: "기본 지문", ai: "AI 생성 지문", chat: "claude.ai로 만든 지문", auto: "Claude 자동 생성 지문", review: "복습 지문 (설정에서 API 키를 넣으면 새 지문)" }[day.source];
+  const src = { bank: "기본 지문", ai: "AI 생성 지문", chat: "claude.ai로 만든 지문", auto: "Claude 자동 생성 지문", review: TEACHER ? "복습 지문 (설정에서 API 키를 넣으면 새 지문)" : "복습 지문" }[day.source];
   $("head").innerHTML = `
     ${isTodayKey(viewKey) && slotKeys().length > 1 ? `<div class="lvtabs" id="lvtabs"><span class="meta">오늘의 지문</span>
       ${slotKeys().map(k => `<button class="small ${k === viewKey ? "primary" : ""}" data-k="${k}">${S.days[k].done ? "✅ " : ""}${LEVEL_NAME[S.days[k].slot] || S.days[k].slot}</button>`).join("")}</div>` : ""}
@@ -976,7 +980,7 @@ function renderHist() {
   if (!$("genStatus").dataset.busy)
     $("genStatus").textContent = left > 0
       ? `남은 새 지문 ${left}개` + (autoLeft ? ` (Claude 자동 생성 ${autoLeft}개 포함)` : "") + ". Claude가 매일 새 지문을 추가해요."
-      : (S.apiKey ? "매일 처음 열 때 AI가 새 지문을 만들어요." : "기본 지문을 다 썼어요. 💬 claude.ai로 지문 만들기(0원)를 누르거나, ⚙️ 설정에서 API 키를 넣으면 새 지문이 생겨요.");
+      : (S.apiKey ? "매일 처음 열 때 AI가 새 지문을 만들어요." : "기본 지문을 다 썼어요. 💬 claude.ai로 지문 만들기(0원)를 누르" + (TEACHER ? "거나, ⚙️ 설정에서 API 키를 넣으면 새 지문이 생겨요." : "면 새 지문이 생겨요."));
 }
 
 function renderAll() { renderHead(); renderPanel(); renderDone(); renderHist(); renderStats(); }
@@ -1504,6 +1508,7 @@ $("chatSave").onclick = () => {
 // ---------- 이벤트 ----------
 $("tabs").onclick = e => { const b = e.target.closest("button"); if (b) { if (tab === "read" && b.dataset.tab !== "read") markSeen("read"); tab = b.dataset.tab; renderPanel(); } };
 $("btnNew").onclick = generatePassage;
+$("btnNew").hidden = $("keyBox").hidden = !TEACHER;
 $("topicSel").innerHTML = `<option value="">자동 (약점·어려운 분야 우선)</option>` +
   Object.keys(TOPICS).map(k => `<option>${esc(k)}</option>`).join("");
 $("model").innerHTML = Object.entries(MODELS).map(([id, m]) =>
@@ -1518,11 +1523,13 @@ $("btnSettings").onclick = () => { $("apiKey").value = S.apiKey; $("level").valu
 // 매일 자동 생성(PC의 Claude 예약 작업)은 이 기기 설정을 읽을 수 없어 tools/config.json을 따름 → 다르면 알려 줌
 function showAutoCfg() {
   const box = $("autoCfg"); box.textContent = "";
+  if (!TEACHER) return;   // 자동 생성 안내는 선생님용
   fetch("tools/config.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => {
     if (!c) return;
     const LEN = { mix: "혼합", long: "장문 집중", short: "기본" };
-    const same = c.level === $("level").value && c.lengthMode === $("lengthMode").value;
-    box.innerHTML = `🤖 매일 자동 생성 지문: <b>${esc(c.level)} · ${esc(LEN[c.lengthMode] || c.lengthMode)}</b>`
+    const levels = c.levels || [c.level];
+    const same = levels.includes($("level").value) && c.lengthMode === $("lengthMode").value;
+    box.innerHTML = `🤖 매일 자동 생성 지문: <b>${esc(levels.join("·"))} · ${esc(LEN[c.lengthMode] || c.lengthMode)}</b>`
       + (same ? " (지금 설정과 같아요)" : " — ⚠️ 지금 설정과 달라요. 자동 생성 난이도는 PC에서 Claude에게 \"자동 생성 난이도를 바꿔 줘\"라고 말하면 바뀌어요.");
   }).catch(() => {});
 }
