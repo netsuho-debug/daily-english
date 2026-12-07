@@ -6,8 +6,8 @@
 <title>매일 영어 · 수능 독해</title>
 <!-- 홈 화면에 추가(앱처럼 설치) 설정 -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#3d63dd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12151c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1f2a44" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141826" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -17,15 +17,18 @@
 <meta name="format-detection" content="telephone=no">
 <style>
   :root {
-    --bg: #f6f7fb; --card: #fff; --text: #1d2433; --muted: #6b7385;
-    --accent: #3d63dd; --accent-soft: #e8eeff; --ok: #1f9d55; --ok-soft: #e6f6ed;
-    --bad: #d64545; --bad-soft: #fdecec; --line: #e3e6ee; --hl: #fff4c2;
+    /* 수능 노트 색: 종이 · 남색 · 빨간 펜 */
+    --bg: #f3efe3; --card: #fffdf7; --text: #1f2a44; --muted: #6b6552;
+    --accent: #1f2a44; --accent-soft: #e9e6da; --on-accent: #faf8f1; --edge: #0c1222;
+    --pen: #a32d2d; --pen-edge: #6f1c1c; --on-pen: #fff;
+    --ok: #1f7a45; --ok-soft: #e4f1e2; --bad: #c23b3b; --bad-soft: #fbe9e4; --line: #ddd5bd; --hl: #fbeeb0;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #12151c; --card: #1b2029; --text: #e6e9ef; --muted: #98a0b0;
-      --accent: #7d9bff; --accent-soft: #232c45; --ok: #4cc382; --ok-soft: #17301f;
-      --bad: #ef7070; --bad-soft: #3a1d1d; --line: #2b3240; --hl: #3d3517;
+      --bg: #141826; --card: #1d2234; --text: #ece8da; --muted: #a39e8c;
+      --accent: #aebbe0; --accent-soft: #2a3150; --on-accent: #141826; --edge: #6d7aa6;
+      --pen: #e07066; --pen-edge: #9c4038; --on-pen: #1c0d0b;
+      --ok: #5cc486; --ok-soft: #1a3226; --bad: #ee7a70; --bad-soft: #3b2023; --line: #343b55; --hl: #463d17;
     }
   }
   * { box-sizing: border-box; }
@@ -36,15 +39,25 @@
   h1 { font-size: 1.25rem; margin: 0; }
   .stats { display: flex; gap: 8px; font-size: .85rem; }
   .pill { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 14px; }
+  .card { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 14px; }
   .meta { color: var(--muted); font-size: .85rem; }
   .title { font-size: 1.15rem; font-weight: 700; margin: 4px 0 0; }
   nav.tabs { display: flex; gap: 6px; margin-top: 14px; overflow-x: auto; position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 5; }
   nav.tabs button { flex: 1; min-width: 64px; }
   button { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text);
-    border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+    border-width: 2px 2px 4px; border-radius: 14px; padding: 7px 12px; cursor: pointer; }
+  button:not(:disabled):active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
   button:hover { border-color: var(--accent); }
-  button.on, button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.on, button.primary { background: var(--accent); border-color: var(--accent); border-bottom-color: var(--edge); color: var(--on-accent); font-weight: 700; }
+  nav.tabs button { position: relative; font-weight: 700; }
+  nav.tabs button.on { background: var(--pen); border-color: var(--pen); border-bottom-color: var(--pen-edge); color: var(--on-pen); }
+  nav.tabs button.clear::after { content: "✓"; position: absolute; top: 0; right: 5px; font-size: .7rem; color: var(--ok); }
+  nav.tabs button.on.clear::after { color: var(--on-pen); }
+  .goal { margin-top: 14px; }
+  .goal .gl { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: .9rem; }
+  .goal .bar { height: 14px; margin-top: 6px; background: var(--line); border-radius: 999px; overflow: hidden; }
+  .goal .bar i { display: block; height: 100%; background: var(--pen); border-radius: 999px; transition: width .4s; }
+  .goal.full .bar i { background: var(--ok); }
   button.small { padding: 4px 10px; font-size: .85rem; }
   button:disabled { opacity: .5; cursor: default; }
   .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -81,7 +94,7 @@
   .wordmode .num { cursor: pointer; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
   .wordmode .num:hover { border-color: var(--accent); color: var(--accent); }
   .wordmode .wd.idm { text-decoration: underline 2px #16a34a; text-underline-offset: 4px; }
-  .wd.sel { background: var(--accent); color: #fff; border-radius: 4px; }
+  .wd.sel { background: var(--accent); color: var(--on-accent); border-radius: 4px; }
   #wpop .idrow { margin: 4px 0 8px; padding: 6px 8px; border-radius: 8px; background: rgba(22, 163, 74, .12); font-size: .95rem; }
   #wpop .idrow .lb { color: #16a34a; font-weight: 700; font-size: .8rem; }
   #wpop .idrow button { margin-left: 4px; padding: 2px 8px; }
@@ -232,6 +245,8 @@
 
   <div class="card install" id="install" hidden></div>
   <div class="card" id="head"></div>
+
+  <div class="goal" id="goal"></div>
 
   <nav class="tabs" id="tabs">
     <button data-tab="read" class="on">독해</button>
@@ -408,10 +423,50 @@ for (const [k, d] of Object.entries(S.days)) {
   if (b) d.passage = b;
   else { (S.orphans = S.orphans || {})[k] = d; delete S.days[k]; } // 지문 파일에서 사라진 경우: 기록은 지우지 않고 따로 보관
 }
+// ✏️ 필기는 용량이 큰 IndexedDB에 따로 저장 (약 5MB인 localStorage는 학습 기록용)
+// 기록 하나 = 하루치: 키는 날짜 키, 값은 { title: 지문 제목, ink: day.ink }
+// inkLocal: 아직 IndexedDB에 못 넣은 날 → localStorage에 그대로 둠 (예전 필기, 또는 IndexedDB를 못 쓰는 브라우저)
+const inkLocal = new Set(Object.keys(S.days).filter(k => S.days[k].ink));
+let inkDb = null;
+function openInkDb() {
+  return inkDb ||= new Promise((ok, fail) => {
+    const r = indexedDB.open("daily-english-ink", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("ink");
+    r.onsuccess = () => { r.result.onclose = () => { inkDb = null; }; ok(r.result); };
+    r.onerror = () => fail(r.error);
+  });
+}
+async function inkTx(mode, work) {
+  try {
+    const db = await openInkDb();
+    return await new Promise((ok, fail) => {
+      const t = db.transaction("ink", mode), out = work(t.objectStore("ink"));
+      t.oncomplete = () => ok(out); t.onabort = () => fail(t.error);
+    });
+  } catch (err) { inkDb = null; throw err; }   // 연결이 끊겼으면 다음에 다시 열기
+}
+const putInk = (store, k) => store.put({ title: S.days[k].passage.title, ink: S.days[k].ink }, k);
+function saveInk(k) {
+  return inkTx("readwrite", store => putInk(store, k)).then(
+    () => { if (inkLocal.delete(k)) save(); },
+    () => { inkLocal.add(k); save(); });
+}
+async function loadInk() {
+  try {
+    const [keys, vals] = await inkTx("readonly", store => [store.getAllKeys(), store.getAll()]);
+    keys.result.forEach((k, i) => {
+      const d = S.days[k], v = vals.result[i];
+      if (d && d.passage.title === v.title) d.ink = { ...v.ink, ...d.ink };   // 같은 날짜라도 지문이 바뀌었으면 안 붙임
+    });
+  } catch {}
+  for (const k of [...inkLocal]) if (S.days[k]?.ink) await saveInk(k);   // localStorage에 있던 필기 옮기기
+}
 function compactDays() {
   const out = {};
-  for (const [k, d] of Object.entries(S.days))
-    out[k] = BANK_BY_TITLE.get(d.passage.title) === d.passage ? { ...d, passage: { ref: d.passage.title } } : d;
+  for (const [k, d] of Object.entries(S.days)) {
+    const { ink, ...rest } = d, e = inkLocal.has(k) ? d : rest;
+    out[k] = BANK_BY_TITLE.get(d.passage.title) === d.passage ? { ...e, passage: { ref: d.passage.title } } : e;
+  }
   return out;
 }
 let saveWarned = false;
@@ -612,6 +667,23 @@ function renderHead() {
   $("total").textContent = `완료 ${Object.values(S.days).filter(d => d.done).length}`;
 }
 
+// ---------- 🎯 이 지문의 목표: 탭 6개를 하나씩 끝내기 ----------
+// 독해는 다른 탭으로 넘어갈 때, 구문·어휘·문법은 열어 볼 때, 문제는 답을 고를 때, 영작은 한 글자라도 쓰면 달성
+function renderGoal() {
+  const day = cur(), seen = day.seen || {};
+  const ok = { read: !!seen.read, syntax: !!seen.syntax, vocab: !!seen.vocab, grammar: !!seen.grammar,
+    quiz: day.quizPick != null, write: Object.values(day.writing || {}).some(v => v.trim()) };
+  const total = Object.keys(ok).length, n = day.done ? total : Object.values(ok).filter(Boolean).length;
+  $("goal").className = "goal" + (n === total ? " full" : "");
+  $("goal").innerHTML = `<div class="gl"><span>🎯 이 지문 목표</span><span>${day.done ? "학습 완료! 🎉" : n === total ? "모두 했어요! 👏" : `${n} / ${total}`}</span></div>
+    <div class="bar" role="progressbar" aria-label="이 지문 목표" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><i style="width:${n / total * 100}%"></i></div>`;
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("clear", ok[b.dataset.tab]));
+}
+function markSeen(name) {
+  const day = cur();
+  if (!day.seen?.[name]) { (day.seen ||= {})[name] = 1; save(); }
+}
+
 function renderPanel() {
   const p = cur().passage;
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
@@ -654,6 +726,7 @@ function renderPanel() {
     $("goQuiz").onclick = () => { tab = "quiz"; renderPanel(); };
     $("peek").onclick = () => { cur().peekSyntax = true; save(); renderPanel(); };
   } else if (tab === "syntax") {
+    markSeen("syntax");
     const an = p.analysis || [];
     const longS = splitSents(p).filter(s => wordCount(s) >= 25);
     el.innerHTML = an.length ? `
@@ -754,7 +827,7 @@ function renderPanel() {
       const b = e.target.closest(".choice"); if (!b || b.disabled) return;
       // 처음 고른 답만 정답률·약점 분석에 쓰고, 다시 푼 답은 따로 기록
       if (retrying) { (day.retries = day.retries || []).push(+b.dataset.i); retrying = false; save(); show(+b.dataset.i); return; }
-      day.quizPick = +b.dataset.i; day.quizAt = new Date().toISOString(); save(); show(day.quizPick);
+      day.quizPick = +b.dataset.i; day.quizAt = new Date().toISOString(); save(); show(day.quizPick); renderGoal();
     };
   }
 
@@ -777,7 +850,7 @@ function renderPanel() {
         </div>`).join("");
     el.oninput = e => {
       const w = e.target.closest(".w"); if (!w || e.target.tagName !== "TEXTAREA") return;
-      day.writing[w.dataset.i] = e.target.value; save();
+      day.writing[w.dataset.i] = e.target.value; save(); renderGoal();
     };
     el.onclick = e => {
       const btn = e.target.closest("button[data-act]"); if (!btn) return;
@@ -802,6 +875,8 @@ function renderPanel() {
   } else {
     el.oninput = null;
   }
+  if (tab === "vocab" || tab === "grammar") markSeen(tab);
+  renderGoal();
 }
 
 function renderDone() {
@@ -1112,7 +1187,7 @@ function toggleMic(w, day) {
     put("");
     let v = ta.value.trim();
     if (finalText.trim() && v && !/[.?!]$/.test(v)) v += ".";
-    ta.value = v; day.writing[w.dataset.i] = v; save();
+    ta.value = v; day.writing[w.dataset.i] = v; save(); renderGoal();
     btn.textContent = "🎤 말하기"; btn.classList.remove("rec");
     if (!/오류|권한|들리지|찾을|연결/.test(st.textContent)) st.textContent = finalText.trim() ? "받아 적었어요. 틀린 부분은 직접 고쳐 보세요." : "";
     if (rec === r) rec = null;
@@ -1427,7 +1502,7 @@ $("chatSave").onclick = () => {
 };
 
 // ---------- 이벤트 ----------
-$("tabs").onclick = e => { const b = e.target.closest("button"); if (b) { tab = b.dataset.tab; renderPanel(); } };
+$("tabs").onclick = e => { const b = e.target.closest("button"); if (b) { if (tab === "read" && b.dataset.tab !== "read") markSeen("read"); tab = b.dataset.tab; renderPanel(); } };
 $("btnNew").onclick = generatePassage;
 $("topicSel").innerHTML = `<option value="">자동 (약점·어려운 분야 우선)</option>` +
   Object.keys(TOPICS).map(k => `<option>${esc(k)}</option>`).join("");
@@ -1470,6 +1545,10 @@ $("importFile").onchange = async e => {
     const key = S.apiKey;
     delete d.app; delete d.exportedAt;
     S = Object.assign(DEFAULTS(), d, { apiKey: key || d.apiKey || "" });
+    const inked = Object.keys(S.days).filter(k => S.days[k].ink);
+    inkLocal.clear();
+    try { await inkTx("readwrite", store => { store.clear(); inked.forEach(k => putInk(store, k)); }); }
+    catch { inked.forEach(k => inkLocal.add(k)); }
     save(); location.reload();
   } catch (err) { alert("불러오기 실패: " + err.message); }
 };
@@ -1607,7 +1686,7 @@ if (typeof window.addEventListener === "function" && typeof matchMedia === "func
     if (ink.drawing !== e.pointerId) return;
     ink.drawing = false;
     if (ink.cur) { store().s.push(ink.cur); ink.cur = null; draw(); }
-    save();
+    saveInk(viewKey);
   };
   cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
   // 펜슬로 쓸 때 화면이 스크롤되지 않게 (손가락 스크롤은 그대로)
@@ -1635,16 +1714,18 @@ if (typeof window.addEventListener === "function" && typeof matchMedia === "func
     else if (b.id === "inkFinger") ink.finger = !ink.finger;
     else if (b.id === "inkUndo") {
       const u = ink.undo.pop(); if (!u) return;
-      viewKey = u.day; tab = u.tab; renderAll(); store().s = JSON.parse(u.s); save(); inkRefresh();
+      viewKey = u.day; tab = u.tab; renderAll(); store().s = JSON.parse(u.s); saveInk(viewKey); inkRefresh();
     } else if (b.id === "inkClear") {
       if (!peek()?.s.length || !confirm("이 화면의 필기를 모두 지울까요? (↩️ 되돌리기로 다시 살릴 수 있어요)")) return;
-      snap(); store().s = []; save(); draw();
+      snap(); store().s = []; saveInk(viewKey); draw();
     }
     renderBar();
   };
   const _renderPanel = renderPanel;
   renderPanel = function () { _renderPanel(); inkRefresh(); };
   renderBar(); inkRefresh();
+  $("inkToggle").disabled = true;   // 저장해 둔 필기를 다 불러오기 전에는 새로 쓰지 않게
+  loadInk().finally(() => { $("inkToggle").disabled = false; inkRefresh(); });
 }
 // 저장 공간이 부족할 때 브라우저가 학습 기록을 지우지 않도록 요청
 navigator.storage?.persist?.().catch(() => {});
