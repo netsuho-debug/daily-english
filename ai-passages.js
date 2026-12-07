@@ -1060,5 +1060,1001 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-07"
+ },
+ {
+  "title": "The Roads That Salt Built",
+  "passage": [
+   "Long before people could keep food cold in a refrigerator, salt was so valuable that the ancient communities which controlled its supply often became wealthier than those that owned fertile land.",
+   "Because salt could preserve meat and fish through the long winter, traders carried it across deserts and mountains, and the paths they repeatedly followed gradually grew into roads that connected distant towns.",
+   "Historians believe that what made these routes truly important was not the salt itself but the ideas, stories, and skills that travelers exchanged whenever they stopped to rest.",
+   "In some regions, salt was even used as a form of payment, which is why the English word salary, meaning money paid for work, is thought to have come from the Latin word for salt.",
+   "As cheaper ways of preserving food were invented and salt lost its special status, the great trade routes slowly became quiet, yet the towns that had grown along them kept the customs and recipes that earlier visitors had left behind.",
+   "Thus, a simple mineral that we now take for granted helped to build not only cities but also the shared cultural heritage of many societies."
+  ],
+  "translation": [
+   "사람들이 냉장고에 음식을 차게 보관할 수 있게 되기 훨씬 전에는 소금이 매우 귀해서, 소금의 공급을 통제한 고대 공동체가 비옥한 땅을 가진 공동체보다 더 부유해지는 경우가 많았다.",
+   "소금은 긴 겨울 동안 고기와 생선을 보존할 수 있었기 때문에 상인들은 사막과 산을 가로질러 소금을 날랐고, 그들이 반복해서 따라간 길은 점차 먼 마을들을 연결하는 도로로 발전했다.",
+   "역사가들은 이 길들을 진정으로 중요하게 만든 것은 소금 그 자체가 아니라 여행자들이 쉬려고 멈출 때마다 주고받은 생각, 이야기, 기술이었다고 믿는다.",
+   "일부 지역에서는 소금이 심지어 지불 수단으로 쓰이기도 했는데, 이것이 일한 대가로 받는 돈을 뜻하는 영어 단어 salary가 소금을 뜻하는 라틴어 단어에서 왔다고 여겨지는 이유이다.",
+   "음식을 보존하는 더 값싼 방법이 발명되고 소금이 특별한 지위를 잃자 그 큰 교역로들은 서서히 조용해졌지만, 그 길을 따라 생겨난 마을들은 이전의 방문객들이 남기고 간 풍습과 요리법을 간직했다.",
+   "이처럼 우리가 지금은 당연하게 여기는 단순한 광물이 도시뿐 아니라 많은 사회가 공유하는 문화유산까지 만드는 데 기여했다."
+  ],
+  "vocab": [
+   {
+    "w": "preserve",
+    "m": "보존하다, 저장하다",
+    "adv": true,
+    "form": "preserve",
+    "ex": "We use ice to preserve fish at the market.",
+    "exKo": "우리는 시장에서 생선을 보존하기 위해 얼음을 쓴다."
+   },
+   {
+    "w": "heritage",
+    "m": "유산",
+    "adv": true,
+    "form": "heritage",
+    "ex": "Our city is proud of its cultural heritage.",
+    "exKo": "우리 도시는 문화유산을 자랑스러워한다."
+   },
+   {
+    "w": "fertile",
+    "m": "비옥한",
+    "adv": true,
+    "form": "fertile",
+    "ex": "Rice grows well in fertile land near rivers.",
+    "exKo": "쌀은 강 근처의 비옥한 땅에서 잘 자란다."
+   },
+   {
+    "w": "take for granted",
+    "m": "당연하게 여기다",
+    "ex": "We often take clean water for granted.",
+    "exKo": "우리는 깨끗한 물을 종종 당연하게 여긴다."
+   },
+   {
+    "w": "leave behind",
+    "m": "남기고 가다",
+    "ex": "Please don't leave your umbrella behind on the bus.",
+    "exKo": "버스에 우산을 두고 내리지 마세요."
+   },
+   {
+    "w": "come from ~",
+    "m": "~에서 유래하다, ~ 출신이다",
+    "ex": "This tradition comes from a small village.",
+    "exKo": "이 전통은 작은 마을에서 유래했다."
+   },
+   {
+    "w": "be thought to V",
+    "m": "~하는 것으로 여겨지다",
+    "ex": "The old tower is thought to be very safe.",
+    "exKo": "그 오래된 탑은 매우 안전한 것으로 여겨진다."
+   },
+   {
+    "w": "supply",
+    "m": "공급",
+    "ex": "The town has a steady supply of water.",
+    "exKo": "그 마을은 물을 안정적으로 공급받는다."
+   },
+   {
+    "w": "status",
+    "m": "지위, 신분",
+    "ex": "The singer has the status of a national hero.",
+    "exKo": "그 가수는 국민 영웅의 지위를 가지고 있다."
+   },
+   {
+    "w": "custom",
+    "m": "관습, 풍습",
+    "ex": "Bowing to elders is a common custom here.",
+    "exKo": "어른께 인사하는 것은 이곳의 흔한 풍습이다."
+   },
+   {
+    "w": "payment",
+    "m": "지불, 지급",
+    "ex": "The shop accepts payment by card only.",
+    "exKo": "그 가게는 카드 결제만 받는다."
+   },
+   {
+    "w": "exchange",
+    "m": "주고받다, 교환하다",
+    "ex": "Students exchange small gifts at the end of term.",
+    "exKo": "학생들은 학기 말에 작은 선물을 주고받는다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "ancient",
+    "m": "고대의"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "control",
+    "m": "통제하다"
+   },
+   {
+    "w": "wealthy",
+    "m": "부유한"
+   },
+   {
+    "w": "own",
+    "m": "소유하다"
+   },
+   {
+    "w": "meat",
+    "m": "고기"
+   },
+   {
+    "w": "trader",
+    "m": "상인"
+   },
+   {
+    "w": "carry",
+    "m": "나르다"
+   },
+   {
+    "w": "desert",
+    "m": "사막"
+   },
+   {
+    "w": "mountain",
+    "m": "산"
+   },
+   {
+    "w": "path",
+    "m": "길, 경로"
+   },
+   {
+    "w": "repeatedly",
+    "m": "반복해서"
+   },
+   {
+    "w": "follow",
+    "m": "따라가다"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   },
+   {
+    "w": "connect",
+    "m": "연결하다"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "town",
+    "m": "마을"
+   },
+   {
+    "w": "historian",
+    "m": "역사가"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "route",
+    "m": "경로, 길"
+   },
+   {
+    "w": "truly",
+    "m": "진정으로"
+   },
+   {
+    "w": "important",
+    "m": "중요한"
+   },
+   {
+    "w": "idea",
+    "m": "생각"
+   },
+   {
+    "w": "skill",
+    "m": "기술"
+   },
+   {
+    "w": "traveler",
+    "m": "여행자"
+   },
+   {
+    "w": "region",
+    "m": "지역"
+   },
+   {
+    "w": "meaning",
+    "m": "~라는 뜻의"
+   },
+   {
+    "w": "Latin",
+    "m": "라틴어(의)"
+   },
+   {
+    "w": "cheap",
+    "m": "값싼"
+   },
+   {
+    "w": "invent",
+    "m": "발명하다"
+   },
+   {
+    "w": "special",
+    "m": "특별한"
+   },
+   {
+    "w": "trade",
+    "m": "교역, 무역"
+   },
+   {
+    "w": "recipe",
+    "m": "요리법"
+   },
+   {
+    "w": "visitor",
+    "m": "방문객"
+   },
+   {
+    "w": "mineral",
+    "m": "광물"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "cultural",
+    "m": "문화적인"
+   },
+   {
+    "w": "shared",
+    "m": "공유된"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "refrigerator",
+    "m": "냉장고"
+   },
+   {
+    "w": "valuable",
+    "m": "귀중한"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so ~ that 구문 + 관계대명사 which",
+    "sentence": "salt was so valuable that the ancient communities which controlled its supply often became wealthier",
+    "explain": "so + 형용사 + that ~은 '너무 ~해서 …하다'라는 결과를 나타냅니다. that절 안에서 which controlled its supply는 communities를 꾸미는 관계절이고, 주어(communities)와 동사(became) 사이에 끼어 있어 주어가 길어집니다.",
+    "ex": "The movie was so long that we took a break.",
+    "exKo": "그 영화는 너무 길어서 우리는 잠깐 쉬었다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "was not the salt itself but the ideas, stories, and skills that travelers exchanged",
+    "explain": "not A but B는 'A가 아니라 B'라는 뜻으로 A와 B의 문법 구조가 같아야 합니다. 여기서는 둘 다 명사구이며, B 뒤의 that travelers exchanged가 ideas, stories, skills를 꾸밉니다.",
+    "ex": "Success comes not from luck but from practice.",
+    "exKo": "성공은 운이 아니라 연습에서 온다."
+   },
+   {
+    "point": "what절이 that절 안의 주어가 되는 구조",
+    "sentence": "Historians believe that what made these routes truly important was not the salt itself",
+    "explain": "believe 뒤의 that절 안에서 what made these routes truly important(~을 중요하게 만든 것)가 명사절로 주어 역할을 하고, 그 뒤의 was가 동사입니다. what절은 단수로 취급합니다.",
+    "ex": "I think that what matters most is your honesty.",
+    "exKo": "나는 가장 중요한 것은 너의 정직함이라고 생각한다."
+   },
+   {
+    "point": "관계부사적 which is why 구문",
+    "sentence": "which is why the English word salary ... is thought to have come from the Latin word for salt",
+    "explain": ", which is why ~는 앞 내용 전체를 받아 '그것이 ~하는 이유이다'라는 뜻입니다. is thought to have come은 '(과거에) 유래한 것으로 여겨진다'로, to have p.p.가 주절보다 앞선 시제를 나타냅니다.",
+    "ex": "It rained all day, which is why we stayed home.",
+    "exKo": "하루 종일 비가 왔고, 그것이 우리가 집에 머문 이유이다."
+   },
+   {
+    "point": "부사절 + 주절 + 관계절의 긴 문장",
+    "sentence": "As cheaper ways of preserving food were invented and salt lost its special status, the great trade routes slowly became quiet",
+    "explain": "As가 이끄는 부사절(원인·때)이 주절 앞에 길게 오는 구조입니다. 두 절이 and로 연결되어 있으므로 콤마가 나올 때까지를 한 덩어리로 묶고 그 뒤의 주절을 찾으세요.",
+    "ex": "As the sun went down and the wind grew cold, we went inside.",
+    "exKo": "해가 지고 바람이 차가워지자 우리는 안으로 들어갔다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "소금의 공급을 통제한 고대 공동체는 비옥한 땅을 가진 곳보다 더 부유해지기도 했다.",
+    "상인들이 반복해서 다닌 길은 점차 멀리 떨어진 마을들을 잇는 도로가 되었다.",
+    "역사가들은 이 길의 진정한 중요성이 소금 자체보다 여행자들이 나눈 생각과 기술에 있었다고 본다.",
+    "영어 단어 salary는 소금을 뜻하는 그리스어에서 유래한 것으로 여겨진다.",
+    "소금이 특별한 지위를 잃은 뒤에도 길을 따라 생긴 마을들은 방문객들이 남긴 풍습을 간직했다."
+   ],
+   "answer": 3,
+   "explain": "4번째 문장에서 salary는 소금을 뜻하는 '라틴어(Latin)' 단어에서 유래한 것으로 여겨진다고 했으므로 '그리스어'라고 한 ④가 일치하지 않는다. ①은 첫 문장, ②는 둘째 문장, ③은 셋째 문장, ⑤는 다섯째 문장과 일치한다."
+  },
+  "writing": [
+   {
+    "ko": "그 도서관은 너무 조용해서 나는 집중할 수 있었다.",
+    "hint": "so + 형용사 + that ~",
+    "answer": "The library was so quiet that I could concentrate.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 속도가 아니라 정확함이다.",
+    "hint": "not A but B",
+    "answer": "What matters is not speed but accuracy.",
+    "long": false
+   },
+   {
+    "ko": "비가 많이 왔고, 그것이 경기가 취소된 이유이다.",
+    "hint": "~, which is why ~",
+    "answer": "It rained heavily, which is why the game was cancelled.",
+    "long": false
+   },
+   {
+    "ko": "우리 마을에서 오랫동안 이어져 온 축제는 관광객이 방문할 때마다 새로운 이야기를 만들어 낸다.",
+    "hint": "주어 + 관계절(that ~) / 동사 / whenever ~",
+    "answer": "The festival that has continued in our town for years creates new stories whenever tourists visit.",
+    "long": true
+   },
+   {
+    "ko": "새 버스 노선이 만들어지고 더 많은 사람이 이용하자, 도시의 교통은 점차 편리해졌지만 소음도 늘어났다.",
+    "hint": "As + 부사절 / 주절, yet ~",
+    "answer": "As new bus lines were built and more people used them, the city's traffic gradually became convenient, yet the noise also increased.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Long before people could keep food cold in a refrigerator, salt was so valuable that the ancient communities which controlled its supply often became wealthier than those that owned fertile land.",
+    "chunks": [
+     {
+      "en": "Long before people could keep food cold in a refrigerator,",
+      "ko": "사람들이 냉장고에 음식을 차게 보관할 수 있게 되기 훨씬 전에는,"
+     },
+     {
+      "en": "salt was so valuable",
+      "ko": "소금은 매우 귀해서"
+     },
+     {
+      "en": "that the ancient communities",
+      "ko": "고대 공동체들이"
+     },
+     {
+      "en": "which controlled its supply",
+      "ko": "소금의 공급을 통제한"
+     },
+     {
+      "en": "often became wealthier",
+      "ko": "종종 더 부유해졌다"
+     },
+     {
+      "en": "than those that owned fertile land.",
+      "ko": "비옥한 땅을 소유한 공동체들보다."
+     }
+    ],
+    "core": "주어 salt / 동사 was / 보어 so valuable (that절: 주어 communities / 동사 became / 보어 wealthier)",
+    "tip": "so ~ that에서 that 이후가 결과절입니다. communities와 became 사이의 which절은 괄호로 묶고, than 뒤의 those는 communities를 대신합니다."
+   },
+   {
+    "en": "Because salt could preserve meat and fish through the long winter, traders carried it across deserts and mountains, and the paths they repeatedly followed gradually grew into roads that connected distant towns.",
+    "chunks": [
+     {
+      "en": "Because salt could preserve meat and fish through the long winter,",
+      "ko": "소금은 긴 겨울 동안 고기와 생선을 보존할 수 있었기 때문에,"
+     },
+     {
+      "en": "traders carried it across deserts and mountains,",
+      "ko": "상인들은 사막과 산을 가로질러 그것을 날랐고,"
+     },
+     {
+      "en": "and the paths they repeatedly followed",
+      "ko": "그들이 반복해서 따라간 길들은"
+     },
+     {
+      "en": "gradually grew into roads",
+      "ko": "점차 도로로 발전했다"
+     },
+     {
+      "en": "that connected distant towns.",
+      "ko": "먼 마을들을 연결하는."
+     }
+    ],
+    "core": "주절1 traders / carried / it ; 주절2 the paths / grew into / roads",
+    "tip": "Because절은 콤마까지 묶고, and 뒤의 the paths they repeatedly followed에서 they ~ followed는 paths를 꾸미는 관계절(목적격 생략)입니다."
+   },
+   {
+    "en": "In some regions, salt was even used as a form of payment, which is why the English word salary, meaning money paid for work, is thought to have come from the Latin word for salt.",
+    "chunks": [
+     {
+      "en": "In some regions,",
+      "ko": "일부 지역에서는"
+     },
+     {
+      "en": "salt was even used as a form of payment,",
+      "ko": "소금이 심지어 지불 수단으로 쓰이기도 했는데,"
+     },
+     {
+      "en": "which is why the English word salary,",
+      "ko": "그것이 영어 단어 salary가"
+     },
+     {
+      "en": "meaning money paid for work,",
+      "ko": "일한 대가로 지불되는 돈을 뜻하는,"
+     },
+     {
+      "en": "is thought to have come",
+      "ko": "유래한 것으로 여겨지는 이유이다"
+     },
+     {
+      "en": "from the Latin word for salt.",
+      "ko": "소금을 뜻하는 라틴어 단어에서."
+     }
+    ],
+    "core": "주절 salt / was used / as payment ; which is why절: the word salary / is thought to have come",
+    "tip": "which는 앞 문장 전체를 받습니다. meaning ~ work는 salary를 설명하는 분사구문이므로 괄호로 묶고 읽으세요."
+   },
+   {
+    "en": "As cheaper ways of preserving food were invented and salt lost its special status, the great trade routes slowly became quiet, yet the towns that had grown along them kept the customs and recipes that earlier visitors had left behind.",
+    "chunks": [
+     {
+      "en": "As cheaper ways of preserving food were invented",
+      "ko": "음식을 보존하는 더 값싼 방법이 발명되고"
+     },
+     {
+      "en": "and salt lost its special status,",
+      "ko": "소금이 특별한 지위를 잃자"
+     },
+     {
+      "en": "the great trade routes slowly became quiet,",
+      "ko": "그 큰 교역로들은 서서히 조용해졌지만,"
+     },
+     {
+      "en": "yet the towns that had grown along them",
+      "ko": "그 길을 따라 생겨난 마을들은"
+     },
+     {
+      "en": "kept the customs and recipes",
+      "ko": "풍습과 요리법을 간직했다"
+     },
+     {
+      "en": "that earlier visitors had left behind.",
+      "ko": "이전의 방문객들이 남기고 간."
+     }
+    ],
+    "core": "부사절 As ~ ; 주절1 routes / became / quiet ; 주절2 the towns / kept / customs and recipes",
+    "tip": "콤마 앞 As절 전체를 하나로 묶고, yet을 경계로 두 개의 주절로 나눕니다. that절 두 개는 각각 towns, customs and recipes를 꾸밉니다."
+   }
+  ],
+  "level": "고1",
+  "category": "역사·인류학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-08"
+ },
+ {
+  "title": "Why Teams Sometimes Try Less",
+  "passage": [
+   "When people pull on a rope together, one might expect the team's total force to equal the sum of what each member could produce alone, yet early experiments in psychology showed that this is rarely the case.",
+   "Researchers found that as the number of participants increased, the effort contributed by each individual declined, a phenomenon now widely known as social loafing, or the Ringelmann effect.",
+   "The explanation is not that people in groups are lazy by nature but that responsibility becomes diluted when individual contributions cannot be easily identified or measured by others.",
+   "Once members assume that their own shortfall will be hidden behind the combined output of the group, the temptation to coast quietly, relying on others to compensate, grows stronger with every additional person.",
+   "Fortunately, coaches who understand this tendency can reduce it by giving every player a clearly defined role and by recording each person's contribution, so that no one is able to disappear into the crowd.",
+   "In one study of swimmers, relay teams whose individual times were announced after each practice race consistently outperformed teams that were evaluated only by their combined result.",
+   "What these findings suggest is that motivation depends not merely on how much effort a task requires but on whether a person believes that effort will be noticed and valued.",
+   "Accordingly, the strongest teams are not those that gather the most talented individuals, but those that make each member feel that his or her presence genuinely changes the outcome."
+  ],
+  "translation": [
+   "사람들이 함께 밧줄을 당길 때, 우리는 팀의 총 힘이 각 구성원이 혼자 낼 수 있는 힘의 합과 같을 것이라고 기대할 수 있지만, 초기 심리학 실험들은 그런 경우가 드물다는 것을 보여 주었다.",
+   "연구자들은 참가자 수가 늘어날수록 각 개인이 기여하는 노력이 줄어든다는 것을 발견했는데, 이 현상은 오늘날 사회적 태만 또는 링겔만 효과로 널리 알려져 있다.",
+   "그 설명은 집단 속 사람들이 천성적으로 게으르다는 것이 아니라, 개인의 기여를 쉽게 식별하거나 다른 사람이 측정할 수 없을 때 책임이 희석된다는 것이다.",
+   "구성원들이 자신의 부족한 몫이 집단의 합산된 결과 뒤에 가려질 것이라고 생각하게 되면, 다른 사람이 보충해 주기를 기대하며 조용히 편승하려는 유혹은 사람이 한 명 늘어날 때마다 더 강해진다.",
+   "다행히도 이러한 경향을 이해하는 코치들은 모든 선수에게 분명하게 정의된 역할을 주고 각자의 기여를 기록함으로써 이를 줄일 수 있으며, 그렇게 되면 아무도 군중 속으로 사라질 수 없다.",
+   "수영 선수들을 대상으로 한 한 연구에서, 매 연습 경기 뒤에 개인 기록이 발표된 계주 팀은 합산 결과로만 평가받은 팀보다 꾸준히 더 좋은 성적을 냈다.",
+   "이러한 연구 결과가 시사하는 바는, 동기가 과제에 얼마나 많은 노력이 필요한가에만 달려 있는 것이 아니라 그 노력이 알아봐지고 인정받을 것이라고 사람이 믿는가에 달려 있다는 것이다.",
+   "따라서 가장 강한 팀은 가장 재능 있는 사람들을 모은 팀이 아니라, 각 구성원이 자신의 존재가 결과를 실제로 바꾼다고 느끼게 만드는 팀이다."
+  ],
+  "vocab": [
+   {
+    "w": "dilute",
+    "m": "희석하다, 약화시키다",
+    "adv": true,
+    "form": "diluted",
+    "ex": "Add water to dilute the juice a little.",
+    "exKo": "주스를 조금 희석하려면 물을 넣어라."
+   },
+   {
+    "w": "compensate",
+    "m": "보충하다, 보상하다",
+    "adv": true,
+    "form": "compensate",
+    "ex": "Extra practice can compensate for a late start.",
+    "exKo": "추가 연습은 늦은 시작을 보충할 수 있다."
+   },
+   {
+    "w": "outperform",
+    "m": "~보다 더 좋은 성과를 내다",
+    "adv": true,
+    "form": "outperformed",
+    "ex": "Our team outperformed every other class in the quiz.",
+    "exKo": "우리 팀은 퀴즈에서 다른 모든 반보다 더 좋은 성적을 냈다."
+   },
+   {
+    "w": "be known as ~",
+    "m": "~로 알려지다",
+    "ex": "This hill is known as the Sunset Point.",
+    "exKo": "이 언덕은 일몰 명소로 알려져 있다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다, ~에 의존하다",
+    "ex": "Our plan depends on tomorrow's weather.",
+    "exKo": "우리 계획은 내일 날씨에 달려 있다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "You can rely on me to help.",
+    "exKo": "너는 내가 도와줄 거라고 믿어도 된다."
+   },
+   {
+    "w": "disappear into ~",
+    "m": "~ 속으로 사라지다",
+    "ex": "The cat disappeared into the tall grass.",
+    "exKo": "고양이는 높은 풀숲 속으로 사라졌다."
+   },
+   {
+    "w": "contribution",
+    "m": "기여, 공헌",
+    "ex": "Every student made a contribution to the project.",
+    "exKo": "모든 학생이 그 프로젝트에 기여했다."
+   },
+   {
+    "w": "tendency",
+    "m": "경향",
+    "ex": "Teenagers have a tendency to stay up late.",
+    "exKo": "십 대들은 늦게까지 깨어 있는 경향이 있다."
+   },
+   {
+    "w": "temptation",
+    "m": "유혹",
+    "ex": "It was hard to resist the temptation of snacks.",
+    "exKo": "간식의 유혹을 뿌리치기는 어려웠다."
+   },
+   {
+    "w": "evaluate",
+    "m": "평가하다",
+    "ex": "Teachers evaluate our essays every month.",
+    "exKo": "선생님들은 매달 우리의 에세이를 평가한다."
+   },
+   {
+    "w": "motivation",
+    "m": "동기, 동기 부여",
+    "ex": "Good music gives me motivation to exercise.",
+    "exKo": "좋은 음악은 나에게 운동할 동기를 준다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "expect",
+    "m": "기대하다"
+   },
+   {
+    "w": "total",
+    "m": "총, 전체의"
+   },
+   {
+    "w": "force",
+    "m": "힘"
+   },
+   {
+    "w": "equal",
+    "m": "같다"
+   },
+   {
+    "w": "sum",
+    "m": "합계"
+   },
+   {
+    "w": "member",
+    "m": "구성원"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "early",
+    "m": "초기의"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "psychology",
+    "m": "심리학"
+   },
+   {
+    "w": "rarely",
+    "m": "드물게"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "participant",
+    "m": "참가자"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "individual",
+    "m": "개인; 개인의"
+   },
+   {
+    "w": "decline",
+    "m": "줄어들다"
+   },
+   {
+    "w": "phenomenon",
+    "m": "현상"
+   },
+   {
+    "w": "widely",
+    "m": "널리"
+   },
+   {
+    "w": "loafing",
+    "m": "게으름 피우기, 태만"
+   },
+   {
+    "w": "explanation",
+    "m": "설명"
+   },
+   {
+    "w": "lazy",
+    "m": "게으른"
+   },
+   {
+    "w": "nature",
+    "m": "천성, 본성"
+   },
+   {
+    "w": "responsibility",
+    "m": "책임"
+   },
+   {
+    "w": "identify",
+    "m": "식별하다"
+   },
+   {
+    "w": "measure",
+    "m": "측정하다"
+   },
+   {
+    "w": "assume",
+    "m": "가정하다"
+   },
+   {
+    "w": "shortfall",
+    "m": "부족분"
+   },
+   {
+    "w": "combined",
+    "m": "합쳐진"
+   },
+   {
+    "w": "output",
+    "m": "산출량, 결과"
+   },
+   {
+    "w": "coast",
+    "m": "편하게 가다, 편승하다"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "additional",
+    "m": "추가의"
+   },
+   {
+    "w": "fortunately",
+    "m": "다행히"
+   },
+   {
+    "w": "coach",
+    "m": "코치"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "define",
+    "m": "정의하다"
+   },
+   {
+    "w": "record",
+    "m": "기록하다"
+   },
+   {
+    "w": "crowd",
+    "m": "군중"
+   },
+   {
+    "w": "relay",
+    "m": "계주, 릴레이"
+   },
+   {
+    "w": "announce",
+    "m": "발표하다"
+   },
+   {
+    "w": "consistently",
+    "m": "꾸준히"
+   },
+   {
+    "w": "finding",
+    "m": "연구 결과"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "require",
+    "m": "요구하다"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "value",
+    "m": "가치 있게 여기다"
+   },
+   {
+    "w": "accordingly",
+    "m": "따라서"
+   },
+   {
+    "w": "gather",
+    "m": "모으다"
+   },
+   {
+    "w": "talented",
+    "m": "재능 있는"
+   },
+   {
+    "w": "genuinely",
+    "m": "진정으로"
+   },
+   {
+    "w": "outcome",
+    "m": "결과"
+   },
+   {
+    "w": "presence",
+    "m": "존재"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "expect A to V와 what절 (sum of what ~)",
+    "sentence": "one might expect the team's total force to equal the sum of what each member could produce alone",
+    "explain": "expect + 목적어 + to V는 '~가 ...할 것이라고 기대하다'입니다. of 뒤의 what each member could produce alone은 '각 구성원이 혼자 만들어 낼 수 있는 것'이라는 명사절로 전치사 of의 목적어입니다.",
+    "ex": "I expect my brother to arrive before dinner.",
+    "exKo": "나는 형이 저녁 전에 도착할 것이라고 기대한다."
+   },
+   {
+    "point": "as 부사절 + 동격 (a phenomenon ~)",
+    "sentence": "as the number of participants increased, the effort contributed by each individual declined, a phenomenon now widely known as social loafing",
+    "explain": "문장 끝의 a phenomenon ~은 앞 절 전체를 설명하는 동격(추가 설명)입니다. contributed by each individual은 effort를 꾸미는 과거분사구입니다. as는 '~함에 따라'의 뜻입니다.",
+    "ex": "Prices rose sharply, a change that surprised many shoppers.",
+    "exKo": "가격이 급격히 올랐고, 그 변화는 많은 쇼핑객을 놀라게 했다."
+   },
+   {
+    "point": "not A but B (that절 병렬)",
+    "sentence": "The explanation is not that people in groups are lazy by nature but that responsibility becomes diluted",
+    "explain": "is not that A but that B는 '~라는 것이 아니라 ...라는 것이다'로, 두 개의 that절(보어)이 병렬됩니다. 병렬되는 대상의 구조가 같다는 점을 확인하세요.",
+    "ex": "The problem is not that he is slow but that he is careless.",
+    "exKo": "문제는 그가 느리다는 것이 아니라 부주의하다는 것이다."
+   },
+   {
+    "point": "분사구문 (relying on others to compensate)",
+    "sentence": "the temptation to coast quietly, relying on others to compensate, grows stronger",
+    "explain": "relying on ~은 '~에 의존하면서'라는 동시 상황의 분사구문으로, 의미상 주어는 앞의 사람들입니다. 주어 the temptation(to coast)과 동사 grows 사이에 삽입되어 있어 주어와 동사를 먼저 찾는 것이 중요합니다.",
+    "ex": "The boy, tired from the trip, fell asleep quickly.",
+    "exKo": "그 소년은 여행으로 피곤해서 금방 잠들었다."
+   },
+   {
+    "point": "What절 주어 + not merely A but B",
+    "sentence": "What these findings suggest is that motivation depends not merely on how much effort a task requires but on whether a person believes",
+    "explain": "What these findings suggest(이 결과가 시사하는 것)가 주어이고 is가 동사, that절이 보어입니다. depends on 뒤에 not merely A(how much ~) but B(whether ~)가 병렬로 이어집니다.",
+    "ex": "What she needs is time, not more advice.",
+    "exKo": "그녀에게 필요한 것은 더 많은 조언이 아니라 시간이다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "초기 심리학 실험은 팀이 낸 총 힘이 구성원 각자가 낸 힘의 합에 미치지 못하는 경우가 흔함을 보여 주었다.",
+    "참가자 수가 늘어날수록 개인이 기여하는 노력은 줄어드는 경향이 있었다.",
+    "사회적 태만은 집단 속 사람들이 타고나기를 게으르기 때문에 생기는 현상이다.",
+    "코치는 선수에게 분명한 역할을 주고 개인의 기여를 기록함으로써 이러한 경향을 줄일 수 있다.",
+    "수영 연구에서 개인 기록이 발표된 계주 팀은 합산 결과로만 평가된 팀보다 꾸준히 더 나은 성과를 냈다."
+   ],
+   "answer": 2,
+   "explain": "셋째 문장에서 설명은 사람들이 천성적으로 게으르다는 것이 아니라(not ... lazy by nature) 개인의 기여를 식별할 수 없을 때 책임이 희석된다는 것이라고 했다. 따라서 ③이 글의 내용과 일치하지 않는다. ①은 첫 문장, ②는 둘째 문장, ④는 다섯째 문장, ⑤는 여섯째 문장과 일치한다."
+  },
+  "writing": [
+   {
+    "ko": "나는 그 팀이 다음 경기에서 이길 것이라고 기대한다.",
+    "hint": "expect A to V",
+    "answer": "I expect the team to win the next game.",
+    "long": false
+   },
+   {
+    "ko": "문제는 그가 게으르다는 것이 아니라 시간이 없다는 것이다.",
+    "hint": "not that A but that B",
+    "answer": "The problem is not that he is lazy but that he has no time.",
+    "long": false
+   },
+   {
+    "ko": "이 현상은 오늘날 심리학에서 널리 알려져 있다.",
+    "hint": "be known as / 부사 widely",
+    "answer": "This phenomenon is now widely known in psychology.",
+    "long": false
+   },
+   {
+    "ko": "우리가 가장 필요로 하는 것은 우리 노력이 인정받을 것이라는 믿음이다.",
+    "hint": "What절 주어 / 동사 is / that절 보어",
+    "answer": "What we need most is the belief that our effort will be recognized.",
+    "long": true
+   },
+   {
+    "ko": "학생들이 서로에게 의존할 때, 그들은 종종 자신의 몫을 줄이면서도 팀이 성공하기를 기대한다.",
+    "hint": "주어 + 부사절 / 분사구문 reducing ~ / expect A to V",
+    "answer": "When students rely on one another, they often reduce their own share while expecting the team to succeed.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When people pull on a rope together, one might expect the team's total force to equal the sum of what each member could produce alone, yet early experiments in psychology showed that this is rarely the case.",
+    "chunks": [
+     {
+      "en": "When people pull on a rope together,",
+      "ko": "사람들이 함께 밧줄을 당길 때,"
+     },
+     {
+      "en": "one might expect the team's total force",
+      "ko": "사람들은 팀의 총 힘이"
+     },
+     {
+      "en": "to equal the sum",
+      "ko": "합과 같을 것이라고 기대할 수 있다"
+     },
+     {
+      "en": "of what each member could produce alone,",
+      "ko": "각 구성원이 혼자 낼 수 있는 것의,"
+     },
+     {
+      "en": "yet early experiments in psychology showed",
+      "ko": "하지만 초기 심리학 실험은 보여 주었다"
+     },
+     {
+      "en": "that this is rarely the case.",
+      "ko": "이것이 드문 경우라는 것을."
+     }
+    ],
+    "core": "주절1 one / might expect / the force to equal the sum ; 주절2 experiments / showed / that절",
+    "tip": "yet을 기준으로 두 개의 주절로 나눕니다. expect A to V 구조와 what절(of의 목적어)을 먼저 찾으세요."
+   },
+   {
+    "en": "Once members assume that their own shortfall will be hidden behind the combined output of the group, the temptation to coast quietly, relying on others to compensate, grows stronger with every additional person.",
+    "chunks": [
+     {
+      "en": "Once members assume",
+      "ko": "구성원들이 가정하게 되면"
+     },
+     {
+      "en": "that their own shortfall will be hidden",
+      "ko": "자신의 부족한 몫이 가려질 것이라고"
+     },
+     {
+      "en": "behind the combined output of the group,",
+      "ko": "집단의 합산된 결과 뒤에,"
+     },
+     {
+      "en": "the temptation to coast quietly,",
+      "ko": "조용히 편승하려는 유혹은,"
+     },
+     {
+      "en": "relying on others to compensate,",
+      "ko": "다른 사람이 보충해 주기를 기대하며,"
+     },
+     {
+      "en": "grows stronger with every additional person.",
+      "ko": "사람이 한 명 늘 때마다 더 강해진다."
+     }
+    ],
+    "core": "부사절 Once members assume that ~ ; 주절 the temptation / grows / stronger",
+    "tip": "콤마 앞의 Once절을 묶어 두고, 주어 the temptation과 동사 grows 사이의 분사구문은 괄호로 묶어 읽으세요."
+   },
+   {
+    "en": "Fortunately, coaches who understand this tendency can reduce it by giving every player a clearly defined role and by recording each person's contribution, so that no one is able to disappear into the crowd.",
+    "chunks": [
+     {
+      "en": "Fortunately, coaches who understand this tendency",
+      "ko": "다행히도 이러한 경향을 이해하는 코치들은"
+     },
+     {
+      "en": "can reduce it",
+      "ko": "그것을 줄일 수 있다"
+     },
+     {
+      "en": "by giving every player a clearly defined role",
+      "ko": "모든 선수에게 분명히 정의된 역할을 줌으로써"
+     },
+     {
+      "en": "and by recording each person's contribution,",
+      "ko": "그리고 각자의 기여를 기록함으로써,"
+     },
+     {
+      "en": "so that no one is able",
+      "ko": "그래서 아무도 ~할 수 없다"
+     },
+     {
+      "en": "to disappear into the crowd.",
+      "ko": "군중 속으로 사라질."
+     }
+    ],
+    "core": "주어 coaches / 동사 can reduce / 목적어 it (by giving ~ and by recording ~) ; so that절: no one / is able to disappear",
+    "tip": "by -ing 두 개가 and로 병렬됩니다. so that ~은 '그 결과 ~하도록'의 결과·목적절로 끊어 읽습니다."
+   },
+   {
+    "en": "What these findings suggest is that motivation depends not merely on how much effort a task requires but on whether a person believes that effort will be noticed and valued.",
+    "chunks": [
+     {
+      "en": "What these findings suggest",
+      "ko": "이 연구 결과가 시사하는 것은"
+     },
+     {
+      "en": "is that motivation depends",
+      "ko": "동기가 달려 있다는 것이다"
+     },
+     {
+      "en": "not merely on how much effort a task requires",
+      "ko": "과제가 얼마나 많은 노력을 요구하느냐에만 달린 것이 아니라"
+     },
+     {
+      "en": "but on whether a person believes",
+      "ko": "사람이 믿는지의 여부에 달려 있다고"
+     },
+     {
+      "en": "that effort will be noticed and valued.",
+      "ko": "그 노력이 알아봐지고 인정받을 것이라고."
+     }
+    ],
+    "core": "주어 What these findings suggest / 동사 is / 보어 that절(motivation depends on A but on B)",
+    "tip": "What절 전체가 주어입니다. not merely on A but on B의 두 on 뒤 구조(how much절 / whether절)를 병렬로 대응시켜 읽으세요."
+   }
+  ],
+  "level": "고3",
+  "category": "스포츠·건강",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-08"
  }
 ];
