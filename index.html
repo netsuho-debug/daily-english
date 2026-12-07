@@ -699,7 +699,6 @@ function renderPanel() {
     el.innerHTML = `
       <div class="row" style="margin-bottom:10px">
         <button class="small" id="tAll">전체 해석 보기</button>
-        <button class="small" id="tSpeak">🔊 듣기</button>
         <button class="small ${S.wordMode ? "on" : ""}" id="tWord">🔍 단어 찾기 ${S.wordMode ? "켜짐" : "꺼짐"}</button>
       </div>
       <div class="meta" style="margin:-4px 0 8px">${S.wordMode
@@ -720,8 +719,6 @@ function renderPanel() {
       const on = $("sents").classList.toggle("showall");
       $("tAll").textContent = on ? "해석 숨기기" : "전체 해석 보기";
     };
-    $("tSpeak").onclick = () => speak(p.passage.join(" ")
-      .replace(/_{3,}/g, "blank").replace(/\[\[|\]\]/g, "").replace(/\(\s*[①②③④⑤]\s*\)|[①②③④⑤]/g, ""));
   }
 
   if (tab === "syntax" && p.question.type === "어법" && p.analysis?.length && cur().quizPick == null && !cur().peekSyntax) {
@@ -765,7 +762,7 @@ function renderPanel() {
       ${p.vocab.some(v => v.adv) ? `<div class="meta" style="margin-bottom:8px">🔥 = 이 학년 최상위 고난도 어휘. 지문에서 점선 밑줄로 표시돼요. 뜻을 가리면 예문 해석도 함께 가려져요 — 예문으로 뜻을 짐작해 보세요.</div>` : ""}
       <div class="vocab" id="vlist">${[...p.vocab].sort((a, b) => !!b.adv - !!a.adv).map(v =>
         `<div class="v ${v.adv ? "adv" : ""}">${v.adv ? `<span class="badge">🔥 고난도</span>` : ""}<b>${esc(v.w)}</b><span>${esc(v.m)}</span>${v.ex ? `
-          <div class="ex">${hlWord(v.ex, v)}<button class="exsp" data-ex="${esc(v.ex)}" title="예문 듣기">🔊</button></div>
+          <div class="ex">${hlWord(v.ex, v)}</div>
           <div class="exko">${esc(v.exKo || "")}</div>` : ""}</div>`).join("")}</div>
       <div id="mywrap" style="margin-top:22px">
         <div class="row" style="justify-content:space-between; margin-bottom:8px">
@@ -782,8 +779,7 @@ function renderPanel() {
     $("vlist").onclick = $("mywrap").onclick = e => {
       const rm = e.target.closest(".rm");
       if (rm) { delete S.myWords[rm.closest(".v").dataset.w]; save(); renderPanel(); return; }
-      const sp = e.target.closest(".exsp"); if (sp) { speak(sp.dataset.ex); return; }
-      const v = e.target.closest(".v"); if (v) { v.classList.toggle("peek"); speak(v.querySelector("b").textContent.replace(/\[.*?\]/g, "")); } };
+      const v = e.target.closest(".v"); if (v) { v.classList.toggle("peek"); } };
   }
 
   if (tab === "grammar") {
@@ -792,10 +788,9 @@ function renderPanel() {
         <div class="p">${i + 1}. ${esc(g.point)}</div>
         <div class="s">${esc(g.sentence)}</div>
         <div>${esc(g.explain)}</div>
-        ${g.ex ? `<div class="gex"><span class="lb">예문</span> ${esc(g.ex)}<button class="exsp" data-ex="${esc(g.ex)}" title="예문 듣기">🔊</button>
+        ${g.ex ? `<div class="gex"><span class="lb">예문</span> ${esc(g.ex)}
           <div class="exko">${esc(g.exKo || "")}</div></div>` : ""}
       </div>`).join("");
-    el.onclick = e => { const sp = e.target.closest(".exsp"); if (sp) speak(sp.dataset.ex); };
   }
 
   if (tab === "quiz") {
@@ -860,7 +855,6 @@ function renderPanel() {
       const btn = e.target.closest("button[data-act]"); if (!btn) return;
       const w = btn.closest(".w"), item = p.writing[w.dataset.i], out = w.querySelector(".out");
       if (btn.dataset.act === "mic") { toggleMic(w, day); return; }
-      if (btn.dataset.act === "say") { speak(item.answer); return; }
       if (btn.dataset.act === "hint") {
         // 긴 문장은 힌트를 단계별로: ① 구조 → ② 첫 단어들 → ③ 문장 절반
         const h = w.dataset.h = Math.min(+(w.dataset.h || 0) + 1, item.long ? 3 : 1);
@@ -872,7 +866,7 @@ function renderPanel() {
       else {
         const mine = w.querySelector("textarea").value;
         const score = mine.trim() ? similarity(mine, item.answer) : null;
-        out.innerHTML = `<div class="ans"><b>모범답안:</b> ${esc(item.answer)}<button class="exsp" data-act="say" title="모범답안 듣기">🔊</button>
+        out.innerHTML = `<div class="ans"><b>모범답안:</b> ${esc(item.answer)}
           ${score != null ? `<div class="meta">단어 일치도 ${score}% · 표현이 달라도 문법과 의미가 맞으면 정답이에요.</div>` : ""}</div>`;
       }
     };
@@ -1098,13 +1092,13 @@ function renderPop(p) {
   const key = single ? info.base : phraseKey(words), saved = S.myWords[key];
   const dict = "https://en.dict.naver.com/#/search?query=" + encodeURIComponent(key);
   const body = single ? `
-    <div class="ww">${esc(text)} <button class="exsp" id="wpSp" title="발음 듣기">🔊</button>
+    <div class="ww">${esc(text)}
       ${info.base !== text.toLowerCase() ? `<span class="meta">기본형 <b>${esc(info.base)}</b></span>` : ""}
       ${info.adv ? `<span class="badge">🔥 고난도</span>` : ""}</div>
     ${info.m ? `<div class="wm">${esc(info.m)}</div>`
       : `<div class="meta">기본 단어이거나 사전에 없는 단어예요. 사전에서 찾아보고 뜻을 적어 두세요.</div>`}`
   : `
-    <div class="ww">${esc(text)} <button class="exsp" id="wpSp" title="발음 듣기">🔊</button>
+    <div class="ww">${esc(text)}
       ${key !== text.toLowerCase() ? `<span class="meta">기본형 <b>${esc(key)}</b></span>` : ""}</div>
     ${ids.length ? "" : `<div class="meta">목록에 없는 표현이에요. 네이버 사전에서 찾아보고 뜻을 적어 저장하세요.</div>`}`;
   const needInput = !single || !info.m || saved;
@@ -1120,7 +1114,6 @@ function renderPop(p) {
       <a class="small" href="${dict}" target="_blank" rel="noopener">네이버 사전 ↗</a>
     </div>`;
   $("wpX").onclick = closeWord;
-  $("wpSp").onclick = () => speak(text);
   $("wpop").querySelectorAll("[data-id]").forEach(btn => btn.onclick = () => {
     const m = ids[+btn.dataset.id]; saveMine(m.p, m.m, p, true); renderPop(p); });
   const mIn = $("wpM");
@@ -1128,7 +1121,6 @@ function renderPop(p) {
   $("wpSave").onclick = () => { saveMine(key, mIn?.value.trim() || info?.m, p, !single); renderPop(p); };
   if ($("wpMore")) $("wpMore").onclick = () => { wsel.b++; renderPop(p); };
   if ($("wpLess")) $("wpLess").onclick = () => { wsel.b--; renderPop(p); };
-  speak(text);
 }
 // 내 단어장 목록 (어휘 탭 아래)
 function myWordsHtml(p) {
@@ -1162,7 +1154,6 @@ function toggleMic(w, day) {
   const btn = w.querySelector(".mic"), st = w.querySelector(".micst"), ta = w.querySelector("textarea");
   if (rec && rec.box === w) { rec.stop(); return; }   // 다시 누르면 멈춤
   stopMic();
-  speechSynthesis?.cancel();
   const r = rec = new SR();
   r.box = w; r.lang = "en-US"; r.interimResults = true; r.continuous = true;
   const base = ta.value.trim() ? ta.value.trim() + " " : "";
@@ -1197,13 +1188,6 @@ function toggleMic(w, day) {
     if (rec === r) rec = null;
   };
   r.start();
-}
-function speak(text) {
-  if (!("speechSynthesis" in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US"; u.rate = 0.9;
-  speechSynthesis.speak(u);
 }
 function similarity(a, b) {
   const t = s => s.toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean);
