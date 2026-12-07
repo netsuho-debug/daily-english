@@ -130,6 +130,10 @@
   .hrow .ht { font-weight: 700; margin: 2px 0; }
   .hrow .hm { font-size: .8rem; color: var(--muted); }
   .ok { color: var(--ok); } .bad { color: var(--bad); }
+  .install { border: 2px dashed var(--accent); }
+  .install ol { margin: 6px 0; padding-left: 22px; }
+  .install li { margin: 4px 0; }
+  .install .x { float: right; }
   .pastbar { margin-top: 8px; padding: 6px 10px; border-radius: 10px; background: var(--hl); font-size: .85rem; display: flex; align-items: center; gap: 8px; }
   .muted { color: var(--muted); }
   .tag.long { background: var(--bad-soft); color: var(--bad); }
@@ -215,6 +219,7 @@
     </div>
   </header>
 
+  <div class="card install" id="install" hidden></div>
   <div class="card" id="head"></div>
 
   <nav class="tabs" id="tabs">
@@ -275,6 +280,8 @@
     <select id="model"></select>
     <p class="meta" id="usageInfo"></p>
     <p class="meta">기본 지문 26일분을 다 쓴 뒤부터는 이 키로 매일 새 지문을 만듭니다. 키는 이 브라우저(localStorage)에만 저장되고 Anthropic API로만 전송됩니다. 키는 <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a>에서 발급할 수 있어요.</p>
+    <label>앱으로 설치</label>
+    <div class="row"><button type="button" class="small" id="btnInstallHelp">📲 핸드폰·태블릿에 앱으로 설치하는 방법</button></div>
     <label>백업 · 기기 옮기기</label>
     <div class="row">
       <button type="button" class="small" id="btnExport">⬇️ 백업 파일 저장</button>
@@ -1458,6 +1465,48 @@ if (todayKeys().some(k => S.days[k].source === "review" && !S.days[k].done && lv
 // ---------- 핸드폰·태블릿 앱 설정 ----------
 // 오프라인 실행 + 홈 화면 설치 (https 또는 localhost에서만 동작)
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("sw.js").catch(() => {});
+// 앱으로 설치 안내: 아이폰은 '설치' 버튼이 없어서 Safari 공유 → '홈 화면에 추가' 방법을 보여 줌.
+// 안드로이드·PC 크롬은 브라우저가 설치를 허락할 때(beforeinstallprompt) '앱 설치' 버튼을 보여 줌.
+const UA = navigator.userAgent;
+const isIOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const isStandalone = () => navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+let installEvt = null;
+function renderInstall(force) {
+  const box = $("install");
+  if (isStandalone() || (!force && S.installHidden) || (!isIOS && !installEvt && !force)) { box.hidden = true; return; }
+  const inApp = /KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(UA);   // 카톡 등 앱 안 브라우저
+  const otherIOS = isIOS && /CriOS|FxiOS|EdgiOS|Whale/i.test(UA);
+  const close = `<button class="small x" id="installX">닫기</button>`;
+  box.hidden = false;
+  box.innerHTML = isIOS ? `${close}<b>📲 아이폰·아이패드에 앱으로 설치하기</b>
+      ${inApp ? `<div class="meta" style="color:var(--bad)">⚠️ 카카오톡 같은 앱 안에서 연 화면에서는 설치가 안 돼요. 오른쪽 아래(또는 위) ⋯ 메뉴 → <b>'Safari로 열기'</b>를 먼저 눌러 주세요.</div>` : ""}
+      <ol>
+        <li>${otherIOS ? "주소창 오른쪽의 <b>공유 버튼</b>" : "화면 아래(아이패드는 위) <b>공유 버튼</b> <span style=\"font-size:1.1em\">⬆️</span> (네모에 위쪽 화살표)"}을 눌러요.</li>
+        <li>메뉴를 아래로 내려서 <b>'홈 화면에 추가'</b>를 눌러요.</li>
+        <li>오른쪽 위 <b>'추가'</b>를 누르면 홈 화면에 <b>📖 매일 영어</b> 아이콘이 생겨요.</li>
+      </ol>
+      <div class="meta">아이콘으로 열면 주소창 없이 앱처럼 전체 화면으로 열리고, 인터넷이 없어도 열려요. 새 지문은 인터넷이 될 때 자동으로 받아요.<br>
+      ⚠️ 아이콘 앱의 학습 기록은 Safari와 따로 저장돼요. Safari에서 공부한 기록이 있으면 ⚙️ 설정 → <b>백업 파일 저장</b> 후, 아이콘 앱에서 <b>백업 불러오기</b>를 하세요.</div>`
+    : installEvt ? `${close}<b>📲 앱으로 설치하기</b>
+      <div class="meta" style="margin:6px 0">설치하면 홈 화면·바탕 화면 아이콘으로 앱처럼 열리고, 인터넷이 없어도 열려요.</div>
+      <button class="primary" id="doInstall">앱 설치</button>`
+    : `${close}<b>📲 앱으로 설치하기</b>
+      <ol>
+        <li><b>안드로이드 크롬</b>: 오른쪽 위 ⋮ 메뉴 → <b>'앱 설치'</b> 또는 <b>'홈 화면에 추가'</b></li>
+        <li><b>아이폰·아이패드</b>: Safari로 이 주소를 열고 공유 버튼 ⬆️ → <b>'홈 화면에 추가'</b></li>
+        <li><b>PC 크롬·엣지</b>: 주소창 오른쪽의 설치 아이콘(⊕)</li>
+      </ol>`;
+  $("installX").onclick = () => { S.installHidden = true; save(); box.hidden = true; };
+  if ($("doInstall")) $("doInstall").onclick = async () => {
+    installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; renderInstall();
+  };
+}
+if (typeof window.addEventListener === "function" && typeof matchMedia === "function") {   // 진짜 브라우저에서만 (자동 생성 도구는 화면 없이 이 스크립트를 실행함)
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; renderInstall(); });
+  addEventListener("appinstalled", () => { installEvt = null; $("install").hidden = true; });
+  $("btnInstallHelp").onclick = () => { $("dlg").close(); S.installHidden = false; save(); renderInstall(true); scrollTo({ top: 0, behavior: "smooth" }); };
+  renderInstall();
+}
 // 저장 공간이 부족할 때 브라우저가 학습 기록을 지우지 않도록 요청
 navigator.storage?.persist?.().catch(() => {});
 </script>
