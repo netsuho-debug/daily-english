@@ -1,0 +1,6 @@
+# 로컬 도구 상태 (올리지 않음)
+.bkit/
+.claude/
+tools/out.json
+tools/next-meta.json
+*.bak
