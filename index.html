@@ -615,8 +615,8 @@ function wantLong(lv) {
 }
 
 // ---------- 오늘의 지문 배정 ----------
-// 매일 학년별로 지문 하나씩: 고1 + 고3·수능. 오늘 지문 키는 "날짜", "날짜#2" … 이고 slot에 학년이 적혀 있음
-const DAILY_LEVELS = ["고1", "고3"];
+// 매일 학년별로 지문 하나씩: 고1 + 고2 + 고3·수능. 오늘 지문 키는 "날짜", "날짜#2" … 이고 slot에 학년이 적혀 있음
+const DAILY_LEVELS = ["고1", "고2", "고3"];
 const LEVEL_NAME = { "고1": "고1", "고2": "고2", "고3": "고3·수능" };
 const lvOf = p => p.level || "고1";
 const isTodayKey = k => k.split("#")[0] === TODAY;

@@ -2056,5 +2056,466 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-08"
+ },
+ {
+  "title": "Designing Against Human Error",
+  "passage": [
+   "When a person makes a mistake while using a machine, we are quick to blame the user for being careless, but many engineers argue that the real cause often lies in a design that ①[[invites]] the error in the first place.",
+   "Consider a stove on which the four knobs are arranged in a straight line while the burners they control form a square, so that even an experienced cook must stop and think about which knob ②[[matching]] which burner.",
+   "A reminder label might alleviate the confusion a little, yet it would not remove its source, since people in a hurry rarely read ③[[what]] is written in small letters beside a control.",
+   "A far better solution is to arrange the knobs in the same square pattern as the burners, an arrangement that makes the correct choice so obvious that no label or instruction is needed at all.",
+   "The same principle explains why the plug that charges a device is often shaped so that it cannot be inserted ④[[incorrectly]], a feature that quietly prevents damage without asking the user to remember anything.",
+   "What good designers understand is that human attention is limited and susceptible to distraction, and that a system which depends on people never forgetting is bound to fail sooner or later.",
+   "Rather than demanding that users become more careful, they try to build objects ⑤[[whose]] very form guides the hand toward the right action, thereby turning what might have been a serious mistake into something nearly impossible."
+  ],
+  "translation": [
+   "어떤 사람이 기계를 사용하다 실수를 하면 우리는 부주의하다며 사용자를 탓하기 쉽지만, 많은 공학자들은 진짜 원인이 애초에 실수를 불러오는 설계에 있는 경우가 많다고 주장한다.",
+   "네 개의 손잡이는 일직선으로 놓여 있는데 그것들이 조절하는 화구는 사각형을 이루고 있어서, 숙련된 요리사조차 어느 손잡이가 어느 화구에 해당하는지 멈춰 생각해야 하는 가스레인지를 떠올려 보라.",
+   "안내 라벨은 혼란을 조금 덜어 줄 수는 있겠지만 그 근원을 없애지는 못하는데, 급한 사람들은 조작 장치 옆에 작은 글씨로 적힌 것을 거의 읽지 않기 때문이다.",
+   "훨씬 더 나은 해결책은 손잡이를 화구와 같은 사각형 모양으로 배치하는 것인데, 이 배치는 올바른 선택을 아주 분명하게 만들어 라벨이나 설명이 전혀 필요 없게 한다.",
+   "같은 원리는 기기를 충전하는 플러그가 왜 흔히 잘못 꽂을 수 없는 모양으로 만들어지는지를 설명해 주는데, 이는 사용자에게 아무것도 기억하라고 요구하지 않고도 조용히 고장을 막아 주는 특징이다.",
+   "훌륭한 설계자들이 이해하는 것은 인간의 주의력은 한정되어 있고 쉽게 흐트러지며, 사람들이 절대 잊지 않는 것에 의존하는 시스템은 조만간 실패하기 마련이라는 점이다.",
+   "그들은 사용자에게 더 조심하라고 요구하기보다 그 형태 자체가 손을 올바른 행동으로 이끄는 물건을 만들려 하며, 그렇게 함으로써 심각한 실수가 되었을 일을 거의 불가능한 일로 바꾼다."
+  ],
+  "vocab": [
+   {
+    "w": "alleviate",
+    "m": "완화하다, 덜어 주다",
+    "adv": true,
+    "form": "alleviate",
+    "ex": "A short walk can alleviate stress before an exam.",
+    "exKo": "짧은 산책은 시험 전 스트레스를 덜어 줄 수 있다."
+   },
+   {
+    "w": "susceptible",
+    "m": "~에 영향받기 쉬운, 취약한",
+    "adv": true,
+    "form": "susceptible",
+    "ex": "Tired students are more susceptible to catching a cold.",
+    "exKo": "피곤한 학생들은 감기에 걸리기 더 쉽다."
+   },
+   {
+    "w": "blame A for B",
+    "m": "B에 대해 A를 탓하다",
+    "ex": "Don't blame your brother for the broken cup.",
+    "exKo": "깨진 컵을 두고 동생을 탓하지 마."
+   },
+   {
+    "w": "lie in ~",
+    "m": "~에 있다, ~에 놓여 있다",
+    "ex": "The secret of good grades may lie in regular review.",
+    "exKo": "좋은 성적의 비결은 꾸준한 복습에 있을지도 모른다."
+   },
+   {
+    "w": "in the first place",
+    "m": "애초에",
+    "ex": "Why did you take my phone in the first place?",
+    "exKo": "애초에 왜 내 휴대폰을 가져갔어?"
+   },
+   {
+    "w": "be bound to V",
+    "m": "반드시 ~하게 되어 있다",
+    "ex": "If you practice daily, you are bound to improve.",
+    "exKo": "매일 연습하면 반드시 늘게 되어 있다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다, ~ 대신에",
+    "ex": "I chose to walk rather than wait for the bus.",
+    "exKo": "나는 버스를 기다리기보다 걷기로 했다."
+   },
+   {
+    "w": "turn A into B",
+    "m": "A를 B로 바꾸다",
+    "ex": "We turned the empty room into a study space.",
+    "exKo": "우리는 빈방을 공부 공간으로 바꿨다."
+   },
+   {
+    "w": "arrange",
+    "m": "배열하다, 배치하다",
+    "ex": "Please arrange the books by subject on the shelf.",
+    "exKo": "책장의 책을 과목별로 정리해 주세요."
+   },
+   {
+    "w": "insert",
+    "m": "끼워 넣다, 삽입하다",
+    "ex": "Insert your card to open the library door.",
+    "exKo": "도서관 문을 열려면 카드를 넣으세요."
+   },
+   {
+    "w": "obvious",
+    "m": "분명한, 뻔한",
+    "ex": "The answer became obvious after I read it again.",
+    "exKo": "다시 읽어 보니 답이 분명해졌다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "machine",
+    "m": "기계"
+   },
+   {
+    "w": "careless",
+    "m": "부주의한"
+   },
+   {
+    "w": "engineer",
+    "m": "공학자"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "cause",
+    "m": "원인"
+   },
+   {
+    "w": "design",
+    "m": "설계"
+   },
+   {
+    "w": "invite",
+    "m": "불러오다, 초래하다"
+   },
+   {
+    "w": "error",
+    "m": "오류, 실수"
+   },
+   {
+    "w": "consider",
+    "m": "생각해 보다"
+   },
+   {
+    "w": "stove",
+    "m": "가스레인지, 조리용 화덕"
+   },
+   {
+    "w": "knob",
+    "m": "(돌리는) 손잡이"
+   },
+   {
+    "w": "burner",
+    "m": "화구, 버너"
+   },
+   {
+    "w": "control",
+    "m": "조절하다; 조작 장치"
+   },
+   {
+    "w": "experienced",
+    "m": "숙련된, 경험 많은"
+   },
+   {
+    "w": "match",
+    "m": "~에 대응하다"
+   },
+   {
+    "w": "reminder",
+    "m": "상기시키는 것"
+   },
+   {
+    "w": "label",
+    "m": "라벨, 표시"
+   },
+   {
+    "w": "confusion",
+    "m": "혼란"
+   },
+   {
+    "w": "remove",
+    "m": "제거하다"
+   },
+   {
+    "w": "source",
+    "m": "근원"
+   },
+   {
+    "w": "hurry",
+    "m": "서두름"
+   },
+   {
+    "w": "rarely",
+    "m": "거의 ~않는"
+   },
+   {
+    "w": "solution",
+    "m": "해결책"
+   },
+   {
+    "w": "arrangement",
+    "m": "배치"
+   },
+   {
+    "w": "instruction",
+    "m": "설명, 지시"
+   },
+   {
+    "w": "principle",
+    "m": "원리"
+   },
+   {
+    "w": "charge",
+    "m": "충전하다"
+   },
+   {
+    "w": "device",
+    "m": "기기"
+   },
+   {
+    "w": "shape",
+    "m": "모양을 만들다"
+   },
+   {
+    "w": "incorrectly",
+    "m": "잘못"
+   },
+   {
+    "w": "feature",
+    "m": "특징"
+   },
+   {
+    "w": "prevent",
+    "m": "막다"
+   },
+   {
+    "w": "damage",
+    "m": "손상, 고장"
+   },
+   {
+    "w": "attention",
+    "m": "주의력"
+   },
+   {
+    "w": "limited",
+    "m": "한정된"
+   },
+   {
+    "w": "distraction",
+    "m": "주의를 흩뜨리는 것"
+   },
+   {
+    "w": "depend",
+    "m": "의존하다"
+   },
+   {
+    "w": "fail",
+    "m": "실패하다"
+   },
+   {
+    "w": "demand",
+    "m": "요구하다"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "guide",
+    "m": "이끌다"
+   },
+   {
+    "w": "thereby",
+    "m": "그렇게 함으로써"
+   },
+   {
+    "w": "serious",
+    "m": "심각한"
+   },
+   {
+    "w": "nearly",
+    "m": "거의"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "전치사 + 관계대명사 (on which)",
+    "sentence": "a stove on which the four knobs are arranged in a straight line",
+    "explain": "on which 뒤에는 완전한 문장이 와요. which는 a stove를 가리키고, '그 가스레인지 위에 손잡이들이 놓여 있는'이라는 뜻이에요.",
+    "ex": "This is the desk on which I do my homework.",
+    "exKo": "이것은 내가 숙제를 하는 책상이다."
+   },
+   {
+    "point": "so + 형용사 + that ~ (너무 ~해서 …하다)",
+    "sentence": "makes the correct choice so obvious that no label or instruction is needed at all",
+    "explain": "so와 that 사이에 형용사나 부사가 오면 '아주 ~해서 …하다'라는 결과를 나타내요.",
+    "ex": "The movie was so funny that I watched it twice.",
+    "exKo": "그 영화는 아주 웃겨서 두 번 봤다."
+   },
+   {
+    "point": "What절 주어 + is + that절",
+    "sentence": "What good designers understand is that human attention is limited",
+    "explain": "What good designers understand(훌륭한 설계자들이 이해하는 것)가 하나의 주어라서 단수 동사 is를 써요.",
+    "ex": "What I want is that everyone feels safe.",
+    "exKo": "내가 바라는 것은 모두가 안전하다고 느끼는 것이다."
+   },
+   {
+    "point": "분사구문 (thereby + -ing)",
+    "sentence": "thereby turning what might have been a serious mistake into something nearly impossible",
+    "explain": "콤마 뒤의 thereby turning은 앞 내용의 결과를 덧붙여요. '그렇게 함으로써 ~을 바꾸면서'로 해석해요.",
+    "ex": "She woke up early, thereby avoiding the heavy traffic.",
+    "exKo": "그녀는 일찍 일어나서 교통 체증을 피했다."
+   },
+   {
+    "point": "might have p.p. (~이었을지도 모른다)",
+    "sentence": "what might have been a serious mistake",
+    "explain": "과거에 일어날 수도 있었던 일을 추측해요. '심각한 실수가 되었을지도 모르는 것'이라는 뜻이에요.",
+    "ex": "You might have left your bag on the bus.",
+    "exKo": "너는 버스에 가방을 두고 왔을지도 모른다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 1,
+   "explain": "② which knob이 이끄는 절에는 동사가 필요하므로 matching을 matches로 고쳐야 해요. ① 선행사 a design이 단수라서 invites가 맞아요. ③ read의 목적어이면서 뒤 절의 주어 역할을 하고 선행사가 없으므로 what이 맞아요. ④ 동사 be inserted를 꾸미므로 부사 incorrectly가 맞아요. ⑤ objects의 형태(form)라는 소유 관계이므로 whose가 맞아요."
+  },
+  "writing": [
+   {
+    "ko": "애초에 왜 그 버튼을 눌렀니?",
+    "hint": "in the first place",
+    "answer": "Why did you press that button in the first place?",
+    "long": false
+   },
+   {
+    "ko": "그 문제는 아주 쉬워서 모두가 풀었다.",
+    "hint": "so + 형용사 + that",
+    "answer": "The question was so easy that everyone solved it.",
+    "long": false
+   },
+   {
+    "ko": "내가 필요한 것은 조금 더 많은 시간이다.",
+    "hint": "What절 주어 + is",
+    "answer": "What I need is a little more time.",
+    "long": false
+   },
+   {
+    "ko": "이곳은 학생들이 조용히 공부할 수 있는 방이라서, 많은 사람들이 방과 후에 찾아온다.",
+    "hint": "This is a room in which ~, so / 주어 + 동사 + after school",
+    "answer": "This is a room in which students can study quietly, so many people visit it after school.",
+    "long": true
+   },
+   {
+    "ko": "우리가 놓쳤을지도 모르는 것은, 작은 변화가 큰 실수를 막을 수 있다는 점이다.",
+    "hint": "What we might have p.p. / is that / 주어 + can + 동사",
+    "answer": "What we might have missed is that a small change can prevent a big mistake.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When a person makes a mistake while using a machine, we are quick to blame the user for being careless, but many engineers argue that the real cause often lies in a design that ①[[invites]] the error in the first place.",
+    "chunks": [
+     {
+      "en": "When a person makes a mistake",
+      "ko": "어떤 사람이 실수를 할 때"
+     },
+     {
+      "en": "while using a machine,",
+      "ko": "기계를 사용하는 동안,"
+     },
+     {
+      "en": "we are quick to blame the user",
+      "ko": "우리는 재빨리 사용자를 탓한다"
+     },
+     {
+      "en": "for being careless,",
+      "ko": "부주의하다는 이유로,"
+     },
+     {
+      "en": "but many engineers argue",
+      "ko": "하지만 많은 공학자들은 주장한다"
+     },
+     {
+      "en": "that the real cause often lies in a design",
+      "ko": "진짜 원인은 흔히 설계에 있다고"
+     },
+     {
+      "en": "that ①[[invites]] the error in the first place.",
+      "ko": "애초에 그 실수를 불러오는 (설계)."
+     }
+    ],
+    "core": "주어 we / 동사 are quick to blame, but 주어 many engineers / 동사 argue / 목적어 that절",
+    "tip": "When절을 먼저 괄호로 묶고 but에서 크게 끊으세요. 마지막 that절은 a design을 꾸며요."
+   },
+   {
+    "en": "What good designers understand is that human attention is limited and susceptible to distraction, and that a system which depends on people never forgetting is bound to fail sooner or later.",
+    "chunks": [
+     {
+      "en": "What good designers understand",
+      "ko": "훌륭한 설계자들이 이해하는 것은"
+     },
+     {
+      "en": "is that human attention is limited",
+      "ko": "인간의 주의력이 한정되어 있고"
+     },
+     {
+      "en": "and susceptible to distraction,",
+      "ko": "쉽게 흐트러진다는 것,"
+     },
+     {
+      "en": "and that a system",
+      "ko": "그리고 시스템은"
+     },
+     {
+      "en": "which depends on people never forgetting",
+      "ko": "사람들이 절대 잊지 않는 것에 의존하는"
+     },
+     {
+      "en": "is bound to fail sooner or later.",
+      "ko": "조만간 실패하기 마련이라는 것이다."
+     }
+    ],
+    "core": "주어 What ~ understand / 동사 is / 보어 that절 and that절",
+    "tip": "What절 전체가 주어예요. and that에서 두 번째 보어가 시작되고, which절은 a system을 꾸며요."
+   },
+   {
+    "en": "Rather than demanding that users become more careful, they try to build objects ⑤[[whose]] very form guides the hand toward the right action, thereby turning what might have been a serious mistake into something nearly impossible.",
+    "chunks": [
+     {
+      "en": "Rather than demanding that users become more careful,",
+      "ko": "사용자에게 더 조심하라고 요구하기보다,"
+     },
+     {
+      "en": "they try to build objects",
+      "ko": "그들은 물건을 만들려고 한다"
+     },
+     {
+      "en": "⑤[[whose]] very form guides the hand",
+      "ko": "그 형태 자체가 손을 이끄는"
+     },
+     {
+      "en": "toward the right action,",
+      "ko": "올바른 행동 쪽으로,"
+     },
+     {
+      "en": "thereby turning what might have been a serious mistake",
+      "ko": "그렇게 함으로써 심각한 실수가 되었을 것을 바꾼다"
+     },
+     {
+      "en": "into something nearly impossible.",
+      "ko": "거의 불가능한 것으로."
+     }
+    ],
+    "core": "주어 they / 동사 try to build / 목적어 objects",
+    "tip": "Rather than 구를 먼저 묶고, whose절은 objects를, thereby 이하는 결과를 덧붙이는 부분으로 읽으세요."
+   }
+  ],
+  "level": "고2",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-08"
  }
 ];
