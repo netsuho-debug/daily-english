@@ -267,11 +267,10 @@
   </div>
 
   <div class="card">
-    <div class="row" style="justify-content:space-between">
-      <b>학습 기록</b>
-      <button class="small" id="btnNew" hidden>✨ AI로 새 지문 받기</button>
-    </div>
+    <b>학습 기록</b>
+    <div id="teacherBox" hidden><!-- 지문 만들기 도구: 선생님용 -->
     <div class="row" style="margin-top:8px">
+      <button class="small" id="btnNew">✨ AI로 새 지문 받기</button>
       <button class="small primary" id="btnChat">💬 claude.ai로 지문 만들기 (0원)</button>
       <span class="meta">구독 중인 Claude 채팅에서 만들어 붙여넣기</span>
     </div>
@@ -280,6 +279,7 @@
       <select id="topicSel" style="width:auto; flex:1; padding:6px"></select>
     </div>
     <div id="genStatus" class="meta" style="margin-top:6px"></div>
+    </div>
     <div class="hist" id="hist" style="margin-top:10px"></div>
   </div>
 
@@ -306,12 +306,14 @@
 <dialog id="dlg">
   <form method="dialog">
     <h3 style="margin-top:0">설정</h3>
+    <div id="levelBox" hidden>
     <label for="level">AI 지문 난이도</label>
     <select id="level">
       <option value="고1">고1 모의고사</option>
       <option value="고2">고2 모의고사</option>
       <option value="고3">고3 / 수능</option>
     </select>
+    </div>
     <label for="lengthMode">문장 길이</label>
     <select id="lengthMode">
       <option value="mix">혼합 — 기본 지문과 장문 지문을 번갈아 (추천)</option>
@@ -658,7 +660,7 @@ function renderHead() {
   $("head").innerHTML = `
     ${isTodayKey(viewKey) && slotKeys().length > 1 ? `<div class="lvtabs" id="lvtabs"><span class="meta">오늘의 지문</span>
       ${slotKeys().map(k => `<button class="small ${k === viewKey ? "primary" : ""}" data-k="${k}">${S.days[k].done ? "✅ " : ""}${LEVEL_NAME[S.days[k].slot] || S.days[k].slot}</button>`).join("")}</div>` : ""}
-    <div class="meta">Day ${n} · ${viewKey.split("#")[0]}${isTodayKey(viewKey) ? " (오늘)" : ""} · ${esc(LEVEL_NAME[p.level] || p.level || S.level)} · ${src}</div>
+    <div class="meta">Day ${n} · ${viewKey.split("#")[0]}${isTodayKey(viewKey) ? " (오늘)" : ""} · ${esc(LEVEL_NAME[p.level] || p.level || S.level)} ${TEACHER || day.source === "review" ? ` · ${src}` : ""}</div>
     <div class="title">${esc(p.title)}</div>
     <div class="row" style="margin-top:6px">
       ${TOPICS[p.category] ? `<span class="tag">📚 ${esc(p.category)}</span>`
@@ -902,16 +904,16 @@ function renderDone() {
 function renderStats() {
   const st = statsBy(p => p.category), tp = priorities(topicBase, p => p.category);
   const qs = statsBy(p => p.question.type);
-  const ls = statsBy(p => isLong(p) ? "장문 (긴 문장)" : "기본 (짧은 문장)");
   const rows = Object.keys(TOPICS)
+    .filter(k => st[k])
     .map(k => ({ k, s: st[k], pr: tp[k] }))
     .sort((a, b) => b.pr - a.pr);
   const pct = s => s?.tried ? Math.round(100 * s.right / s.tried) + "%" : "-";
   const weakBar = s => `<div class="bar"><i style="width:${Math.round(100 * (s?.weak ?? 0.5))}%"></i></div>`;
-  $("stats").innerHTML = `
+  $("stats").innerHTML = !rows.length ? `<div class="meta">지문을 공부하면 분야별·유형별 정답률이 여기에 쌓여요.</div>` : `
     <table class="st">
-      <tr><th>분야 (다음 출제 우선순위 순)</th><th>학습</th><th>정답률</th><th>약점</th></tr>
-      ${rows.map(r => `<tr><td>${esc(r.k)} ${"★".repeat(TOPICS[r.k].base)}</td><td>${r.s?.n || 0}</td><td>${pct(r.s)}</td><td>${weakBar(r.s)}</td></tr>`).join("")}
+      <tr><th>분야</th><th>학습</th><th>정답률</th><th>약점</th></tr>
+      ${rows.map(r => `<tr><td>${esc(r.k)}</td><td>${r.s.n}</td><td>${pct(r.s)}</td><td>${weakBar(r.s)}</td></tr>`).join("")}
     </table>
     <div class="meta" style="margin-top:12px"><b>문제 유형별</b></div>
     <table class="st">
@@ -919,13 +921,7 @@ function renderStats() {
       ${Object.keys(qs).sort((a, b) => qs[b].weak - qs[a].weak).map(k =>
         `<tr><td>${esc(k)}</td><td>${qs[k].n}</td><td>${pct(qs[k])}</td><td>${weakBar(qs[k])}</td></tr>`).join("")}
     </table>
-    <div class="meta" style="margin-top:12px"><b>문장 길이별</b></div>
-    <table class="st">
-      <tr><th>길이</th><th>학습</th><th>정답률</th><th>약점</th></tr>
-      ${["기본 (짧은 문장)", "장문 (긴 문장)"].map(k =>
-        `<tr><td>${k}</td><td>${ls[k]?.n || 0}</td><td>${pct(ls[k])}</td><td>${weakBar(ls[k])}</td></tr>`).join("")}
-    </table>
-    <div class="meta" style="margin-top:8px">★ = 고1 학생이 어려워하는 정도. 별이 많을수록, 그리고 내가 틀리거나 어렵다고 한 분야일수록 자주 나와요. 같은 분야가 이틀 연속으로 나오지는 않아요.</div>`;
+    <div class="meta" style="margin-top:8px">틀렸거나 어렵다고 한 분야·유형은 더 자주 나와요.</div>`;
 }
 
 // 날짜 키 정렬: "2026-12-07" < "2026-12-07#2" < "2026-12-07#10"
@@ -933,8 +929,9 @@ const dayKeys = () => Object.keys(S.days).sort((a, b) => {
   const [da, na = 1] = a.split("#"), [db, nb = 1] = b.split("#");
   return da < db ? -1 : da > db ? 1 : na - nb;
 });
-const HIST_FILTERS = { all: "전체", wrong: "❌ 틀린 문제", hard: "😵 어려웠던 지문", todo: "⏳ 안 끝낸 지문" };
-let histFilter = "all", histOpen = false;
+const HIST_FILTERS = { recent: "🕘 최근", wrong: "❌ 틀린 문제", hard: "😵 어려웠던 지문", todo: "⏳ 안 끝낸 지문" };
+// 지난 기록은 달력에서 날짜로 찾으므로 '최근'은 5개만, 복습용 필터만 10개씩 더 펼침
+let histFilter = "recent", histCount = 5;
 function histRow(k, n) {
   const d = S.days[k], p = d.passage, q = p.question;
   const quiz = d.quizPick == null ? `<span class="muted">문제 안 풂</span>`
@@ -951,22 +948,27 @@ function histRow(k, n) {
 function renderHist() {
   const keys = dayKeys(), num = Object.fromEntries(keys.map((k, i) => [k, i + 1]));
   const ok = {
-    all: () => true,
+    recent: () => true,
     wrong: k => S.days[k].quizPick != null && S.days[k].quizPick !== S.days[k].passage.question.answer,
     hard: k => S.days[k].rating === "hard",
     todo: k => !S.days[k].done
   }[histFilter];
   const list = keys.filter(ok).reverse(); // 최근 공부가 위로
-  const shown = histOpen ? list : list.slice(0, 5);
+  const shown = list.slice(0, histCount), rest = list.length - shown.length;
+  const more = histFilter === "recent"
+    ? (rest ? `<div class="meta" style="margin-top:6px">이전 기록은 위의 📅 학습 달력에서 날짜를 누르면 볼 수 있어요.</div>` : "")
+    : (rest ? `<button class="small" data-more="1" style="margin-top:6px">▼ ${Math.min(rest, 10)}개 더 보기 (남은 ${rest}개)</button>` : "")
+    + (histCount > 5 && list.length > 5 ? ` <button class="small" data-less="1" style="margin-top:6px">▲ 접기</button>` : "");
   const wrongN = keys.filter(k => S.days[k].quizPick != null && S.days[k].quizPick !== S.days[k].passage.question.answer).length;
   $("hist").innerHTML = `
     <div class="meta" style="margin-bottom:6px">📚 지금까지 공부한 지문 ${keys.length}개 · 완료 ${keys.filter(k => S.days[k].done).length}개 · 틀린 문제 ${wrongN}개 — 누르면 그날 지문·문제·영작을 다시 볼 수 있어요.</div>
     <div class="hf">${Object.entries(HIST_FILTERS).map(([f, l]) => `<button class="small ${f === histFilter ? "on" : ""}" data-f="${f}">${l}</button>`).join("")}</div>
     <div class="hlist">${shown.map(k => histRow(k, num[k])).join("") || `<div class="meta">해당하는 지문이 없어요.</div>`}</div>
-    ${list.length > 5 ? `<button class="small" data-more="1" style="margin-top:6px">${histOpen ? "▲ 접기" : `▼ 모두 보기 (${list.length}개)`}</button>` : ""}`;
+    ${more}`;
   $("hist").onclick = e => {
-    const f = e.target.closest("[data-f]"); if (f) { histFilter = f.dataset.f; renderHist(); return; }
-    if (e.target.closest("[data-more]")) { histOpen = !histOpen; renderHist(); return; }
+    const f = e.target.closest("[data-f]"); if (f) { histFilter = f.dataset.f; histCount = 5; renderHist(); return; }
+    if (e.target.closest("[data-more]")) { histCount += 10; renderHist(); return; }
+    if (e.target.closest("[data-less]")) { histCount = 5; renderHist(); return; }
     const b = e.target.closest(".hrow"); if (!b) return;
     viewKey = b.dataset.k; tab = "read"; renderAll(); scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -1489,7 +1491,7 @@ $("chatSave").onclick = () => {
 // ---------- 이벤트 ----------
 $("tabs").onclick = e => { const b = e.target.closest("button"); if (b) { if (tab === "read" && b.dataset.tab !== "read") markSeen("read"); tab = b.dataset.tab; renderPanel(); } };
 $("btnNew").onclick = generatePassage;
-$("btnNew").hidden = $("keyBox").hidden = !TEACHER;
+$("teacherBox").hidden = $("levelBox").hidden = $("keyBox").hidden = !TEACHER;
 $("topicSel").innerHTML = `<option value="">자동 (약점·어려운 분야 우선)</option>` +
   Object.keys(TOPICS).map(k => `<option>${esc(k)}</option>`).join("");
 $("model").innerHTML = Object.entries(MODELS).map(([id, m]) =>
