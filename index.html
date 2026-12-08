@@ -103,13 +103,9 @@
   a.small { font-size: .85rem; padding: 4px 10px; border: 1px solid var(--line); border-radius: 10px; color: var(--text); text-decoration: none; }
   .v.my { border-color: rgba(250, 204, 21, .8); }
   .badge.mine { background: #ca8a04; }
-  button.mic.rec { background: var(--bad); border-color: var(--bad); color: #fff; animation: pulse 1.2s infinite; }
-  @keyframes pulse { 50% { opacity: .6; } }
   .lsec { margin: 18px 0 4px; padding-top: 12px; border-top: 2px solid var(--line); font-weight: 700; }
   .w.long textarea { min-height: 96px; }
   .spoil { color: var(--accent); font-size: .85rem; }
-  .micst:empty { display: none; }
-  .micst { margin-top: 6px; }
   .gex { margin-top: 8px; padding: 6px 10px; border: 1px dashed var(--line); border-radius: 8px; }
   .gex .lb { font-size: .75rem; font-weight: 700; color: var(--accent); margin-right: 4px; }
   .gex .exko { font-size: .88rem; color: var(--muted); }
@@ -702,7 +698,7 @@ function renderPanel() {
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
   const el = $("panel");
   el.onclick = null;
-  closeWord(); stopMic();
+  closeWord();
 
   if (tab === "read") {
     el.innerHTML = `
@@ -841,19 +837,16 @@ function renderPanel() {
 
   if (tab === "write") {
     const day = cur(); day.writing = day.writing || {};
-    el.innerHTML = `<div class="meta" style="margin-bottom:10px">우리말을 영어로 옮겨 보세요. 지문에 나온 문법을 활용하는 문제예요.
-      ${SR ? "🎤 말하기를 누르고 영어로 말하면 글자로 받아 적어요." : "🎤 음성 입력은 이 브라우저에서 지원되지 않아요 (Chrome·Edge·Safari에서 사용 가능)."}</div>` +
+    el.innerHTML = `<div class="meta" style="margin-bottom:10px">우리말을 영어로 옮겨 보세요. 지문에 나온 문법을 활용하는 문제예요.</div>` +
       p.writing.map((w, i) => `
         ${w.long && !p.writing[i - 1]?.long ? `<div class="lsec">✍️ 긴 문장 영작 <span class="meta">— 수능 지문처럼 절·구가 여러 개 들어간 문장. 뼈대(주어+동사)부터 쓰고 살을 붙여 보세요.</span></div>` : ""}
         <div class="w ${w.long ? "long" : ""}" data-i="${i}">
           <div><b>${i + 1}.</b> ${w.long ? `<span class="lg">긴 문장 · ${w.answer.split(/\s+/).length}단어</span>` : ""}${esc(w.ko)}</div>
           <textarea placeholder="영어로 써 보세요">${esc(day.writing[i] || "")}</textarea>
           <div class="row">
-            ${SR ? `<button class="small mic" data-act="mic">🎤 말하기</button>` : ""}
             <button class="small" data-act="hint">힌트</button>
             <button class="small primary" data-act="check">모범답안 확인</button>
           </div>
-          <div class="micst meta"></div>
           <div class="out"></div>
         </div>`).join("");
     el.oninput = e => {
@@ -863,7 +856,6 @@ function renderPanel() {
     el.onclick = e => {
       const btn = e.target.closest("button[data-act]"); if (!btn) return;
       const w = btn.closest(".w"), item = p.writing[w.dataset.i], out = w.querySelector(".out");
-      if (btn.dataset.act === "mic") { toggleMic(w, day); return; }
       if (btn.dataset.act === "hint") {
         // 긴 문장은 힌트를 단계별로: ① 구조 → ② 첫 단어들 → ③ 문장 절반
         const h = w.dataset.h = Math.min(+(w.dataset.h || 0) + 1, item.long ? 3 : 1);
@@ -1193,49 +1185,6 @@ function givenBox(p) {
   if (!g) return "";
   const lb = p.question.type === "요약문 완성" ? "요약문" : "주어진 문장";
   return `<div class="given"><div class="lb">${lb}</div>${fmt(g)}</div>`;
-}
-// ---------- 음성 인식 (영작 말하기) ----------
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-let rec = null;
-function stopMic() { if (rec) { rec.abort(); rec = null; } }
-function toggleMic(w, day) {
-  const btn = w.querySelector(".mic"), st = w.querySelector(".micst"), ta = w.querySelector("textarea");
-  if (rec && rec.box === w) { rec.stop(); return; }   // 다시 누르면 멈춤
-  stopMic();
-  const r = rec = new SR();
-  r.box = w; r.lang = "en-US"; r.interimResults = true; r.continuous = true;
-  const base = ta.value.trim() ? ta.value.trim() + " " : "";
-  let finalText = "";
-  const put = interim => {
-    let t = (finalText + interim).trim();
-    if (!base && t) t = t[0].toUpperCase() + t.slice(1);
-    ta.value = base + t;
-  };
-  r.onstart = () => { btn.textContent = "⏹ 멈추기"; btn.classList.add("rec"); st.textContent = "듣는 중… 영어로 또박또박 말해 보세요. 다 말했으면 ⏹ 멈추기"; };
-  r.onresult = e => {
-    let interim = "";
-    for (let i = e.resultIndex; i < e.results.length; i++) {
-      if (e.results[i].isFinal) finalText += e.results[i][0].transcript + " ";
-      else interim += e.results[i][0].transcript;
-    }
-    put(interim);
-  };
-  r.onerror = e => {
-    st.textContent = { "not-allowed": "🎤 마이크 권한이 막혀 있어요. 주소창의 자물쇠 아이콘에서 마이크를 허용해 주세요.",
-      "service-not-allowed": "🎤 마이크 권한이 막혀 있어요. 주소창의 자물쇠 아이콘에서 마이크를 허용해 주세요.",
-      "no-speech": "소리가 들리지 않았어요. 다시 🎤 눌러 말해 보세요.", "audio-capture": "마이크를 찾을 수 없어요.",
-      "network": "음성 인식 서버에 연결하지 못했어요. 인터넷 연결을 확인해 주세요." }[e.error] || "음성 인식 오류: " + e.error;
-  };
-  r.onend = () => {
-    put("");
-    let v = ta.value.trim();
-    if (finalText.trim() && v && !/[.?!]$/.test(v)) v += ".";
-    ta.value = v; day.writing[w.dataset.i] = v; save(); renderGoal();
-    btn.textContent = "🎤 말하기"; btn.classList.remove("rec");
-    if (!/오류|권한|들리지|찾을|연결/.test(st.textContent)) st.textContent = finalText.trim() ? "받아 적었어요. 틀린 부분은 직접 고쳐 보세요." : "";
-    if (rec === r) rec = null;
-  };
-  r.start();
 }
 function similarity(a, b) {
   const t = s => s.toLowerCase().replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean);
