@@ -2517,5 +2517,1450 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-08"
+ },
+ {
+  "title": "Rules Need Reasons",
+  "passage": [
+   "Many people believe that rules work best when they are strict and simple.",
+   "However, a rule that comes without a reason often produces only reluctant obedience.",
+   "Imagine a school that bans phones in the hallway but never explains why.",
+   "Students may follow the rule while teachers are watching, yet they will probably break it once nobody is looking.",
+   "Now imagine that the school explains that the ban is meant to encourage conversation and to reduce distraction between classes.",
+   "In that case, students can judge the purpose for themselves, and many of them will accept it as reasonable.",
+   "Researchers who study public behavior have found a similar pattern in communities.",
+   "Citizens tend to obey laws they consider fair, even when enforcement is weak.",
+   "In contrast, laws that seem arbitrary invite resistance, no matter how severe the punishment is.",
+   "Therefore, those who make rules should treat explanation as an essential part of the rule itself.",
+   "A clear reason turns a command into a shared agreement, and a shared agreement is far more durable than fear.",
+   "Lawmakers, principals, and parents alike should remember that people respect what they understand."
+  ],
+  "translation": [
+   "많은 사람들은 규칙이 엄격하고 단순할 때 가장 잘 작동한다고 믿는다.",
+   "그러나 이유가 없는 규칙은 흔히 마지못한 복종만을 낳는다.",
+   "복도에서 휴대전화를 금지하면서 그 이유를 전혀 설명하지 않는 학교를 상상해 보라.",
+   "학생들은 선생님이 지켜보는 동안에는 규칙을 따를지 몰라도, 아무도 보지 않으면 아마 규칙을 어길 것이다.",
+   "이제 학교가 그 금지가 대화를 장려하고 수업 사이의 주의 산만을 줄이기 위한 것이라고 설명한다고 상상해 보라.",
+   "그런 경우 학생들은 그 목적을 스스로 판단할 수 있고, 그들 중 많은 수가 그것을 합리적이라고 받아들일 것이다.",
+   "대중의 행동을 연구하는 연구자들은 공동체에서 비슷한 양상을 발견했다.",
+   "시민들은 단속이 약할 때조차 자신이 공정하다고 여기는 법을 따르는 경향이 있다.",
+   "반면에 임의적으로 보이는 법은 처벌이 아무리 가혹하더라도 저항을 불러일으킨다.",
+   "그러므로 규칙을 만드는 사람들은 설명을 규칙 자체의 필수적인 부분으로 여겨야 한다.",
+   "명확한 이유는 명령을 공유된 합의로 바꾸고, 공유된 합의는 두려움보다 훨씬 더 오래간다.",
+   "입법자, 교장, 그리고 부모 모두 사람들이 자신이 이해하는 것을 존중한다는 점을 기억해야 한다."
+  ],
+  "vocab": [
+   {
+    "w": "reluctant",
+    "m": "마지못한, 꺼리는",
+    "adv": true,
+    "form": "reluctant",
+    "ex": "He was reluctant to speak in front of the class.",
+    "exKo": "그는 반 친구들 앞에서 말하기를 꺼렸다."
+   },
+   {
+    "w": "arbitrary",
+    "m": "임의적인, 제멋대로인",
+    "adv": true,
+    "form": "arbitrary",
+    "ex": "The teacher's arbitrary decision upset the whole team.",
+    "exKo": "선생님의 제멋대로인 결정은 팀 전체를 화나게 했다."
+   },
+   {
+    "w": "durable",
+    "m": "오래가는, 내구성 있는",
+    "adv": true,
+    "form": "durable",
+    "ex": "A durable friendship grows from honesty and trust.",
+    "exKo": "오래가는 우정은 정직과 신뢰에서 자란다."
+   },
+   {
+    "w": "obedience",
+    "m": "복종, 순종",
+    "ex": "Dogs are trained to show obedience to their owners.",
+    "exKo": "개들은 주인에게 복종을 보이도록 훈련받는다."
+   },
+   {
+    "w": "enforcement",
+    "m": "(법의) 집행, 단속",
+    "ex": "Stricter enforcement of the speed limit saved lives.",
+    "exKo": "속도 제한의 더 엄격한 단속이 생명을 구했다."
+   },
+   {
+    "w": "resistance",
+    "m": "저항",
+    "ex": "The new schedule met strong resistance from students.",
+    "exKo": "새 시간표는 학생들의 강한 저항에 부딪혔다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to feel sleepy after eating lunch.",
+    "exKo": "나는 점심을 먹고 나면 졸린 경향이 있다."
+   },
+   {
+    "w": "be meant to V",
+    "m": "~하기 위한 것이다",
+    "ex": "This app is meant to help you save money.",
+    "exKo": "이 앱은 돈을 절약하도록 돕기 위한 것이다."
+   },
+   {
+    "w": "turn A into B",
+    "m": "A를 B로 바꾸다",
+    "ex": "She turned her hobby into a small business.",
+    "exKo": "그녀는 취미를 작은 사업으로 바꿨다."
+   },
+   {
+    "w": "no matter how ~",
+    "m": "아무리 ~하더라도",
+    "ex": "No matter how tired I am, I exercise daily.",
+    "exKo": "아무리 피곤해도 나는 매일 운동한다."
+   },
+   {
+    "w": "in contrast",
+    "m": "반면에",
+    "ex": "In contrast, my brother prefers staying home on weekends.",
+    "exKo": "반면에 내 남동생은 주말에 집에 있는 것을 선호한다."
+   },
+   {
+    "w": "in that case",
+    "m": "그런 경우에는",
+    "ex": "In that case, we should leave a little earlier.",
+    "exKo": "그런 경우에는 우리가 조금 일찍 출발해야 한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "strict",
+    "m": "엄격한"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "however",
+    "m": "그러나"
+   },
+   {
+    "w": "produce",
+    "m": "낳다, 만들어내다"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "school",
+    "m": "학교"
+   },
+   {
+    "w": "ban",
+    "m": "금지(하다)"
+   },
+   {
+    "w": "hallway",
+    "m": "복도"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "rule",
+    "m": "규칙"
+   },
+   {
+    "w": "teacher",
+    "m": "선생님"
+   },
+   {
+    "w": "watch",
+    "m": "지켜보다"
+   },
+   {
+    "w": "probably",
+    "m": "아마"
+   },
+   {
+    "w": "break",
+    "m": "어기다"
+   },
+   {
+    "w": "nobody",
+    "m": "아무도 ~않다"
+   },
+   {
+    "w": "encourage",
+    "m": "장려하다"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "distraction",
+    "m": "주의 산만"
+   },
+   {
+    "w": "class",
+    "m": "수업"
+   },
+   {
+    "w": "judge",
+    "m": "판단하다"
+   },
+   {
+    "w": "purpose",
+    "m": "목적"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "reasonable",
+    "m": "합리적인"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "study",
+    "m": "연구하다"
+   },
+   {
+    "w": "public",
+    "m": "대중의, 공공의"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "similar",
+    "m": "비슷한"
+   },
+   {
+    "w": "pattern",
+    "m": "양상, 패턴"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "citizen",
+    "m": "시민"
+   },
+   {
+    "w": "obey",
+    "m": "따르다, 복종하다"
+   },
+   {
+    "w": "law",
+    "m": "법"
+   },
+   {
+    "w": "consider",
+    "m": "~라고 여기다"
+   },
+   {
+    "w": "fair",
+    "m": "공정한"
+   },
+   {
+    "w": "weak",
+    "m": "약한"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "invite",
+    "m": "불러일으키다, 초대하다"
+   },
+   {
+    "w": "severe",
+    "m": "가혹한, 심한"
+   },
+   {
+    "w": "punishment",
+    "m": "처벌"
+   },
+   {
+    "w": "therefore",
+    "m": "그러므로"
+   },
+   {
+    "w": "explanation",
+    "m": "설명"
+   },
+   {
+    "w": "essential",
+    "m": "필수적인"
+   },
+   {
+    "w": "clear",
+    "m": "명확한"
+   },
+   {
+    "w": "command",
+    "m": "명령"
+   },
+   {
+    "w": "shared",
+    "m": "공유된"
+   },
+   {
+    "w": "agreement",
+    "m": "합의"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "lawmaker",
+    "m": "입법자"
+   },
+   {
+    "w": "principal",
+    "m": "교장"
+   },
+   {
+    "w": "alike",
+    "m": "똑같이, 모두"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "respect",
+    "m": "존중하다"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사절의 수식",
+    "sentence": "a rule that comes without a reason",
+    "explain": "that이 이끄는 관계절이 앞의 명사 a rule을 수식합니다. that 뒤에 주어가 빠진 불완전한 절이 오면 주격 관계대명사로 봅니다.",
+    "ex": "The bus that goes to my school is always crowded.",
+    "exKo": "우리 학교로 가는 버스는 항상 붐빈다."
+   },
+   {
+    "point": "목적격 관계대명사의 생략",
+    "sentence": "laws they consider fair",
+    "explain": "laws와 they 사이에 목적격 관계대명사 that/which가 생략되었습니다. consider A B 구조에서 fair는 목적보어입니다.",
+    "ex": "This is the movie I found really boring.",
+    "exKo": "이것이 내가 정말 지루하다고 느낀 영화이다."
+   },
+   {
+    "point": "no matter how + 형용사",
+    "sentence": "no matter how severe the punishment is",
+    "explain": "no matter how 뒤에 형용사가 바로 오며 '아무리 ~하더라도'라는 양보의 뜻입니다. 어순은 how + 형용사 + 주어 + 동사입니다.",
+    "ex": "No matter how busy you are, you need sleep.",
+    "exKo": "아무리 바빠도 너는 잠을 자야 한다."
+   },
+   {
+    "point": "to부정사의 병렬",
+    "sentence": "is meant to encourage conversation and to reduce distraction",
+    "explain": "and가 두 개의 to부정사구를 대등하게 연결합니다. 두 번째 to도 반복되어 병렬 구조를 분명히 보여 줍니다.",
+    "ex": "I want to read more books and to write every day.",
+    "exKo": "나는 책을 더 많이 읽고 매일 글을 쓰고 싶다."
+   },
+   {
+    "point": "연결어를 통한 논리 파악",
+    "sentence": "In contrast, laws that seem arbitrary invite resistance",
+    "explain": "In contrast는 앞 문장과 반대되는 내용을 이끕니다. 공정한 법은 지켜지고 임의적인 법은 저항을 부른다는 대조가 글의 주장으로 이어집니다.",
+    "ex": "In contrast, the second plan costs far less.",
+    "exKo": "반면에 두 번째 계획은 비용이 훨씬 적게 든다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "규칙은 가능한 한 단순하고 엄격하게 만들어야 한다.",
+    "규칙을 만들 때는 그 이유를 설명하여 사람들이 납득하게 해야 한다.",
+    "위반자에 대한 처벌을 강화해야 규칙이 잘 지켜진다.",
+    "학교에서는 휴대전화 사용을 전면 금지해야 한다.",
+    "공동체의 법은 구성원의 투표로만 만들어야 한다."
+   ],
+   "answer": 1,
+   "explain": "필자는 이유 없는 규칙은 마지못한 복종만 낳고, 이유를 설명하면 공유된 합의가 되어 더 오래간다고 말하며 규칙을 만드는 사람은 설명을 필수 요소로 삼아야 한다고 주장한다. ①은 글의 첫 문장에 나오는 통념으로 필자가 반박하는 내용이고, ③은 처벌이 가혹해도 임의적인 법은 저항을 부른다고 했으므로 틀리다. ④는 예시일 뿐 주장이 아니며, ⑤는 언급되지 않았다."
+  },
+  "writing": [
+   {
+    "ko": "그가 어제 산 책은 매우 흥미롭다.",
+    "hint": "주어 + 관계절(that) / 동사",
+    "answer": "The book that he bought yesterday is very interesting.",
+    "long": false
+   },
+   {
+    "ko": "아무리 어려워도 우리는 포기하지 않을 것이다.",
+    "hint": "No matter how + 형용사",
+    "answer": "No matter how difficult it is, we will not give up.",
+    "long": false
+   },
+   {
+    "ko": "이 앱은 학생들이 시간을 관리하도록 돕기 위한 것이다.",
+    "hint": "be meant to V",
+    "answer": "This app is meant to help students manage their time.",
+    "long": false
+   },
+   {
+    "ko": "좋은 지도자는 사람들이 이해하는 규칙을 만들고, 그것을 모두가 공정하다고 여기도록 설명하는 사람이다.",
+    "hint": "주어 + 관계절 / be동사 / 보어 + 관계절(목적격 생략) / consider A B",
+    "answer": "A good leader is someone who makes rules people understand and explains them so that everyone considers them fair.",
+    "long": true
+   },
+   {
+    "ko": "이유가 설명되면 학생들은 규칙을 받아들이는 경향이 있고, 그 결과 단속은 훨씬 덜 필요해진다.",
+    "hint": "접속사 When절 / tend to V / , and + 결과 절",
+    "answer": "When the reason is explained, students tend to accept the rule, and as a result, enforcement becomes much less necessary.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "사회·법·미디어",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-09"
+ },
+ {
+  "title": "What Translators Carry Across",
+  "passage": [
+   "Anyone who has tried to translate a poem from one language into another soon discovers that the task is less about replacing words than about rebuilding an experience that the original readers took for granted.",
+   "(A) That is why the best translations are judged not by how closely they follow the original wording but by how faithfully they allow a new reader to feel what the first reader felt. Seen in this light, translators are better understood as partners of the author than as servants of the text, sharing responsibility for meaning across languages.",
+   "(B) Take the Portuguese word saudade, which describes a tender longing for someone or something absent and which many speakers regard as the emotional core of their culture. Because English has no single word that carries the same weight, a translator who writes only \"longing\" gives readers the dictionary meaning while quietly removing the shared memory that makes the word so powerful.",
+   "(C) This loss does not mean, however, that translation is a failure, since a skilled translator, aware of what cannot be carried across, may compensate by adding a phrase, an image, or a rhythm that evokes a similar feeling elsewhere in the sentence. In doing so, the translator is not copying the original but creating a new work that stands beside it."
+  ],
+  "translation": [
+   "시를 한 언어에서 다른 언어로 번역해 보려 한 사람이라면 누구나, 그 일이 단어를 바꾸는 것이라기보다는 원래의 독자들이 당연하게 여겼던 경험을 다시 세우는 일임을 곧 알게 된다.",
+   "(A) 그것이 최고의 번역이 원문의 표현을 얼마나 가깝게 따르는지가 아니라, 새로운 독자가 첫 독자가 느낀 것을 얼마나 충실하게 느끼게 해 주는지로 평가되는 이유이다. 이렇게 보면 번역가는 텍스트의 하인이라기보다 저자의 동반자로, 언어를 넘나드는 의미에 대한 책임을 함께 나누는 사람으로 이해하는 편이 더 낫다.",
+   "(B) 부재하는 누군가나 무언가에 대한 애틋한 그리움을 나타내며 많은 사용자가 자기 문화의 정서적 핵심으로 여기는 포르투갈어 단어 saudade를 예로 들어 보자. 영어에는 같은 무게를 지닌 단일한 단어가 없기 때문에, 'longing'이라고만 쓰는 번역가는 독자에게 사전적 의미를 주는 대신 그 단어를 그토록 강력하게 만드는 공유된 기억을 조용히 없애 버린다.",
+   "(C) 그러나 이러한 상실이 번역이 실패라는 뜻은 아니다. 숙련된 번역가는 옮겨 갈 수 없는 것을 의식하면서 같은 문장 다른 곳에 비슷한 감정을 불러일으키는 구절, 이미지, 또는 리듬을 더함으로써 보완할 수 있기 때문이다. 그렇게 할 때 번역가는 원문을 베끼는 것이 아니라 그 곁에 서는 새로운 작품을 만들어 내는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "compensate",
+    "m": "보완하다, 보상하다",
+    "adv": true,
+    "form": "compensate",
+    "ex": "Extra practice can compensate for a late start.",
+    "exKo": "추가 연습은 늦은 시작을 보완할 수 있다."
+   },
+   {
+    "w": "evoke",
+    "m": "불러일으키다",
+    "adv": true,
+    "form": "evokes",
+    "ex": "That old song always evokes happy memories.",
+    "exKo": "그 옛 노래는 늘 행복한 기억을 불러일으킨다."
+   },
+   {
+    "w": "faithfully",
+    "m": "충실하게",
+    "adv": true,
+    "form": "faithfully",
+    "ex": "She faithfully followed the recipe step by step.",
+    "exKo": "그녀는 요리법을 한 단계씩 충실하게 따랐다."
+   },
+   {
+    "w": "take A for granted",
+    "m": "A를 당연하게 여기다",
+    "ex": "We often take clean water for granted.",
+    "exKo": "우리는 흔히 깨끗한 물을 당연하게 여긴다."
+   },
+   {
+    "w": "regard A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Many students regard sleep as a waste of time.",
+    "exKo": "많은 학생이 잠을 시간 낭비로 여긴다."
+   },
+   {
+    "w": "be aware of ~",
+    "m": "~을 알고 있다",
+    "ex": "I am aware of the risk of staying up late.",
+    "exKo": "나는 늦게까지 깨어 있는 것의 위험을 알고 있다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "Success is not luck but steady effort.",
+    "exKo": "성공은 운이 아니라 꾸준한 노력이다."
+   },
+   {
+    "w": "longing",
+    "m": "그리움, 갈망",
+    "ex": "Her longing for home grew stronger every day.",
+    "exKo": "집에 대한 그녀의 그리움은 날마다 커졌다."
+   },
+   {
+    "w": "rhythm",
+    "m": "리듬",
+    "ex": "The drummer kept a steady rhythm all night.",
+    "exKo": "드러머는 밤새 일정한 리듬을 유지했다."
+   },
+   {
+    "w": "responsibility",
+    "m": "책임",
+    "ex": "Cleaning the room is everyone's responsibility.",
+    "exKo": "방 청소는 모두의 책임이다."
+   },
+   {
+    "w": "in this light",
+    "m": "이렇게 보면",
+    "ex": "In this light, his mistake looks much smaller.",
+    "exKo": "이렇게 보면 그의 실수는 훨씬 작아 보인다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "translate",
+    "m": "번역하다"
+   },
+   {
+    "w": "poem",
+    "m": "시"
+   },
+   {
+    "w": "language",
+    "m": "언어"
+   },
+   {
+    "w": "discover",
+    "m": "알게 되다"
+   },
+   {
+    "w": "task",
+    "m": "일, 과제"
+   },
+   {
+    "w": "replace",
+    "m": "대체하다"
+   },
+   {
+    "w": "rebuild",
+    "m": "다시 세우다"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "original",
+    "m": "원문의, 원래의"
+   },
+   {
+    "w": "reader",
+    "m": "독자"
+   },
+   {
+    "w": "portuguese",
+    "m": "포르투갈의"
+   },
+   {
+    "w": "word",
+    "m": "단어"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "tender",
+    "m": "애틋한"
+   },
+   {
+    "w": "absent",
+    "m": "부재하는"
+   },
+   {
+    "w": "speaker",
+    "m": "사용자, 화자"
+   },
+   {
+    "w": "emotional",
+    "m": "정서적인"
+   },
+   {
+    "w": "core",
+    "m": "핵심"
+   },
+   {
+    "w": "culture",
+    "m": "문화"
+   },
+   {
+    "w": "because",
+    "m": "~ 때문에"
+   },
+   {
+    "w": "single",
+    "m": "단일한"
+   },
+   {
+    "w": "carry",
+    "m": "나르다, 지니다"
+   },
+   {
+    "w": "weight",
+    "m": "무게"
+   },
+   {
+    "w": "translator",
+    "m": "번역가"
+   },
+   {
+    "w": "dictionary",
+    "m": "사전"
+   },
+   {
+    "w": "meaning",
+    "m": "의미"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "remove",
+    "m": "없애다"
+   },
+   {
+    "w": "shared",
+    "m": "공유된"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "loss",
+    "m": "상실"
+   },
+   {
+    "w": "failure",
+    "m": "실패"
+   },
+   {
+    "w": "skilled",
+    "m": "숙련된"
+   },
+   {
+    "w": "across",
+    "m": "가로질러"
+   },
+   {
+    "w": "add",
+    "m": "더하다"
+   },
+   {
+    "w": "phrase",
+    "m": "구절"
+   },
+   {
+    "w": "image",
+    "m": "이미지"
+   },
+   {
+    "w": "similar",
+    "m": "비슷한"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "elsewhere",
+    "m": "다른 곳에"
+   },
+   {
+    "w": "sentence",
+    "m": "문장"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "work",
+    "m": "작품"
+   },
+   {
+    "w": "beside",
+    "m": "~ 옆에"
+   },
+   {
+    "w": "judge",
+    "m": "평가하다"
+   },
+   {
+    "w": "translation",
+    "m": "번역"
+   },
+   {
+    "w": "wording",
+    "m": "표현"
+   },
+   {
+    "w": "closely",
+    "m": "밀접하게"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "author",
+    "m": "저자"
+   },
+   {
+    "w": "servant",
+    "m": "하인"
+   },
+   {
+    "w": "text",
+    "m": "텍스트"
+   },
+   {
+    "w": "partner",
+    "m": "동반자"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "주격 관계대명사 who + 긴 주어",
+    "sentence": "Anyone who has tried to translate a poem from one language into another soon discovers that",
+    "explain": "Anyone을 who절이 수식하는 긴 주어이고 동사는 discovers입니다. 주어가 길 때는 관계절을 괄호로 묶고 본동사를 먼저 찾으세요.",
+    "ex": "Anyone who has lived abroad knows that homesickness is common.",
+    "exKo": "외국에서 살아 본 사람이라면 누구나 향수병이 흔하다는 것을 안다."
+   },
+   {
+    "point": "less A than B / not A but B 병렬",
+    "sentence": "less about replacing words than about rebuilding an experience",
+    "explain": "less A than B는 'A라기보다 B'라는 뜻으로 B에 강조가 있습니다. 전치사 about 뒤의 동명사구가 대등하게 연결됩니다.",
+    "ex": "Learning is less about memorizing than about understanding.",
+    "exKo": "배움은 암기라기보다 이해에 가깝다."
+   },
+   {
+    "point": "계속적 용법의 관계대명사와 병렬",
+    "sentence": "the Portuguese word saudade, which describes a tender longing for someone or something absent and which many speakers regard as the emotional core",
+    "explain": "콤마 뒤 which가 앞의 saudade를 부연 설명하며, 두 개의 which절이 and로 병렬 연결됩니다.",
+    "ex": "I met Mina, who plays the cello and who loves jazz.",
+    "exKo": "나는 첼로를 연주하고 재즈를 좋아하는 미나를 만났다."
+   },
+   {
+    "point": "부사절 Because + 관계대명사 that",
+    "sentence": "Because English has no single word that carries the same weight, a translator who writes only \"longing\" gives",
+    "explain": "긴 부사절이 주절 앞에 오고, 주절의 주어 a translator는 who절의 수식을 받습니다. 콤마 뒤에서 진짜 주어와 동사 gives를 찾으세요.",
+    "ex": "Because the room has no window that opens, the air feels heavy.",
+    "exKo": "그 방에는 열리는 창문이 없어서 공기가 답답하다."
+   },
+   {
+    "point": "명사절 what과 분사구문",
+    "sentence": "aware of what cannot be carried across",
+    "explain": "what은 선행사를 포함한 관계대명사로 'of의 목적어' 명사절을 이끕니다. 또한 sharing responsibility ~ 같은 분사구문은 동시 동작을 나타냅니다.",
+    "ex": "She was proud of what she had achieved, smiling at her friends.",
+    "exKo": "그녀는 친구들에게 미소 지으며 자신이 이룬 것을 자랑스러워했다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 2,
+   "explain": "주어진 글이 번역은 경험을 다시 세우는 일이라고 일반론을 말한 뒤, (B)가 'Take the Portuguese word saudade'로 구체적 예를 제시한다. (C)의 This loss는 (B)에서 설명한 의미 상실을 가리키므로 (B) 뒤에 온다. (A)의 That is why는 (C)까지의 결론을 이어받아 최고의 번역의 기준을 말하는 마무리이다. (C)가 먼저 오면 This loss가 가리킬 대상이 없고, (A)가 먼저 오면 That is why의 이유가 없어 오답이다."
+  },
+  "writing": [
+   {
+    "ko": "건강을 연구해 본 사람이라면 누구나 수면이 중요하다는 것을 안다.",
+    "hint": "Anyone who ~ + 동사",
+    "answer": "Anyone who has studied health knows that sleep is important.",
+    "long": false
+   },
+   {
+    "ko": "공부는 암기라기보다 이해에 관한 것이다.",
+    "hint": "less about A than about B",
+    "answer": "Studying is less about memorizing than about understanding.",
+    "long": false
+   },
+   {
+    "ko": "그는 성공을 운이 아니라 노력의 결과로 여긴다.",
+    "hint": "regard A as B / not A but B",
+    "answer": "He regards success not as luck but as the result of effort.",
+    "long": false
+   },
+   {
+    "ko": "제주도에 살던 내 할머니는 도시의 소음에 익숙하지 않아서 조용한 시골로 돌아가기를 바라셨다.",
+    "hint": "주어 + 관계절 / 동사 / 이유 접속사 Because절",
+    "answer": "My grandmother, who used to live on Jeju Island, wished to return to the quiet countryside because she was not used to the noise of the city.",
+    "long": true
+   },
+   {
+    "ko": "자신이 무엇을 모르는지 아는 학생은 질문함으로써 부족한 부분을 보완할 수 있다.",
+    "hint": "주어 + 관계절 / 동사 / 의문사 what절 / 분사구문",
+    "answer": "A student who knows what he or she does not know can make up for the gaps by asking questions.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Anyone who has tried to translate a poem from one language into another soon discovers that the task is less about replacing words than about rebuilding an experience that the original readers took for granted.",
+    "chunks": [
+     {
+      "en": "Anyone who has tried",
+      "ko": "~해 본 사람은 누구나"
+     },
+     {
+      "en": "to translate a poem",
+      "ko": "시를 번역하려고"
+     },
+     {
+      "en": "from one language into another",
+      "ko": "한 언어에서 다른 언어로"
+     },
+     {
+      "en": "soon discovers",
+      "ko": "곧 알게 된다"
+     },
+     {
+      "en": "that the task is less about replacing words",
+      "ko": "그 일이 단어를 바꾸는 것이라기보다는"
+     },
+     {
+      "en": "than about rebuilding an experience",
+      "ko": "경험을 다시 세우는 것임을"
+     },
+     {
+      "en": "that the original readers took for granted",
+      "ko": "원래 독자들이 당연하게 여겼던"
+     }
+    ],
+    "core": "주어 Anyone who has tried ~ another / 동사 discovers / 목적어 that절(the task is less ~ than ~) / an experience를 that절이 수식",
+    "tip": "who절 전체를 괄호로 묶고 동사 discovers를 먼저 찾으세요. less A than B는 B에 무게가 실립니다."
+   },
+   {
+    "en": "Because English has no single word that carries the same weight, a translator who writes only \"longing\" gives readers the dictionary meaning while quietly removing the shared memory that makes the word so powerful.",
+    "chunks": [
+     {
+      "en": "Because English has no single word",
+      "ko": "영어에는 단일한 단어가 없기 때문에"
+     },
+     {
+      "en": "that carries the same weight,",
+      "ko": "같은 무게를 지닌"
+     },
+     {
+      "en": "a translator who writes only \"longing\"",
+      "ko": "'longing'이라고만 쓰는 번역가는"
+     },
+     {
+      "en": "gives readers the dictionary meaning",
+      "ko": "독자에게 사전적 의미를 주면서"
+     },
+     {
+      "en": "while quietly removing the shared memory",
+      "ko": "공유된 기억을 조용히 없앤다"
+     },
+     {
+      "en": "that makes the word so powerful",
+      "ko": "그 단어를 그토록 강력하게 만드는"
+     }
+    ],
+    "core": "부사절: English has no single word / 주절: 주어 a translator / 동사 gives / 목적어 readers, the dictionary meaning / while + 분사구 removing ~",
+    "tip": "긴 부사절을 먼저 괄호로 묶고, 콤마 뒤 a translator who ~ 의 진짜 동사 gives를 찾으세요."
+   },
+   {
+    "en": "This loss does not mean, however, that translation is a failure, since a skilled translator, aware of what cannot be carried across, may compensate by adding a phrase, an image, or a rhythm that evokes a similar feeling elsewhere in the sentence.",
+    "chunks": [
+     {
+      "en": "This loss does not mean, however,",
+      "ko": "그러나 이 상실이 의미하는 것은 아니다"
+     },
+     {
+      "en": "that translation is a failure,",
+      "ko": "번역이 실패라는 것을"
+     },
+     {
+      "en": "since a skilled translator,",
+      "ko": "숙련된 번역가는 ~이기 때문이다"
+     },
+     {
+      "en": "aware of what cannot be carried across,",
+      "ko": "옮겨 갈 수 없는 것을 의식하면서"
+     },
+     {
+      "en": "may compensate by adding",
+      "ko": "더함으로써 보완할 수 있다"
+     },
+     {
+      "en": "a phrase, an image, or a rhythm",
+      "ko": "구절, 이미지, 또는 리듬을"
+     },
+     {
+      "en": "that evokes a similar feeling elsewhere in the sentence",
+      "ko": "문장 다른 곳에 비슷한 감정을 불러일으키는"
+     }
+    ],
+    "core": "주어 This loss / 동사 does not mean / 목적어 that절 / since절: 주어 a skilled translator / 동사 may compensate",
+    "tip": "since절의 주어와 동사 사이에 낀 aware of ~ 를 괄호로 묶고, that evokes가 세 명사를 수식함을 확인하세요."
+   },
+   {
+    "en": "That is why the best translations are judged not by how closely they follow the original wording but by how faithfully they allow a new reader to feel what the first reader felt.",
+    "chunks": [
+     {
+      "en": "That is why",
+      "ko": "그것이 ~인 이유이다"
+     },
+     {
+      "en": "the best translations are judged",
+      "ko": "최고의 번역은 평가된다"
+     },
+     {
+      "en": "not by how closely they follow the original wording",
+      "ko": "원문 표현을 얼마나 가깝게 따르는가가 아니라"
+     },
+     {
+      "en": "but by how faithfully they allow a new reader",
+      "ko": "새 독자에게 얼마나 충실하게 허용하는가로"
+     },
+     {
+      "en": "to feel what the first reader felt",
+      "ko": "첫 독자가 느낀 것을 느끼도록"
+     }
+    ],
+    "core": "주어 That / 동사 is / 보어 why절 / 주어 the best translations / 동사 are judged / not by A but by B",
+    "tip": "not by A but by B의 병렬을 먼저 잡고, allow A to V와 what절(feel의 목적어)을 차례로 묶으세요."
+   }
+  ],
+  "level": "고2",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-09"
+ },
+ {
+  "title": "The Courage to Change Your Mind",
+  "passage": [
+   "We often admire people who never change their minds.",
+   "They seem confident, loyal, and strong, and we describe them as people of principle.",
+   "Yet this admiration may be misplaced.",
+   "Philosophers have long argued that a belief is worth holding only as long as it can survive honest questioning.",
+   "If a person clings to an idea in the face of clear evidence against it, that loyalty is ostensibly a virtue but is actually a form of fear.",
+   "Such a person is afraid of admitting a mistake, so the idea becomes a shield rather than a tool.",
+   "In contrast, someone who is willing to revise a view when better reasons appear shows a quieter and more difficult kind of courage.",
+   "Changing your mind does not mean that you have no convictions.",
+   "It means that your convictions rest on reasons, not on pride.",
+   "A belief supported by pride alone is tenuous, because it collapses the moment someone offers a stronger argument.",
+   "A belief that has been tested and corrected many times, however, becomes sturdier with every revision.",
+   "An environment conducive to honest debate therefore does not punish those who say, \"I was wrong.\"",
+   "Instead, it treats that sentence as evidence of learning.",
+   "Perhaps the wisest people are not those who always have an answer but those who are prepared to give up an answer when the truth requires it."
+  ],
+  "translation": [
+   "우리는 마음을 절대 바꾸지 않는 사람들을 종종 존경한다.",
+   "그들은 자신감 있고 충직하며 강해 보이고, 우리는 그들을 원칙이 있는 사람이라고 묘사한다.",
+   "그러나 이러한 존경은 잘못된 것일지도 모른다.",
+   "철학자들은 오래전부터 신념이 정직한 의문 제기를 견뎌 낼 수 있는 동안에만 간직할 가치가 있다고 주장해 왔다.",
+   "만약 어떤 사람이 명백히 반대되는 증거 앞에서도 한 생각에 매달린다면, 그 충성은 겉보기에는 미덕이지만 실제로는 두려움의 한 형태이다.",
+   "그런 사람은 실수를 인정하는 것을 두려워하므로, 그 생각은 도구가 아니라 방패가 된다.",
+   "반면에 더 나은 이유가 나타났을 때 기꺼이 견해를 수정하는 사람은 더 조용하고 더 어려운 종류의 용기를 보여 준다.",
+   "마음을 바꾼다는 것이 신념이 없다는 뜻은 아니다.",
+   "그것은 당신의 신념이 자존심이 아니라 이유에 근거하고 있다는 뜻이다.",
+   "자존심만으로 뒷받침되는 신념은 누군가 더 강한 논거를 내놓는 순간 무너지기 때문에 취약하다.",
+   "그러나 여러 번 검증되고 바로잡힌 신념은 수정할 때마다 더 튼튼해진다.",
+   "따라서 정직한 토론에 도움이 되는 환경은 \"내가 틀렸다\"라고 말하는 사람을 벌하지 않는다.",
+   "오히려 그 말을 배움의 증거로 여긴다.",
+   "아마도 가장 현명한 사람들은 항상 답을 갖고 있는 사람이 아니라, 진실이 요구할 때 답을 기꺼이 포기할 준비가 된 사람들일 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly sick, but he just wanted a day off.",
+    "exKo": "그는 겉보기에는 아팠지만 사실 하루 쉬고 싶었을 뿐이다."
+   },
+   {
+    "w": "tenuous",
+    "m": "취약한, 근거가 약한",
+    "adv": true,
+    "form": "tenuous",
+    "ex": "The link between the two events is tenuous.",
+    "exKo": "그 두 사건 사이의 연관성은 근거가 약하다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는, 이로운",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to studying.",
+    "exKo": "조용한 방은 공부에 도움이 된다."
+   },
+   {
+    "w": "cling to ~",
+    "m": "~에 매달리다, 집착하다",
+    "ex": "Don't cling to old habits that hold you back.",
+    "exKo": "발목을 잡는 옛 습관에 집착하지 마라."
+   },
+   {
+    "w": "in the face of ~",
+    "m": "~에 직면하여, ~에도 불구하고",
+    "ex": "She stayed calm in the face of danger.",
+    "exKo": "그녀는 위험 앞에서도 침착함을 유지했다."
+   },
+   {
+    "w": "as long as ~",
+    "m": "~하는 동안은, ~하기만 하면",
+    "ex": "You can stay as long as you stay quiet.",
+    "exKo": "조용히 있는 한 머물러도 된다."
+   },
+   {
+    "w": "be willing to V",
+    "m": "기꺼이 ~하다",
+    "ex": "I am willing to help you with homework.",
+    "exKo": "나는 기꺼이 네 숙제를 도와줄게."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신에",
+    "ex": "I chose tea rather than coffee tonight.",
+    "exKo": "나는 오늘 밤 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "give up ~",
+    "m": "~을 포기하다",
+    "ex": "Never give up your dream too easily.",
+    "exKo": "꿈을 너무 쉽게 포기하지 마라."
+   },
+   {
+    "w": "revise",
+    "m": "수정하다",
+    "ex": "Please revise your essay before handing it in.",
+    "exKo": "제출하기 전에 에세이를 수정해라."
+   },
+   {
+    "w": "conviction",
+    "m": "확신, 신념",
+    "ex": "He spoke with strong conviction during the debate.",
+    "exKo": "그는 토론 중에 강한 확신을 갖고 말했다."
+   },
+   {
+    "w": "virtue",
+    "m": "미덕",
+    "ex": "Patience is a virtue many students need.",
+    "exKo": "인내는 많은 학생에게 필요한 미덕이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "admire",
+    "m": "존경하다"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "confident",
+    "m": "자신감 있는"
+   },
+   {
+    "w": "loyal",
+    "m": "충직한"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "principle",
+    "m": "원칙"
+   },
+   {
+    "w": "yet",
+    "m": "그러나"
+   },
+   {
+    "w": "admiration",
+    "m": "존경"
+   },
+   {
+    "w": "misplaced",
+    "m": "잘못 놓인"
+   },
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "belief",
+    "m": "신념"
+   },
+   {
+    "w": "worth",
+    "m": "~할 가치가 있는"
+   },
+   {
+    "w": "hold",
+    "m": "간직하다"
+   },
+   {
+    "w": "survive",
+    "m": "견뎌 내다"
+   },
+   {
+    "w": "honest",
+    "m": "정직한"
+   },
+   {
+    "w": "questioning",
+    "m": "의문 제기"
+   },
+   {
+    "w": "idea",
+    "m": "생각"
+   },
+   {
+    "w": "clear",
+    "m": "명백한"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "loyalty",
+    "m": "충성"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "afraid",
+    "m": "두려워하는"
+   },
+   {
+    "w": "admit",
+    "m": "인정하다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "shield",
+    "m": "방패"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "view",
+    "m": "견해"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "courage",
+    "m": "용기"
+   },
+   {
+    "w": "rest",
+    "m": "기반을 두다"
+   },
+   {
+    "w": "pride",
+    "m": "자존심"
+   },
+   {
+    "w": "support",
+    "m": "뒷받침하다"
+   },
+   {
+    "w": "collapse",
+    "m": "무너지다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "offer",
+    "m": "내놓다"
+   },
+   {
+    "w": "argument",
+    "m": "논거"
+   },
+   {
+    "w": "test",
+    "m": "검증하다"
+   },
+   {
+    "w": "correct",
+    "m": "바로잡다"
+   },
+   {
+    "w": "sturdy",
+    "m": "튼튼한"
+   },
+   {
+    "w": "revision",
+    "m": "수정"
+   },
+   {
+    "w": "environment",
+    "m": "환경"
+   },
+   {
+    "w": "debate",
+    "m": "토론"
+   },
+   {
+    "w": "punish",
+    "m": "벌하다"
+   },
+   {
+    "w": "wrong",
+    "m": "틀린"
+   },
+   {
+    "w": "treat",
+    "m": "여기다"
+   },
+   {
+    "w": "learning",
+    "m": "배움"
+   },
+   {
+    "w": "perhaps",
+    "m": "아마도"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "prepared",
+    "m": "준비된"
+   },
+   {
+    "w": "truth",
+    "m": "진실"
+   },
+   {
+    "w": "require",
+    "m": "요구하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as long as 조건 부사절",
+    "sentence": "a belief is worth holding only as long as it can survive honest questioning",
+    "explain": "as long as는 '~하는 한'이라는 조건·범위를 나타내는 접속사입니다. be worth -ing(~할 가치가 있다)와 함께 쓰였습니다.",
+    "ex": "A plan is useful only as long as people follow it.",
+    "exKo": "계획은 사람들이 따르는 한에서만 유용하다."
+   },
+   {
+    "point": "분사구문과 관계절의 결합",
+    "sentence": "a belief that has been tested and corrected many times",
+    "explain": "that절이 a belief를 수식하며 현재완료 수동태(has been tested and corrected)가 병렬됩니다. 동사 두 개가 and로 이어진 것을 확인하세요.",
+    "ex": "The rule that has been changed twice still confuses us.",
+    "exKo": "두 번 바뀐 그 규칙은 여전히 우리를 혼란스럽게 한다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "not those who always have an answer but those who are prepared to give up an answer",
+    "explain": "not A but B는 B를 강조하는 병렬 구조입니다. those who ~가 두 번 반복됩니다.",
+    "ex": "Great leaders are not those who talk most but those who listen best.",
+    "exKo": "훌륭한 지도자는 가장 많이 말하는 사람이 아니라 가장 잘 듣는 사람이다."
+   },
+   {
+    "point": "so 결과 접속과 rather than",
+    "sentence": "so the idea becomes a shield rather than a tool",
+    "explain": "so는 앞의 이유에 대한 결과를 이끌고, A rather than B는 'B라기보다 A'입니다.",
+    "ex": "He chose to walk, so the trip became a workout rather than a chore.",
+    "exKo": "그는 걷기로 해서 여행이 허드렛일이라기보다 운동이 되었다."
+   },
+   {
+    "point": "연결어로 논리 파악",
+    "sentence": "In contrast, someone who is willing to revise a view",
+    "explain": "In contrast는 앞 문장(믿음에 매달리는 사람)과 대비되는 내용을 이끕니다. 글의 요지는 대비의 뒷부분인 수정할 줄 아는 용기에 있습니다.",
+    "ex": "In contrast, my sister loves meeting new people.",
+    "exKo": "반면에 내 누나는 새로운 사람 만나는 것을 좋아한다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "일관성을 지키는 사람이 가장 믿을 만한 지도자이다.",
+    "토론에서는 상대의 논거보다 자신의 신념을 우선해야 한다.",
+    "새로운 증거 앞에서 생각을 고칠 줄 아는 태도는 약함이 아니라 용기이다.",
+    "철학자들의 주장은 오랜 세월에 걸쳐 검증되어야 한다.",
+    "실수를 인정하는 사람은 신념이 없는 사람이다."
+   ],
+   "answer": 2,
+   "explain": "필자는 마음을 바꾸지 않는 것을 미덕으로 여기는 통념을 비판하고, 이유에 따라 견해를 수정하는 것이 더 어려운 종류의 용기이며 신념을 튼튼하게 만든다고 말한다. ①은 필자가 반박하는 통념이고, ②는 글의 방향과 반대이다. ④는 일부 소재만 다룬 것이며, ⑤는 마음을 바꾸는 것이 신념이 없다는 뜻이 아니라는 본문과 모순된다."
+  },
+  "writing": [
+   {
+    "ko": "계획은 사람들이 따르는 동안에만 유용하다.",
+    "hint": "as long as",
+    "answer": "A plan is useful only as long as people follow it.",
+    "long": false
+   },
+   {
+    "ko": "그는 포기하는 대신 다시 도전하기로 했다.",
+    "hint": "rather than",
+    "answer": "He decided to try again rather than give up.",
+    "long": false
+   },
+   {
+    "ko": "훌륭한 학생은 가장 똑똑한 학생이 아니라 가장 열심히 노력하는 학생이다.",
+    "hint": "not A but B",
+    "answer": "A good student is not the smartest one but the hardest working one.",
+    "long": false
+   },
+   {
+    "ko": "여러 번 연습해서 다듬어진 발표는 청중에게 더 강한 인상을 남기기 마련이다.",
+    "hint": "주어 + 관계절 that has been p.p. / 동사 / to V",
+    "answer": "A presentation that has been polished through many practices tends to leave a stronger impression on the audience.",
+    "long": true
+   },
+   {
+    "ko": "실수를 인정하기를 두려워하는 학생은 질문하지 않기 때문에 배움의 기회를 잃는다.",
+    "hint": "주어 + 관계절 / 동사 / because절",
+    "answer": "A student who is afraid of admitting a mistake loses chances to learn because he or she does not ask questions.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "If a person clings to an idea in the face of clear evidence against it, that loyalty is ostensibly a virtue but is actually a form of fear.",
+    "chunks": [
+     {
+      "en": "If a person clings to an idea",
+      "ko": "만약 어떤 사람이 한 생각에 매달린다면"
+     },
+     {
+      "en": "in the face of clear evidence against it,",
+      "ko": "그에 반하는 명백한 증거 앞에서도"
+     },
+     {
+      "en": "that loyalty is ostensibly a virtue",
+      "ko": "그 충성은 겉보기에는 미덕이지만"
+     },
+     {
+      "en": "but is actually a form of fear.",
+      "ko": "실제로는 두려움의 한 형태이다"
+     }
+    ],
+    "core": "If절: 주어 a person / 동사 clings to / 주절: 주어 that loyalty / 동사 is / 보어 a virtue but (is) a form of fear",
+    "tip": "If절과 주절을 콤마에서 끊고, 주절의 보어 두 개가 but으로 이어진 것을 확인하세요."
+   },
+   {
+    "en": "Perhaps the wisest people are not those who always have an answer but those who are prepared to give up an answer when the truth requires it.",
+    "chunks": [
+     {
+      "en": "Perhaps the wisest people are not those",
+      "ko": "아마도 가장 현명한 사람들은 ~가 아니라"
+     },
+     {
+      "en": "who always have an answer",
+      "ko": "항상 답을 갖고 있는 사람들"
+     },
+     {
+      "en": "but those who are prepared",
+      "ko": "준비된 사람들일 것이다"
+     },
+     {
+      "en": "to give up an answer",
+      "ko": "답을 포기할"
+     },
+     {
+      "en": "when the truth requires it.",
+      "ko": "진실이 그것을 요구할 때"
+     }
+    ],
+    "core": "주어 the wisest people / 동사 are / 보어 not those who ~ but those who are prepared to give up an answer / when절",
+    "tip": "not A but B를 먼저 잡고, 각 those를 수식하는 who절을 괄호로 묶으세요."
+   }
+  ],
+  "level": "고3",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-09"
  }
 ];
