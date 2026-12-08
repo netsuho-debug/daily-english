@@ -230,6 +230,35 @@
     .sent { font-size: 1.12rem; line-height: 1.75; }
   }
   @media (min-width: 1100px) { .wrap { max-width: 960px; } }
+  /* ---------- 재미 요소: 새싹 친구 콩이 · 레벨 · 배지 · 축하 효과 ---------- */
+  .buddy { display: flex; gap: 14px; align-items: center; background: linear-gradient(135deg, #fff6c9, #dff5e3 55%, #dcecff); }
+  .buddy svg { width: 84px; height: 84px; flex: none; animation: bob 3s ease-in-out infinite; }
+  .buddy.hop svg { animation: hop .6s ease 2; }
+  .buddy .info { flex: 1; min-width: 0; }
+  .bubble { background: #fff; border-radius: 14px; padding: 8px 12px; font-weight: 700; font-size: .95rem; }
+  .lvline { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; margin-top: 8px; font-size: .85rem; font-weight: 700; }
+  .xpbar { height: 12px; margin-top: 4px; background: #fff; border-radius: 999px; overflow: hidden; }
+  .xpbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f6b93b, #e8590c); transition: width .6s; }
+  @keyframes bob { 50% { transform: translateY(-5px); } }
+  @keyframes hop { 40% { transform: translateY(-16px) rotate(-8deg); } 70% { transform: translateY(0) rotate(6deg); } }
+  .badges { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+  .bdg { text-align: center; border: 2px solid #f0c34e; background: #fff6d6; border-radius: 14px; padding: 8px 4px; font-size: .78rem; line-height: 1.35; }
+  .bdg b { display: block; font-size: 1.7rem; line-height: 1.3; }
+  .bdg small { display: block; color: var(--muted); }
+  .bdg.locked { border: 2px dashed var(--line); background: none; }
+  .bdg.locked b { filter: grayscale(1); opacity: .35; }
+  .confetti { position: fixed; top: -14px; width: 9px; height: 14px; border-radius: 2px; pointer-events: none; z-index: 50; }
+  .toast { position: fixed; left: 50%; top: 18%; transform: translateX(-50%); z-index: 51; pointer-events: none;
+    background: var(--accent); color: var(--on-accent); font-weight: 700; padding: 12px 20px; border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 8px 30px rgba(0,0,0,.25); animation: pop .35s cubic-bezier(.2, 1.6, .4, 1); }
+  @keyframes pop { from { transform: translateX(-50%) scale(.4); opacity: 0; } }
+  nav.tabs button i { font-style: normal; margin-right: 3px; }
+  @media (max-width: 480px) {
+    nav.tabs button i { display: block; margin: 0; font-size: 1.15rem; line-height: 1.3; }
+    .buddy svg { width: 64px; height: 64px; }
+    .badges { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) { .buddy svg, .toast { animation: none !important; } }
 </style>
 </head>
 <body>
@@ -244,22 +273,28 @@
   </header>
 
   <div class="card install" id="install" hidden></div>
+  <div class="card buddy" id="buddy"></div>
   <div class="card" id="head"></div>
 
   <div class="goal" id="goal"></div>
 
   <nav class="tabs" id="tabs">
-    <button data-tab="read" class="on">독해</button>
-    <button data-tab="syntax">구문</button>
-    <button data-tab="vocab">어휘</button>
-    <button data-tab="grammar">문법</button>
-    <button data-tab="quiz">문제</button>
-    <button data-tab="write">영작</button>
+    <button data-tab="read" class="on"><i aria-hidden="true">📖</i>독해</button>
+    <button data-tab="syntax"><i aria-hidden="true">🧩</i>구문</button>
+    <button data-tab="vocab"><i aria-hidden="true">🔤</i>어휘</button>
+    <button data-tab="grammar"><i aria-hidden="true">🔧</i>문법</button>
+    <button data-tab="quiz"><i aria-hidden="true">🎯</i>문제</button>
+    <button data-tab="write"><i aria-hidden="true">✍️</i>영작</button>
   </nav>
 
   <div class="inkwrap" id="inkwrap"><div class="card" id="panel"></div><canvas id="ink"></canvas></div>
 
   <div class="done-bar" id="doneBar"></div>
+
+  <div class="card">
+    <b>🏅 내 배지</b>
+    <div id="badges"></div>
+  </div>
 
   <div class="card">
     <b>📅 학습 달력</b>
@@ -678,6 +713,90 @@ function renderHead() {
   $("total").textContent = `완료 ${Object.values(S.days).filter(d => d.done).length}`;
 }
 
+// ---------- 🌱 재미 요소: 경험치·레벨·배지·축하 (모두 학습 기록에서 계산해서 따로 저장하지 않음) ----------
+const LV_XP = 200;
+const LV_NAMES = ["씨앗", "새싹", "떡잎", "줄기", "꽃봉오리", "꽃", "열매", "나무", "큰 나무", "숲"];
+const written = d => Object.values(d.writing || {}).filter(v => v && v.trim().split(/\s+/).length >= 3).length;
+const rightAnswer = d => d.quizPick != null && d.quizPick === d.passage.question.answer;
+function funStats() {
+  const days = Object.values(S.days);
+  const xp = days.reduce((a, d) => a + (d.done ? 50 : 0) + (d.quizPick != null ? 10 : 0) + (rightAnswer(d) ? 20 : 0)
+    + written(d) * 5 + Object.keys(d.seen || {}).length * 5, 0);
+  const dates = [...new Set(Object.keys(S.days).filter(k => S.days[k].done).map(k => k.split("#")[0]))].sort();
+  let best = 0, run = 0, prev = "";
+  for (const day of dates) {
+    run = prev && Date.parse(day) - Date.parse(prev) === 864e5 ? run + 1 : 1;
+    best = Math.max(best, run); prev = day;
+  }
+  const done = days.filter(d => d.done);
+  const badges = [
+    ["🐣", "첫 발자국", "지문 1개 완료", done.length, 1],
+    ["🔥", "불꽃 시작", "3일 연속", best, 3],
+    ["🚀", "일주일 완주", "7일 연속", best, 7],
+    ["📚", "책벌레", "지문 20개 완료", done.length, 20],
+    ["🎯", "명사수", "정답 10개", days.filter(rightAnswer).length, 10],
+    ["✍️", "작가 데뷔", "영작 10문장", days.reduce((a, d) => a + written(d), 0), 10],
+    ["⭐", "단어 수집가", "단어 20개 저장", Object.keys(S.myWords || {}).length, 20],
+    ["🧭", "탐험가", "5개 분야 완료", new Set(done.map(d => d.passage.category)).size, 5]
+  ].map(([icon, name, how, now, goal]) => ({ icon, name, how, now: Math.min(now, goal), goal, got: now >= goal }));
+  return { xp, level: Math.floor(xp / LV_XP) + 1, badges };
+}
+// 콩이: 레벨이 오를수록 잎이 늘고 꽃이 핌
+function buddySvg(level, happy) {
+  const leaf = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="11" ry="6" fill="#4caf50" transform="rotate(${r} ${x} ${y})"/>`;
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M50 40 Q49 28 50 18" stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round"/>
+    ${leaf(60, 24, -30)}${level >= 2 ? leaf(40, 24, 30) : ""}${level >= 4 ? leaf(61, 35, 15) + leaf(39, 35, -15) : ""}
+    ${level >= 6 ? `<g fill="#ff8fab">${[0, 72, 144, 216, 288].map(a => `<circle cx="50" cy="9" r="6" transform="rotate(${a} 50 16)"/>`).join("")}</g><circle cx="50" cy="16" r="5" fill="#ffd60a"/>` : ""}
+    <ellipse cx="50" cy="66" rx="32" ry="29" fill="#b9e27a" stroke="#5b8c2a" stroke-width="3"/>
+    ${happy ? `<path d="M34 61 q5 -7 10 0 M56 61 q5 -7 10 0" stroke="#1f2a44" stroke-width="3.5" fill="none" stroke-linecap="round"/>`
+      : `<circle cx="39" cy="60" r="4.5" fill="#1f2a44"/><circle cx="61" cy="60" r="4.5" fill="#1f2a44"/>`}
+    <ellipse cx="31" cy="70" rx="5" ry="3" fill="#ff9f9f"/><ellipse cx="69" cy="70" rx="5" ry="3" fill="#ff9f9f"/>
+    <path d="M42 72 q8 ${happy ? 13 : 8} 16 0" stroke="#1f2a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>`;
+}
+let funSeen = null;   // 직전 레벨·배지 (새로 달성했을 때만 축하)
+function renderFun() {
+  const f = funStats(), day = cur();
+  const today = todayKeys(), doneToday = today.filter(k => S.days[k].done).length;
+  const msg = day.done ? (doneToday && doneToday === today.length ? "오늘 목표 끝! 최고야 🎉" : "하나 해냈어! 나 쑥 자란 것 같아 🌿")
+    : day.quizPick != null ? "문제까지 풀었네! 조금만 더 💪"
+    : Object.keys(day.seen || {}).length ? "좋아, 잘하고 있어! 다음 탭도 가 보자 👉"
+    : streak() ? `${streak()}일 연속이야! 오늘도 이어 가자 🔥` : "안녕! 나는 콩이야. 같이 읽으면 내가 자라 🌱";
+  const name = LV_NAMES[Math.min(f.level, LV_NAMES.length) - 1], inLv = f.xp % LV_XP;
+  const html = `${buddySvg(f.level, day.done)}<div class="info"><div class="bubble">${msg}</div>
+    <div class="lvline"><span>Lv.${f.level} ${name} 콩이</span><span class="meta">다음 레벨까지 ${LV_XP - inLv} XP</span></div>
+    <div class="xpbar"><i style="width:${inLv / LV_XP * 100}%"></i></div></div>`;
+  if ($("buddy").dataset.html !== html) $("buddy").innerHTML = $("buddy").dataset.html = html;
+  $("badges").innerHTML = `<div class="meta">${f.badges.filter(b => b.got).length} / ${f.badges.length}개 모았어요</div>
+    <div class="badges">${f.badges.map(b => `<div class="bdg ${b.got ? "" : "locked"}"><b>${b.icon}</b>${b.name}<small>${b.how}${b.got ? "" : ` (${b.now}/${b.goal})`}</small></div>`).join("")}</div>`;
+  const got = f.badges.filter(b => b.got).map(b => b.name);
+  if (funSeen) {
+    const fresh = f.badges.find(b => b.got && !funSeen.got.includes(b.name));
+    if (fresh) celebrate(`${fresh.icon} 새 배지: ${fresh.name}`);
+    else if (f.level > funSeen.level) celebrate(`🌱 레벨 업! Lv.${f.level} ${name}`);
+  }
+  funSeen = { level: f.level, got };
+}
+function celebrate(text) {
+  document.querySelector(".toast")?.remove();
+  const t = document.createElement("div");
+  t.className = "toast"; t.setAttribute("role", "status"); t.textContent = text;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 2200);
+  $("buddy").classList.remove("hop"); void $("buddy").offsetWidth; $("buddy").classList.add("hop");
+  if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+  for (let i = 0; i < 40; i++) {
+    const c = document.createElement("span");
+    c.className = "confetti";
+    c.style.left = Math.random() * 100 + "vw";
+    c.style.background = ["#f6b93b", "#e8590c", "#4caf50", "#3d63dd", "#ff8fab"][i % 5];
+    document.body.appendChild(c);
+    c.animate?.([{ transform: "none" }, { transform: `translate(${Math.random() * 120 - 60}px, 105vh) rotate(${Math.random() * 720}deg)` }],
+      { duration: 1200 + Math.random() * 1200, easing: "ease-in", fill: "forwards" });
+    setTimeout(() => c.remove(), 2500);
+  }
+}
+
 // ---------- 🎯 이 지문의 목표: 탭 6개를 하나씩 끝내기 ----------
 // 독해는 다른 탭으로 넘어갈 때, 구문·어휘·문법은 열어 볼 때, 문제는 답을 고를 때, 영작은 한 글자라도 쓰면 달성
 function renderGoal() {
@@ -689,6 +808,7 @@ function renderGoal() {
   $("goal").innerHTML = `<div class="gl"><span>🎯 이 지문 목표</span><span>${day.done ? "학습 완료! 🎉" : n === total ? "모두 했어요! 👏" : `${n} / ${total}`}</span></div>
     <div class="bar" role="progressbar" aria-label="이 지문 목표" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><i style="width:${n / total * 100}%"></i></div>`;
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("clear", ok[b.dataset.tab]));
+  renderFun();
 }
 function markSeen(name) {
   const day = cur();
@@ -833,7 +953,9 @@ function renderPanel() {
       const b = e.target.closest(".choice"); if (!b || b.disabled) return;
       // 처음 고른 답만 정답률·약점 분석에 쓰고, 다시 푼 답은 따로 기록
       if (retrying) { (day.retries = day.retries || []).push(+b.dataset.i); retrying = false; save(); show(+b.dataset.i); return; }
-      day.quizPick = +b.dataset.i; day.quizAt = new Date().toISOString(); save(); show(day.quizPick); renderGoal();
+      day.quizPick = +b.dataset.i; day.quizAt = new Date().toISOString(); save(); show(day.quizPick);
+      if (day.quizPick === q.answer) celebrate("🎯 정답! +30 XP");
+      renderGoal();
     };
   }
 
@@ -897,7 +1019,8 @@ function renderDone() {
   if (next && day.done) $("goNext").onclick = () => { viewKey = next; tab = "read"; renderAll(); scrollTo({ top: 0, behavior: "smooth" }); };
   if (!day.done) $("rate").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
-    day.rating = b.dataset.r; day.done = true; day.doneAt = new Date().toISOString(); save(); renderAll();
+    day.rating = b.dataset.r; day.done = true; day.doneAt = new Date().toISOString(); save();
+    celebrate("🎉 학습 완료! +50 XP"); renderAll();
   };
 }
 
