@@ -147,6 +147,17 @@
   .inkbar button { min-width: 40px; min-height: 40px; padding: 4px 8px; }
   .inkbar .dot { width: 18px; height: 18px; border-radius: 50%; display: inline-block; vertical-align: middle; }
   .inkbar button.sel { outline: 3px solid var(--accent); outline-offset: 1px; }
+  /* 📅 학습 달력 */
+  .calhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .calgrid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-top: 8px; text-align: center; }
+  .calgrid .dow { font-size: .75rem; color: var(--muted); font-weight: 700; }
+  .calgrid button { padding: 2px 0; min-height: 48px; border-width: 2px; border-radius: 12px; font-size: .85rem; line-height: 1.2; }
+  .calgrid button:disabled { opacity: .45; }
+  .calgrid button.today { border-color: var(--accent); }
+  .calgrid button.sel { background: var(--accent-soft); outline: 3px solid var(--accent); outline-offset: -1px; }
+  .calgrid .mk { display: block; width: 20px; height: 20px; margin: 2px auto 0; border-radius: 50%; font-size: .7rem; font-weight: 700; line-height: 16px; border: 2px solid transparent; }
+  .calgrid .mk.done { background: var(--pen); border-color: var(--pen); color: var(--on-pen); }
+  .calgrid .mk.part { border-color: var(--pen); border-style: dashed; color: var(--pen); }
   .install { border: 2px dashed var(--accent); }
   .install ol { margin: 6px 0; padding-left: 22px; }
   .install li { margin: 4px 0; }
@@ -253,6 +264,11 @@
   <div class="inkwrap" id="inkwrap"><div class="card" id="panel"></div><canvas id="ink"></canvas></div>
 
   <div class="done-bar" id="doneBar"></div>
+
+  <div class="card">
+    <b>📅 학습 달력</b>
+    <div id="cal" style="margin-top:8px"></div>
+  </div>
 
   <div class="card">
     <div class="row" style="justify-content:space-between">
@@ -970,7 +986,46 @@ function renderHist() {
       : (S.apiKey ? "매일 처음 열 때 AI가 새 지문을 만들어요." : "기본 지문을 다 썼어요. 💬 claude.ai로 지문 만들기(0원)를 누르" + (TEACHER ? "거나, ⚙️ 설정에서 API 키를 넣으면 새 지문이 생겨요." : "면 새 지문이 생겨요."));
 }
 
-function renderAll() { renderHead(); renderPanel(); renderDone(); renderHist(); renderStats(); }
+// ---------- 📅 학습 달력 ----------
+// 도장(●)은 그날 지문을 하나라도 '완료'한 날 (연속 기록과 같은 기준), 점선은 받아 두고 아직 안 끝낸 날
+let calMonth = TODAY.slice(0, 7), calSel = TODAY;
+function renderCal() {
+  const keys = dayKeys(), byDate = {};
+  for (const k of keys) (byDate[k.split("#")[0]] ||= []).push(k);
+  const [y, m] = calMonth.split("-").map(Number);
+  const lead = new Date(y, m - 1, 1).getDay(), last = new Date(y, m, 0).getDate();
+  const firstMonth = (keys[0] || TODAY).slice(0, 7), thisMonth = TODAY.slice(0, 7);
+  let studied = 0, finished = 0, cells = "";
+  for (let d = 1; d <= last; d++) {
+    const date = `${calMonth}-${String(d).padStart(2, "0")}`, list = byDate[date] || [];
+    const done = list.filter(k => S.days[k].done).length;
+    if (done) { studied++; finished += done; }
+    const label = `${m}월 ${d}일, ${done ? `지문 ${done}개 완료` : list.length ? "아직 안 끝냄" : "기록 없음"}`;
+    cells += `<button data-d="${date}" class="${date === TODAY ? "today" : ""} ${date === calSel ? "sel" : ""}" ${list.length ? "" : "disabled"} aria-label="${label}">
+      ${d}<span class="mk ${done ? "done" : list.length ? "part" : ""}">${done > 1 ? done : done ? "✓" : ""}</span></button>`;
+  }
+  const picked = calSel.startsWith(calMonth) ? byDate[calSel] || [] : [];
+  $("cal").innerHTML = `
+    <div class="calhead">
+      <button class="small" data-m="-1" aria-label="이전 달" ${calMonth <= firstMonth ? "disabled" : ""}>◀</button>
+      <b>${y}년 ${m}월</b>
+      <button class="small" data-m="1" aria-label="다음 달" ${calMonth >= thisMonth ? "disabled" : ""}>▶</button>
+    </div>
+    <div class="meta" style="margin-top:6px">이번 달 <b>${studied}일</b> 공부 · 지문 <b>${finished}개</b> 완료 · 🔥 ${streak()}일 연속</div>
+    <div class="calgrid">${[..."일월화수목금토"].map(w => `<span class="dow">${w}</span>`).join("")}${"<span></span>".repeat(lead)}${cells}</div>
+    <div class="meta" style="margin:8px 0 6px">● 완료한 날 · ◌ 아직 안 끝낸 날 — 날짜를 누르면 그날 지문이 나와요.</div>
+    <div class="hlist">${picked.map(k => histRow(k, keys.indexOf(k) + 1)).join("")}</div>`;
+  $("cal").onclick = e => {
+    const b = e.target.closest("button"); if (!b || b.disabled) return;
+    if (b.dataset.m) {
+      const t = new Date(y, m - 1 + +b.dataset.m, 1);
+      calMonth = dateKey(t).slice(0, 7); renderCal();
+    } else if (b.dataset.d) { calSel = b.dataset.d; renderCal(); }
+    else if (b.dataset.k) { viewKey = b.dataset.k; tab = "read"; renderAll(); scrollTo({ top: 0, behavior: "smooth" }); }
+  };
+}
+
+function renderAll() { renderHead(); renderPanel(); renderDone(); renderCal(); renderHist(); renderStats(); }
 let inkRefresh = () => {};   // 필기 다시 그리기 (브라우저에서만 아래에서 설정)
 
 // ---------- 유틸 ----------
