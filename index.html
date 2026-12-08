@@ -252,6 +252,8 @@
     background: var(--accent); color: var(--on-accent); font-weight: 700; padding: 12px 20px; border-radius: 999px; white-space: nowrap;
     box-shadow: 0 8px 30px rgba(0,0,0,.25); animation: pop .35s cubic-bezier(.2, 1.6, .4, 1); }
   @keyframes pop { from { transform: translateX(-50%) scale(.4); opacity: 0; } }
+  .qtext { margin: 10px 0 14px; font-size: 1.05rem; line-height: 1.75; }
+  .qtext p { margin: 0 0 8px; }
   nav.tabs button i { font-style: normal; margin-right: 3px; }
   @media (max-width: 480px) {
     nav.tabs button i { display: block; margin: 0; font-size: 1.15rem; line-height: 1.3; }
@@ -280,10 +282,10 @@
 
   <nav class="tabs" id="tabs">
     <button data-tab="read" class="on"><i aria-hidden="true">📖</i>독해</button>
+    <button data-tab="quiz"><i aria-hidden="true">🎯</i>문제</button>
     <button data-tab="syntax"><i aria-hidden="true">🧩</i>구문</button>
     <button data-tab="vocab"><i aria-hidden="true">🔤</i>어휘</button>
     <button data-tab="grammar"><i aria-hidden="true">🔧</i>문법</button>
-    <button data-tab="quiz"><i aria-hidden="true">🎯</i>문제</button>
     <button data-tab="write"><i aria-hidden="true">✍️</i>영작</button>
   </nav>
 
@@ -362,7 +364,7 @@
     <label for="model">AI 모델</label>
     <select id="model"></select>
     <p class="meta" id="usageInfo"></p>
-    <p class="meta">기본 지문 26일분을 다 쓴 뒤부터는 이 키로 매일 새 지문을 만듭니다. 키는 이 브라우저(localStorage)에만 저장되고 Anthropic API로만 전송됩니다. 키는 <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a>에서 발급할 수 있어요.</p>
+    <p class="meta">새 지문이 없는 날에는 이 키로 지문을 만듭니다. 키는 이 브라우저(localStorage)에만 저장되고 Anthropic API로만 전송됩니다. 키는 <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a>에서 발급할 수 있어요.</p>
     </div>
     <label>앱으로 설치</label>
     <div class="row"><button type="button" class="small" id="btnInstallHelp">📲 핸드폰·태블릿에 앱으로 설치하는 방법</button></div>
@@ -695,7 +697,7 @@ function renderHead() {
   $("head").innerHTML = `
     ${isTodayKey(viewKey) && slotKeys().length > 1 ? `<div class="lvtabs" id="lvtabs"><span class="meta">오늘의 지문</span>
       ${slotKeys().map(k => `<button class="small ${k === viewKey ? "primary" : ""}" data-k="${k}">${S.days[k].done ? "✅ " : ""}${LEVEL_NAME[S.days[k].slot] || S.days[k].slot}</button>`).join("")}</div>` : ""}
-    <div class="meta">Day ${n} · ${viewKey.split("#")[0]}${isTodayKey(viewKey) ? " (오늘)" : ""} · ${esc(LEVEL_NAME[p.level] || p.level || S.level)} ${TEACHER || day.source === "review" ? ` · ${src}` : ""}</div>
+    <div class="meta">지문 ${n} · ${viewKey.split("#")[0]}${isTodayKey(viewKey) ? " (오늘)" : ""} · ${esc(LEVEL_NAME[p.level] || p.level || S.level)} ${TEACHER || day.source === "review" ? ` · ${src}` : ""}</div>
     <div class="title">${esc(p.title)}</div>
     <div class="row" style="margin-top:6px">
       ${TOPICS[p.category] ? `<span class="tag">📚 ${esc(p.category)}</span>`
@@ -848,8 +850,10 @@ function renderPanel() {
     };
   }
 
-  if (tab === "syntax" && p.question.type === "어법" && p.analysis?.length && cur().quizPick == null && !cur().peekSyntax) {
-    el.innerHTML = `<div class="muted">⚠️ 이 지문은 <b>어법 문제</b>라서 구문 분석에 정답이 드러나요.<br>'문제' 탭에서 먼저 풀어 본 뒤에 보는 걸 추천해요.</div>
+  const spoils = cur().quizPick == null && !cur().peekSyntax && (
+    tab === "syntax" ? p.question.type === "어법" && p.analysis?.length : tab === "grammar" && ["어법", "순서 배열"].includes(p.question.type));
+  if (spoils) {
+    el.innerHTML = `<div class="muted">⚠️ 이 지문은 <b>${esc(p.question.type)} 문제</b>라서 ${tab === "syntax" ? "구문 분석" : "문법 설명"}에 정답이 드러나요.<br>'문제' 탭에서 먼저 풀어 본 뒤에 보는 걸 추천해요.</div>
       <div class="row" style="margin-top:10px"><button class="small primary" id="goQuiz">문제 먼저 풀기</button><button class="small" id="peek">그래도 지금 보기</button></div>`;
     $("goQuiz").onclick = () => { tab = "quiz"; renderPanel(); };
     $("peek").onclick = () => { cur().peekSyntax = true; save(); renderPanel(); };
@@ -909,7 +913,7 @@ function renderPanel() {
       const v = e.target.closest(".v"); if (v) { v.classList.toggle("peek"); } };
   }
 
-  if (tab === "grammar") {
+  if (tab === "grammar" && !spoils) {
     el.innerHTML = p.grammar.map((g, i) => `
       <div class="g">
         <div class="p">${i + 1}. ${esc(g.point)}</div>
@@ -924,8 +928,10 @@ function renderPanel() {
     const q = p.question, day = cur();
     el.innerHTML = `
       <div><b>${esc(q.prompt)}</b></div>
-      <div class="meta" style="margin:4px 0 10px">지문은 '독해' 탭에서 다시 볼 수 있어요.</div>
-      ${givenBox(p)}
+      ${q.type === "문장 삽입" ? givenBox(p) : ""}
+      <div class="qtext">${["순서 배열", "글의 목적"].includes(q.type)
+        ? p.passage.map(s => `<p>${fmt(s)}</p>`).join("") : `<p>${p.passage.map(fmt).join(" ")}</p>`}</div>
+      ${q.type === "문장 삽입" ? "" : givenBox(p)}
       <div id="choices">${q.choices.map((c, i) =>
         `<button class="choice" data-i="${i}">${c === "①②③④⑤"[i] ? c : "①②③④⑤"[i] + " " + esc(c)}</button>`).join("")}</div>
       <div id="qres"></div>`;
@@ -998,7 +1004,7 @@ function renderPanel() {
   } else {
     el.oninput = null;
   }
-  if (tab === "vocab" || tab === "grammar") markSeen(tab);
+  if (tab === "vocab" || (tab === "grammar" && !spoils)) markSeen(tab);
   renderGoal();
 }
 
@@ -1062,7 +1068,7 @@ function histRow(k, n) {
   const wrote = Object.values(d.writing || {}).filter(s => s && s.trim()).length;
   const rate = { easy: "😊", ok: "🙂", hard: "😵" }[d.rating] || "";
   return `<button class="hrow ${k === viewKey ? "on" : ""}" data-k="${k}">
-    <div class="hd"><b>Day ${n}</b> · ${k.slice(0, 10).slice(5).replace("-", "/")}${d.slot ? ` · ${LEVEL_NAME[d.slot] || d.slot}` : k.includes("#") ? ` (${k.split("#")[1]}번째)` : ""}${isTodayKey(k) ? " · 오늘" : ""}
+    <div class="hd"><b>지문 ${n}</b> · ${k.slice(0, 10).slice(5).replace("-", "/")}${d.slot ? ` · ${LEVEL_NAME[d.slot] || d.slot}` : k.includes("#") ? ` (${k.split("#")[1]}번째)` : ""}${isTodayKey(k) ? " · 오늘" : ""}
       <span class="st">${d.done ? "✅ 완료" : "⏳ 공부 중"} ${rate}</span></div>
     <div class="ht">${esc(p.title)}</div>
     <div class="hm">${esc(p.category || "")} · ${esc(q.type)} · ${quiz} · 영작 ${wrote}/${p.writing.length}${(d.retries || []).length ? ` · 다시 풂 ${d.retries.length}번` : ""}</div>
@@ -1626,7 +1632,7 @@ function usageText() {
 }
 $("btnSettings").onclick = () => { $("apiKey").value = S.apiKey; $("level").value = S.level; $("lengthMode").value = S.lengthMode;
   $("model").value = S.model; $("usageInfo").textContent = usageText(); $("dlg").showModal(); showAutoCfg(); };
-// 매일 자동 생성(PC의 Claude 예약 작업)은 이 기기 설정을 읽을 수 없어 tools/config.json을 따름 → 다르면 알려 줌
+// 매일 자동 생성(Claude 예약 작업)은 이 기기 설정을 읽을 수 없어 tools/config.json을 따름 → 다르면 알려 줌
 function showAutoCfg() {
   const box = $("autoCfg"); box.textContent = "";
   if (!TEACHER) return;   // 자동 생성 안내는 선생님용
@@ -1636,7 +1642,7 @@ function showAutoCfg() {
     const levels = c.levels || [c.level];
     const same = levels.includes($("level").value) && c.lengthMode === $("lengthMode").value;
     box.innerHTML = `🤖 매일 자동 생성 지문: <b>${esc(levels.join("·"))} · ${esc(LEN[c.lengthMode] || c.lengthMode)}</b>`
-      + (same ? " (지금 설정과 같아요)" : " — ⚠️ 지금 설정과 달라요. 자동 생성 난이도는 PC에서 Claude에게 \"자동 생성 난이도를 바꿔 줘\"라고 말하면 바뀌어요.");
+      + (same ? " (지금 설정과 같아요)" : " — ⚠️ 지금 설정과 달라요. 자동 생성 난이도는 Claude에게 \"자동 생성 난이도를 바꿔 줘\"라고 말하면 바뀌어요.");
   }).catch(() => {});
 }
 $("level").onchange = $("lengthMode").onchange = showAutoCfg;

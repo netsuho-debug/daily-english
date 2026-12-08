@@ -1871,7 +1871,7 @@ window.PASSAGE_BANK = [
         "⑤"
       ],
       "answer": 3,
-      "explain": "주어진 문장의 however는 '빨간빛은 파장이 길어 방향을 거의 안 바꾼다'와 대조된다. 또 ④ 뒤의 'As a result, blue light spreads...'는 파란빛이 강하게 산란된다는 내용이 앞에 있어야 자연스럽다. 정답 ④."
+      "explain": "주어진 문장의 however는 '빨간빛은 파장이 길어 방향을 거의 안 바꾼다'와 대조된다. 또 ④ 뒤의 'As a result, blue light is diffused...'는 파란빛이 강하게 산란된다는 내용이 앞에 있어야 자연스럽다. 정답 ④."
     },
     "writing": [
       {
@@ -5655,7 +5655,7 @@ window.PASSAGE_BANK = [
         "정리 운동은 다음 날 근육통을 크게 줄여 준다."
       ],
       "answer": 4,
-      "explain": "마지막 문장에서 정리 운동은 다음 날 근육통 완화에 거의 도움이 되지 않는다(does little to prevent)고 했으므로 ⑤가 불일치. 'does little'을 긍정으로 착각하지 않도록!"
+      "explain": "마지막 문장에서 정리 운동은 다음 날 근육통 완화에 거의 도움이 되지 않는다(does little to alleviate)고 했으므로 ⑤가 불일치. 'does little'을 긍정으로 착각하지 않도록!"
     },
     "writing": [
       {
