@@ -3962,5 +3962,1436 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-09"
+ },
+ {
+  "title": "The Spotlight We Imagine",
+  "passage": [
+   "Although most of us would like to believe that we move through a crowded world as unnoticed as a passing cloud, many people feel as if a spotlight follows them whenever they make a mistake in public.",
+   "Psychologists call this feeling the spotlight effect, a habit of the mind that leads us to overestimate how much attention other people pay to our appearance and behavior.",
+   "In a famous experiment, students who were asked to wear an embarrassing shirt into a room full of strangers predicted that about half of the people there would notice it, yet fewer than a quarter of them actually did.",
+   "The reason is that each of us lives at the center of our own story, so what we notice about ourselves feels so large and obvious that we assume everyone else must be seeing it too.",
+   "Knowing this can be a relief, because it suggests that the embarrassing moments we replay in our heads matter far less to others, who are usually too busy worrying about their own image to judge anyone for long.",
+   "Rather than hiding from every possible mistake, we can therefore take social risks more freely, trusting that the audience we imagine is much smaller and far more forgiving than the one that actually exists."
+  ],
+  "translation": [
+   "우리 대부분은 지나가는 구름처럼 눈에 띄지 않은 채 붐비는 세상을 지나다닌다고 믿고 싶어 하지만, 많은 사람들은 사람들 앞에서 실수를 할 때마다 마치 스포트라이트가 자신을 따라다니는 것처럼 느낀다.",
+   "심리학자들은 이 느낌을 스포트라이트 효과라고 부르는데, 이는 다른 사람들이 우리의 외모와 행동에 얼마나 많은 관심을 기울이는지를 우리가 과대평가하게 만드는 마음의 습관이다.",
+   "한 유명한 실험에서, 낯선 사람들로 가득한 방에 창피한 셔츠를 입고 들어가도록 요청받은 학생들은 거기 있는 사람들의 약 절반이 그것을 알아챌 것이라고 예측했지만, 실제로 알아챈 사람은 4분의 1도 되지 않았다.",
+   "그 이유는 우리 각자가 자신만의 이야기의 중심에서 살고 있어서, 우리가 자신에 대해 알아차리는 것이 너무나 크고 뚜렷하게 느껴져 다른 모든 사람도 분명 그것을 보고 있을 것이라고 가정하기 때문이다.",
+   "이 사실을 아는 것은 안도감이 될 수 있는데, 우리가 머릿속에서 되풀이해 떠올리는 창피한 순간들이 남들에게는 훨씬 덜 중요하다는 것을 시사하기 때문이며, 남들은 대개 자기 이미지를 걱정하느라 너무 바빠서 누구든 오래 평가하지 못한다.",
+   "따라서 모든 가능한 실수로부터 숨기보다는, 우리가 상상하는 청중이 실제로 존재하는 청중보다 훨씬 작고 훨씬 더 너그럽다고 믿으며 사회적 위험을 더 자유롭게 감수할 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "overestimate",
+    "m": "과대평가하다",
+    "adv": true,
+    "form": "overestimate",
+    "ex": "Students often overestimate how much they can finish in one night.",
+    "exKo": "학생들은 하룻밤에 얼마나 많이 끝낼 수 있는지 흔히 과대평가한다."
+   },
+   {
+    "w": "assume",
+    "m": "가정하다, 당연하다고 여기다",
+    "adv": true,
+    "form": "assume",
+    "ex": "Don't assume that the test will be easy.",
+    "exKo": "시험이 쉬울 거라고 단정하지 마라."
+   },
+   {
+    "w": "embarrassing",
+    "m": "창피한, 당혹스러운",
+    "adv": true,
+    "form": "embarrassing",
+    "ex": "Forgetting my own locker number was really embarrassing.",
+    "exKo": "내 사물함 번호를 잊어버린 것은 정말 창피했다."
+   },
+   {
+    "w": "as if ~",
+    "m": "마치 ~인 것처럼",
+    "ex": "He talks as if he knew the answer already.",
+    "exKo": "그는 이미 답을 아는 것처럼 말한다."
+   },
+   {
+    "w": "lead A to V",
+    "m": "A가 V하게 이끌다",
+    "ex": "Too little sleep can lead students to make careless mistakes.",
+    "exKo": "수면 부족은 학생들이 부주의한 실수를 하게 만들 수 있다."
+   },
+   {
+    "w": "be asked to V",
+    "m": "V하도록 요청받다",
+    "ex": "We were asked to turn off our phones.",
+    "exKo": "우리는 휴대전화를 끄라는 요청을 받았다."
+   },
+   {
+    "w": "full of ~",
+    "m": "~로 가득 찬",
+    "ex": "The school bus was full of noisy kids.",
+    "exKo": "스쿨버스는 시끄러운 아이들로 가득했다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~하기보다는, ~ 대신에",
+    "ex": "I walked to school rather than taking the bus.",
+    "exKo": "나는 버스를 타지 않고 걸어서 학교에 갔다."
+   },
+   {
+    "w": "at the center of ~",
+    "m": "~의 중심에",
+    "ex": "The library stands at the center of our town.",
+    "exKo": "도서관은 우리 마을의 중심에 서 있다."
+   },
+   {
+    "w": "worry about ~",
+    "m": "~에 대해 걱정하다",
+    "ex": "Don't worry about small things before the exam.",
+    "exKo": "시험 전에 사소한 일들을 걱정하지 마라."
+   },
+   {
+    "w": "hide from ~",
+    "m": "~로부터 숨다, 피하다",
+    "ex": "You can't hide from your problems forever.",
+    "exKo": "너는 문제로부터 영원히 숨을 수는 없다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "crowded",
+    "m": "붐비는"
+   },
+   {
+    "w": "unnoticed",
+    "m": "눈에 띄지 않는"
+   },
+   {
+    "w": "passing",
+    "m": "지나가는"
+   },
+   {
+    "w": "cloud",
+    "m": "구름"
+   },
+   {
+    "w": "spotlight",
+    "m": "스포트라이트, 주목"
+   },
+   {
+    "w": "follow",
+    "m": "따라다니다"
+   },
+   {
+    "w": "whenever",
+    "m": "~할 때마다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "public",
+    "m": "공공의, 사람들 앞에서"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "feeling",
+    "m": "느낌"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "attention",
+    "m": "관심, 주의"
+   },
+   {
+    "w": "appearance",
+    "m": "외모"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "famous",
+    "m": "유명한"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "stranger",
+    "m": "낯선 사람"
+   },
+   {
+    "w": "predict",
+    "m": "예측하다"
+   },
+   {
+    "w": "notice",
+    "m": "알아채다"
+   },
+   {
+    "w": "quarter",
+    "m": "4분의 1"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "center",
+    "m": "중심"
+   },
+   {
+    "w": "obvious",
+    "m": "분명한, 뚜렷한"
+   },
+   {
+    "w": "relief",
+    "m": "안도"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다, 암시하다"
+   },
+   {
+    "w": "replay",
+    "m": "되풀이해 떠올리다"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "image",
+    "m": "이미지, 인상"
+   },
+   {
+    "w": "judge",
+    "m": "판단하다, 평가하다"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "social",
+    "m": "사회적인"
+   },
+   {
+    "w": "risk",
+    "m": "위험"
+   },
+   {
+    "w": "freely",
+    "m": "자유롭게"
+   },
+   {
+    "w": "trust",
+    "m": "믿다, 신뢰하다"
+   },
+   {
+    "w": "audience",
+    "m": "청중"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "forgiving",
+    "m": "너그러운"
+   },
+   {
+    "w": "exist",
+    "m": "존재하다"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "usually",
+    "m": "대개"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as if + 주어 + 동사 (마치 ~처럼) / whenever 부사절",
+    "sentence": "many people feel as if a spotlight follows them whenever they make a mistake in public",
+    "explain": "as if는 '마치 ~인 것처럼'이라는 뜻의 접속사로 뒤에 절이 옵니다. whenever는 '~할 때마다'라는 시간 부사절을 이끕니다. 한 문장 안에 두 절이 차례로 붙어 있으므로 접속사마다 끊어 읽으세요.",
+    "ex": "She smiled as if nothing had happened.",
+    "exKo": "그녀는 마치 아무 일도 없었던 것처럼 미소 지었다."
+   },
+   {
+    "point": "lead + 목적어 + to부정사 / 간접의문문(how much + 명사)",
+    "sentence": "a habit of the mind that leads us to overestimate how much attention other people pay to our appearance and behavior",
+    "explain": "lead A to V는 'A가 V하게 만들다'입니다. 관계대명사 that이 a habit을 꾸미고, overestimate의 목적어로 how much attention ~ pay 형태의 간접의문문이 옵니다. 간접의문문은 '의문사 + 주어 + 동사' 순서입니다.",
+    "ex": "Stress can lead people to forget simple things.",
+    "exKo": "스트레스는 사람들이 단순한 것을 잊게 만들 수 있다."
+   },
+   {
+    "point": "주격 관계대명사 + 수동태 (be asked to V)",
+    "sentence": "students who were asked to wear an embarrassing shirt into a room full of strangers predicted that",
+    "explain": "who were asked to wear ~ 는 students를 꾸미는 관계절이고, 이 긴 관계절이 주어와 동사 predicted 사이에 끼어 있습니다. 관계절을 괄호로 묶고 students와 predicted를 이어 읽으세요.",
+    "ex": "The kids who were asked to help cleaned the room.",
+    "exKo": "도와 달라는 요청을 받은 아이들이 방을 청소했다."
+   },
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "what we notice about ourselves feels so large and obvious that we assume everyone else must be seeing it too",
+    "explain": "so + 형용사 + that ~ 은 '너무 ~해서 ~하다'라는 결과를 나타냅니다. 또한 what we notice about ourselves는 '우리가 자신에 대해 알아차리는 것'이라는 What절 주어로, 단수 취급해 feels가 쓰였습니다.",
+    "ex": "The movie was so long that we felt tired.",
+    "exKo": "그 영화는 너무 길어서 우리는 피곤함을 느꼈다."
+   },
+   {
+    "point": "분사구문 (trusting that ~) / rather than + 동명사",
+    "sentence": "Rather than hiding from every possible mistake, we can therefore take social risks more freely, trusting that the audience we imagine is much smaller",
+    "explain": "rather than 뒤에는 hiding처럼 동명사가 와서 'A하기보다는 B'를 나타냅니다. 문장 끝의 trusting that ~은 '~라고 믿으면서'라는 동시 상황의 분사구문이며, the audience we imagine은 목적격 관계대명사가 생략된 구조입니다.",
+    "ex": "Rather than complaining, she kept working, believing that she could improve.",
+    "exKo": "불평하기보다 그녀는 자신이 나아질 수 있다고 믿으며 계속 노력했다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "Ways to prepare for public speaking without fear",
+    "The importance of dressing properly in social situations",
+    "The tendency to overestimate how much others notice our mistakes",
+    "Why strangers judge us more harshly than our friends do",
+    "The influence of other people's opinions on our self-image"
+   ],
+   "answer": 2,
+   "explain": "글 전체가 스포트라이트 효과, 즉 사람들이 자신의 실수나 모습을 남들이 실제보다 훨씬 많이 알아챈다고 과대평가하는 경향을 설명하므로 ③이 정답입니다. ①은 발표 준비, ②는 옷차림의 중요성을 다루는데 글에 없는 내용입니다. ④ 낯선 사람이 더 가혹하게 평가한다는 언급은 없고, ⑤는 다른 사람의 의견이 자아상에 미치는 영향으로, 글의 핵심인 '관심의 과대평가'와 다릅니다."
+  },
+  "writing": [
+   {
+    "ko": "나는 모두가 내 실수를 알아챘다고 생각했다.",
+    "hint": "assume that + 주어 + 과거완료 (notice, mistake)",
+    "answer": "I assumed that everyone had noticed my mistake.",
+    "long": false
+   },
+   {
+    "ko": "그 소식은 너무 놀라워서 아무도 믿지 못했다.",
+    "hint": "so + 형용사 + that + 주어 + 동사",
+    "answer": "The news was so surprising that nobody could believe it.",
+    "long": false
+   },
+   {
+    "ko": "우리는 교실 밖에서 기다리라는 요청을 받았다.",
+    "hint": "be asked to V (수동태)",
+    "answer": "We were asked to wait outside the classroom.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 모두가 자신을 보고 있다고 느꼈지만, 근처에 앉은 학생들은 너무 바빠서 공부하느라 그녀의 실수를 알아채지 못했다.",
+    "hint": "Although + as if절 / 주어 + who 관계절 / too busy -ing to V",
+    "answer": "Although she felt as if everyone was watching her, the students who sat nearby were too busy studying to notice her mistake.",
+    "long": true
+   },
+   {
+    "ko": "다른 사람들이 어떻게 생각하는지 걱정하기보다는, 우리는 대부분의 사람이 예상보다 더 너그럽다고 믿으며 새로운 것을 시도해야 한다.",
+    "hint": "Rather than + 동명사 / 주어 + should + 동사 / 분사구문 trusting that ~",
+    "answer": "Rather than worrying about what others think, we should try new things, trusting that most people are more forgiving than we expect.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although most of us would like to believe that we move through a crowded world as unnoticed as a passing cloud, many people feel as if a spotlight follows them whenever they make a mistake in public.",
+    "chunks": [
+     {
+      "en": "Although most of us would like to believe",
+      "ko": "비록 우리 대부분이 믿고 싶어 하지만"
+     },
+     {
+      "en": "that we move through a crowded world",
+      "ko": "우리가 붐비는 세상을 지나다닌다고"
+     },
+     {
+      "en": "as unnoticed as a passing cloud,",
+      "ko": "지나가는 구름만큼 눈에 띄지 않은 채"
+     },
+     {
+      "en": "many people feel",
+      "ko": "많은 사람들은 느낀다"
+     },
+     {
+      "en": "as if a spotlight follows them",
+      "ko": "마치 스포트라이트가 자신들을 따라다니는 것처럼"
+     },
+     {
+      "en": "whenever they make a mistake in public.",
+      "ko": "사람들 앞에서 실수를 할 때마다"
+     }
+    ],
+    "core": "주어 many people / 동사 feel / 목적어 as if절(a spotlight follows them) · 양보절: most of us would like to believe (that we move ~)",
+    "tip": "Although절이 주절 앞에 길게 오므로 쉼표까지를 하나의 묶음으로 보고, 쉼표 뒤의 many people feel이 진짜 주절임을 먼저 잡으세요."
+   },
+   {
+    "en": "In a famous experiment, students who were asked to wear an embarrassing shirt into a room full of strangers predicted that about half of the people there would notice it, yet fewer than a quarter of them actually did.",
+    "chunks": [
+     {
+      "en": "In a famous experiment,",
+      "ko": "한 유명한 실험에서"
+     },
+     {
+      "en": "students who were asked to wear an embarrassing shirt",
+      "ko": "창피한 셔츠를 입으라고 요청받은 학생들은"
+     },
+     {
+      "en": "into a room full of strangers",
+      "ko": "낯선 사람들로 가득한 방에"
+     },
+     {
+      "en": "predicted that about half of the people there would notice it,",
+      "ko": "그곳 사람들의 약 절반이 그것을 알아챌 것이라고 예측했다"
+     },
+     {
+      "en": "yet fewer than a quarter of them",
+      "ko": "하지만 그들 중 4분의 1 미만이"
+     },
+     {
+      "en": "actually did.",
+      "ko": "실제로 그랬다(알아챘다)"
+     }
+    ],
+    "core": "주어 students (who were asked ~) / 동사 predicted / 목적어 that절(about half ~ would notice it) · yet fewer than a quarter ~ did",
+    "tip": "주어 students와 동사 predicted 사이에 who 관계절이 끼어 있으니 관계절을 괄호로 묶고 읽으세요. 마지막 did는 notice it을 대신하는 대동사입니다."
+   },
+   {
+    "en": "The reason is that each of us lives at the center of our own story, so what we notice about ourselves feels so large and obvious that we assume everyone else must be seeing it too.",
+    "chunks": [
+     {
+      "en": "The reason is that each of us lives",
+      "ko": "이유는 우리 각자가 살고 있다는 것이다"
+     },
+     {
+      "en": "at the center of our own story,",
+      "ko": "자기 자신의 이야기의 중심에서"
+     },
+     {
+      "en": "so what we notice about ourselves",
+      "ko": "그래서 우리가 자신에 대해 알아차리는 것이"
+     },
+     {
+      "en": "feels so large and obvious",
+      "ko": "너무나 크고 뚜렷하게 느껴져서"
+     },
+     {
+      "en": "that we assume",
+      "ko": "우리는 가정한다"
+     },
+     {
+      "en": "everyone else must be seeing it too.",
+      "ko": "다른 모든 사람도 분명 그것을 보고 있을 것이라고"
+     }
+    ],
+    "core": "주어 The reason / 동사 is / 보어 that절(each of us lives ~) · 주어 what we notice about ourselves / 동사 feels / 보어 large and obvious · that we assume (that) everyone else must be seeing it",
+    "tip": "so what ~ feels so ... that ~ 에서 앞의 so는 '그래서', 뒤의 so는 'so ~ that'의 so입니다. What절 전체가 주어이니 하나로 묶고 feels를 찾으세요."
+   },
+   {
+    "en": "Knowing this can be a relief, because it suggests that the embarrassing moments we replay in our heads matter far less to others, who are usually too busy worrying about their own image to judge anyone for long.",
+    "chunks": [
+     {
+      "en": "Knowing this can be a relief,",
+      "ko": "이것을 아는 것은 안도감이 될 수 있다"
+     },
+     {
+      "en": "because it suggests that",
+      "ko": "왜냐하면 그것이 시사하기 때문이다"
+     },
+     {
+      "en": "the embarrassing moments we replay in our heads",
+      "ko": "우리가 머릿속에서 되풀이해 떠올리는 창피한 순간들이"
+     },
+     {
+      "en": "matter far less to others,",
+      "ko": "남들에게는 훨씬 덜 중요하다는 것을"
+     },
+     {
+      "en": "who are usually too busy worrying about their own image",
+      "ko": "그런데 남들은 대개 자기 이미지를 걱정하느라 너무 바빠서"
+     },
+     {
+      "en": "to judge anyone for long.",
+      "ko": "누구도 오래 평가하지 못한다"
+     }
+    ],
+    "core": "주어 Knowing this(동명사구) / 동사 can be / 보어 a relief · because it suggests that [the embarrassing moments (we replay ~) matter far less to others] · who are too busy ~ to judge",
+    "tip": "the embarrassing moments 뒤의 we replay in our heads는 목적격 관계절이므로 괄호로 묶으세요. who는 앞의 others를 보충 설명하는 계속적 용법이고, too ~ to V는 '너무 ~해서 V할 수 없다'로 해석합니다."
+   }
+  ],
+  "level": "고1",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-10"
+ },
+ {
+  "title": "A Request for Longer Library Hours",
+  "passage": [
+   "Dear Principal Harris,",
+   "My name is Jiwon Park, and I am a second-year student representing the Student Council of Hanbit High School.",
+   "I am writing to ask whether the school library could stay open until 8 p.m. on weekdays during the two weeks before final exams.",
+   "At present, the library closes at 5 p.m., which is only an hour after classes end.",
+   "Final exams are an important chance for many of us to improve our grades.",
+   "Many of us do not have a quiet place to study at home, and extended hours would alleviate the pressure that we feel before exams.",
+   "A survey of 120 students showed that a substantial majority, more than 80 percent, would use the library if it stayed open later.",
+   "We would gladly help by organizing student volunteers to keep the room tidy and quiet, so that the librarians would not need to work extra hours.",
+   "We believe this small change could make a big difference.",
+   "I would be grateful if you could consider our request and let us know your decision by next Friday.",
+   "Sincerely,",
+   "Jiwon Park"
+  ],
+  "translation": [
+   "하리스 교장 선생님께,",
+   "제 이름은 박지원이며, 저는 한빛고등학교 학생회를 대표하는 2학년 학생입니다.",
+   "저는 학교 도서관이 기말고사 전 두 주 동안 평일에 오후 8시까지 문을 열 수 있는지 여쭙고자 이 글을 씁니다.",
+   "현재 도서관은 수업이 끝나고 불과 한 시간 뒤인 오후 5시에 문을 닫습니다.",
+   "기말고사는 우리 중 많은 학생에게 성적을 올릴 중요한 기회입니다.",
+   "우리 중 많은 학생은 집에 공부할 조용한 장소가 없으며, 운영 시간이 연장되면 시험 전에 느끼는 압박감이 줄어들 것입니다.",
+   "120명의 학생을 대상으로 한 설문 조사는 상당수인 80퍼센트 이상이 도서관이 더 늦게까지 열려 있다면 이용할 것이라고 보여 주었습니다.",
+   "저희는 학생 자원봉사자를 조직해 열람실을 깔끔하고 조용하게 유지하도록 기꺼이 도울 것이며, 그렇게 하면 사서 선생님들이 추가 근무를 하실 필요가 없을 것입니다.",
+   "저희는 이 작은 변화가 큰 차이를 만들 수 있다고 믿습니다.",
+   "저희의 요청을 검토해 주시고 다음 주 금요일까지 결정을 알려 주신다면 감사하겠습니다.",
+   "올림,",
+   "박지원"
+  ],
+  "vocab": [
+   {
+    "w": "alleviate",
+    "m": "완화하다, 덜어 주다",
+    "adv": true,
+    "form": "alleviate",
+    "ex": "A short walk can alleviate stress before a big test.",
+    "exKo": "짧은 산책은 큰 시험 전의 스트레스를 덜어 줄 수 있다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 많은",
+    "adv": true,
+    "form": "substantial",
+    "ex": "There was a substantial gap between the two scores.",
+    "exKo": "두 점수 사이에는 상당한 차이가 있었다."
+   },
+   {
+    "w": "represent",
+    "m": "대표하다, 나타내다",
+    "adv": true,
+    "form": "representing",
+    "ex": "She was chosen to represent our class at the contest.",
+    "exKo": "그녀는 대회에서 우리 반을 대표하도록 뽑혔다."
+   },
+   {
+    "w": "at present",
+    "m": "현재, 지금",
+    "ex": "At present, I am reading two books at once.",
+    "exKo": "현재 나는 두 권의 책을 동시에 읽고 있다."
+   },
+   {
+    "w": "let A know ~",
+    "m": "A에게 ~을 알려 주다",
+    "ex": "Please let me know when you arrive home.",
+    "exKo": "집에 도착하면 나에게 알려 줘."
+   },
+   {
+    "w": "so that ~",
+    "m": "~하도록, ~하기 위해",
+    "ex": "Speak slowly so that everyone can understand you.",
+    "exKo": "모두가 이해할 수 있도록 천천히 말해라."
+   },
+   {
+    "w": "more than ~",
+    "m": "~ 이상, ~보다 많은",
+    "ex": "More than half of my friends take the bus.",
+    "exKo": "내 친구들의 절반 이상이 버스를 탄다."
+   },
+   {
+    "w": "organize",
+    "m": "조직하다, 준비하다",
+    "ex": "We organized a small party for our teacher.",
+    "exKo": "우리는 선생님을 위해 작은 파티를 준비했다."
+   },
+   {
+    "w": "volunteer",
+    "m": "자원봉사자",
+    "ex": "My brother works as a volunteer at the zoo.",
+    "exKo": "내 형은 동물원에서 자원봉사자로 일한다."
+   },
+   {
+    "w": "grateful",
+    "m": "감사하는",
+    "ex": "I am grateful for your kind advice.",
+    "exKo": "친절한 조언에 감사드립니다."
+   },
+   {
+    "w": "opportunity",
+    "m": "기회",
+    "ex": "This trip gave me an opportunity to practice English.",
+    "exKo": "이번 여행은 나에게 영어를 연습할 기회를 주었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "principal",
+    "m": "교장"
+   },
+   {
+    "w": "council",
+    "m": "위원회, 학생회"
+   },
+   {
+    "w": "second-year",
+    "m": "2학년의"
+   },
+   {
+    "w": "ask",
+    "m": "묻다, 요청하다"
+   },
+   {
+    "w": "whether",
+    "m": "~인지 아닌지"
+   },
+   {
+    "w": "library",
+    "m": "도서관"
+   },
+   {
+    "w": "weekday",
+    "m": "평일"
+   },
+   {
+    "w": "final",
+    "m": "마지막의, 기말의"
+   },
+   {
+    "w": "exam",
+    "m": "시험"
+   },
+   {
+    "w": "close",
+    "m": "닫다"
+   },
+   {
+    "w": "class",
+    "m": "수업"
+   },
+   {
+    "w": "important",
+    "m": "중요한"
+   },
+   {
+    "w": "chance",
+    "m": "기회"
+   },
+   {
+    "w": "improve",
+    "m": "향상시키다"
+   },
+   {
+    "w": "grade",
+    "m": "성적"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "place",
+    "m": "장소"
+   },
+   {
+    "w": "extended",
+    "m": "연장된"
+   },
+   {
+    "w": "hour",
+    "m": "시간"
+   },
+   {
+    "w": "pressure",
+    "m": "압박, 부담"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "survey",
+    "m": "설문 조사"
+   },
+   {
+    "w": "majority",
+    "m": "대다수"
+   },
+   {
+    "w": "percent",
+    "m": "퍼센트"
+   },
+   {
+    "w": "later",
+    "m": "더 늦게"
+   },
+   {
+    "w": "gladly",
+    "m": "기꺼이"
+   },
+   {
+    "w": "tidy",
+    "m": "깔끔한"
+   },
+   {
+    "w": "librarian",
+    "m": "사서"
+   },
+   {
+    "w": "extra",
+    "m": "추가의"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "difference",
+    "m": "차이"
+   },
+   {
+    "w": "consider",
+    "m": "고려하다"
+   },
+   {
+    "w": "request",
+    "m": "요청"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "sincerely",
+    "m": "진심으로 (편지 맺음말)"
+   },
+   {
+    "w": "representative",
+    "m": "대표자"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "목적의 to부정사 + whether 명사절",
+    "sentence": "I am writing to ask whether the school library could stay open until 8 p.m.",
+    "explain": "to ask는 '묻기 위해'라는 목적을 나타내는 to부정사이고, whether는 '~인지 아닌지'를 뜻하며 ask의 목적어가 되는 명사절을 이끕니다. 글의 목적을 묻는 문제에서는 I am writing to ~ 뒤가 핵심 단서입니다.",
+    "ex": "I am calling to ask whether the store is open.",
+    "exKo": "나는 그 가게가 문을 열었는지 물어보려고 전화하고 있다."
+   },
+   {
+    "point": "관계대명사 which의 계속적 용법",
+    "sentence": "the library closes at 5 p.m., which is only an hour after classes end",
+    "explain": "콤마 뒤의 which는 앞 절 전체(도서관이 5시에 닫는다는 사실)를 받아 '그것은 ~이다'라고 덧붙이는 계속적 용법입니다. 앞에서부터 '~인데, 그것은 …이다'로 해석하세요.",
+    "ex": "He passed the test, which made his parents happy.",
+    "exKo": "그는 시험에 통과했는데, 그것이 부모님을 기쁘게 했다."
+   },
+   {
+    "point": "목적격 관계대명사 that (생략 가능)",
+    "sentence": "extended hours would alleviate the pressure that we feel before exams",
+    "explain": "that we feel은 the pressure를 꾸미는 관계절이며, that은 feel의 목적어 역할을 하는 목적격 관계대명사입니다. feel 뒤에 목적어가 없다는 점으로 확인할 수 있고, that은 생략할 수도 있습니다.",
+    "ex": "The tips that she gave me were really useful.",
+    "exKo": "그녀가 내게 준 조언은 정말 유용했다."
+   },
+   {
+    "point": "if + 과거 동사, would + 동사원형 (가정법 과거)",
+    "sentence": "more than 80 percent would use the library if it stayed open later",
+    "explain": "현재 사실과 다른 상황을 가정하여 '만약 ~한다면 …할 텐데/할 것이다'라고 말할 때, if절에는 과거형(stayed), 주절에는 would + 동사원형을 씁니다.",
+    "ex": "I would join the club if it met on Fridays.",
+    "exKo": "그 동아리가 금요일에 모인다면 나는 가입할 텐데."
+   },
+   {
+    "point": "so that ~ (목적) / by + 동명사",
+    "sentence": "We would gladly help by organizing student volunteers to keep the room tidy and quiet, so that the librarians would not need to work extra hours.",
+    "explain": "by organizing은 '조직함으로써'라는 수단을, so that + 주어 + would/can + 동사원형은 '~하도록'이라는 목적을 나타냅니다. by + 동명사로 방법을, so that으로 목적을 구분해 읽으세요.",
+    "ex": "She helped me by lending her notes, so that I could study.",
+    "exKo": "그녀는 노트를 빌려줌으로써 내가 공부할 수 있도록 도와주었다."
+   }
+  ],
+  "question": {
+   "type": "글의 목적",
+   "prompt": "다음 글의 목적으로 가장 적절한 것은?",
+   "choices": [
+    "도서관에 새 도서를 구입해 달라고 건의하려고",
+    "도서관 운영 시간을 시험 기간에 연장해 달라고 요청하려고",
+    "학생 자원봉사자를 모집하려고",
+    "기말고사 일정을 변경해 달라고 요구하려고",
+    "설문 조사에 참여해 준 학생들에게 감사하려고"
+   ],
+   "answer": 1,
+   "explain": "글쓴이는 I am writing to ask whether the school library could stay open until 8 p.m. ... 라고 밝히며, 기말고사 전 두 주 동안 도서관 운영 시간을 연장해 달라고 요청합니다. 이후 문장들은 모두 그 근거(집에 조용한 장소가 없음, 설문 결과)와 제안(자원봉사자)입니다. ③은 학생들이 돕겠다는 제안일 뿐 모집이 목적이 아니고, ①·④·⑤는 글에 언급되지 않은 내용입니다."
+  },
+  "writing": [
+   {
+    "ko": "나는 그 박물관이 오늘 문을 여는지 궁금하다.",
+    "hint": "I wonder whether + 주어 + 동사",
+    "answer": "I wonder whether the museum is open today.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 늦게까지 남아 있었는데, 그것이 부모님을 놀라게 했다.",
+    "hint": "콤마 + which (계속적 용법)",
+    "answer": "She stayed late, which surprised her parents.",
+    "long": false
+   },
+   {
+    "ko": "그는 시험에 통과할 수 있도록 열심히 공부했다.",
+    "hint": "so that + 주어 + could + 동사원형",
+    "answer": "He studied hard so that he could pass the test.",
+    "long": false
+   },
+   {
+    "ko": "학교가 저녁에 공부할 조용한 장소를 제공한다면, 학생들이 시험 전에 느끼는 부담은 줄어들 것이다.",
+    "hint": "주어 + 목적격 관계절(that) / would + 동사원형 / if + 과거 동사",
+    "answer": "The pressure that students feel before exams would decrease if schools offered quiet places to study in the evening.",
+    "long": true
+   },
+   {
+    "ko": "저희 동아리가 토요일에 체육관을 사용할 수 있는지 여쭙고자 글을 쓰며, 그래야 저희가 축제를 위해 연습할 수 있습니다.",
+    "hint": "I am writing to ask whether ~ / , so that + 주어 + can + 동사원형",
+    "answer": "I am writing to ask whether our club could use the gym on Saturdays, so that we can practice for the festival.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "I am writing to ask whether the school library could stay open until 8 p.m. on weekdays during the two weeks before final exams.",
+    "chunks": [
+     {
+      "en": "I am writing to ask",
+      "ko": "저는 여쭙기 위해 글을 씁니다"
+     },
+     {
+      "en": "whether the school library could stay open",
+      "ko": "학교 도서관이 문을 열어 둘 수 있는지를"
+     },
+     {
+      "en": "until 8 p.m.",
+      "ko": "오후 8시까지"
+     },
+     {
+      "en": "on weekdays",
+      "ko": "평일에"
+     },
+     {
+      "en": "during the two weeks",
+      "ko": "두 주 동안"
+     },
+     {
+      "en": "before final exams.",
+      "ko": "기말고사 전의"
+     }
+    ],
+    "core": "주어 I / 동사 am writing (to ask: 목적) / ask의 목적어 whether절(the school library could stay open)",
+    "tip": "to ask는 글을 쓰는 목적이고, whether 이하는 ask의 목적어입니다. 뒤의 until, on, during, before 전치사구는 모두 stay open을 꾸미는 시간 표현이니 하나씩 끊어 읽으세요."
+   },
+   {
+    "en": "We would gladly help by organizing student volunteers to keep the room tidy and quiet, so that the librarians would not need to work extra hours.",
+    "chunks": [
+     {
+      "en": "We would gladly help",
+      "ko": "저희는 기꺼이 도울 것입니다"
+     },
+     {
+      "en": "by organizing student volunteers",
+      "ko": "학생 자원봉사자를 조직함으로써"
+     },
+     {
+      "en": "to keep the room tidy and quiet,",
+      "ko": "열람실을 깔끔하고 조용하게 유지하도록"
+     },
+     {
+      "en": "so that the librarians",
+      "ko": "그래서 사서 선생님들이"
+     },
+     {
+      "en": "would not need to work",
+      "ko": "일할 필요가 없도록"
+     },
+     {
+      "en": "extra hours.",
+      "ko": "추가 시간 동안"
+     }
+    ],
+    "core": "주어 We / 동사 would help (by organizing ~) · so that절: 주어 the librarians / 동사 would not need to work",
+    "tip": "by organizing이 방법이고, to keep ~ tidy and quiet은 volunteers를 꾸미는 to부정사입니다. 콤마 뒤 so that은 '~하도록'이라는 목적절이니 여기서 끊으세요."
+   }
+  ],
+  "level": "고2",
+  "category": "실용문(안내문·이메일)",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-10"
+ },
+ {
+  "title": "The Gifts That Had to Keep Moving",
+  "passage": [
+   "When anthropologist Bronisław Malinowski arrived in the Trobriand Islands in 1915, he expected to find a society whose trade was driven, as in his own, by the simple wish to obtain useful goods at the lowest possible price.",
+   "( ① ) What he discovered instead was the kula, a ceremonial system in which islanders sailed across precarious stretches of open water to exchange red shell necklaces and white shell armbands that had no practical use whatsoever.",
+   "( ② ) Necklaces traveled clockwise around the ring of islands, armbands traveled counterclockwise, and no one was allowed to keep any of them for long, since honor depended not on holding an object but on passing it along.",
+   "( ③ ) Every gift created an obligation, and the long chain of such debts bound distant villages together in relationships of trust that ordinary trade could rarely produce.",
+   "( ④ ) Alongside the ceremonial voyages, sailors quietly bartered mundane goods like fish, pottery, and coconuts, which shows that practical trade and symbolic exchange could coexist without being confused with each other.",
+   "( ⑤ ) Although outsiders might have dismissed the kula as a mere ritual, Malinowski recognized that it formed the social framework within which all other economic activity took place, a conclusion that challenged the assumption that markets alone organize human cooperation.",
+   "Later scholars extended his insight, arguing that gifts, in many cultures, are not trivial alternatives to commerce but the glue that makes commerce possible.",
+   "What looked to him at first like economic irrationality was, in fact, a sophisticated way of turning scarce objects into lasting human bonds."
+  ],
+  "translation": [
+   "인류학자 브로니스와프 말리노프스키는 1915년 트로브리안드 제도에 도착했을 때, 자신의 사회에서처럼 그곳의 교역도 유용한 물건을 가능한 한 가장 낮은 가격에 얻으려는 단순한 욕구에 의해 움직일 것이라고 예상했다.",
+   "그가 대신 발견한 것은 쿨라였는데, 이는 섬 주민들이 붉은 조개 목걸이와 흰 조개 팔찌를 교환하기 위해 위험한 넓은 바다를 건너 항해하던 의례적 체계였으며, 그 장신구들에는 실용적인 쓸모가 전혀 없었다.",
+   "[그러나 이 겉보기에 낭비인 것이야말로 바로 그 교환에 의미를 부여한 것이었다.] 목걸이는 섬들의 고리를 따라 시계 방향으로, 팔찌는 시계 반대 방향으로 이동했고, 누구도 그것들을 오래 가지고 있도록 허용되지 않았는데, 명예는 물건을 쥐고 있는 데 달린 것이 아니라 알맞은 때에 그것을 넘겨주는 데 달려 있었기 때문이다.",
+   "모든 선물은 의무를 낳았고, 그런 빚의 긴 사슬은 일반적인 교역이 좀처럼 만들어 내기 어려운 신뢰 관계로 멀리 떨어진 마을들을 서로 묶어 주었다.",
+   "의례적인 항해와 나란히, 뱃사람들은 물고기, 도자기, 코코넛 같은 평범한 물건들을 조용히 물물교환했는데, 이는 실용적인 교역과 상징적인 교환이 서로 혼동되지 않은 채 공존할 수 있었음을 보여 준다.",
+   "외부인들은 쿨라를 단순한 의식으로 치부했을지도 모르지만, 말리노프스키는 그것이 다른 모든 경제 활동이 이루어지는 사회적 틀을 형성한다는 것을 알아보았고, 이 결론은 오직 시장만이 인간의 협력을 조직한다는 가정에 도전했다.",
+   "후대의 학자들은 그의 통찰을 확장하여, 많은 문화에서 선물은 상거래의 하찮은 대안이 아니라 상거래를 가능하게 하는 접착제라고 주장했다.",
+   "처음에 그에게 경제적 비합리성처럼 보였던 것은 사실 희소한 물건을 지속적인 인간적 유대로 바꾸는 정교한 방식이었다."
+  ],
+  "vocab": [
+   {
+    "w": "precarious",
+    "m": "불안정한, 위태로운",
+    "adv": true,
+    "form": "precarious",
+    "ex": "The old bridge looked precarious after the heavy rain.",
+    "exKo": "그 낡은 다리는 폭우 뒤에 위태로워 보였다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "She wrote about mundane moments like waiting for the bus.",
+    "exKo": "그녀는 버스를 기다리는 것 같은 평범한 순간들에 대해 썼다."
+   },
+   {
+    "w": "ostensible",
+    "m": "겉으로 보이는, 표면상의",
+    "adv": true,
+    "form": "ostensible",
+    "ex": "The ostensible reason for the delay was bad weather.",
+    "exKo": "지연의 표면상 이유는 악천후였다."
+   },
+   {
+    "w": "bind A together",
+    "m": "A를 하나로 묶다",
+    "ex": "Shared memories bind old friends together.",
+    "exKo": "공유된 기억은 오랜 친구들을 하나로 묶어 준다."
+   },
+   {
+    "w": "take place",
+    "m": "일어나다, 열리다",
+    "ex": "The school festival will take place next month.",
+    "exKo": "학교 축제는 다음 달에 열릴 것이다."
+   },
+   {
+    "w": "at first",
+    "m": "처음에는",
+    "ex": "At first, the new subject felt very difficult.",
+    "exKo": "처음에는 새 과목이 매우 어렵게 느껴졌다."
+   },
+   {
+    "w": "in fact",
+    "m": "사실, 실제로",
+    "ex": "He looks shy, but in fact he loves talking.",
+    "exKo": "그는 수줍어 보이지만 사실은 말하기를 좋아한다."
+   },
+   {
+    "w": "dismiss A as B",
+    "m": "A를 B로 치부하다",
+    "ex": "Don't dismiss her idea as silly without listening.",
+    "exKo": "듣지도 않고 그녀의 생각을 어리석다고 치부하지 마라."
+   },
+   {
+    "w": "turn A into B",
+    "m": "A를 B로 바꾸다",
+    "ex": "The chef turned simple rice into a wonderful dish.",
+    "exKo": "요리사는 평범한 쌀을 훌륭한 요리로 바꾸었다."
+   },
+   {
+    "w": "obligation",
+    "m": "의무, 책무",
+    "ex": "Students have an obligation to respect their classmates.",
+    "exKo": "학생들은 급우를 존중할 의무가 있다."
+   },
+   {
+    "w": "framework",
+    "m": "틀, 체계",
+    "ex": "The school rules provide a framework for fair behavior.",
+    "exKo": "학교 규칙은 공정한 행동을 위한 틀을 제공한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "anthropologist",
+    "m": "인류학자"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다"
+   },
+   {
+    "w": "expect",
+    "m": "예상하다, 기대하다"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "trade",
+    "m": "교역, 무역"
+   },
+   {
+    "w": "drive",
+    "m": "움직이게 하다, 이끌다"
+   },
+   {
+    "w": "obtain",
+    "m": "얻다"
+   },
+   {
+    "w": "goods",
+    "m": "물건, 상품"
+   },
+   {
+    "w": "price",
+    "m": "가격"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "instead",
+    "m": "대신에"
+   },
+   {
+    "w": "ceremonial",
+    "m": "의례적인"
+   },
+   {
+    "w": "sail",
+    "m": "항해하다"
+   },
+   {
+    "w": "stretch",
+    "m": "(넓게 펼쳐진) 구간"
+   },
+   {
+    "w": "exchange",
+    "m": "교환하다, 교환"
+   },
+   {
+    "w": "necklace",
+    "m": "목걸이"
+   },
+   {
+    "w": "armband",
+    "m": "팔찌"
+   },
+   {
+    "w": "practical",
+    "m": "실용적인"
+   },
+   {
+    "w": "whatsoever",
+    "m": "전혀 (부정문 강조)"
+   },
+   {
+    "w": "clockwise",
+    "m": "시계 방향으로"
+   },
+   {
+    "w": "counterclockwise",
+    "m": "시계 반대 방향으로"
+   },
+   {
+    "w": "honor",
+    "m": "명예"
+   },
+   {
+    "w": "hold",
+    "m": "쥐다, 보유하다"
+   },
+   {
+    "w": "object",
+    "m": "물건"
+   },
+   {
+    "w": "gift",
+    "m": "선물"
+   },
+   {
+    "w": "chain",
+    "m": "사슬, 연쇄"
+   },
+   {
+    "w": "debt",
+    "m": "빚"
+   },
+   {
+    "w": "distant",
+    "m": "멀리 떨어진"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰"
+   },
+   {
+    "w": "ordinary",
+    "m": "보통의, 일반적인"
+   },
+   {
+    "w": "voyage",
+    "m": "항해"
+   },
+   {
+    "w": "sailor",
+    "m": "뱃사람"
+   },
+   {
+    "w": "barter",
+    "m": "물물교환하다"
+   },
+   {
+    "w": "pottery",
+    "m": "도자기"
+   },
+   {
+    "w": "symbolic",
+    "m": "상징적인"
+   },
+   {
+    "w": "coexist",
+    "m": "공존하다"
+   },
+   {
+    "w": "confuse",
+    "m": "혼동하다"
+   },
+   {
+    "w": "outsider",
+    "m": "외부인"
+   },
+   {
+    "w": "ritual",
+    "m": "의식"
+   },
+   {
+    "w": "recognize",
+    "m": "알아보다, 인식하다"
+   },
+   {
+    "w": "economic",
+    "m": "경제의"
+   },
+   {
+    "w": "activity",
+    "m": "활동"
+   },
+   {
+    "w": "conclusion",
+    "m": "결론"
+   },
+   {
+    "w": "challenge",
+    "m": "도전하다, 이의를 제기하다"
+   },
+   {
+    "w": "assumption",
+    "m": "가정, 전제"
+   },
+   {
+    "w": "cooperation",
+    "m": "협력"
+   },
+   {
+    "w": "scholar",
+    "m": "학자"
+   },
+   {
+    "w": "extend",
+    "m": "확장하다"
+   },
+   {
+    "w": "insight",
+    "m": "통찰"
+   },
+   {
+    "w": "trivial",
+    "m": "하찮은"
+   },
+   {
+    "w": "commerce",
+    "m": "상거래"
+   },
+   {
+    "w": "glue",
+    "m": "접착제"
+   },
+   {
+    "w": "irrationality",
+    "m": "비합리성"
+   },
+   {
+    "w": "sophisticated",
+    "m": "정교한, 세련된"
+   },
+   {
+    "w": "scarce",
+    "m": "희소한, 부족한"
+   },
+   {
+    "w": "lasting",
+    "m": "지속적인"
+   },
+   {
+    "w": "bond",
+    "m": "유대, 결속"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "전치사 + 관계대명사 (in which)",
+    "sentence": "the kula, a ceremonial system in which islanders sailed across precarious stretches of open water",
+    "explain": "in which 뒤에는 주어와 동사를 갖춘 완전한 절(islanders sailed ~)이 옵니다. 선행사 a ceremonial system을 꾸미며 '그 안에서 ~하는'으로 해석합니다. 뒤 문장이 완전하면 which 앞에 전치사가 붙은 관계절입니다.",
+    "ex": "This is the club in which students share books.",
+    "exKo": "이곳은 학생들이 책을 나누는 동아리이다."
+   },
+   {
+    "point": "What절 주어 (선행사를 포함한 관계대명사)",
+    "sentence": "What looked to him at first like economic irrationality was, in fact, a sophisticated way of turning scarce objects into lasting human bonds",
+    "explain": "What은 the thing that의 뜻으로 What절 전체가 '~하는 것'이라는 명사절 주어가 됩니다. 이 절 전체를 괄호로 묶고, 뒤의 was를 주절 동사로 찾으세요. 삽입된 in fact는 건너뛰고 읽습니다.",
+    "ex": "What I need is a little more time.",
+    "exKo": "내게 필요한 것은 조금 더 많은 시간이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "honor depended not on holding an object but on passing it along",
+    "explain": "not A but B는 'A가 아니라 B'를 뜻하며, A와 B는 같은 형태(여기서는 on + 동명사)로 나란히 놓입니다. 필자가 강조하는 내용은 B입니다.",
+    "ex": "Success depends not on luck but on effort.",
+    "exKo": "성공은 운이 아니라 노력에 달려 있다."
+   },
+   {
+    "point": "동격의 that",
+    "sentence": "a conclusion that challenged the assumption that markets alone organize human cooperation",
+    "explain": "뒤의 that markets alone organize ~는 the assumption의 내용을 설명하는 동격절입니다. 관계절과 달리 that 뒤에 주어·목적어가 빠지지 않은 완전한 절이 옵니다. 앞의 a conclusion ...은 앞 절 내용 전체를 다시 설명하는 동격 명사구입니다.",
+    "ex": "She rejected the idea that talent cannot be learned.",
+    "exKo": "그녀는 재능이 학습될 수 없다는 생각을 거부했다."
+   },
+   {
+    "point": "문장 삽입 단서: 지시어 This + 연결어 however",
+    "sentence": "This ostensible waste, however, was precisely what gave the exchange its meaning.",
+    "explain": "주어진 문장의 This ostensible waste는 바로 앞에서 설명된 '실용적 쓸모가 없는 장신구를 교환하는 일'을 가리킵니다. however는 '낭비처럼 보이지만 사실은 의미가 있다'는 반전을 이끌어, 쓸모없음을 말한 문장 뒤, 그 의미를 설명하는 문장 앞에 놓입니다.",
+    "ex": "This simple trick, however, solved the whole problem.",
+    "exKo": "그러나 이 간단한 요령이 문제 전체를 해결했다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "This ostensible waste, however, was precisely what gave the exchange its meaning.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 1,
+   "explain": "주어진 문장의 This ostensible waste는 ① 뒤 문장에서 말한 '실용적인 쓸모가 전혀 없는 조개 장신구를 위험을 무릅쓰고 교환한 일'을 가리키고, however가 '낭비처럼 보이지만 의미가 있다'는 반전을 이끕니다. 이어서 ② 뒤 문장이 장신구가 계속 돌아야 하고 명예가 소유가 아닌 넘겨주는 데 있다는 의미를 설명합니다. ①은 지시할 대상이 아직 나오지 않았고, ③ 이후는 이미 의미를 설명한 뒤라 흐름이 어색합니다."
+  },
+  "writing": [
+   {
+    "ko": "내게 필요한 것은 잠을 더 자는 것이다.",
+    "hint": "What + 주어 + 동사 ~ is + to부정사",
+    "answer": "What I need is to get more sleep.",
+    "long": false
+   },
+   {
+    "ko": "성공은 재능이 아니라 노력에 달려 있다.",
+    "hint": "depend not on A but on B",
+    "answer": "Success depends not on talent but on effort.",
+    "long": false
+   },
+   {
+    "ko": "이곳은 우리가 매주 연습하는 방이다.",
+    "hint": "전치사 + 관계대명사 (in which)",
+    "answer": "This is the room in which we practice every week.",
+    "long": false
+   },
+   {
+    "ko": "비평가들은 그 계획을 비현실적이라고 치부했지만, 시장은 그것이 도시가 성장할 수 있는 틀임을 알아보았다.",
+    "hint": "Although + 주어 + dismissed A as B / 주어 + recognized that + 주어 + was the framework within which ~",
+    "answer": "Although critics dismissed the plan as unrealistic, the mayor recognized that it was the framework within which the city could grow.",
+    "long": true
+   },
+   {
+    "ko": "선생님을 놀라게 한 것은 시험의 어려움이 아니라 너무 많은 학생이 일찍 끝냈다는 사실이었다.",
+    "hint": "What절 주어 / not A but B / 동격 that",
+    "answer": "What surprised the teacher was not the difficulty of the test but the fact that so many students had finished early.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When anthropologist Bronisław Malinowski arrived in the Trobriand Islands in 1915, he expected to find a society whose trade was driven, as in his own, by the simple wish to obtain useful goods at the lowest possible price.",
+    "chunks": [
+     {
+      "en": "When anthropologist Bronisław Malinowski arrived in the Trobriand Islands in 1915,",
+      "ko": "인류학자 말리노프스키가 1915년 트로브리안드 제도에 도착했을 때"
+     },
+     {
+      "en": "he expected to find a society",
+      "ko": "그는 어떤 사회를 발견하리라 예상했다"
+     },
+     {
+      "en": "whose trade was driven,",
+      "ko": "그 사회의 교역이 움직여진다고"
+     },
+     {
+      "en": "as in his own,",
+      "ko": "그 자신의 사회에서처럼"
+     },
+     {
+      "en": "by the simple wish to obtain useful goods",
+      "ko": "유용한 물건을 얻으려는 단순한 욕구에 의해"
+     },
+     {
+      "en": "at the lowest possible price.",
+      "ko": "가능한 한 가장 낮은 가격에"
+     }
+    ],
+    "core": "주어 he / 동사 expected / 목적어 to find a society · 관계절: whose trade was driven by the simple wish (to obtain ~)",
+    "tip": "whose trade was driven이 a society를 꾸미는 관계절이며, as in his own은 삽입구로 괄호 처리하세요. 'the wish to obtain ~'의 to부정사는 wish의 내용을 설명합니다."
+   },
+   {
+    "en": "( ① ) What he discovered instead was the kula, a ceremonial system in which islanders sailed across precarious stretches of open water to exchange red shell necklaces and white shell armbands that had no practical use whatsoever.",
+    "chunks": [
+     {
+      "en": "What he discovered instead",
+      "ko": "그가 대신 발견한 것은"
+     },
+     {
+      "en": "was the kula,",
+      "ko": "쿨라였다"
+     },
+     {
+      "en": "a ceremonial system",
+      "ko": "의례적 체계인"
+     },
+     {
+      "en": "in which islanders sailed across precarious stretches of open water",
+      "ko": "그 안에서 섬 주민들이 위태로운 넓은 바다를 건너 항해하는"
+     },
+     {
+      "en": "to exchange red shell necklaces and white shell armbands",
+      "ko": "붉은 조개 목걸이와 흰 조개 팔찌를 교환하려고"
+     },
+     {
+      "en": "that had no practical use whatsoever.",
+      "ko": "실용적인 쓸모가 전혀 없는"
+     }
+    ],
+    "core": "주어 What he discovered instead / 동사 was / 보어 the kula (= a ceremonial system) · 관계절: in which islanders sailed ~ / that had no practical use",
+    "tip": "What he discovered instead가 주어, was가 동사입니다. a ceremonial system은 the kula의 동격이고, in which 뒤는 완전한 절이라는 점을 확인하세요."
+   },
+   {
+    "en": "( ② ) Necklaces traveled clockwise around the ring of islands, armbands traveled counterclockwise, and no one was allowed to keep any of them for long, since honor depended not on holding an object but on passing it along.",
+    "chunks": [
+     {
+      "en": "Necklaces traveled clockwise around the ring of islands,",
+      "ko": "목걸이는 섬들의 고리를 따라 시계 방향으로 이동했고"
+     },
+     {
+      "en": "armbands traveled counterclockwise,",
+      "ko": "팔찌는 시계 반대 방향으로 이동했으며"
+     },
+     {
+      "en": "and no one was allowed to keep any of them for long,",
+      "ko": "누구도 그것들을 오래 가지고 있도록 허용되지 않았다"
+     },
+     {
+      "en": "since honor depended",
+      "ko": "왜냐하면 명예는 달려 있었기 때문이다"
+     },
+     {
+      "en": "not on holding an object",
+      "ko": "물건을 쥐고 있는 데가 아니라"
+     },
+     {
+      "en": "but on passing it along.",
+      "ko": "그것을 넘겨주는 데"
+     }
+    ],
+    "core": "주어 Necklaces / 동사 traveled · 주어 armbands / 동사 traveled · 주어 no one / 동사 was allowed (to keep) · since절: 주어 honor / 동사 depended",
+    "tip": "콤마로 이어진 세 개의 절이 and로 나열된 구조입니다. since 이하는 이유절이고, not on A but on B 병렬을 한 덩어리로 읽으세요."
+   },
+   {
+    "en": "( ⑤ ) Although outsiders might have dismissed the kula as a mere ritual, Malinowski recognized that it formed the social framework within which all other economic activity took place, a conclusion that challenged the assumption that markets alone organize human cooperation.",
+    "chunks": [
+     {
+      "en": "Although outsiders might have dismissed the kula as a mere ritual,",
+      "ko": "외부인들은 쿨라를 단순한 의식으로 치부했을지도 모르지만"
+     },
+     {
+      "en": "Malinowski recognized that it formed the social framework",
+      "ko": "말리노프스키는 그것이 사회적 틀을 형성한다는 것을 알아보았다"
+     },
+     {
+      "en": "within which all other economic activity took place,",
+      "ko": "그 안에서 다른 모든 경제 활동이 이루어지는"
+     },
+     {
+      "en": "a conclusion",
+      "ko": "이 결론은"
+     },
+     {
+      "en": "that challenged the assumption",
+      "ko": "그 가정에 도전했다"
+     },
+     {
+      "en": "that markets alone organize human cooperation.",
+      "ko": "오직 시장만이 인간의 협력을 조직한다는"
+     }
+    ],
+    "core": "주어 Malinowski / 동사 recognized / 목적어 that절(it formed the social framework) · 관계절: within which all other economic activity took place · 동격: a conclusion that challenged the assumption (that ~)",
+    "tip": "Although절은 쉼표까지 먼저 묶어 두고 주절 Malinowski recognized를 찾으세요. within which는 전치사 + 관계대명사이고, 마지막 that markets ~는 assumption과 동격입니다."
+   }
+  ],
+  "level": "고3",
+  "category": "역사·인류학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-10"
  }
 ];
