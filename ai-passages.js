@@ -5393,5 +5393,1674 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-10"
+ },
+ {
+  "title": "What the Empty Space Says",
+  "passage": [
+   "Although most beginners in drawing believe that a picture becomes stronger as more objects are added to it, experienced artists know that what they leave empty often matters as much as what they fill.",
+   "In art, the empty area surrounding and between the main subjects, which is called negative space, gives the viewer's eyes a place to rest, and it also shapes how the subjects themselves are perceived.",
+   "A single small boat on a wide, pale sea, for example, looks lonely and quiet precisely because the unpainted water around it stretches so far, whereas the same boat squeezed among dozens of ships would simply look busy.",
+   "Designers apply this idea to posters and websites, having discovered that readers given generous margins tend to remember the message substantially better than those who face a crowded page full of competing images.",
+   "The point is not that emptiness is valuable in itself but that the viewer's attention, being limited, needs clear signals about where to look first.",
+   "Therefore, an artist who chooses carefully what to leave out is guiding the audience's mind toward the heart of the work instead of overloading it with more information than it can hold."
+  ],
+  "translation": [
+   "그림을 처음 배우는 사람들은 그림에 더 많은 대상이 더해질수록 그림이 더 강해진다고 믿지만, 경험 많은 예술가들은 자신이 비워 두는 것이 채우는 것만큼 중요한 경우가 많다는 것을 안다.",
+   "미술에서 주된 대상들을 둘러싸고 그 사이에 있는 빈 영역은 '여백'이라고 불리는데, 감상자의 눈에 쉴 곳을 제공하고 대상 자체가 어떻게 인식되는지도 형성한다.",
+   "예를 들어, 넓고 옅은 바다 위의 작은 배 한 척은 그 주위의 칠해지지 않은 물이 아주 멀리 뻗어 있기 때문에 바로 외롭고 고요해 보이는 반면, 수십 척의 배 사이에 끼어 있는 같은 배는 단지 북적여 보일 것이다.",
+   "디자이너들은 이 생각을 포스터와 웹사이트에 적용하는데, 넉넉한 여백이 주어진 독자들이 경쟁하는 이미지로 가득한 빽빽한 페이지를 마주한 독자들보다 메시지를 상당히 더 잘 기억하는 경향이 있음을 발견했기 때문이다.",
+   "요점은 빈 공간 그 자체가 가치 있다는 것이 아니라, 제한적인 감상자의 주의가 어디를 먼저 봐야 하는지에 대한 분명한 신호를 필요로 한다는 것이다.",
+   "따라서 무엇을 뺄지 신중하게 선택하는 예술가는 감상자가 담을 수 있는 것보다 더 많은 정보로 그의 마음을 과부하시키는 대신, 작품의 핵심 쪽으로 그 마음을 이끌고 있는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "perceive",
+    "m": "인식하다, 지각하다",
+    "adv": true,
+    "form": "perceived",
+    "ex": "Some people perceive silence as a sign of respect.",
+    "exKo": "어떤 사람들은 침묵을 존중의 표시로 인식한다."
+   },
+   {
+    "w": "substantially",
+    "m": "상당히, 크게",
+    "adv": true,
+    "form": "substantially",
+    "ex": "My score improved substantially after I changed my study plan.",
+    "exKo": "공부 계획을 바꾼 뒤 내 점수가 상당히 올랐다."
+   },
+   {
+    "w": "overload",
+    "m": "과부하를 주다, 너무 많이 싣다",
+    "adv": true,
+    "form": "overloading",
+    "ex": "Don't overload your schedule with too many club activities.",
+    "exKo": "동아리 활동을 너무 많이 넣어서 일정에 무리를 주지 마라."
+   },
+   {
+    "w": "negative space",
+    "m": "여백, 음의 공간",
+    "ex": "The logo uses negative space to hide a tiny arrow.",
+    "exKo": "그 로고는 여백을 이용해 작은 화살표를 숨기고 있다."
+   },
+   {
+    "w": "subject",
+    "m": "(그림 등의) 대상, 주제",
+    "ex": "The main subject of her photo is an old tree.",
+    "exKo": "그녀의 사진의 주된 대상은 오래된 나무이다."
+   },
+   {
+    "w": "squeeze",
+    "m": "끼워 넣다, 짜다",
+    "ex": "I squeezed my notebook into the crowded bag.",
+    "exKo": "나는 공책을 꽉 찬 가방에 끼워 넣었다."
+   },
+   {
+    "w": "competing",
+    "m": "경쟁하는, 서로 다투는",
+    "ex": "Two competing teams practiced on the same field.",
+    "exKo": "경쟁하는 두 팀이 같은 운동장에서 연습했다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "Students tend to focus better in a quiet room.",
+    "exKo": "학생들은 조용한 방에서 더 집중하는 경향이 있다."
+   },
+   {
+    "w": "be full of ~",
+    "m": "~로 가득하다",
+    "ex": "The school library is full of interesting books.",
+    "exKo": "학교 도서관은 흥미로운 책들로 가득하다."
+   },
+   {
+    "w": "leave out ~",
+    "m": "~을 빼다, 생략하다",
+    "ex": "Please don't leave out any step in your answer.",
+    "exKo": "답안에서 어떤 단계도 빼먹지 마라."
+   },
+   {
+    "w": "apply A to B",
+    "m": "A를 B에 적용하다",
+    "ex": "We applied the new rule to every class.",
+    "exKo": "우리는 새 규칙을 모든 반에 적용했다."
+   },
+   {
+    "w": "generous",
+    "m": "넉넉한, 후한",
+    "ex": "She gave us a generous amount of time to finish.",
+    "exKo": "그녀는 우리에게 끝낼 넉넉한 시간을 주었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "beginner",
+    "m": "초보자"
+   },
+   {
+    "w": "drawing",
+    "m": "그림 그리기"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "picture",
+    "m": "그림"
+   },
+   {
+    "w": "strong",
+    "m": "강한"
+   },
+   {
+    "w": "object",
+    "m": "물체, 대상"
+   },
+   {
+    "w": "add",
+    "m": "더하다"
+   },
+   {
+    "w": "experienced",
+    "m": "경험 많은"
+   },
+   {
+    "w": "artist",
+    "m": "예술가"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "fill",
+    "m": "채우다"
+   },
+   {
+    "w": "empty",
+    "m": "빈"
+   },
+   {
+    "w": "area",
+    "m": "영역"
+   },
+   {
+    "w": "surround",
+    "m": "둘러싸다"
+   },
+   {
+    "w": "main",
+    "m": "주된"
+   },
+   {
+    "w": "call",
+    "m": "부르다"
+   },
+   {
+    "w": "viewer",
+    "m": "감상자"
+   },
+   {
+    "w": "rest",
+    "m": "쉬다"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "pale",
+    "m": "옅은, 창백한"
+   },
+   {
+    "w": "sea",
+    "m": "바다"
+   },
+   {
+    "w": "lonely",
+    "m": "외로운"
+   },
+   {
+    "w": "quiet",
+    "m": "고요한"
+   },
+   {
+    "w": "unpainted",
+    "m": "칠해지지 않은"
+   },
+   {
+    "w": "stretch",
+    "m": "뻗어 있다"
+   },
+   {
+    "w": "whereas",
+    "m": "반면에"
+   },
+   {
+    "w": "dozens of",
+    "m": "수십 개의"
+   },
+   {
+    "w": "ship",
+    "m": "배"
+   },
+   {
+    "w": "simply",
+    "m": "단지, 그저"
+   },
+   {
+    "w": "busy",
+    "m": "북적이는, 바쁜"
+   },
+   {
+    "w": "designer",
+    "m": "디자이너"
+   },
+   {
+    "w": "poster",
+    "m": "포스터"
+   },
+   {
+    "w": "website",
+    "m": "웹사이트"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "reader",
+    "m": "독자"
+   },
+   {
+    "w": "margin",
+    "m": "여백, 가장자리"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "message",
+    "m": "메시지"
+   },
+   {
+    "w": "face",
+    "m": "마주하다"
+   },
+   {
+    "w": "crowded",
+    "m": "빽빽한, 붐비는"
+   },
+   {
+    "w": "image",
+    "m": "이미지"
+   },
+   {
+    "w": "emptiness",
+    "m": "비어 있음"
+   },
+   {
+    "w": "valuable",
+    "m": "가치 있는"
+   },
+   {
+    "w": "attention",
+    "m": "주의, 관심"
+   },
+   {
+    "w": "limited",
+    "m": "제한된"
+   },
+   {
+    "w": "clear",
+    "m": "분명한"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "carefully",
+    "m": "신중하게"
+   },
+   {
+    "w": "guide",
+    "m": "이끌다"
+   },
+   {
+    "w": "audience",
+    "m": "관객, 청중"
+   },
+   {
+    "w": "heart",
+    "m": "핵심, 중심"
+   },
+   {
+    "w": "instead of",
+    "m": "~ 대신에"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "hold",
+    "m": "담다, 붙잡다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "Although 부사절 + 관계대명사 what",
+    "sentence": "Although most beginners in drawing believe that a picture becomes stronger as more objects are added to it, experienced artists know that what they leave empty often matters as much as what they fill.",
+    "explain": "Although절이 주절 앞에 길게 오고, 주절의 know 뒤 that절 안에는 what절(what they leave empty)이 주어로 들어가 있어요. what = the thing(s) which라서 '~하는 것'으로 해석하고, as much as로 두 what절을 비교합니다. believe that절 안의 'as more objects are added'는 '~할수록'(비례)의 as예요.",
+    "ex": "What you say matters as much as how you say it.",
+    "exKo": "네가 무엇을 말하느냐는 어떻게 말하느냐만큼 중요하다."
+   },
+   {
+    "point": "계속적 용법의 관계대명사 which",
+    "sentence": "the empty area surrounding and between the main subjects, which is called negative space, gives the viewer's eyes a place to rest",
+    "explain": "콤마 뒤 which는 앞의 명사(area)에 대한 부연 설명이에요. 삽입된 'which is called negative space'를 괄호로 묶으면 주어(the empty area)와 동사(gives)가 바로 보입니다. surrounding and between ~은 area를 꾸미는 분사구예요.",
+    "ex": "My uncle, who lives in Busan, sent us fresh fish.",
+    "exKo": "부산에 사는 삼촌이 우리에게 신선한 생선을 보내 주셨다."
+   },
+   {
+    "point": "not A but B 병렬 + 동격 that절",
+    "sentence": "The point is not that emptiness is valuable in itself but that the viewer's attention, being limited, needs clear signals about where to look first.",
+    "explain": "is not that A but that B 구조로, 보어 자리에 that절 두 개가 병렬이에요. B절의 주어(attention)와 동사(needs) 사이에 분사구문 being limited가 끼어 있고, 이유(제한되어 있으므로)의 뜻입니다. where to look first는 '의문사 + to V'로 전치사 about의 목적어예요.",
+    "ex": "The goal is not to win but to enjoy the game.",
+    "exKo": "목표는 이기는 것이 아니라 경기를 즐기는 것이다."
+   },
+   {
+    "point": "분사구문과 과거분사의 후치 수식",
+    "sentence": "Designers apply this idea to posters and websites, having discovered that readers given generous margins tend to remember the message substantially better",
+    "explain": "having discovered는 완료 분사구문으로, 디자이너들이 적용하는 시점보다 앞서 '발견했다'는 뜻(~했기 때문에)이에요. readers given generous margins에서 given ~은 과거분사구로 readers를 뒤에서 꾸밉니다(= readers who are given ...).",
+    "ex": "Students given more time usually write better essays.",
+    "exKo": "더 많은 시간이 주어진 학생들은 대개 더 좋은 글을 쓴다."
+   },
+   {
+    "point": "전치사 뒤 의문사절 / more A than B",
+    "sentence": "is guiding the audience's mind toward the heart of the work instead of overloading it with more information than it can hold",
+    "explain": "instead of 뒤에는 동명사(overloading)가 옵니다. more information than it can hold는 '담을 수 있는 것보다 더 많은 정보'로, than 뒤의 it은 mind를 가리켜요. 앞의 who chooses carefully what to leave out에서 what to leave out은 '의문사 + to V'로 choose의 목적어입니다.",
+    "ex": "She chose carefully what to pack for the trip.",
+    "exKo": "그녀는 여행에 무엇을 챙길지 신중하게 골랐다."
+   }
+  ],
+  "question": {
+   "type": "요약문 완성",
+   "prompt": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "given": "Skillful artists and designers deliberately (A)______ parts of their work empty so that viewers can (B)______ on what matters most.",
+   "choices": [
+    "fill - ignore",
+    "hide - wander",
+    "fill - concentrate",
+    "leave - concentrate",
+    "leave - wander"
+   ],
+   "answer": 3,
+   "explain": "글은 여백이 감상자의 눈에 쉴 곳을 주고, 주의가 제한되어 있으므로 어디를 먼저 볼지 분명한 신호가 필요하다고 설명한다. 따라서 일부러 비워 두고(leave) 핵심에 집중하게(concentrate) 한다는 ④가 정답이다. 'fill'은 글의 주장과 반대이고, 'hide ~ empty'는 어법상 어색하며, 'wander'(방황하다)는 여백이 주의를 분산시킨다는 오해를 노린 함정이다."
+  },
+  "writing": [
+   {
+    "ko": "그 책은 내가 생각했던 것보다 훨씬 더 흥미로웠다.",
+    "hint": "more ~ than 비교 + 관계대명사 what 또는 that절",
+    "answer": "The book was much more interesting than I had expected.",
+    "long": false
+   },
+   {
+    "ko": "문제는 네가 늦었다는 것이 아니라 아무에게도 말하지 않았다는 것이다.",
+    "hint": "The problem is not that ~ but that ~",
+    "answer": "The problem is not that you were late but that you told no one.",
+    "long": false
+   },
+   {
+    "ko": "충분한 시간이 주어진 학생들은 더 좋은 결과를 얻는 경향이 있다.",
+    "hint": "주어 + 과거분사구 / tend to V",
+    "answer": "Students given enough time tend to get better results.",
+    "long": false
+   },
+   {
+    "ko": "우리 선생님은 시험이 끝난 뒤 쉬는 시간이 필요하다고 말씀하셨는데, 그것은 우리가 다음 공부에 더 잘 집중하도록 도와준다.",
+    "hint": "주어 + said that + that절 / , which ~ (계속적 용법)",
+    "answer": "Our teacher said that we need a break after the exam, which helps us focus better on the next lesson.",
+    "long": true
+   },
+   {
+    "ko": "무엇을 먼저 해야 할지 신중하게 정하는 학생은 중요하지 않은 일에 시간을 쓰는 대신 목표에 더 가까이 간다.",
+    "hint": "주어 + 관계절(who ~ what to V) / 동사 / instead of -ing",
+    "answer": "A student who decides carefully what to do first gets closer to the goal instead of wasting time on unimportant things.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although most beginners in drawing believe that a picture becomes stronger as more objects are added to it, experienced artists know that what they leave empty often matters as much as what they fill.",
+    "chunks": [
+     {
+      "en": "Although most beginners in drawing believe",
+      "ko": "비록 그림을 처음 배우는 대부분의 사람들이 믿지만"
+     },
+     {
+      "en": "that a picture becomes stronger",
+      "ko": "그림이 더 강해진다고"
+     },
+     {
+      "en": "as more objects are added to it,",
+      "ko": "더 많은 대상이 거기에 더해질수록"
+     },
+     {
+      "en": "experienced artists know",
+      "ko": "경험 많은 예술가들은 안다"
+     },
+     {
+      "en": "that what they leave empty",
+      "ko": "그들이 비워 두는 것이"
+     },
+     {
+      "en": "often matters as much as",
+      "ko": "종종 ~만큼 중요하다는 것을"
+     },
+     {
+      "en": "what they fill.",
+      "ko": "그들이 채우는 것"
+     }
+    ],
+    "core": "주어 most beginners / 동사 believe / 목적어 that절 (a picture becomes stronger) // 주어 experienced artists / 동사 know / 목적어 that절 (what they leave empty = 주어 / matters = 동사)",
+    "tip": "Although절은 콤마까지 괄호로 묶고 주절(experienced artists know)부터 찾으세요. know 뒤 that절의 주어는 what절이라는 점을 놓치지 마세요."
+   },
+   {
+    "en": "In art, the empty area surrounding and between the main subjects, which is called negative space, gives the viewer's eyes a place to rest, and it also shapes how the subjects themselves are perceived.",
+    "chunks": [
+     {
+      "en": "In art,",
+      "ko": "미술에서"
+     },
+     {
+      "en": "the empty area surrounding and between the main subjects,",
+      "ko": "주된 대상들을 둘러싸고 그 사이에 있는 빈 영역은"
+     },
+     {
+      "en": "which is called negative space,",
+      "ko": "그것은 여백이라고 불리는데"
+     },
+     {
+      "en": "gives the viewer's eyes a place to rest,",
+      "ko": "감상자의 눈에 쉴 곳을 준다"
+     },
+     {
+      "en": "and it also shapes",
+      "ko": "그리고 또한 형성한다"
+     },
+     {
+      "en": "how the subjects themselves are perceived.",
+      "ko": "대상들 자체가 어떻게 인식되는지를"
+     }
+    ],
+    "core": "주어 the empty area / 동사 gives / 간접목적어 the viewer's eyes / 직접목적어 a place // 주어 it / 동사 shapes / 목적어 how절",
+    "tip": "which ~ negative space는 삽입된 부연 설명이므로 괄호로 묶고, 주어(area)와 동사(gives)를 바로 연결하세요. and 뒤의 it은 area를 가리킵니다."
+   },
+   {
+    "en": "A single small boat on a wide, pale sea, for example, looks lonely and quiet precisely because the unpainted water around it stretches so far, whereas the same boat squeezed among dozens of ships would simply look busy.",
+    "chunks": [
+     {
+      "en": "A single small boat on a wide, pale sea, for example,",
+      "ko": "예를 들어 넓고 옅은 바다 위의 작은 배 한 척은"
+     },
+     {
+      "en": "looks lonely and quiet",
+      "ko": "외롭고 고요해 보인다"
+     },
+     {
+      "en": "precisely because the unpainted water around it",
+      "ko": "바로 그 주위의 칠해지지 않은 물이"
+     },
+     {
+      "en": "stretches so far,",
+      "ko": "아주 멀리 뻗어 있기 때문에"
+     },
+     {
+      "en": "whereas the same boat",
+      "ko": "반면에 같은 배는"
+     },
+     {
+      "en": "squeezed among dozens of ships",
+      "ko": "수십 척의 배들 사이에 끼어 있다면"
+     },
+     {
+      "en": "would simply look busy.",
+      "ko": "그저 북적여 보일 것이다"
+     }
+    ],
+    "core": "주어 a single small boat / 동사 looks / 보어 lonely and quiet // because절: the unpainted water stretches // whereas절: the same boat would look busy",
+    "tip": "whereas는 대조를 나타내므로 앞뒤를 '외로운 배 vs 북적이는 배'로 나누어 읽으세요. squeezed among ~는 boat를 뒤에서 꾸미는 과거분사구입니다."
+   },
+   {
+    "en": "Designers apply this idea to posters and websites, having discovered that readers given generous margins tend to remember the message substantially better than those who face a crowded page full of competing images.",
+    "chunks": [
+     {
+      "en": "Designers apply this idea",
+      "ko": "디자이너들은 이 생각을 적용한다"
+     },
+     {
+      "en": "to posters and websites,",
+      "ko": "포스터와 웹사이트에"
+     },
+     {
+      "en": "having discovered that readers",
+      "ko": "독자들이 ~임을 발견했기 때문에"
+     },
+     {
+      "en": "given generous margins",
+      "ko": "넉넉한 여백이 주어진"
+     },
+     {
+      "en": "tend to remember the message substantially better",
+      "ko": "메시지를 상당히 더 잘 기억하는 경향이 있다"
+     },
+     {
+      "en": "than those who face a crowded page",
+      "ko": "빽빽한 페이지를 마주한 사람들보다"
+     },
+     {
+      "en": "full of competing images.",
+      "ko": "경쟁하는 이미지로 가득한"
+     }
+    ],
+    "core": "주어 designers / 동사 apply / 목적어 this idea // 분사구문 having discovered / 목적어 that절 (readers tend to remember the message)",
+    "tip": "콤마 뒤 having discovered는 분사구문(이유)이고, readers given ~은 과거분사구가 명사를 뒤에서 꾸미는 구조예요. those who ~는 '~하는 사람들'로 읽으세요."
+   }
+  ],
+  "level": "고1",
+  "category": "예술(음악·미술·영화)",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-11"
+ },
+ {
+  "title": "Why Familiar Claims Feel True",
+  "passage": [
+   "When people scroll through a social media feed that offers dozens of headlines every minute, they rarely stop to ask whether a claim is true, because what feels familiar is quickly mistaken for what is reliable.",
+   "① Psychologists call this tendency the illusory truth effect, which means that a statement repeated many times becomes easier for the brain to process, a cognitive shortcut that makes it feel more accurate than a new one.",
+   "② The effect is especially strong online, where a single rumor, shared by friends and reposted by strangers, can proliferate and reach the same person five or six times before any correction appears.",
+   "③ Worse still, even people who already know the correct answer have been shown to rate a false claim as more believable after seeing it repeatedly, which suggests that they tend to disregard their own knowledge when a message feels familiar.",
+   "④ Many teenagers also enjoy social media because it allows them to keep in touch with relatives who live in other countries, a benefit that should not be overlooked when we discuss the way young people use their phones.",
+   "⑤ What can help, according to researchers, is a simple pause, since readers who take a few seconds to ask where a claim comes from and who benefits from it are far less likely to be fooled by mere repetition.",
+   "Being a responsible reader therefore means judging a message not by how often it appears but by what evidence supports it."
+  ],
+  "translation": [
+   "사람들은 매분 수십 개의 헤드라인을 제공하는 소셜 미디어 피드를 넘겨 볼 때, 익숙하게 느껴지는 것이 금세 믿을 만한 것으로 오인되기 때문에 어떤 주장이 사실인지 묻기 위해 멈추는 일이 거의 없다.",
+   "심리학자들은 이 경향을 '허위 진실 효과'라고 부르는데, 이는 여러 번 반복된 진술이 뇌가 처리하기에 더 쉬워지며, 그것이 새로운 진술보다 더 정확하게 느껴지게 만드는 인지적 지름길이라는 뜻이다.",
+   "이 효과는 온라인에서 특히 강한데, 친구들이 공유하고 낯선 사람들이 다시 올린 하나의 소문이 빠르게 퍼져서 어떤 정정이 나오기 전에 같은 사람에게 대여섯 번이나 닿을 수 있기 때문이다.",
+   "설상가상으로, 정답을 이미 아는 사람들조차 거짓 주장을 반복해서 본 뒤에는 그것을 더 믿을 만하다고 평가하는 것으로 나타났는데, 이는 그들이 메시지가 익숙하게 느껴질 때 자신의 지식을 무시하는 경향이 있음을 시사한다.",
+   "많은 십대들은 소셜 미디어가 다른 나라에 사는 친척들과 연락하며 지낼 수 있게 해 주기 때문에 그것을 즐기기도 하는데, 이는 우리가 젊은이들이 휴대전화를 사용하는 방식을 논의할 때 간과되어서는 안 되는 이점이다.",
+   "연구자들에 따르면 도움이 될 수 있는 것은 단순한 멈춤인데, 주장이 어디서 나왔는지, 누가 그것으로 이득을 보는지 묻는 데 몇 초를 쓰는 독자는 단순한 반복에 속을 가능성이 훨씬 적기 때문이다.",
+   "따라서 책임감 있는 독자가 된다는 것은 메시지를 얼마나 자주 나타나는지가 아니라 어떤 증거가 그것을 뒷받침하는지로 판단하는 것을 의미한다."
+  ],
+  "vocab": [
+   {
+    "w": "cognitive",
+    "m": "인지의, 인지적인",
+    "adv": true,
+    "form": "cognitive",
+    "ex": "Reading every day can improve your cognitive skills.",
+    "exKo": "매일 책을 읽으면 인지 능력을 향상시킬 수 있다."
+   },
+   {
+    "w": "proliferate",
+    "m": "급증하다, 빠르게 퍼지다",
+    "adv": true,
+    "form": "proliferate",
+    "ex": "Fake accounts can proliferate quickly during big events.",
+    "exKo": "가짜 계정은 큰 행사 중에 빠르게 늘어날 수 있다."
+   },
+   {
+    "w": "disregard",
+    "m": "무시하다",
+    "adv": true,
+    "form": "disregard",
+    "ex": "Never disregard a safety sign on the road.",
+    "exKo": "도로의 안전 표지판을 절대 무시하지 마라."
+   },
+   {
+    "w": "rumor",
+    "m": "소문",
+    "ex": "A rumor about the test spread through our class.",
+    "exKo": "시험에 대한 소문이 우리 반에 퍼졌다."
+   },
+   {
+    "w": "reliable",
+    "m": "믿을 만한",
+    "ex": "Is this website a reliable source for homework?",
+    "exKo": "이 웹사이트는 숙제에 믿을 만한 출처인가?"
+   },
+   {
+    "w": "correction",
+    "m": "정정, 수정",
+    "ex": "The paper printed a correction on the next day.",
+    "exKo": "그 신문은 다음 날 정정 기사를 실었다."
+   },
+   {
+    "w": "be mistaken for ~",
+    "m": "~로 오인되다",
+    "ex": "Her twin is often mistaken for her at school.",
+    "exKo": "그녀의 쌍둥이는 학교에서 종종 그녀로 오인된다."
+   },
+   {
+    "w": "rate A as B",
+    "m": "A를 B로 평가하다",
+    "ex": "Many viewers rated the movie as excellent.",
+    "exKo": "많은 관객이 그 영화를 훌륭하다고 평가했다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "People tend to trust stories told by friends.",
+    "exKo": "사람들은 친구가 해 준 이야기를 믿는 경향이 있다."
+   },
+   {
+    "w": "keep in touch with ~",
+    "m": "~와 연락하며 지내다",
+    "ex": "I keep in touch with my old classmates online.",
+    "exKo": "나는 옛 반 친구들과 온라인으로 연락하며 지낸다."
+   },
+   {
+    "w": "according to ~",
+    "m": "~에 따르면",
+    "ex": "According to the forecast, it will rain tomorrow.",
+    "exKo": "예보에 따르면 내일 비가 올 것이다."
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 높다",
+    "ex": "You are likely to forget it without notes.",
+    "exKo": "메모가 없으면 그것을 잊을 가능성이 높다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "scroll",
+    "m": "화면을 넘기다"
+   },
+   {
+    "w": "social",
+    "m": "사회적인"
+   },
+   {
+    "w": "media",
+    "m": "미디어, 매체"
+   },
+   {
+    "w": "feed",
+    "m": "피드(게시물 목록)"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "dozens of",
+    "m": "수십 개의"
+   },
+   {
+    "w": "headline",
+    "m": "헤드라인, 제목"
+   },
+   {
+    "w": "rarely",
+    "m": "거의 ~않는"
+   },
+   {
+    "w": "claim",
+    "m": "주장"
+   },
+   {
+    "w": "familiar",
+    "m": "익숙한"
+   },
+   {
+    "w": "quickly",
+    "m": "빠르게"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "tendency",
+    "m": "경향"
+   },
+   {
+    "w": "illusory",
+    "m": "착각의, 환상의"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "statement",
+    "m": "진술"
+   },
+   {
+    "w": "repeat",
+    "m": "반복하다"
+   },
+   {
+    "w": "process",
+    "m": "처리하다"
+   },
+   {
+    "w": "shortcut",
+    "m": "지름길"
+   },
+   {
+    "w": "accurate",
+    "m": "정확한"
+   },
+   {
+    "w": "especially",
+    "m": "특히"
+   },
+   {
+    "w": "online",
+    "m": "온라인에서"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "share",
+    "m": "공유하다"
+   },
+   {
+    "w": "repost",
+    "m": "다시 게시하다"
+   },
+   {
+    "w": "stranger",
+    "m": "낯선 사람"
+   },
+   {
+    "w": "reach",
+    "m": "도달하다"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "correct",
+    "m": "올바른, 정확한"
+   },
+   {
+    "w": "false",
+    "m": "거짓의"
+   },
+   {
+    "w": "believable",
+    "m": "믿을 만한"
+   },
+   {
+    "w": "repeatedly",
+    "m": "반복해서"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "teenager",
+    "m": "십대"
+   },
+   {
+    "w": "allow",
+    "m": "허락하다, 가능하게 하다"
+   },
+   {
+    "w": "relative",
+    "m": "친척"
+   },
+   {
+    "w": "benefit",
+    "m": "이점; 이득을 얻다"
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다"
+   },
+   {
+    "w": "discuss",
+    "m": "논의하다"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "pause",
+    "m": "멈춤, 잠시 멈추기"
+   },
+   {
+    "w": "since",
+    "m": "~이므로"
+   },
+   {
+    "w": "fool",
+    "m": "속이다"
+   },
+   {
+    "w": "mere",
+    "m": "단순한, 한낱"
+   },
+   {
+    "w": "repetition",
+    "m": "반복"
+   },
+   {
+    "w": "responsible",
+    "m": "책임감 있는"
+   },
+   {
+    "w": "reader",
+    "m": "독자"
+   },
+   {
+    "w": "judge",
+    "m": "판단하다"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "support",
+    "m": "뒷받침하다"
+   },
+   {
+    "w": "message",
+    "m": "메시지"
+   },
+   {
+    "w": "already",
+    "m": "이미"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "계속적 용법 which + 동격적 부연(콤마 + 명사구)",
+    "sentence": "a statement repeated many times becomes easier for the brain to process, a cognitive shortcut that makes it feel more accurate than a new one",
+    "explain": "콤마 뒤의 a cognitive shortcut ~은 앞 절 전체의 내용을 다시 설명하는 동격(부연)이에요. repeated many times는 statement를 뒤에서 꾸미는 과거분사구, easier for the brain to process에서 for the brain은 to process의 의미상 주어입니다. that makes it feel ~은 사역동사 make + 목적어 + 동사원형 구조예요.",
+    "ex": "The movie, a story about two friends, made me cry.",
+    "exKo": "두 친구에 관한 이야기인 그 영화는 나를 울게 만들었다."
+   },
+   {
+    "point": "관계부사 where + 삽입 과거분사구",
+    "sentence": "The effect is especially strong online, where a single rumor, shared by friends and reposted by strangers, can proliferate",
+    "explain": "where는 online을 보충 설명하는 계속적 관계부사(= and there)예요. 주어 a single rumor와 동사 can proliferate 사이에 shared ~ and reposted ~ 분사구가 끼어 있으므로 콤마 사이를 괄호로 묶고 읽으세요.",
+    "ex": "Join our club, where students, guided by seniors, learn robots.",
+    "exKo": "선배들의 지도를 받으며 학생들이 로봇을 배우는 우리 동아리에 가입해라."
+   },
+   {
+    "point": "주격 관계대명사 who + 현재완료 수동 + 시사의 which",
+    "sentence": "even people who already know the correct answer have been shown to rate a false claim as more believable after seeing it repeatedly, which suggests that they tend to disregard their own knowledge",
+    "explain": "주어 people 뒤에 who절이 끼어 있어 동사 have been shown이 멀리 떨어져 있어요. have been shown to V는 '~하는 것으로 나타났다'입니다. 콤마 뒤 which는 앞 절 전체를 가리키며, suggests that절이 이어집니다.",
+    "ex": "Students who sleep well are shown to score higher.",
+    "exKo": "잠을 잘 자는 학생들은 더 높은 점수를 받는 것으로 나타난다."
+   },
+   {
+    "point": "What절 주어 + since 이유절",
+    "sentence": "What can help, according to researchers, is a simple pause, since readers who take a few seconds to ask where a claim comes from",
+    "explain": "What can help ~ is ...는 '도움이 될 수 있는 것은 ~이다'로, what절 전체가 주어이고 동사는 is예요. according to researchers는 삽입구입니다. since는 이유('~이므로')를 이끌며, where a claim comes from은 ask의 목적어인 간접의문문(주어+동사 어순)이에요.",
+    "ex": "What matters most is a good plan, since time is limited.",
+    "exKo": "가장 중요한 것은 좋은 계획인데, 시간이 제한되어 있기 때문이다."
+   },
+   {
+    "point": "not A but B + 의문사절 전치사 목적어",
+    "sentence": "judging a message not by how often it appears but by what evidence supports it",
+    "explain": "not by A but by B 구조로 두 전치사구가 병렬이에요. by 뒤에 how often it appears와 what evidence supports it 같은 명사절이 목적어로 옵니다. 'A가 아니라 B로'라고 해석하며, 글의 결론(빈도가 아니라 증거)을 나타내는 핵심 표현입니다.",
+    "ex": "Judge a book not by its cover but by its content.",
+    "exKo": "책을 표지가 아니라 내용으로 판단해라."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "글의 핵심은 반복되어 익숙해진 주장이 더 믿을 만하게 느껴지는 '허위 진실 효과'와 이에 대한 대응이다. ④는 십대들이 소셜 미디어로 친척과 연락한다는 장점을 말할 뿐, 반복 노출과 진실로 오인하는 현상과 무관하다. ①~③은 효과의 정의·온라인 확산·지식이 있어도 영향받는다는 점을, ⑤는 이를 막는 방법을 다뤄 흐름에 맞다. ④도 소셜 미디어라는 같은 소재를 다뤄 함정이 되기 쉽다."
+  },
+  "writing": [
+   {
+    "ko": "그 소문은 학교 전체에 빠르게 퍼질 수 있다.",
+    "hint": "can + 동사 / spread",
+    "answer": "The rumor can spread quickly through the whole school.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 숙제를 끝내기 위해 잠시 멈췄다.",
+    "hint": "stop to V (~하기 위해 멈추다)",
+    "answer": "She stopped to rest before she finished her homework.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 얼마나 빨리 하느냐가 아니라 얼마나 정확하게 하느냐이다.",
+    "hint": "What matters is not A but B (what절 주어)",
+    "answer": "What matters is not how fast you do it but how carefully you do it.",
+    "long": false
+   },
+   {
+    "ko": "친구들이 공유한 영상은 우리 반에서 빠르게 퍼졌는데, 이것은 많은 학생들이 그것을 사실이라고 믿게 만들었다.",
+    "hint": "주어 + 과거분사구 / 동사 / , which ~ (계속적 용법)",
+    "answer": "The video shared by our friends spread quickly through our class, which made many students believe it was true.",
+    "long": true
+   },
+   {
+    "ko": "도서관에서 공부하는 학생들은 집에서 공부하는 학생들보다 더 오래 집중할 가능성이 높다고 연구자들은 말한다.",
+    "hint": "주어 + 삽입 according to ~ / 관계절 who ~ / be likely to V",
+    "answer": "Students who study in the library are likely to stay focused longer than those who study at home, according to researchers.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When people scroll through a social media feed that offers dozens of headlines every minute, they rarely stop to ask whether a claim is true, because what feels familiar is quickly mistaken for what is reliable.",
+    "chunks": [
+     {
+      "en": "When people scroll through a social media feed",
+      "ko": "사람들이 소셜 미디어 피드를 넘겨 볼 때"
+     },
+     {
+      "en": "that offers dozens of headlines every minute,",
+      "ko": "매분 수십 개의 헤드라인을 제공하는"
+     },
+     {
+      "en": "they rarely stop to ask",
+      "ko": "그들은 묻기 위해 거의 멈추지 않는다"
+     },
+     {
+      "en": "whether a claim is true,",
+      "ko": "어떤 주장이 사실인지"
+     },
+     {
+      "en": "because what feels familiar",
+      "ko": "왜냐하면 익숙하게 느껴지는 것이"
+     },
+     {
+      "en": "is quickly mistaken",
+      "ko": "금세 오인되기 때문이다"
+     },
+     {
+      "en": "for what is reliable.",
+      "ko": "믿을 만한 것으로"
+     }
+    ],
+    "core": "주어 they / 동사 stop to ask / 목적어 whether절 // because절: 주어 what feels familiar / 동사 is mistaken for / what is reliable",
+    "tip": "When절은 콤마까지 괄호로 묶고 주절 they rarely stop을 먼저 잡으세요. because 뒤에서는 what절 두 개(what feels familiar / what is reliable)가 A be mistaken for B 틀에 들어갑니다."
+   },
+   {
+    "en": "Psychologists call this tendency the illusory truth effect, which means that a statement repeated many times becomes easier for the brain to process, a cognitive shortcut that makes it feel more accurate than a new one.",
+    "chunks": [
+     {
+      "en": "Psychologists call this tendency the illusory truth effect,",
+      "ko": "심리학자들은 이 경향을 허위 진실 효과라고 부른다"
+     },
+     {
+      "en": "which means that a statement",
+      "ko": "이것은 진술이 ~라는 뜻이다"
+     },
+     {
+      "en": "repeated many times",
+      "ko": "여러 번 반복된"
+     },
+     {
+      "en": "becomes easier for the brain to process,",
+      "ko": "뇌가 처리하기에 더 쉬워진다"
+     },
+     {
+      "en": "a cognitive shortcut",
+      "ko": "인지적 지름길인데"
+     },
+     {
+      "en": "that makes it feel more accurate",
+      "ko": "그것이 더 정확하게 느껴지게 만드는"
+     },
+     {
+      "en": "than a new one.",
+      "ko": "새로운 진술보다"
+     }
+    ],
+    "core": "주어 psychologists / 동사 call / 목적어 this tendency / 보어 the illusory truth effect // which절: 주어 which / 동사 means / that절 (a statement becomes easier)",
+    "tip": "which는 앞 문장 전체를 받으므로 '이것은 ~라는 뜻이다'로 끊어 읽으세요. repeated many times는 statement를 꾸미는 분사구, 끝의 a cognitive shortcut ~은 부연 설명입니다."
+   },
+   {
+    "en": "The effect is especially strong online, where a single rumor, shared by friends and reposted by strangers, can proliferate and reach the same person five or six times before any correction appears.",
+    "chunks": [
+     {
+      "en": "The effect is especially strong online,",
+      "ko": "그 효과는 온라인에서 특히 강하다"
+     },
+     {
+      "en": "where a single rumor,",
+      "ko": "그곳에서는 하나의 소문이"
+     },
+     {
+      "en": "shared by friends and reposted by strangers,",
+      "ko": "친구들이 공유하고 낯선 사람들이 다시 올린"
+     },
+     {
+      "en": "can proliferate",
+      "ko": "빠르게 퍼질 수 있다"
+     },
+     {
+      "en": "and reach the same person",
+      "ko": "그리고 같은 사람에게 도달할 수 있다"
+     },
+     {
+      "en": "five or six times",
+      "ko": "대여섯 번이나"
+     },
+     {
+      "en": "before any correction appears.",
+      "ko": "어떤 정정이 나타나기 전에"
+     }
+    ],
+    "core": "주어 the effect / 동사 is / 보어 strong // where절: 주어 a single rumor / 동사 can proliferate and reach",
+    "tip": "where 이하에서 콤마 사이의 shared ~ reposted ~는 괄호로 묶고, 주어 rumor와 동사 can proliferate를 바로 연결하세요."
+   },
+   {
+    "en": "Worse still, even people who already know the correct answer have been shown to rate a false claim as more believable after seeing it repeatedly, which suggests that they tend to disregard their own knowledge when a message feels familiar.",
+    "chunks": [
+     {
+      "en": "Worse still,",
+      "ko": "설상가상으로"
+     },
+     {
+      "en": "even people who already know the correct answer",
+      "ko": "정답을 이미 아는 사람들조차"
+     },
+     {
+      "en": "have been shown to rate a false claim",
+      "ko": "거짓 주장을 평가하는 것으로 나타났다"
+     },
+     {
+      "en": "as more believable",
+      "ko": "더 믿을 만하다고"
+     },
+     {
+      "en": "after seeing it repeatedly,",
+      "ko": "그것을 반복해서 본 뒤에"
+     },
+     {
+      "en": "which suggests that they tend to disregard",
+      "ko": "이는 그들이 무시하는 경향이 있음을 시사한다"
+     },
+     {
+      "en": "their own knowledge when a message feels familiar.",
+      "ko": "메시지가 익숙하게 느껴질 때 자신의 지식을"
+     }
+    ],
+    "core": "주어 people (who already know ~) / 동사 have been shown to rate / 목적어 a false claim // which절: 동사 suggests / that절 (they tend to disregard their own knowledge)",
+    "tip": "who절을 괄호로 묶어 주어 people과 동사 have been shown을 이으세요. 콤마 뒤 which는 앞 절 전체를 받아 '이는 ~을 시사한다'로 해석합니다."
+   }
+  ],
+  "level": "고2",
+  "category": "사회·법·미디어",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-11"
+ },
+ {
+  "title": "When Good Technology Disappears",
+  "passage": [
+   "Because the most successful technologies are those that work so reliably that nobody has to think about them, electricity, plumbing, and wireless networks have become so ubiquitous that most people notice them only on the rare days when they stop working.",
+   "This invisibility is not an accident but the natural result of good engineering, since the goal of a designer who builds a bridge or a data network is to make what is complicated behind the scenes feel mundane to the people who rely on it.",
+   "Yet the very success that makes a system disappear from our attention also makes its maintenance seem unnecessary, so that budgets for repair are cut long before anyone can see the consequences of cutting them.",
+   "Engineers sometimes describe this situation as a kind of quiet debt, in which every postponed inspection or neglected software update adds a small amount to a total that remains hidden until a single failure suddenly demands that it be paid in full.",
+   "When a power grid collapses during a storm or a payment system freezes for an afternoon, the public tends to blame the visible event, overlooking the fact that the real cause was years of small decisions that left the structure in a precarious condition.",
+   "Such failures are therefore not signs that technology is fragile by nature but evidence that we have mistaken invisibility for permanence.",
+   "What societies need, then, is a habit of paying attention to systems while they are still working, treating routine care as an investment rather than as an expense that can be delayed whenever money is short.",
+   "Only by doing so can we keep the technologies we depend on from being noticed for the wrong reason."
+  ],
+  "translation": [
+   "가장 성공적인 기술은 너무나 안정적으로 작동해서 아무도 그것에 대해 생각할 필요가 없는 기술이기 때문에, 전기, 배관, 무선 네트워크는 너무 어디에나 있게 되어서 대부분의 사람들은 그것들이 작동을 멈추는 드문 날에만 그것들을 알아차린다.",
+   "이 보이지 않음은 우연이 아니라 좋은 공학의 당연한 결과인데, 다리나 데이터 네트워크를 만드는 설계자의 목표는 뒤에서 복잡한 것이 그것에 의존하는 사람들에게는 평범하게 느껴지도록 만드는 것이기 때문이다.",
+   "그러나 시스템이 우리의 관심에서 사라지게 만드는 바로 그 성공은 그것의 유지·보수를 불필요해 보이게도 만들어서, 수리 예산은 아무도 그것을 삭감한 결과를 보기 훨씬 전에 삭감된다.",
+   "엔지니어들은 이 상황을 때때로 일종의 조용한 빚이라고 묘사하는데, 이 빚에서는 미뤄진 모든 점검이나 방치된 모든 소프트웨어 업데이트가 합계에 조금씩을 더하고, 그 합계는 단 한 번의 고장이 갑자기 그것이 전부 지불되기를 요구할 때까지 숨겨진 채로 남아 있다.",
+   "전력망이 폭풍 중에 무너지거나 결제 시스템이 오후 내내 멈추면, 대중은 눈에 보이는 사건을 탓하는 경향이 있고, 실제 원인이 그 구조를 불안정한 상태로 남겨 둔 수년간의 작은 결정들이었다는 사실을 간과한다.",
+   "따라서 그러한 고장은 기술이 본래 취약하다는 신호가 아니라, 우리가 보이지 않음을 영속성으로 착각해 왔다는 증거이다.",
+   "그렇다면 사회가 필요로 하는 것은 시스템이 아직 작동하는 동안 그것에 주의를 기울이는 습관이며, 돈이 부족할 때마다 미룰 수 있는 비용이 아니라 투자로서 일상적인 관리를 대하는 것이다.",
+   "그렇게 해야만 우리는 우리가 의존하는 기술이 잘못된 이유로 주목받는 것을 막을 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "ubiquitous",
+    "m": "어디에나 있는, 편재하는",
+    "adv": true,
+    "form": "ubiquitous",
+    "ex": "Smartphones are ubiquitous in almost every classroom now.",
+    "exKo": "스마트폰은 이제 거의 모든 교실에서 흔히 볼 수 있다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach us patience.",
+    "exKo": "평범한 집안일도 인내심을 가르쳐 줄 수 있다."
+   },
+   {
+    "w": "precarious",
+    "m": "불안정한, 위태로운",
+    "adv": true,
+    "form": "precarious",
+    "ex": "The old ladder stood in a precarious position.",
+    "exKo": "그 낡은 사다리는 위태로운 위치에 서 있었다."
+   },
+   {
+    "w": "maintenance",
+    "m": "유지·보수",
+    "ex": "Regular maintenance keeps my bike in good shape.",
+    "exKo": "정기적인 정비 덕분에 내 자전거는 상태가 좋다."
+   },
+   {
+    "w": "inspection",
+    "m": "점검, 검사",
+    "ex": "The inspection of the bridge took two full days.",
+    "exKo": "그 다리의 점검은 꼬박 이틀이 걸렸다."
+   },
+   {
+    "w": "postpone",
+    "m": "미루다, 연기하다",
+    "ex": "They postponed the match because of heavy rain.",
+    "exKo": "그들은 폭우 때문에 경기를 연기했다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "Many students rely on apps to study vocabulary.",
+    "exKo": "많은 학생들이 어휘를 공부하려고 앱에 의존한다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 의존하다",
+    "ex": "Our plan depends on the weather this weekend.",
+    "exKo": "우리 계획은 이번 주말 날씨에 달려 있다."
+   },
+   {
+    "w": "blame A",
+    "m": "A를 탓하다",
+    "ex": "Don't blame others for your own mistake.",
+    "exKo": "네 실수를 다른 사람 탓으로 돌리지 마라."
+   },
+   {
+    "w": "mistake A for B",
+    "m": "A를 B로 착각하다",
+    "ex": "I mistook his silence for anger.",
+    "exKo": "나는 그의 침묵을 화난 것으로 착각했다."
+   },
+   {
+    "w": "keep A from -ing",
+    "m": "A가 ~하지 못하게 막다",
+    "ex": "A loud noise kept me from sleeping last night.",
+    "exKo": "큰 소음 때문에 어젯밤 나는 잠을 자지 못했다."
+   },
+   {
+    "w": "treat A as B",
+    "m": "A를 B로 대하다",
+    "ex": "Teachers should treat mistakes as chances to learn.",
+    "exKo": "교사는 실수를 배울 기회로 대해야 한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "successful",
+    "m": "성공적인"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "reliably",
+    "m": "안정적으로"
+   },
+   {
+    "w": "electricity",
+    "m": "전기"
+   },
+   {
+    "w": "plumbing",
+    "m": "배관"
+   },
+   {
+    "w": "wireless",
+    "m": "무선의"
+   },
+   {
+    "w": "network",
+    "m": "네트워크"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "rare",
+    "m": "드문"
+   },
+   {
+    "w": "invisibility",
+    "m": "보이지 않음"
+   },
+   {
+    "w": "accident",
+    "m": "우연, 사고"
+   },
+   {
+    "w": "natural",
+    "m": "당연한, 자연스러운"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "engineering",
+    "m": "공학"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "designer",
+    "m": "설계자"
+   },
+   {
+    "w": "bridge",
+    "m": "다리"
+   },
+   {
+    "w": "complicated",
+    "m": "복잡한"
+   },
+   {
+    "w": "behind the scenes",
+    "m": "보이지 않는 곳에서"
+   },
+   {
+    "w": "disappear",
+    "m": "사라지다"
+   },
+   {
+    "w": "attention",
+    "m": "관심, 주의"
+   },
+   {
+    "w": "unnecessary",
+    "m": "불필요한"
+   },
+   {
+    "w": "budget",
+    "m": "예산"
+   },
+   {
+    "w": "repair",
+    "m": "수리"
+   },
+   {
+    "w": "cut",
+    "m": "삭감하다"
+   },
+   {
+    "w": "consequence",
+    "m": "결과, 영향"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "situation",
+    "m": "상황"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "debt",
+    "m": "빚"
+   },
+   {
+    "w": "neglect",
+    "m": "방치하다"
+   },
+   {
+    "w": "update",
+    "m": "업데이트"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "total",
+    "m": "합계"
+   },
+   {
+    "w": "hidden",
+    "m": "숨겨진"
+   },
+   {
+    "w": "failure",
+    "m": "고장, 실패"
+   },
+   {
+    "w": "suddenly",
+    "m": "갑자기"
+   },
+   {
+    "w": "demand",
+    "m": "요구하다"
+   },
+   {
+    "w": "in full",
+    "m": "전부, 완전히"
+   },
+   {
+    "w": "grid",
+    "m": "전력망"
+   },
+   {
+    "w": "collapse",
+    "m": "붕괴하다"
+   },
+   {
+    "w": "storm",
+    "m": "폭풍"
+   },
+   {
+    "w": "payment",
+    "m": "결제"
+   },
+   {
+    "w": "freeze",
+    "m": "멈추다, 얼다"
+   },
+   {
+    "w": "public",
+    "m": "대중"
+   },
+   {
+    "w": "visible",
+    "m": "눈에 보이는"
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "structure",
+    "m": "구조(물)"
+   },
+   {
+    "w": "condition",
+    "m": "상태"
+   },
+   {
+    "w": "fragile",
+    "m": "취약한"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "permanence",
+    "m": "영속성"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "routine",
+    "m": "일상적인"
+   },
+   {
+    "w": "investment",
+    "m": "투자"
+   },
+   {
+    "w": "expense",
+    "m": "비용"
+   },
+   {
+    "w": "delay",
+    "m": "미루다"
+   },
+   {
+    "w": "short",
+    "m": "부족한"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so ~ that 구문 + 관계대명사 those that",
+    "sentence": "Because the most successful technologies are those that work so reliably that nobody has to think about them",
+    "explain": "those that work ~에서 those는 technologies를 가리키고 that은 관계대명사예요. 그 안의 so reliably that nobody has to think about them은 '너무 ~해서 ...하다'(결과)입니다. Because절 전체가 길게 앞에 놓인 뒤 주절(electricity ~ have become)이 나오므로 콤마까지 묶고 읽으세요.",
+    "ex": "The tools are so simple that anyone can use them.",
+    "exKo": "그 도구들은 너무 간단해서 누구나 사용할 수 있다."
+   },
+   {
+    "point": "not A but B + 의문사/관계대명사 what절",
+    "sentence": "This invisibility is not an accident but the natural result of good engineering, since the goal of a designer who builds a bridge or a data network is to make what is complicated behind the scenes feel mundane",
+    "explain": "not A but B 병렬이고, since절의 주어는 the goal(of a designer who ~)로 길어요. to make what is complicated ~ feel mundane은 사역동사 make + 목적어(what절) + 동사원형 구조이며, what is complicated는 '복잡한 것'입니다.",
+    "ex": "I want to make what I learned feel useful.",
+    "exKo": "나는 배운 것이 유용하게 느껴지도록 만들고 싶다."
+   },
+   {
+    "point": "전치사 + 관계대명사 in which",
+    "sentence": "a kind of quiet debt, in which every postponed inspection or neglected software update adds a small amount to a total that remains hidden until a single failure suddenly demands that it be paid in full",
+    "explain": "in which는 '전치사 + 관계대명사'로 뒤에 완전한 절이 와요(= and in that debt, ...). demands that it be paid에서 demand 뒤 that절은 동사원형(be paid)을 씁니다(요구·주장·제안 동사의 should 생략).",
+    "ex": "It is a game in which every player shares one goal.",
+    "exKo": "그것은 모든 선수가 하나의 목표를 공유하는 게임이다."
+   },
+   {
+    "point": "분사구문 overlooking + the fact that 동격절",
+    "sentence": "the public tends to blame the visible event, overlooking the fact that the real cause was years of small decisions that left the structure in a precarious condition",
+    "explain": "콤마 뒤 overlooking은 '~하면서'의 동시동작 분사구문이에요. the fact that ~는 fact와 that절이 동격(~라는 사실)이고, 그 안의 decisions that left ~는 관계절입니다.",
+    "ex": "He quit the team, ignoring the fact that we needed him.",
+    "exKo": "그는 우리가 그를 필요로 한다는 사실을 무시한 채 팀을 떠났다."
+   },
+   {
+    "point": "Only + 부사구 도치",
+    "sentence": "Only by doing so can we keep the technologies we depend on from being noticed for the wrong reason.",
+    "explain": "Only가 이끄는 부사구(Only by doing so)가 문두에 오면 주어와 조동사가 도치되어 can we 순서가 됩니다. keep A from -ing(A가 ~하지 못하게 막다)에서 from 뒤 being noticed는 수동 동명사이고, the technologies we depend on은 목적격 관계대명사가 생략된 구조예요.",
+    "ex": "Only after the bell did the students leave.",
+    "exKo": "종이 울린 뒤에야 학생들은 떠났다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "기술이 발전할수록 시스템이 복잡해져 일반인이 그 원리를 이해하기 어려워진다.",
+    "기술적 고장은 대부분 설계상의 결함에서 비롯되므로 엔지니어는 새 시스템 개발에 집중해야 한다.",
+    "잘 작동하여 눈에 띄지 않는 기술일수록 관리가 소홀해지기 쉬우므로, 고장이 나기 전에 일상적 유지·보수에 투자해야 한다.",
+    "공공 기반 시설의 유지 비용은 정부 예산이 아니라 사용자의 직접 부담으로 충당해야 한다.",
+    "기술에 의존하는 사회는 정전과 같은 사고에 대비하여 비상 대책을 미리 마련해 두어야 한다."
+   ],
+   "answer": 2,
+   "explain": "글은 성공한 기술은 보이지 않게 되고(invisibility), 그 때문에 유지·보수가 불필요해 보여 예산이 삭감되다가 결국 고장으로 드러난다고 설명하며, 마지막에 '작동하는 동안 주의를 기울이고 관리를 투자로 대해야 한다'고 결론짓는다. 따라서 ③이 요지이다. ①은 복잡성·이해 곤란을, ②는 설계 결함을 말하지만 글은 설계가 아닌 관리 소홀을 원인으로 본다. ④는 비용 부담 주체가 언급되지 않았고, ⑤는 비상 대책이 아니라 사전 관리가 핵심이라 함정이다."
+  },
+  "writing": [
+   {
+    "ko": "이 앱은 너무 간단해서 누구나 몇 분 안에 사용할 수 있다.",
+    "hint": "so ~ that 구문",
+    "answer": "This app is so simple that anyone can use it within minutes.",
+    "long": false
+   },
+   {
+    "ko": "그 문제는 어려움이 아니라 시간 부족에서 비롯되었다.",
+    "hint": "not A but B / result from ~",
+    "answer": "The problem resulted not from difficulty but from a lack of time.",
+    "long": false
+   },
+   {
+    "ko": "규칙적으로 운동해야만 우리는 건강을 유지할 수 있다.",
+    "hint": "Only by -ing 도치(can we ~)",
+    "answer": "Only by exercising regularly can we stay healthy.",
+    "long": false
+   },
+   {
+    "ko": "그 학생은 시험 점수만 탓하면서, 몇 달간의 작은 게으름이 진짜 원인이었다는 사실을 간과했다.",
+    "hint": "주어 + 동사 / 분사구문 overlooking the fact that ~",
+    "answer": "The student blamed only the test score, overlooking the fact that months of small laziness were the real cause.",
+    "long": true
+   },
+   {
+    "ko": "모든 학생이 자신의 목표를 공유하는 동아리는 결국 서로에게 더 큰 도움이 되는 경향이 있다.",
+    "hint": "주어 + 전치사+관계대명사 in which ~ / tend to V",
+    "answer": "A club in which every student shares personal goals tends to be more helpful to everyone in the end.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Because the most successful technologies are those that work so reliably that nobody has to think about them, electricity, plumbing, and wireless networks have become so ubiquitous that most people notice them only on the rare days when they stop working.",
+    "chunks": [
+     {
+      "en": "Because the most successful technologies are those",
+      "ko": "가장 성공적인 기술은 ~한 기술이기 때문에"
+     },
+     {
+      "en": "that work so reliably",
+      "ko": "너무 안정적으로 작동해서"
+     },
+     {
+      "en": "that nobody has to think about them,",
+      "ko": "아무도 그것에 대해 생각할 필요가 없는"
+     },
+     {
+      "en": "electricity, plumbing, and wireless networks have become so ubiquitous",
+      "ko": "전기, 배관, 무선 네트워크는 너무 어디에나 있게 되어서"
+     },
+     {
+      "en": "that most people notice them",
+      "ko": "대부분의 사람들이 그것들을 알아차린다"
+     },
+     {
+      "en": "only on the rare days",
+      "ko": "오직 드문 날에만"
+     },
+     {
+      "en": "when they stop working.",
+      "ko": "그것들이 작동을 멈추는"
+     }
+    ],
+    "core": "종속절 because: 주어 the most successful technologies / 동사 are / 보어 those that work ... // 주절: 주어 electricity, plumbing, and wireless networks / 동사 have become / 보어 so ubiquitous that ~",
+    "tip": "so ~ that 구문이 두 번 나오니 so reliably that / so ubiquitous that 두 곳에서 각각 끊으세요. Because절은 콤마까지 괄호로 묶은 뒤 주절을 찾으면 됩니다."
+   },
+   {
+    "en": "Yet the very success that makes a system disappear from our attention also makes its maintenance seem unnecessary, so that budgets for repair are cut long before anyone can see the consequences of cutting them.",
+    "chunks": [
+     {
+      "en": "Yet the very success",
+      "ko": "그러나 바로 그 성공은"
+     },
+     {
+      "en": "that makes a system disappear from our attention",
+      "ko": "시스템이 우리의 관심에서 사라지게 만드는"
+     },
+     {
+      "en": "also makes its maintenance seem unnecessary,",
+      "ko": "그것의 유지·보수를 불필요해 보이게도 만든다"
+     },
+     {
+      "en": "so that budgets for repair are cut",
+      "ko": "그래서 수리 예산은 삭감된다"
+     },
+     {
+      "en": "long before anyone can see",
+      "ko": "누군가 보기 훨씬 전에"
+     },
+     {
+      "en": "the consequences of cutting them.",
+      "ko": "그것들을 삭감한 결과를"
+     }
+    ],
+    "core": "주어 the very success (that makes a system disappear) / 동사 makes / 목적어 its maintenance / 보어 seem unnecessary // so that절: 주어 budgets / 동사 are cut",
+    "tip": "that makes ~ attention은 success를 꾸미는 관계절이므로 괄호로 묶고 주어 success와 동사 makes를 바로 이으세요. so that은 여기서 '그 결과 ~'의 결과 접속사입니다."
+   },
+   {
+    "en": "Engineers sometimes describe this situation as a kind of quiet debt, in which every postponed inspection or neglected software update adds a small amount to a total that remains hidden until a single failure suddenly demands that it be paid in full.",
+    "chunks": [
+     {
+      "en": "Engineers sometimes describe this situation",
+      "ko": "엔지니어들은 때때로 이 상황을 묘사한다"
+     },
+     {
+      "en": "as a kind of quiet debt,",
+      "ko": "일종의 조용한 빚으로"
+     },
+     {
+      "en": "in which every postponed inspection or neglected software update",
+      "ko": "그 빚에서는 미뤄진 모든 점검이나 방치된 소프트웨어 업데이트가"
+     },
+     {
+      "en": "adds a small amount to a total",
+      "ko": "합계에 조금씩을 더한다"
+     },
+     {
+      "en": "that remains hidden",
+      "ko": "숨겨진 채로 남는"
+     },
+     {
+      "en": "until a single failure suddenly demands",
+      "ko": "단 한 번의 고장이 갑자기 요구할 때까지"
+     },
+     {
+      "en": "that it be paid in full.",
+      "ko": "그것이 전부 지불되기를"
+     }
+    ],
+    "core": "주어 engineers / 동사 describe / 목적어 this situation / as a kind of quiet debt // in which절: 주어 every ... update / 동사 adds",
+    "tip": "in which 뒤에는 완전한 절이 오므로 '그 빚에서는'으로 해석하세요. a total that remains hidden의 that은 관계대명사, demands that it be paid의 that은 명사절 접속사입니다."
+   },
+   {
+    "en": "When a power grid collapses during a storm or a payment system freezes for an afternoon, the public tends to blame the visible event, overlooking the fact that the real cause was years of small decisions that left the structure in a precarious condition.",
+    "chunks": [
+     {
+      "en": "When a power grid collapses during a storm",
+      "ko": "전력망이 폭풍 중에 무너지거나"
+     },
+     {
+      "en": "or a payment system freezes for an afternoon,",
+      "ko": "결제 시스템이 오후 내내 멈추면"
+     },
+     {
+      "en": "the public tends to blame the visible event,",
+      "ko": "대중은 눈에 보이는 사건을 탓하는 경향이 있다"
+     },
+     {
+      "en": "overlooking the fact",
+      "ko": "사실을 간과하면서"
+     },
+     {
+      "en": "that the real cause was years of small decisions",
+      "ko": "실제 원인이 수년간의 작은 결정들이었다는"
+     },
+     {
+      "en": "that left the structure",
+      "ko": "그 구조를 남겨 둔"
+     },
+     {
+      "en": "in a precarious condition.",
+      "ko": "불안정한 상태로"
+     }
+    ],
+    "core": "주어 the public / 동사 tends to blame / 목적어 the visible event // 분사구문 overlooking the fact that절 (주어 the real cause / 동사 was / 보어 years of small decisions)",
+    "tip": "When절에서는 두 개의 절(a power grid collapses / a payment system freezes)이 or로 이어져 있어요. overlooking 이하는 분사구문이고 the fact that ~은 동격절입니다."
+   }
+  ],
+  "level": "고3",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-11"
  }
 ];
