@@ -7062,5 +7062,1305 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-11"
+ },
+ {
+  "title": "Rest Is Part of the Training",
+  "passage": [
+   "Many young athletes believe that more training always leads to better results.",
+   "They run extra laps, lift heavier weights, and cut their days off to a minimum.",
+   "However, sports scientists point out that muscles do not grow during the workout itself.",
+   "Exercise actually causes tiny tears in muscle fibers, and these tears must be repaired before any improvement can occur.",
+   "That repair happens mostly while the body is resting, especially during deep sleep.",
+   "Athletes who skip rest therefore keep damaging tissue that has not yet recovered, and the damage begins to accumulate.",
+   "Over time, they often suffer from constant tiredness, slower times, and injuries that could have been avoided.",
+   "In one study, swimmers who added two rest days a week made substantial gains and beat teammates who trained every day.",
+   "Their coaches were surprised, because the resting group had actually spent fewer hours in the pool.",
+   "The lesson is not that effort is unimportant; a prudent athlete simply treats recovery as part of the plan.",
+   "In other words, rest is not the opposite of training but ____________."
+  ],
+  "translation": [
+   "많은 젊은 운동선수들은 훈련을 더 많이 할수록 항상 더 좋은 결과로 이어진다고 믿는다.",
+   "그들은 추가로 트랙을 돌고, 더 무거운 중량을 들며, 쉬는 날을 최소한으로 줄인다.",
+   "그러나 스포츠 과학자들은 근육이 운동하는 동안 자라는 것이 아니라고 지적한다.",
+   "운동은 실제로 근섬유에 미세한 찢어짐을 일으키며, 어떤 향상이 일어나기 전에 이 찢어진 곳이 복구되어야 한다.",
+   "그 복구는 주로 몸이 쉬는 동안, 특히 깊은 잠을 자는 동안 일어난다.",
+   "따라서 휴식을 건너뛰는 선수들은 아직 회복되지 않은 조직을 계속 손상시키고, 그 손상은 쌓이기 시작한다.",
+   "시간이 지나면 그들은 지속적인 피로, 느려진 기록, 피할 수 있었던 부상으로 흔히 고생한다.",
+   "한 연구에서, 일주일에 이틀의 휴식일을 추가한 수영 선수들은 상당한 향상을 이루었고 매일 훈련한 팀 동료들을 앞섰다.",
+   "그들의 코치들은 놀랐는데, 쉰 집단이 실제로는 수영장에서 더 적은 시간을 보냈기 때문이었다.",
+   "교훈은 노력이 중요하지 않다는 것이 아니라, 신중한 선수는 회복을 계획의 일부로 여긴다는 것이다.",
+   "다시 말해, 휴식은 훈련의 반대가 아니라 [훈련의 필수적인 일부]이다."
+  ],
+  "vocab": [
+   {
+    "w": "prudent",
+    "m": "신중한, 현명한",
+    "adv": true,
+    "form": "prudent",
+    "ex": "It is prudent to check the weather before hiking.",
+    "exKo": "하이킹 전에 날씨를 확인하는 것이 현명하다."
+   },
+   {
+    "w": "accumulate",
+    "m": "쌓이다, 축적하다",
+    "adv": true,
+    "form": "accumulate",
+    "ex": "Dust will accumulate if you never clean your desk.",
+    "exKo": "책상을 전혀 청소하지 않으면 먼지가 쌓인다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 많은",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made substantial progress in math this semester.",
+    "exKo": "그녀는 이번 학기에 수학에서 상당한 진전을 이루었다."
+   },
+   {
+    "w": "lead to ~",
+    "m": "~로 이어지다",
+    "ex": "Too little sleep can lead to bad grades.",
+    "exKo": "수면 부족은 나쁜 성적으로 이어질 수 있다."
+   },
+   {
+    "w": "point out ~",
+    "m": "~을 지적하다",
+    "ex": "My teacher pointed out a mistake in my essay.",
+    "exKo": "선생님은 내 에세이의 실수를 지적하셨다."
+   },
+   {
+    "w": "suffer from ~",
+    "m": "~로 고통받다",
+    "ex": "Many students suffer from stress before exams.",
+    "exKo": "많은 학생이 시험 전에 스트레스로 고생한다."
+   },
+   {
+    "w": "in other words",
+    "m": "다시 말해",
+    "ex": "He is shy; in other words, he rarely speaks first.",
+    "exKo": "그는 수줍음이 많다. 다시 말해, 좀처럼 먼저 말하지 않는다."
+   },
+   {
+    "w": "keep -ing",
+    "m": "계속 ~하다",
+    "ex": "My little brother keeps asking me silly questions.",
+    "exKo": "내 남동생은 계속 나에게 엉뚱한 질문을 한다."
+   },
+   {
+    "w": "repair",
+    "m": "복구하다, 수리하다",
+    "ex": "The mechanic repaired my bike in an hour.",
+    "exKo": "정비사는 한 시간 만에 내 자전거를 수리했다."
+   },
+   {
+    "w": "fiber",
+    "m": "섬유",
+    "ex": "Vegetables are a good source of fiber.",
+    "exKo": "채소는 좋은 섬유질 공급원이다."
+   },
+   {
+    "w": "recovery",
+    "m": "회복",
+    "ex": "Her recovery after the flu took a week.",
+    "exKo": "독감에서 그녀의 회복에는 일주일이 걸렸다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "athlete",
+    "m": "운동선수"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "training",
+    "m": "훈련"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "extra",
+    "m": "추가의"
+   },
+   {
+    "w": "lap",
+    "m": "(트랙의) 한 바퀴"
+   },
+   {
+    "w": "lift",
+    "m": "들어 올리다"
+   },
+   {
+    "w": "heavy",
+    "m": "무거운"
+   },
+   {
+    "w": "weight",
+    "m": "무게, 중량"
+   },
+   {
+    "w": "cut",
+    "m": "줄이다"
+   },
+   {
+    "w": "minimum",
+    "m": "최소(한)"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "muscle",
+    "m": "근육"
+   },
+   {
+    "w": "grow",
+    "m": "자라다"
+   },
+   {
+    "w": "workout",
+    "m": "운동"
+   },
+   {
+    "w": "exercise",
+    "m": "운동"
+   },
+   {
+    "w": "cause",
+    "m": "일으키다"
+   },
+   {
+    "w": "tiny",
+    "m": "아주 작은"
+   },
+   {
+    "w": "tear",
+    "m": "찢어진 곳"
+   },
+   {
+    "w": "improvement",
+    "m": "향상"
+   },
+   {
+    "w": "occur",
+    "m": "일어나다"
+   },
+   {
+    "w": "mostly",
+    "m": "주로"
+   },
+   {
+    "w": "especially",
+    "m": "특히"
+   },
+   {
+    "w": "deep",
+    "m": "깊은"
+   },
+   {
+    "w": "skip",
+    "m": "건너뛰다"
+   },
+   {
+    "w": "damage",
+    "m": "손상(시키다)"
+   },
+   {
+    "w": "tissue",
+    "m": "(신체) 조직"
+   },
+   {
+    "w": "recover",
+    "m": "회복하다"
+   },
+   {
+    "w": "constant",
+    "m": "지속적인"
+   },
+   {
+    "w": "tiredness",
+    "m": "피로"
+   },
+   {
+    "w": "injury",
+    "m": "부상"
+   },
+   {
+    "w": "avoid",
+    "m": "피하다"
+   },
+   {
+    "w": "swimmer",
+    "m": "수영 선수"
+   },
+   {
+    "w": "gain",
+    "m": "향상, 이득"
+   },
+   {
+    "w": "beat",
+    "m": "이기다, 앞서다"
+   },
+   {
+    "w": "teammate",
+    "m": "팀 동료"
+   },
+   {
+    "w": "coach",
+    "m": "코치"
+   },
+   {
+    "w": "surprised",
+    "m": "놀란"
+   },
+   {
+    "w": "pool",
+    "m": "수영장"
+   },
+   {
+    "w": "lesson",
+    "m": "교훈"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "unimportant",
+    "m": "중요하지 않은"
+   },
+   {
+    "w": "treat",
+    "m": "여기다, 대하다"
+   },
+   {
+    "w": "opposite",
+    "m": "반대(의 것)"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "that절 목적어 (believe that ~)",
+    "sentence": "Many young athletes believe that more training always leads to better results.",
+    "explain": "believe, point out 같은 동사 뒤의 that절은 목적어 역할을 한다. 'the + 비교급' 같은 표현이 아니라 more training이 that절의 주어이고 동사는 leads이다.",
+    "ex": "I think that sleeping early helps me focus.",
+    "exKo": "나는 일찍 자는 것이 집중에 도움이 된다고 생각한다."
+   },
+   {
+    "point": "주격 관계대명사 who",
+    "sentence": "Athletes who skip rest therefore keep damaging tissue",
+    "explain": "who skip rest가 선행사 Athletes를 꾸민다. 관계절의 동사 skip은 선행사가 복수라서 복수형이다. 문장의 동사는 keep이다.",
+    "ex": "Students who read daily improve their vocabulary.",
+    "exKo": "매일 책을 읽는 학생들은 어휘력이 향상된다."
+   },
+   {
+    "point": "수동태 조동사 (must be p.p.)",
+    "sentence": "these tears must be repaired before any improvement can occur",
+    "explain": "조동사 + be + p.p.는 '~되어야 한다'라는 수동의 의미이다. 찢어진 곳은 복구되는 대상이므로 수동태가 쓰였다.",
+    "ex": "This form must be signed by a parent.",
+    "exKo": "이 양식은 부모님이 서명해야 한다."
+   },
+   {
+    "point": "부정문 not A but B",
+    "sentence": "rest is not the opposite of training but ____________",
+    "explain": "not A but B는 'A가 아니라 B'라는 뜻으로 B에 필자의 핵심 주장이 온다. 빈칸 앞 In other words는 앞 내용을 바꿔 말하는 단서이다.",
+    "ex": "The goal is not winning but learning.",
+    "exKo": "목표는 이기는 것이 아니라 배우는 것이다."
+   },
+   {
+    "point": "주격 관계대명사 that + 과거완료 수동",
+    "sentence": "injuries that could have been avoided",
+    "explain": "could have been p.p.는 '~될 수도 있었다(그러나 되지 않았다)'라는 과거에 대한 가능성을 나타낸다.",
+    "ex": "The accident could have been prevented.",
+    "exKo": "그 사고는 예방될 수도 있었다."
+   }
+  ],
+  "question": {
+   "type": "빈칸 추론",
+   "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+   "choices": [
+    "a reward given after finishing it",
+    "a sign that it has failed",
+    "a way of avoiding it",
+    "an essential part of it",
+    "the best way to measure it"
+   ],
+   "answer": 3,
+   "explain": "근육은 운동 중이 아니라 휴식 중에 복구되며 성장하고, 휴식을 늘린 수영 선수들이 더 좋은 결과를 냈다는 내용이다. 따라서 휴식은 훈련의 반대가 아니라 '훈련의 필수적인 일부'이다. ①은 휴식을 훈련 후의 보상으로 본 것, ②는 훈련 실패의 신호라는 정반대 내용, ③은 훈련을 피하는 방법이라는 오해, ⑤는 측정 수단으로 글에 근거가 없다."
+  },
+  "writing": [
+   {
+    "ko": "나는 운동이 기분을 좋게 한다고 믿는다.",
+    "hint": "believe that ~",
+    "answer": "I believe that exercise makes me feel better.",
+    "long": false
+   },
+   {
+    "ko": "내 친구들은 매일 야식을 먹는 학생들이다.",
+    "hint": "주격 관계대명사 who",
+    "answer": "Students who eat late at night every day often feel tired.",
+    "long": false
+   },
+   {
+    "ko": "이 숙제는 내일까지 제출되어야 한다.",
+    "hint": "must be p.p.",
+    "answer": "This homework must be submitted by tomorrow.",
+    "long": false
+   },
+   {
+    "ko": "선생님은 충분한 잠이 성적 향상에 중요하다고 지적했는데, 그것은 많은 학생이 쉽게 잊는 사실이다.",
+    "hint": "주어 + point out that ~ / , which ~",
+    "answer": "Our teacher pointed out that enough sleep is important for better grades, which many students easily forget.",
+    "long": true
+   },
+   {
+    "ko": "중요한 것은 오래 공부하는 것이 아니라, 배운 내용을 복습할 시간을 갖는 것이다.",
+    "hint": "not A but B / 관계대명사 what",
+    "answer": "What matters is not studying for a long time but having time to review what you have learned.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "스포츠·건강",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-12"
+ },
+ {
+  "title": "Memory Is Rebuilt, Not Replayed",
+  "passage": [
+   "Although we tend to imagine memory as a recording device that stores events exactly as they happened and replays them on demand, cognitive psychologists have found that remembering is an act of rebuilding rather than a simple act of retrieval.",
+   "① Each time we recall an experience, the brain gathers scattered fragments of sights, sounds, and emotions, and fills the gaps with what seems most likely, guided by our expectations and by everything we have learned since.",
+   "② This is why two siblings who attended the same family gathering, an event both of them describe with total confidence, can tell stories that differ in surprising details and sometimes even in basic facts.",
+   "③ In one well-known experiment, people who watched a film of a car accident gave higher speed estimates when they were asked how fast the cars were going when they smashed into each other than when the verb was hit.",
+   "④ Many people enjoy collecting old photographs, and sharing them with relatives during the holidays can create a warm feeling of closeness.",
+   "⑤ Because each recollection is stored again in a slightly distorted form, how vivid a memory feels is not a reliable sign that it is accurate.",
+   "Recognizing that memory is flexible rather than fixed, therefore, helps us treat even our most certain recollections with a healthy degree of humility."
+  ],
+  "translation": [
+   "우리는 기억을 사건을 일어난 그대로 저장했다가 요구에 따라 다시 재생하는 녹화 장치처럼 상상하는 경향이 있지만, 인지 심리학자들은 기억해 내는 것이 단순한 인출 행위가 아니라 재구성하는 행위임을 발견했다.",
+   "① 우리가 어떤 경험을 떠올릴 때마다, 뇌는 흩어져 있는 시각·소리·감정의 조각들을 모으고, 우리의 기대와 그 이후 우리가 배운 모든 것의 안내를 받아 가장 그럴듯해 보이는 것으로 빈틈을 채운다.",
+   "② 이것이 바로 같은 가족 모임에 참석한 두 형제자매가, 둘 다 확신에 차서 묘사하는 그 행사에 대해 놀랍게도 세부 사항, 때로는 기본적인 사실에서조차 다른 이야기를 할 수 있는 이유이다.",
+   "③ 한 유명한 실험에서, 자동차 사고 영상을 본 사람들은 차들이 서로 '부딪혔을(hit)' 때가 아니라 '들이받았을(smashed)' 때 얼마나 빨리 가고 있었느냐는 질문을 받았을 때 더 높은 속도를 추정했다.",
+   "④ 많은 사람들이 오래된 사진을 모으는 것을 즐기며, 명절에 친척들과 그것을 함께 보면 따뜻한 친밀감을 만들어 낼 수 있다.",
+   "⑤ 각각의 회상은 약간 왜곡된 형태로 다시 저장되기 때문에, 기억이 얼마나 생생하게 느껴지는지는 그것이 정확하다는 믿을 만한 신호가 아니다.",
+   "따라서 기억이 고정된 것이 아니라 유연하다는 것을 인식하면, 우리가 가장 확실하다고 여기는 회상조차도 적당한 겸손함으로 대하는 데 도움이 된다."
+  ],
+  "vocab": [
+   {
+    "w": "cognitive",
+    "m": "인지의, 인지적인",
+    "adv": true,
+    "form": "cognitive",
+    "ex": "Cognitive skills improve when you practice regularly.",
+    "exKo": "인지 능력은 규칙적으로 연습하면 향상된다."
+   },
+   {
+    "w": "distort",
+    "m": "왜곡하다",
+    "adv": true,
+    "form": "distorted",
+    "ex": "A bad mood can distort how you see things.",
+    "exKo": "나쁜 기분은 사물을 보는 방식을 왜곡할 수 있다."
+   },
+   {
+    "w": "retrieval",
+    "m": "인출, 되찾기",
+    "adv": true,
+    "form": "retrieval",
+    "ex": "Quick retrieval of files saves time at work.",
+    "exKo": "파일을 빨리 찾아내면 업무 시간을 아낄 수 있다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "Teenagers tend to stay up late on weekends.",
+    "exKo": "십대들은 주말에 늦게까지 깨어 있는 경향이 있다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~가 아니라, ~보다는",
+    "ex": "I chose tea rather than coffee this morning.",
+    "exKo": "나는 오늘 아침 커피가 아니라 차를 골랐다."
+   },
+   {
+    "w": "fill A with B",
+    "m": "A를 B로 채우다",
+    "ex": "She filled the blank spaces with colorful drawings.",
+    "exKo": "그녀는 빈 공간을 다채로운 그림으로 채웠다."
+   },
+   {
+    "w": "differ in ~",
+    "m": "~에서 다르다",
+    "ex": "The twins differ in their taste in music.",
+    "exKo": "그 쌍둥이는 음악 취향이 다르다."
+   },
+   {
+    "w": "fragment",
+    "m": "조각, 단편",
+    "ex": "I only heard a fragment of their conversation.",
+    "exKo": "나는 그들 대화의 일부만 들었다."
+   },
+   {
+    "w": "vivid",
+    "m": "생생한",
+    "ex": "He has a vivid memory of his first day at school.",
+    "exKo": "그는 학교 첫날을 생생하게 기억한다."
+   },
+   {
+    "w": "reliable",
+    "m": "믿을 만한",
+    "ex": "A reliable friend keeps promises and tells the truth.",
+    "exKo": "믿을 만한 친구는 약속을 지키고 진실을 말한다."
+   },
+   {
+    "w": "be asked ~",
+    "m": "~라는 질문을 받다",
+    "ex": "Students were asked to hand in the survey today.",
+    "exKo": "학생들은 오늘 설문지를 제출하라는 요청을 받았다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "tend",
+    "m": "경향이 있다"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "device",
+    "m": "장치"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "exactly",
+    "m": "정확히"
+   },
+   {
+    "w": "happen",
+    "m": "일어나다"
+   },
+   {
+    "w": "replay",
+    "m": "다시 재생하다"
+   },
+   {
+    "w": "demand",
+    "m": "요구"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "rebuild",
+    "m": "재구성하다"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "act",
+    "m": "행위"
+   },
+   {
+    "w": "recall",
+    "m": "떠올리다"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "brain",
+    "m": "뇌"
+   },
+   {
+    "w": "gather",
+    "m": "모으다"
+   },
+   {
+    "w": "scatter",
+    "m": "흩뿌리다"
+   },
+   {
+    "w": "sight",
+    "m": "시각, 광경"
+   },
+   {
+    "w": "emotion",
+    "m": "감정"
+   },
+   {
+    "w": "gap",
+    "m": "빈틈"
+   },
+   {
+    "w": "likely",
+    "m": "있을 법한"
+   },
+   {
+    "w": "guide",
+    "m": "안내하다"
+   },
+   {
+    "w": "expectation",
+    "m": "기대"
+   },
+   {
+    "w": "sibling",
+    "m": "형제자매"
+   },
+   {
+    "w": "attend",
+    "m": "참석하다"
+   },
+   {
+    "w": "gathering",
+    "m": "모임"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "confidence",
+    "m": "확신"
+   },
+   {
+    "w": "surprising",
+    "m": "놀라운"
+   },
+   {
+    "w": "detail",
+    "m": "세부 사항"
+   },
+   {
+    "w": "basic",
+    "m": "기본적인"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "film",
+    "m": "영상, 영화"
+   },
+   {
+    "w": "accident",
+    "m": "사고"
+   },
+   {
+    "w": "estimate",
+    "m": "추정(치)"
+   },
+   {
+    "w": "verb",
+    "m": "동사"
+   },
+   {
+    "w": "smash",
+    "m": "들이받다"
+   },
+   {
+    "w": "collect",
+    "m": "수집하다"
+   },
+   {
+    "w": "photograph",
+    "m": "사진"
+   },
+   {
+    "w": "share",
+    "m": "함께 나누다"
+   },
+   {
+    "w": "relative",
+    "m": "친척"
+   },
+   {
+    "w": "holiday",
+    "m": "명절"
+   },
+   {
+    "w": "closeness",
+    "m": "친밀감"
+   },
+   {
+    "w": "recollection",
+    "m": "회상"
+   },
+   {
+    "w": "slightly",
+    "m": "약간"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "sign",
+    "m": "신호"
+   },
+   {
+    "w": "accurate",
+    "m": "정확한"
+   },
+   {
+    "w": "recognize",
+    "m": "인식하다"
+   },
+   {
+    "w": "flexible",
+    "m": "유연한"
+   },
+   {
+    "w": "fixed",
+    "m": "고정된"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "certain",
+    "m": "확실한"
+   },
+   {
+    "w": "degree",
+    "m": "정도"
+   },
+   {
+    "w": "humility",
+    "m": "겸손"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "긴 부사절 + 관계대명사 that",
+    "sentence": "Although we tend to imagine memory as a recording device that stores events exactly as they happened",
+    "explain": "Although절이 주절 앞에 오고, that stores ~는 a recording device를 꾸미는 주격 관계절이다. 주절의 주어 cognitive psychologists가 나올 때까지 읽는 것을 미루고 부사절을 먼저 괄호로 묶는다.",
+    "ex": "Although he felt tired, he finished the report that his boss needed.",
+    "exKo": "그는 피곤했지만 상사가 필요로 하는 보고서를 끝냈다."
+   },
+   {
+    "point": "전치사 + 관계절 삽입 / 동격",
+    "sentence": "two siblings who attended the same family gathering, an event both of them describe with total confidence, can tell stories",
+    "explain": "주어(two siblings who ~)와 동사(can tell) 사이에 관계절과 동격(an event ~)이 끼어 있다. an event는 the same family gathering을 다시 설명하며, 뒤의 both of them describe는 목적격 관계대명사가 생략된 절이다.",
+    "ex": "My cousin, a chef who works downtown, cooked dinner for us.",
+    "exKo": "시내에서 일하는 요리사인 내 사촌이 우리에게 저녁을 요리해 주었다."
+   },
+   {
+    "point": "비교 구문 (than) 속 의문사절",
+    "sentence": "gave higher speed estimates when they were asked how fast the cars were going",
+    "explain": "asked 뒤의 how fast ~는 간접의문문이어서 '의문사 + 주어 + 동사' 순서이다. higher ~ than when ~으로 두 조건의 결과를 비교한다.",
+    "ex": "I wondered how long the bus had been waiting.",
+    "exKo": "나는 그 버스가 얼마나 오래 기다리고 있었는지 궁금했다."
+   },
+   {
+    "point": "분사구문 (guided by ~)",
+    "sentence": "fills the gaps with what seems most likely, guided by our expectations",
+    "explain": "guided by ~는 '~의 안내를 받아'라는 수동 분사구문으로 and the brain is guided by ~의 의미이다. with 뒤의 what seems most likely는 명사절(~하는 것)이다.",
+    "ex": "Encouraged by her friends, she joined the speech contest.",
+    "exKo": "친구들의 격려를 받아 그녀는 말하기 대회에 참가했다."
+   },
+   {
+    "point": "의문사절 주어 (how + 형용사 + 주어 + 동사)",
+    "sentence": "how vivid a memory feels is not a reliable sign that it is accurate",
+    "explain": "how vivid a memory feels 전체가 문장의 주어(명사절)이고 동사는 is이다. a reliable sign that it is accurate의 that절은 sign과 동격이다. 이유를 나타내는 Because절이 앞에 왔다.",
+    "ex": "How hard you try matters more than how fast you finish.",
+    "exKo": "얼마나 열심히 노력하느냐가 얼마나 빨리 끝내느냐보다 중요하다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "이 글은 기억이 재생이 아니라 재구성이며 왜곡될 수 있다는 점을 설명한다. ①은 기억을 떠올릴 때 조각을 모아 빈틈을 채운다는 설명, ②는 같은 모임을 두고 다른 이야기를 하는 사례, ③은 질문 표현에 따라 기억이 달라진 실험, ⑤는 재저장 과정의 왜곡 때문에 생생함이 정확성의 증거가 못 된다는 결론으로 모두 흐름에 맞다. ④는 오래된 사진 수집과 가족과의 친밀감을 이야기해 기억의 재구성이라는 글의 초점에서 벗어난다."
+  },
+  "writing": [
+   {
+    "ko": "그 소년은 숙제보다 게임을 하는 경향이 있다.",
+    "hint": "tend to V / rather than ~",
+    "answer": "The boy tends to play games rather than do his homework.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 빈 상자를 오래된 책으로 채웠다.",
+    "hint": "fill A with B",
+    "answer": "She filled the empty box with old books.",
+    "long": false
+   },
+   {
+    "ko": "나는 그가 얼마나 일찍 일어나는지 궁금하다.",
+    "hint": "간접의문문 how + 형용사/부사 + 주어 + 동사",
+    "answer": "I wonder how early he gets up every day.",
+    "long": false
+   },
+   {
+    "ko": "친구들의 응원을 받아, 그녀는 몇 달 동안 준비해 온 대회에서 처음으로 우승했다.",
+    "hint": "분사구문 (p.p.) / 주어 + 동사 / 목적격 관계절",
+    "answer": "Encouraged by her friends, she won the contest she had prepared for over several months for the first time.",
+    "long": true
+   },
+   {
+    "ko": "내 형은 같은 학교에 다니는 소녀를 만났는데, 그녀가 얼마나 영리한지는 모두가 이야기했다.",
+    "hint": "주어 + 관계절 / 동사 / , 간접의문문 주어",
+    "answer": "My brother met a girl who goes to the same school, and how smart she is was what everyone talked about.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although we tend to imagine memory as a recording device that stores events exactly as they happened and replays them on demand, cognitive psychologists have found that remembering is an act of rebuilding rather than a simple act of retrieval.",
+    "chunks": [
+     {
+      "en": "Although we tend to imagine memory",
+      "ko": "우리는 기억을 상상하는 경향이 있지만"
+     },
+     {
+      "en": "as a recording device",
+      "ko": "녹화 장치처럼"
+     },
+     {
+      "en": "that stores events exactly as they happened",
+      "ko": "사건을 일어난 그대로 저장하고"
+     },
+     {
+      "en": "and replays them on demand,",
+      "ko": "요구에 따라 다시 재생하는"
+     },
+     {
+      "en": "cognitive psychologists have found",
+      "ko": "인지 심리학자들은 발견했다"
+     },
+     {
+      "en": "that remembering is an act of rebuilding",
+      "ko": "기억해 내는 것이 재구성하는 행위라는 것을"
+     },
+     {
+      "en": "rather than a simple act of retrieval.",
+      "ko": "단순한 인출 행위가 아니라"
+     }
+    ],
+    "core": "주어 cognitive psychologists / 동사 have found / 목적어 that절(remembering is an act of rebuilding rather than ~)",
+    "tip": "Although절(양보)을 먼저 하나로 묶고, 쉼표 뒤의 주절 주어를 찾는다. found 뒤의 that절은 목적어이고 rather than은 A(rebuilding)와 B(retrieval)를 비교한다."
+   },
+   {
+    "en": "① Each time we recall an experience, the brain gathers scattered fragments of sights, sounds, and emotions, and fills the gaps with what seems most likely, guided by our expectations and by everything we have learned since.",
+    "chunks": [
+     {
+      "en": "Each time we recall an experience,",
+      "ko": "우리가 경험을 떠올릴 때마다"
+     },
+     {
+      "en": "the brain gathers scattered fragments",
+      "ko": "뇌는 흩어진 조각들을 모으고"
+     },
+     {
+      "en": "of sights, sounds, and emotions,",
+      "ko": "시각, 소리, 감정의"
+     },
+     {
+      "en": "and fills the gaps",
+      "ko": "빈틈을 채운다"
+     },
+     {
+      "en": "with what seems most likely,",
+      "ko": "가장 그럴듯해 보이는 것으로"
+     },
+     {
+      "en": "guided by our expectations",
+      "ko": "우리의 기대에 이끌려"
+     },
+     {
+      "en": "and by everything we have learned since.",
+      "ko": "그리고 그 이후 우리가 배운 모든 것에 이끌려"
+     }
+    ],
+    "core": "주어 the brain / 동사 gathers, fills / 목적어 fragments, the gaps",
+    "tip": "Each time은 접속사처럼 쓰인 부사절이다. with what ~는 명사절, guided by ~는 분사구문이며 everything 뒤에는 목적격 관계대명사가 생략되어 있다."
+   },
+   {
+    "en": "② This is why two siblings who attended the same family gathering, an event both of them describe with total confidence, can tell stories that differ in surprising details and sometimes even in basic facts.",
+    "chunks": [
+     {
+      "en": "This is why two siblings",
+      "ko": "이것이 두 형제자매가 ~하는 이유이다"
+     },
+     {
+      "en": "who attended the same family gathering,",
+      "ko": "같은 가족 모임에 참석한"
+     },
+     {
+      "en": "an event both of them describe with total confidence,",
+      "ko": "둘 다 완전한 확신으로 묘사하는 행사인"
+     },
+     {
+      "en": "can tell stories",
+      "ko": "이야기를 할 수 있는"
+     },
+     {
+      "en": "that differ in surprising details",
+      "ko": "놀라운 세부 사항에서 다른"
+     },
+     {
+      "en": "and sometimes even in basic facts.",
+      "ko": "때로는 기본적인 사실에서조차"
+     }
+    ],
+    "core": "주어 This / 동사 is / 보어 why절(two siblings can tell stories)",
+    "tip": "why 이하는 관계부사절로 reason이 생략된 형태다. 주어 two siblings와 동사 can tell 사이의 관계절과 동격 삽입구를 괄호로 묶으면 구조가 쉽게 보인다."
+   },
+   {
+    "en": "③ In one well-known experiment, people who watched a film of a car accident gave higher speed estimates when they were asked how fast the cars were going when they smashed into each other than when the verb was hit.",
+    "chunks": [
+     {
+      "en": "In one well-known experiment,",
+      "ko": "한 유명한 실험에서"
+     },
+     {
+      "en": "people who watched a film of a car accident",
+      "ko": "자동차 사고 영상을 본 사람들은"
+     },
+     {
+      "en": "gave higher speed estimates",
+      "ko": "더 높은 속도 추정치를 내놓았다"
+     },
+     {
+      "en": "when they were asked",
+      "ko": "그들이 질문을 받았을 때"
+     },
+     {
+      "en": "how fast the cars were going",
+      "ko": "차들이 얼마나 빨리 가고 있었는지"
+     },
+     {
+      "en": "when they smashed into each other",
+      "ko": "그것들이 서로 들이받았을 때"
+     },
+     {
+      "en": "than when the verb was hit.",
+      "ko": "동사가 hit였을 때보다"
+     }
+    ],
+    "core": "주어 people / 동사 gave / 목적어 higher speed estimates",
+    "tip": "asked 뒤의 how절은 간접의문문이고 그 안의 when절은 시점을 나타낸다. higher와 짝을 이루는 than when ~까지 읽어야 비교 대상이 완성된다."
+   }
+  ],
+  "level": "고2",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-12"
+ },
+ {
+  "title": "Fever Is Not the Enemy",
+  "passage": [
+   "Most people feel worried when their body temperature rises above normal.",
+   "A fever, however, is not an illness itself but a defense that the body ①[[uses]] to fight infection.",
+   "When the immune system detects viruses or bacteria, it sends chemical signals to the part of the brain that controls temperature.",
+   "The brain then raises the body's thermostat, much as a person turns up a heater on a cold day.",
+   "Higher temperatures inhibit the multiplication of many germs while helping white blood cells move and work faster.",
+   "Even lizards, ②[[which]] cannot produce heat inside their bodies, move to warm places when they are infected.",
+   "Those that are ③[[prevented]] from doing so die far more often than those that are free to move.",
+   "This suggests that fever evolved long ago as a useful tool for survival.",
+   "Doctors therefore avoid lowering a mild fever unless a high temperature ④[[put]] the patient in danger.",
+   "That does not mean a fever should be ignored.",
+   "⑤[[What]] matters is how high it climbs and how long it lasts.",
+   "A temperature above 40 degrees, or one that continues for several days, calls for immediate medical care.",
+   "In most cases, however, letting the body do its work is the wisest choice."
+  ],
+  "translation": [
+   "대부분의 사람들은 체온이 정상보다 올라가면 걱정한다.",
+   "그러나 열은 병 자체가 아니라, 몸이 감염과 싸우기 위해 사용하는 방어 수단이다.",
+   "면역계가 바이러스나 세균을 감지하면, 뇌에서 체온을 조절하는 부분에 화학 신호를 보낸다.",
+   "그러면 뇌는 사람이 추운 날 히터를 높이듯이 몸의 온도 조절 장치를 올린다.",
+   "더 높은 체온은 많은 세균의 증식을 억제하는 한편, 백혈구가 더 빠르게 움직이고 작동하도록 돕는다.",
+   "체내에서 열을 만들어 내지 못하는 도마뱀조차도 감염되면 따뜻한 곳으로 이동한다.",
+   "그렇게 하지 못하게 막힌 도마뱀들은 자유롭게 움직일 수 있는 도마뱀들보다 훨씬 더 자주 죽는다.",
+   "이는 열이 아주 오래전에 생존을 위한 유용한 도구로 진화했음을 시사한다.",
+   "그래서 의사들은 높은 체온이 환자를 위험에 빠뜨리지 않는 한 가벼운 열을 낮추는 것을 피한다.",
+   "그렇다고 열을 무시해야 한다는 뜻은 아니다.",
+   "중요한 것은 열이 얼마나 높이 오르는지와 얼마나 오래 지속되는지이다.",
+   "40도가 넘는 체온이나 며칠간 계속되는 체온은 즉각적인 의료 처치를 필요로 한다.",
+   "그러나 대부분의 경우, 몸이 제 역할을 하도록 두는 것이 가장 현명한 선택이다."
+  ],
+  "vocab": [
+   {
+    "w": "inhibit",
+    "m": "억제하다",
+    "adv": true,
+    "form": "inhibit",
+    "ex": "Cold weather can inhibit the growth of some plants.",
+    "exKo": "추운 날씨는 일부 식물의 성장을 억제할 수 있다."
+   },
+   {
+    "w": "detect",
+    "m": "감지하다",
+    "adv": true,
+    "form": "detects",
+    "ex": "The smoke alarm detects even a tiny amount of smoke.",
+    "exKo": "화재경보기는 아주 적은 연기도 감지한다."
+   },
+   {
+    "w": "evolve",
+    "m": "진화하다",
+    "adv": true,
+    "form": "evolved",
+    "ex": "Mobile phones have evolved quickly over twenty years.",
+    "exKo": "휴대전화는 20년 동안 빠르게 진화했다."
+   },
+   {
+    "w": "call for ~",
+    "m": "~을 필요로 하다",
+    "ex": "This problem calls for a careful answer.",
+    "exKo": "이 문제는 신중한 대답을 필요로 한다."
+   },
+   {
+    "w": "turn up ~",
+    "m": "~을 높이다",
+    "ex": "Please turn up the volume a little.",
+    "exKo": "소리를 조금만 높여 주세요."
+   },
+   {
+    "w": "prevent A from -ing",
+    "m": "A가 ~하지 못하게 막다",
+    "ex": "Heavy rain prevented us from playing outside.",
+    "exKo": "폭우 때문에 우리는 밖에서 놀지 못했다."
+   },
+   {
+    "w": "in danger",
+    "m": "위험에 처한",
+    "ex": "The small boat was in danger of sinking.",
+    "exKo": "그 작은 배는 가라앉을 위험에 처해 있었다."
+   },
+   {
+    "w": "in most cases",
+    "m": "대부분의 경우",
+    "ex": "In most cases, a short walk clears my head.",
+    "exKo": "대부분의 경우, 짧은 산책이 머리를 맑게 해 준다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "Success is not luck but steady effort.",
+    "exKo": "성공은 운이 아니라 꾸준한 노력이다."
+   },
+   {
+    "w": "mild",
+    "m": "가벼운, 순한",
+    "ex": "I had a mild cold last weekend.",
+    "exKo": "나는 지난 주말에 가벼운 감기에 걸렸다."
+   },
+   {
+    "w": "survival",
+    "m": "생존",
+    "ex": "Water is essential for human survival.",
+    "exKo": "물은 인간의 생존에 필수적이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "worried",
+    "m": "걱정하는"
+   },
+   {
+    "w": "temperature",
+    "m": "체온"
+   },
+   {
+    "w": "rise",
+    "m": "오르다"
+   },
+   {
+    "w": "normal",
+    "m": "정상"
+   },
+   {
+    "w": "illness",
+    "m": "병"
+   },
+   {
+    "w": "defense",
+    "m": "방어"
+   },
+   {
+    "w": "fight",
+    "m": "싸우다"
+   },
+   {
+    "w": "infection",
+    "m": "감염"
+   },
+   {
+    "w": "immune",
+    "m": "면역의"
+   },
+   {
+    "w": "virus",
+    "m": "바이러스"
+   },
+   {
+    "w": "bacteria",
+    "m": "세균"
+   },
+   {
+    "w": "send",
+    "m": "보내다"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   },
+   {
+    "w": "control",
+    "m": "조절하다"
+   },
+   {
+    "w": "thermostat",
+    "m": "온도 조절 장치"
+   },
+   {
+    "w": "adjust",
+    "m": "조절하다"
+   },
+   {
+    "w": "heater",
+    "m": "히터"
+   },
+   {
+    "w": "germ",
+    "m": "세균"
+   },
+   {
+    "w": "multiplication",
+    "m": "증식"
+   },
+   {
+    "w": "lizard",
+    "m": "도마뱀"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "infect",
+    "m": "감염시키다"
+   },
+   {
+    "w": "prevent",
+    "m": "막다"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "doctor",
+    "m": "의사"
+   },
+   {
+    "w": "lower",
+    "m": "낮추다"
+   },
+   {
+    "w": "patient",
+    "m": "환자"
+   },
+   {
+    "w": "ignore",
+    "m": "무시하다"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "climb",
+    "m": "오르다"
+   },
+   {
+    "w": "last",
+    "m": "지속되다"
+   },
+   {
+    "w": "degree",
+    "m": "도"
+   },
+   {
+    "w": "continue",
+    "m": "계속되다"
+   },
+   {
+    "w": "several",
+    "m": "여러"
+   },
+   {
+    "w": "medical",
+    "m": "의료의"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "blood",
+    "m": "피"
+   },
+   {
+    "w": "heat",
+    "m": "열"
+   },
+   {
+    "w": "inside",
+    "m": "안에"
+   },
+   {
+    "w": "free",
+    "m": "자유로운"
+   },
+   {
+    "w": "far",
+    "m": "훨씬"
+   },
+   {
+    "w": "raise",
+    "m": "올리다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not A but B + 목적격 관계대명사 생략/that",
+    "sentence": "is not an illness itself but a defense that the body uses to fight infection",
+    "explain": "not A but B는 'A가 아니라 B'이다. a defense 뒤의 that은 목적격 관계대명사로 uses의 목적어 자리가 비어 있으며, 뒤의 to fight는 목적을 나타내는 부정사이다.",
+    "ex": "Reading is not a chore but a pleasure that I enjoy.",
+    "exKo": "독서는 일이 아니라 내가 즐기는 즐거움이다."
+   },
+   {
+    "point": "관계대명사 which (계속적 용법)",
+    "sentence": "Even lizards, which cannot produce heat inside their bodies, move to warm places",
+    "explain": "which cannot ~ 는 lizards를 보충 설명하는 관계절이며, 선행사가 복수여도 which는 형태가 같다. 관계절은 쉼표 사이에 삽입되어 있으므로 본동사는 move이다.",
+    "ex": "My cat, which hates water, avoids the bathroom.",
+    "exKo": "물을 싫어하는 내 고양이는 욕실을 피한다."
+   },
+   {
+    "point": "수동태 + 전치사 (be prevented from -ing)",
+    "sentence": "Those that are prevented from doing so die far more often",
+    "explain": "prevent A from -ing는 'A가 ~하지 못하게 막다'이며 수동태에서는 be prevented from -ing가 된다. 주어 Those that ~의 동사는 die이다.",
+    "ex": "Students are prevented from entering after the bell rings.",
+    "exKo": "종이 울린 뒤에는 학생들의 입장이 금지된다."
+   },
+   {
+    "point": "접속사 unless + 수일치",
+    "sentence": "unless a high temperature puts the patient in danger",
+    "explain": "unless는 'if ~ not'의 뜻이며 절 안에 주어와 동사가 있어야 한다. 주어 a high temperature가 단수이고 현재 시제이므로 동사는 puts이다.",
+    "ex": "We will go hiking unless the weather gets worse.",
+    "exKo": "날씨가 더 나빠지지 않는 한 우리는 하이킹을 갈 것이다."
+   },
+   {
+    "point": "관계대명사 what (주어절)",
+    "sentence": "What matters is how high it climbs and how long it lasts.",
+    "explain": "What은 선행사를 포함한 관계대명사로 'the thing that'의 뜻이며 What matters 전체가 주어이다. 뒤의 how high ~, how long ~ 는 간접의문문으로 보어 역할을 한다.",
+    "ex": "What I need is a quiet place to study.",
+    "exKo": "내가 필요한 것은 공부할 조용한 장소이다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "④ unless 절에는 주어 a high temperature가 있으므로 정동사가 필요하고, 단수 주어이므로 put이 아니라 puts여야 한다. ① that은 목적격 관계대명사로 the body uses의 목적어가 앞의 a defense이므로 uses는 맞다. ② lizards를 선행사로 하는 주격 관계대명사 which 뒤에 cannot produce가 이어지므로 맞다. ③ Those가 막히는 대상이므로 수동태 are prevented from -ing가 맞다. ⑤ 선행사 없이 주어가 되는 명사절을 이끌고 matters의 주어 역할을 하므로 What이 맞다."
+  },
+  "writing": [
+   {
+    "ko": "이것은 장난감이 아니라 진짜 도구이다.",
+    "hint": "not A but B",
+    "answer": "This is not a toy but a real tool.",
+    "long": false
+   },
+   {
+    "ko": "눈이 많이 와서 우리는 집을 나서지 못했다.",
+    "hint": "prevent A from -ing",
+    "answer": "The heavy snow prevented us from leaving the house.",
+    "long": false
+   },
+   {
+    "ko": "내가 가장 필요한 것은 충분한 잠이다.",
+    "hint": "관계대명사 what",
+    "answer": "What I need most is enough sleep.",
+    "long": false
+   },
+   {
+    "ko": "온도 조절 장치를 높이는 것은, 방이 충분히 따뜻해지지 않는 한, 에너지를 낭비하는 일이 될 수 있다.",
+    "hint": "동명사 주어 / unless절 / 수일치",
+    "answer": "Turning up the thermostat can waste energy unless the room really needs to become warmer.",
+    "long": true
+   },
+   {
+    "ko": "일부 곤충은 체내에서 열을 만들지 못하지만, 햇볕이 드는 곳으로 이동해 몸을 데운다.",
+    "hint": "주어 + , which ~ / 동사 / 목적 부정사",
+    "answer": "Some insects, which cannot make heat inside their bodies, move to sunny places to warm themselves.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고3",
+  "category": "생물·의학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-12"
  }
 ];
