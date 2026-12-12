@@ -8362,5 +8362,1514 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-12"
+ },
+ {
+  "title": "The Scarcity Spell",
+  "passage": [
+   "When a store offers a discount that lasts only for a weekend, shoppers who would normally compare prices carefully often rush to buy, because the fear of missing out on a bargain quickly replaces their calm judgment.",
+   "Economists call this reaction the scarcity effect, a tendency to assign greater value to anything that seems limited in supply, regardless of whether we truly need it.",
+   "Marketers know that what makes a product attractive is not its actual quality but the impression that only a few people will be able to own it.",
+   "That is why labels such as \"limited edition\" or \"only three left\" appear so often, and why they can be a potent tool for raising prices without improving anything about the product itself.",
+   "However, buyers who pause for a moment to ask whether they would still want the item if it were available all year are far less likely to accumulate things they do not need.",
+   "Understanding that scarcity is often created by sellers rather than found in nature allows consumers to protect their money, making wiser decisions even when a sale seems too good to miss."
+  ],
+  "translation": [
+   "가게가 주말 동안만 지속되는 할인을 제공하면, 평소에는 가격을 꼼꼼히 비교하던 쇼핑객들도 흔히 서둘러 구매하는데, 좋은 조건을 놓칠지 모른다는 두려움이 침착한 판단력을 금세 대체하기 때문이다.",
+   "경제학자들은 이러한 반응을 희소성 효과라고 부르는데, 이는 우리가 정말 필요한지와 상관없이 공급이 제한된 것처럼 보이는 모든 것에 더 큰 가치를 부여하는 경향이다.",
+   "마케터들은 제품을 매력적으로 만드는 것이 그 제품의 실제 품질이 아니라 소수의 사람만이 그것을 소유할 수 있을 것이라는 인상임을 알고 있다.",
+   "그것이 '한정판'이나 '3개 남음' 같은 문구가 그토록 자주 나타나는 이유이며, 또한 그런 문구가 제품 자체는 전혀 개선하지 않고도 가격을 올리는 강력한 도구가 될 수 있는 이유이다.",
+   "하지만 잠시 멈춰 그 물건이 일 년 내내 구할 수 있는 것이라도 여전히 갖고 싶을지 자문해 보는 구매자는 필요하지 않은 물건을 쌓아 둘 가능성이 훨씬 낮다.",
+   "희소성이 자연에서 발견되는 것이 아니라 흔히 판매자에 의해 만들어진다는 것을 이해하면 소비자는 자신의 돈을 지킬 수 있고, 세일이 놓치기에 너무 좋아 보일 때조차 더 현명한 결정을 내릴 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "potent",
+    "m": "강력한, 효과가 큰",
+    "adv": true,
+    "form": "potent",
+    "ex": "A kind word can be a potent medicine.",
+    "exKo": "친절한 말 한마디는 강력한 약이 될 수 있다."
+   },
+   {
+    "w": "accumulate",
+    "m": "쌓다, 축적하다",
+    "adv": true,
+    "form": "accumulate",
+    "ex": "Dust began to accumulate on my old desk.",
+    "exKo": "내 낡은 책상 위에 먼지가 쌓이기 시작했다."
+   },
+   {
+    "w": "assign",
+    "m": "부여하다, 배정하다",
+    "adv": true,
+    "form": "assign",
+    "ex": "Our teacher will assign a new seat to everyone.",
+    "exKo": "선생님이 모두에게 새 자리를 배정해 주실 것이다."
+   },
+   {
+    "w": "rush to V",
+    "m": "서둘러 ~하다",
+    "ex": "Many students rush to the cafeteria at noon.",
+    "exKo": "많은 학생들이 정오에 서둘러 식당으로 간다."
+   },
+   {
+    "w": "miss out on ~",
+    "m": "~을 놓치다",
+    "ex": "I didn't want to miss out on the trip.",
+    "exKo": "나는 그 여행을 놓치고 싶지 않았다."
+   },
+   {
+    "w": "regardless of ~",
+    "m": "~와 상관없이",
+    "ex": "Everyone can join, regardless of age.",
+    "exKo": "나이와 상관없이 누구나 참여할 수 있다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신에",
+    "ex": "She chose to walk rather than take a bus.",
+    "exKo": "그녀는 버스를 타는 대신 걷기로 했다."
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 높다",
+    "ex": "It is likely to rain this afternoon.",
+    "exKo": "오늘 오후에 비가 올 가능성이 높다."
+   },
+   {
+    "w": "allow A to V",
+    "m": "A가 ~하도록 허용하다",
+    "ex": "My parents allow me to use the phone after dinner.",
+    "exKo": "부모님은 내가 저녁 식사 후에 휴대폰을 쓰도록 허락하신다."
+   },
+   {
+    "w": "scarcity",
+    "m": "희소성, 부족",
+    "ex": "Water scarcity is a serious problem in some places.",
+    "exKo": "물 부족은 일부 지역에서 심각한 문제이다."
+   },
+   {
+    "w": "judgment",
+    "m": "판단(력)",
+    "ex": "Good judgment comes from learning from mistakes.",
+    "exKo": "좋은 판단력은 실수에서 배우는 데서 나온다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "store",
+    "m": "가게"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "discount",
+    "m": "할인"
+   },
+   {
+    "w": "last",
+    "m": "지속되다"
+   },
+   {
+    "w": "weekend",
+    "m": "주말"
+   },
+   {
+    "w": "shopper",
+    "m": "쇼핑객"
+   },
+   {
+    "w": "normally",
+    "m": "평소에"
+   },
+   {
+    "w": "compare",
+    "m": "비교하다"
+   },
+   {
+    "w": "carefully",
+    "m": "꼼꼼히"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "bargain",
+    "m": "싼 물건, 좋은 조건"
+   },
+   {
+    "w": "quickly",
+    "m": "금세"
+   },
+   {
+    "w": "replace",
+    "m": "대체하다"
+   },
+   {
+    "w": "calm",
+    "m": "침착한"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "reaction",
+    "m": "반응"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "tendency",
+    "m": "경향"
+   },
+   {
+    "w": "value",
+    "m": "가치"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "limited",
+    "m": "제한된"
+   },
+   {
+    "w": "supply",
+    "m": "공급"
+   },
+   {
+    "w": "truly",
+    "m": "정말로"
+   },
+   {
+    "w": "marketer",
+    "m": "마케터"
+   },
+   {
+    "w": "product",
+    "m": "제품"
+   },
+   {
+    "w": "attractive",
+    "m": "매력적인"
+   },
+   {
+    "w": "actual",
+    "m": "실제의"
+   },
+   {
+    "w": "quality",
+    "m": "품질"
+   },
+   {
+    "w": "impression",
+    "m": "인상"
+   },
+   {
+    "w": "own",
+    "m": "소유하다"
+   },
+   {
+    "w": "label",
+    "m": "문구, 라벨"
+   },
+   {
+    "w": "edition",
+    "m": "판"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "raise",
+    "m": "올리다"
+   },
+   {
+    "w": "improve",
+    "m": "개선하다"
+   },
+   {
+    "w": "itself",
+    "m": "그 자체"
+   },
+   {
+    "w": "buyer",
+    "m": "구매자"
+   },
+   {
+    "w": "moment",
+    "m": "잠깐, 순간"
+   },
+   {
+    "w": "item",
+    "m": "물품"
+   },
+   {
+    "w": "available",
+    "m": "구할 수 있는"
+   },
+   {
+    "w": "consumer",
+    "m": "소비자"
+   },
+   {
+    "w": "seller",
+    "m": "판매자"
+   },
+   {
+    "w": "nature",
+    "m": "자연"
+   },
+   {
+    "w": "protect",
+    "m": "지키다"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "sale",
+    "m": "세일, 판매"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "what절이 주어 (관계대명사 what)",
+    "sentence": "what makes a product attractive is not its actual quality",
+    "explain": "what은 '~하는 것'이라는 뜻의 명사절을 이끌어 문장의 주어가 됩니다. what makes a product attractive 전체가 하나의 주어이므로 뒤의 동사 is와 연결해 읽으세요. what절은 단수 취급합니다.",
+    "ex": "What helps me relax is listening to music.",
+    "exKo": "내가 긴장을 푸는 데 도움이 되는 것은 음악을 듣는 것이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "is not its actual quality but the impression that only a few people will be able to own it",
+    "explain": "'A가 아니라 B'라는 뜻으로, A와 B는 문법적으로 같은 형태(여기서는 명사구)입니다. 강조되는 것은 B입니다. 뒤의 that절은 impression의 내용을 설명하는 동격절입니다.",
+    "ex": "Success comes not from luck but from steady effort.",
+    "exKo": "성공은 운이 아니라 꾸준한 노력에서 나온다."
+   },
+   {
+    "point": "regardless of whether ~",
+    "sentence": "regardless of whether we truly need it",
+    "explain": "regardless of는 전치사구이므로 뒤에 명사(구/절)가 옵니다. whether절이 명사절로 와서 '~인지 아닌지와 상관없이'라는 뜻이 됩니다.",
+    "ex": "We will play regardless of whether it rains.",
+    "exKo": "우리는 비가 오든 안 오든 경기를 할 것이다."
+   },
+   {
+    "point": "가정법 과거 (if + 과거형 were)",
+    "sentence": "if it were available all year",
+    "explain": "현재 사실과 반대되거나 실제로는 그렇지 않은 상황을 가정할 때 if절에 과거형을 쓰며, be동사는 주어와 상관없이 were를 쓰는 것이 원칙입니다. 여기서는 whether ... would still want와 함께 쓰여 '만약 ~라면 여전히 원할까?'를 묻습니다.",
+    "ex": "If I were taller, I would join the team.",
+    "exKo": "내가 키가 더 크다면 그 팀에 들어갈 텐데."
+   },
+   {
+    "point": "분사구문 (동시 동작·결과)",
+    "sentence": "allows consumers to protect their money, making wiser decisions even when a sale seems too good to miss",
+    "explain": "콤마 뒤의 making은 '그리고 ~하면서'의 의미를 나타내는 분사구문으로, 앞 절의 동작과 함께 일어나는 일을 덧붙입니다. 주어는 앞 문장의 consumers와 같습니다.",
+    "ex": "He sat by the window, reading a book.",
+    "exKo": "그는 책을 읽으며 창가에 앉아 있었다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "주말에만 하는 할인은 평소 가격을 꼼꼼히 비교하는 쇼핑객도 서둘러 사게 만들 수 있다.",
+    "희소성 효과란 공급이 제한된 것처럼 보이는 것에 더 큰 가치를 두는 경향이다.",
+    "마케터들은 제품을 매력적으로 만드는 것이 실제 품질이라고 알고 있다.",
+    "'한정판' 같은 문구는 제품을 개선하지 않고도 가격을 올리는 수단이 될 수 있다.",
+    "일 년 내내 살 수 있어도 갖고 싶을지 자문하는 구매자는 불필요한 물건을 덜 쌓는다."
+   ],
+   "answer": 2,
+   "explain": "세 번째 문장에서 제품을 매력적으로 만드는 것은 실제 품질이 아니라(not its actual quality) 소수만 소유할 수 있다는 인상(but the impression ...)이라고 했으므로 ③은 글의 내용과 일치하지 않는다. ①은 첫 문장, ②는 둘째 문장, ④는 넷째 문장, ⑤는 다섯째 문장과 일치한다."
+  },
+  "writing": [
+   {
+    "ko": "그가 무엇을 사든 상관없이 나는 놀라지 않을 것이다.",
+    "hint": "regardless of + what절",
+    "answer": "I won't be surprised regardless of what he buys.",
+    "long": false
+   },
+   {
+    "ko": "나를 행복하게 만드는 것은 돈이 아니라 가족이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What makes me happy is not money but my family.",
+    "long": false
+   },
+   {
+    "ko": "내가 너라면 그 가방을 사지 않을 텐데.",
+    "hint": "가정법 과거",
+    "answer": "If I were you, I wouldn't buy that bag.",
+    "long": false
+   },
+   {
+    "ko": "할인 기간이 짧다는 것을 아는 소비자는 서둘러 결정하는 경향이 있고, 그 결과 종종 필요하지 않은 물건을 산다.",
+    "hint": "주어(소비자 + 관계사절) / 동사 / , and as a result ~ (분사구문 가능)",
+    "answer": "Consumers who know that the sale period is short tend to decide in a hurry, often buying things they do not need.",
+    "long": true
+   },
+   {
+    "ko": "잠시 멈춰 자신이 정말 그 물건을 필요로 하는지 생각해 보는 학생은 돈을 훨씬 더 현명하게 쓸 가능성이 높다.",
+    "hint": "주어(학생 + 관계사절) / be likely to V / whether절",
+    "answer": "Students who pause to think about whether they really need the item are far more likely to spend their money wisely.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When a store offers a discount that lasts only for a weekend, shoppers who would normally compare prices carefully often rush to buy, because the fear of missing out on a bargain quickly replaces their calm judgment.",
+    "chunks": [
+     {
+      "en": "When a store offers a discount",
+      "ko": "가게가 할인을 제공하면"
+     },
+     {
+      "en": "that lasts only for a weekend,",
+      "ko": "(그 할인은) 주말 동안만 지속되는"
+     },
+     {
+      "en": "shoppers who would normally compare prices carefully",
+      "ko": "평소에는 가격을 꼼꼼히 비교하는 쇼핑객들은"
+     },
+     {
+      "en": "often rush to buy,",
+      "ko": "흔히 서둘러 구매한다"
+     },
+     {
+      "en": "because the fear of missing out on a bargain",
+      "ko": "왜냐하면 좋은 조건을 놓칠지 모른다는 두려움이"
+     },
+     {
+      "en": "quickly replaces their calm judgment.",
+      "ko": "그들의 침착한 판단력을 금세 대체하기 때문이다."
+     }
+    ],
+    "core": "주어 shoppers (who would ... carefully) / 동사 rush / 이유절: 주어 the fear / 동사 replaces / 목적어 their calm judgment",
+    "tip": "When절이 주절 앞에 길게 오므로 콤마까지를 하나로 묶고, shoppers ... rush가 진짜 주어와 동사임을 먼저 잡으세요. who절은 shoppers를 꾸미는 괄호입니다."
+   },
+   {
+    "en": "That is why labels such as \"limited edition\" or \"only three left\" appear so often, and why they can be a potent tool for raising prices without improving anything about the product itself.",
+    "chunks": [
+     {
+      "en": "That is why",
+      "ko": "그것이 ~한 이유이다"
+     },
+     {
+      "en": "labels such as \"limited edition\" or \"only three left\"",
+      "ko": "'한정판'이나 '3개 남음' 같은 문구가"
+     },
+     {
+      "en": "appear so often,",
+      "ko": "그토록 자주 나타나는"
+     },
+     {
+      "en": "and why they can be a potent tool",
+      "ko": "그리고 그것들이 강력한 도구가 될 수 있는 (이유)"
+     },
+     {
+      "en": "for raising prices",
+      "ko": "가격을 올리는 데 있어"
+     },
+     {
+      "en": "without improving anything about the product itself.",
+      "ko": "제품 자체에 대해 아무것도 개선하지 않고도"
+     }
+    ],
+    "core": "주어 That / 동사 is / 보어 why절 2개 (why labels ... appear so often, why they can be a potent tool)",
+    "tip": "That is why ~는 '그것이 ~하는 이유다'입니다. and why가 두 번째 why절을 병렬로 이어 주는 것을 확인하고, for raising / without improving은 전치사 뒤 동명사로 읽으세요."
+   },
+   {
+    "en": "However, buyers who pause for a moment to ask whether they would still want the item if it were available all year are far less likely to accumulate things they do not need.",
+    "chunks": [
+     {
+      "en": "However, buyers who pause for a moment",
+      "ko": "하지만 잠시 멈추는 구매자들은"
+     },
+     {
+      "en": "to ask whether they would still want the item",
+      "ko": "그들이 그 물건을 여전히 원할지 자문하기 위해"
+     },
+     {
+      "en": "if it were available all year",
+      "ko": "만약 그것이 일 년 내내 구할 수 있다면"
+     },
+     {
+      "en": "are far less likely",
+      "ko": "가능성이 훨씬 낮다"
+     },
+     {
+      "en": "to accumulate things",
+      "ko": "물건을 쌓아 둘"
+     },
+     {
+      "en": "they do not need.",
+      "ko": "그들이 필요로 하지 않는"
+     }
+    ],
+    "core": "주어 buyers (who pause ...) / 동사 are / 보어 far less likely to accumulate things (목적격 관계대명사 생략)",
+    "tip": "주어 buyers와 동사 are 사이에 who절과 to부정사, whether절이 길게 끼어 있습니다. are가 나올 때까지를 모두 주어 부분으로 묶어 읽으세요."
+   },
+   {
+    "en": "Understanding that scarcity is often created by sellers rather than found in nature allows consumers to protect their money, making wiser decisions even when a sale seems too good to miss.",
+    "chunks": [
+     {
+      "en": "Understanding that scarcity is often created by sellers",
+      "ko": "희소성이 흔히 판매자에 의해 만들어진다는 것을 이해하는 것은"
+     },
+     {
+      "en": "rather than found in nature",
+      "ko": "자연에서 발견되는 것이 아니라"
+     },
+     {
+      "en": "allows consumers to protect their money,",
+      "ko": "소비자가 자신의 돈을 지키도록 해 준다,"
+     },
+     {
+      "en": "making wiser decisions",
+      "ko": "더 현명한 결정을 내리면서"
+     },
+     {
+      "en": "even when a sale seems too good to miss.",
+      "ko": "세일이 놓치기에 너무 좋아 보일 때조차"
+     }
+    ],
+    "core": "주어 Understanding that ... / 동사 allows / 목적어 consumers / 목적보어 to protect their money / 분사구문 making wiser decisions",
+    "tip": "Understanding부터 nature까지가 하나의 동명사 주어이고, 진짜 동사는 allows입니다. 뒤의 making은 분사구문으로 '~하면서'로 이어서 읽으세요."
+   }
+  ],
+  "level": "고1",
+  "category": "경제·경영",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-13"
+ },
+ {
+  "title": "Fairness Is Not Sameness",
+  "passage": [
+   "Imagine a teacher who gives every student exactly the same amount of help.",
+   "At first, this seems perfectly fair, since no one receives special treatment.",
+   "However, a student who already understands the lesson gains little, while a student who is struggling remains lost.",
+   "Philosophers have long noticed that treating everyone identically does not always produce a just result.",
+   "Aristotle argued that equals should be treated equally, but that unequal cases call for unequal treatment in proportion to their differences.",
+   "In other words, justice depends on whether the differences between people are relevant to the situation.",
+   "A runner with a broken leg should not be forced to race at the same starting line as everyone else.",
+   "Yet this does not mean that we may favor anyone we like.",
+   "The differences we consider must be relevant ones, such as need or effort, not personal friendship or appearance.",
+   "Fairness, then, is not about giving everyone the same thing but about giving each person what he or she reasonably deserves.",
+   "If we disregard this distinction, we may call a rule fair simply because it is easy to apply.",
+   "A truly fair community must therefore ask not merely whether a rule is equal, but whether it is right for the people it affects."
+  ],
+  "translation": [
+   "모든 학생에게 정확히 똑같은 양의 도움을 주는 교사를 상상해 보라.",
+   "처음에는 아무도 특별 대우를 받지 않으므로 이것이 완벽하게 공정해 보인다.",
+   "그러나 이미 수업을 이해한 학생은 얻는 것이 거의 없는 반면, 어려움을 겪는 학생은 여전히 길을 잃은 채로 남는다.",
+   "철학자들은 모든 사람을 동일하게 대하는 것이 항상 정의로운 결과를 낳는 것은 아니라는 점을 오래전부터 알아차려 왔다.",
+   "아리스토텔레스는 같은 사람들은 동등하게 대우받아야 하지만, 서로 다른 경우에는 그 차이에 비례하여 다른 대우가 필요하다고 주장했다.",
+   "다시 말해, 정의는 사람들 사이의 차이가 그 상황과 관련이 있는지에 달려 있다.",
+   "다리가 부러진 주자가 다른 모든 사람과 같은 출발선에서 달리도록 강요받아서는 안 된다.",
+   "하지만 이것이 우리가 좋아하는 누구든 편들어도 된다는 뜻은 아니다.",
+   "우리가 고려하는 차이는 개인적인 친분이나 외모가 아니라 필요나 노력 같은 관련 있는 것이어야 한다.",
+   "그러므로 공정함이란 모두에게 같은 것을 주는 것이 아니라, 각 사람이 합당하게 받을 만한 것을 주는 것이다.",
+   "이 구별을 무시하면, 단지 적용하기 쉽다는 이유로 어떤 규칙을 공정하다고 부르게 될 수도 있다.",
+   "따라서 진정으로 공정한 공동체는 규칙이 평등한지뿐만 아니라 그것이 영향을 받는 사람들에게 옳은지를 물어야 한다."
+  ],
+  "vocab": [
+   {
+    "w": "disregard",
+    "m": "무시하다",
+    "adv": true,
+    "form": "disregard",
+    "ex": "Please don't disregard the safety rules at school.",
+    "exKo": "학교에서 안전 규칙을 무시하지 마세요."
+   },
+   {
+    "w": "proportion",
+    "m": "비율, 비례",
+    "adv": true,
+    "form": "proportion",
+    "ex": "A large proportion of students walk to school.",
+    "exKo": "학생들 중 많은 비율이 걸어서 등교한다."
+   },
+   {
+    "w": "relevant",
+    "m": "관련 있는",
+    "adv": true,
+    "form": "relevant",
+    "ex": "Only relevant facts should go in your essay.",
+    "exKo": "관련 있는 사실만 에세이에 넣어야 한다."
+   },
+   {
+    "w": "call for ~",
+    "m": "~을 필요로 하다, 요구하다",
+    "ex": "This hard problem calls for careful thinking.",
+    "exKo": "이 어려운 문제는 신중한 생각을 요구한다."
+   },
+   {
+    "w": "in proportion to ~",
+    "m": "~에 비례하여",
+    "ex": "Your grade rises in proportion to your effort.",
+    "exKo": "성적은 노력에 비례해서 오른다."
+   },
+   {
+    "w": "in other words",
+    "m": "다시 말해",
+    "ex": "He is shy; in other words, he rarely speaks.",
+    "exKo": "그는 수줍음이 많다. 다시 말해 거의 말을 하지 않는다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Our picnic depends on tomorrow's weather.",
+    "exKo": "우리 소풍은 내일 날씨에 달려 있다."
+   },
+   {
+    "w": "be forced to V",
+    "m": "어쩔 수 없이 ~하다",
+    "ex": "We were forced to stay inside because of rain.",
+    "exKo": "우리는 비 때문에 어쩔 수 없이 안에 있었다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I enjoy sports such as soccer and tennis.",
+    "exKo": "나는 축구와 테니스 같은 운동을 즐긴다."
+   },
+   {
+    "w": "be about ~",
+    "m": "~에 관한 것이다",
+    "ex": "This movie is about friendship and courage.",
+    "exKo": "이 영화는 우정과 용기에 관한 것이다."
+   },
+   {
+    "w": "deserve",
+    "m": "~을 받을 만하다",
+    "ex": "You deserve a rest after the exam.",
+    "exKo": "너는 시험 후에 쉴 자격이 있다."
+   },
+   {
+    "w": "favor",
+    "m": "편들다, 선호하다",
+    "ex": "A good referee never favors one team.",
+    "exKo": "좋은 심판은 어느 한 팀도 편들지 않는다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "exactly",
+    "m": "정확히"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "perfectly",
+    "m": "완벽하게"
+   },
+   {
+    "w": "fair",
+    "m": "공정한"
+   },
+   {
+    "w": "receive",
+    "m": "받다"
+   },
+   {
+    "w": "special",
+    "m": "특별한"
+   },
+   {
+    "w": "treatment",
+    "m": "대우"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "lesson",
+    "m": "수업"
+   },
+   {
+    "w": "gain",
+    "m": "얻다"
+   },
+   {
+    "w": "struggle",
+    "m": "어려움을 겪다"
+   },
+   {
+    "w": "remain",
+    "m": "남아 있다"
+   },
+   {
+    "w": "lost",
+    "m": "길을 잃은"
+   },
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "treat",
+    "m": "대하다"
+   },
+   {
+    "w": "identically",
+    "m": "동일하게"
+   },
+   {
+    "w": "produce",
+    "m": "낳다"
+   },
+   {
+    "w": "just",
+    "m": "정의로운"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "equal",
+    "m": "동등한"
+   },
+   {
+    "w": "unequal",
+    "m": "불평등한"
+   },
+   {
+    "w": "case",
+    "m": "경우"
+   },
+   {
+    "w": "difference",
+    "m": "차이"
+   },
+   {
+    "w": "justice",
+    "m": "정의"
+   },
+   {
+    "w": "situation",
+    "m": "상황"
+   },
+   {
+    "w": "runner",
+    "m": "주자"
+   },
+   {
+    "w": "broken",
+    "m": "부러진"
+   },
+   {
+    "w": "race",
+    "m": "달리다, 경주하다"
+   },
+   {
+    "w": "starting line",
+    "m": "출발선"
+   },
+   {
+    "w": "consider",
+    "m": "고려하다"
+   },
+   {
+    "w": "need",
+    "m": "필요"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "personal",
+    "m": "개인적인"
+   },
+   {
+    "w": "friendship",
+    "m": "친분, 우정"
+   },
+   {
+    "w": "appearance",
+    "m": "외모"
+   },
+   {
+    "w": "fairness",
+    "m": "공정함"
+   },
+   {
+    "w": "reasonably",
+    "m": "합당하게"
+   },
+   {
+    "w": "distinction",
+    "m": "구별"
+   },
+   {
+    "w": "rule",
+    "m": "규칙"
+   },
+   {
+    "w": "simply",
+    "m": "단지"
+   },
+   {
+    "w": "apply",
+    "m": "적용하다"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "affect",
+    "m": "영향을 미치다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "that절 목적어의 병렬 (argued that A, but that B)",
+    "sentence": "Aristotle argued that equals should be treated equally, but that unequal cases call for unequal treatment",
+    "explain": "argue 뒤의 that절이 두 개 병렬되어 있습니다. but 뒤에 that을 다시 써서 두 번째 that절이 시작됨을 보여 줍니다. 각 that절 안에서 주어와 동사를 따로 찾으세요.",
+    "ex": "She said that she was tired, but that she would come.",
+    "exKo": "그녀는 피곤하지만 오겠다고 말했다."
+   },
+   {
+    "point": "depend on + whether절",
+    "sentence": "justice depends on whether the differences between people are relevant to the situation",
+    "explain": "전치사 on 뒤에는 whether절이 명사절로 올 수 있습니다. 'whether ~인지 아닌지'로 해석하며, 전치사 뒤에는 that절을 쓸 수 없다는 점도 기억하세요.",
+    "ex": "Our plan depends on whether the weather is good.",
+    "exKo": "우리 계획은 날씨가 좋은지에 달려 있다."
+   },
+   {
+    "point": "수동태 조동사 + not be forced to V",
+    "sentence": "A runner with a broken leg should not be forced to race",
+    "explain": "should not be p.p.는 '~되어서는 안 된다'는 뜻의 조동사 수동태입니다. be forced to V는 '억지로 ~하게 되다'입니다. 주어 A runner 뒤의 with a broken leg는 주어를 꾸미는 수식어입니다.",
+    "ex": "Children should not be left alone at night.",
+    "exKo": "아이들은 밤에 혼자 남겨져서는 안 된다."
+   },
+   {
+    "point": "관계대명사 what (선행사 포함)",
+    "sentence": "giving each person what he or she reasonably deserves",
+    "explain": "what은 the thing which의 뜻으로, 앞에 선행사 없이 '~하는 것'이라는 명사절을 만듭니다. what 뒤에는 목적어가 빠진 불완전한 절이 와서 deserves의 목적어 역할을 합니다.",
+    "ex": "Please give him what he asked for.",
+    "exKo": "그가 요청한 것을 그에게 주세요."
+   },
+   {
+    "point": "not merely A but (also) B 병렬",
+    "sentence": "ask not merely whether a rule is equal, but whether it is right for the people it affects",
+    "explain": "'A뿐만 아니라 B도'라는 뜻으로, A와 B 자리에 같은 형태(여기서는 whether절)가 옵니다. 필자가 강조하는 것은 B입니다. the people it affects는 목적격 관계대명사가 생략된 구조입니다.",
+    "ex": "He cares not merely about grades but about learning.",
+    "exKo": "그는 성적뿐만 아니라 배움도 중요하게 여긴다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "공정한 사회를 위해서는 모든 사람에게 예외 없이 같은 규칙을 적용해야 한다.",
+    "관계가 가까운 사람의 사정을 우선 고려하는 것이 현실적인 공정함이다.",
+    "규칙은 적용하기 쉬울수록 더 공정하므로 단순하게 만들어야 한다.",
+    "공정함은 같은 대우가 아니라 상황과 관련 있는 차이를 고려한 합당한 대우에서 나온다.",
+    "철학자들의 주장은 현실의 교육 문제에 적용하기 어려우므로 따를 필요가 없다."
+   ],
+   "answer": 3,
+   "explain": "필자는 모두를 똑같이 대하는 것이 항상 정의로운 것은 아니며, 필요와 노력 같은 관련 있는 차이에 따라 각자가 받을 만한 것을 주는 것이 공정하다고 말한다(Fairness ... what he or she deserves). ①은 필자가 비판하는 입장이고, ②는 친분을 기준으로 삼지 말라는 내용과 반대이며, ③은 규칙이 쉽다는 이유만으로 공정하다고 부르는 것을 경계한 내용과 반대이다. ⑤는 글에서 언급되지 않았다."
+  },
+  "writing": [
+   {
+    "ko": "우리의 여행은 날씨가 좋은지에 달려 있다.",
+    "hint": "depend on + whether절",
+    "answer": "Our trip depends on whether the weather is good.",
+    "long": false
+   },
+   {
+    "ko": "그 아이는 도움이 필요하다는 것을 인정하기를 강요받아서는 안 된다.",
+    "hint": "should not be forced to V",
+    "answer": "The child should not be forced to admit needing help.",
+    "long": false
+   },
+   {
+    "ko": "내가 원하는 것은 돈이 아니라 시간이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What I want is not money but time.",
+    "long": false
+   },
+   {
+    "ko": "좋은 교사는 학생들이 같은 점수를 받는지가 아니라 각자가 충분히 배우고 있는지를 묻는다.",
+    "hint": "주어 / ask not whether A but whether B / each + 단수",
+    "answer": "A good teacher asks not whether students get the same score, but whether each of them is learning enough.",
+    "long": true
+   },
+   {
+    "ko": "그녀는 친구가 말한 것을 이해하지 못했다고 인정했지만, 다시 설명해 달라고 요청하지는 않았다.",
+    "hint": "admitted that절 / , but 절 / what절",
+    "answer": "She admitted that she had not understood what her friend said, but she did not ask for another explanation.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "A truly fair community must therefore ask not merely whether a rule is equal, but whether it is right for the people it affects.",
+    "chunks": [
+     {
+      "en": "A truly fair community",
+      "ko": "진정으로 공정한 공동체는"
+     },
+     {
+      "en": "must therefore ask",
+      "ko": "따라서 물어야 한다"
+     },
+     {
+      "en": "not merely whether a rule is equal,",
+      "ko": "규칙이 평등한지뿐만 아니라"
+     },
+     {
+      "en": "but whether it is right",
+      "ko": "그것이 옳은지를"
+     },
+     {
+      "en": "for the people it affects.",
+      "ko": "그것이 영향을 미치는 사람들에게"
+     }
+    ],
+    "core": "주어 A truly fair community / 동사 must ask / 목적어 not merely whether ~ but whether ~ (whether절 2개)",
+    "tip": "not merely A but B 구조에서 A와 B가 모두 whether절임을 확인하세요. the people (that) it affects는 관계대명사가 생략된 것으로 괄호로 묶으세요."
+   },
+   {
+    "en": "Aristotle argued that equals should be treated equally, but that unequal cases call for unequal treatment in proportion to their differences.",
+    "chunks": [
+     {
+      "en": "Aristotle argued",
+      "ko": "아리스토텔레스는 주장했다"
+     },
+     {
+      "en": "that equals should be treated equally,",
+      "ko": "같은 사람들은 동등하게 대우받아야 한다고"
+     },
+     {
+      "en": "but that unequal cases",
+      "ko": "하지만 서로 다른 경우는"
+     },
+     {
+      "en": "call for unequal treatment",
+      "ko": "다른 대우를 필요로 한다고"
+     },
+     {
+      "en": "in proportion to their differences.",
+      "ko": "그 차이에 비례하여"
+     }
+    ],
+    "core": "주어 Aristotle / 동사 argued / 목적어 that절 2개 (equals should be treated equally / unequal cases call for unequal treatment)",
+    "tip": "but that에서 두 번째 that절이 시작되므로 argued의 목적어가 둘로 나뉨을 파악하세요. in proportion to ~는 앞 내용을 꾸미는 수식어입니다."
+   }
+  ],
+  "level": "고2",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-13"
+ },
+ {
+  "title": "The Ocean Remembers the Heat",
+  "passage": [
+   "Because water must absorb a remarkable amount of energy before its temperature rises even slightly, the oceans, which cover over seventy percent of Earth's surface, warm and cool far more slowly than land.",
+   "( ① ) A mundane sunny afternoon that sends a sand dune's surface to scorching heat may barely change the water a few meters offshore, which is why coastal towns enjoy milder days and nights than inland cities at the same latitude.",
+   "( ② ) Scientists describe this resistance to change as thermal inertia, a property that depends not on how hot the water currently is but on how much heat it can store per unit of mass.",
+   "( ③ ) Water can hold roughly four times as much heat as the same mass of dry air, and the top few meters of the oceans alone store as much energy as the entire atmosphere, forming a vast reservoir of heat.",
+   "( ④ ) Currents such as the Gulf Stream carry warm water thousands of kilometers toward the poles, releasing heat to the air along the way and keeping northwestern Europe far warmer than regions of Canada lying at similar latitudes.",
+   "( ⑤ ) The same capacity that softens daily weather also makes the climate slow to respond, since the oceans would keep absorbing heat for decades even if the atmosphere stopped warming tomorrow.",
+   "What makes this delay so important to policymakers is that a temperature measured at the surface today reflects emissions released years earlier, which explains the discrepancy between our actions and their visible effects.",
+   "Recognizing that the ocean is not a passive backdrop but an active partner in shaping climate allows us to interpret short-term changes cautiously and to plan for consequences that, however distant, are already built into the system."
+  ],
+  "translation": [
+   "물은 온도가 조금이라도 오르기 전에 놀랄 만큼 많은 에너지를 흡수해야 하기 때문에, 지구 표면의 70퍼센트 이상을 덮고 있는 바다는 육지보다 훨씬 더 천천히 따뜻해지고 식는다.",
+   "평범한 화창한 오후가 모래 언덕의 표면을 이글거리는 열기로 몰아가더라도 몇 미터 떨어진 바다의 물은 거의 변하지 않을 수 있으며, 이것이 바로 해안 도시가 같은 위도의 내륙 도시보다 낮과 밤이 더 온화한 이유이다.",
+   "과학자들은 이러한 변화에 대한 저항을 열관성이라고 설명하는데, 이는 물이 현재 얼마나 뜨거운지가 아니라 단위 질량당 얼마나 많은 열을 저장할 수 있는지에 달려 있는 성질이다.",
+   "물은 같은 질량의 건조한 공기보다 대략 네 배나 많은 열을 품을 수 있고, 바다의 위쪽 몇 미터만으로도 대기 전체만큼의 에너지를 저장하여 거대한 열의 저장고를 이룬다.",
+   "[그러나 이 거대한 저장고는 한곳에 가만히 머물러 있지만은 않는다.] 걸프 해류 같은 해류는 따뜻한 물을 수천 킬로미터 떨어진 극지방 쪽으로 실어 나르면서 그 길을 따라 대기에 열을 내보내고, 북서유럽이 비슷한 위도에 있는 캐나다 지역들보다 훨씬 따뜻하게 유지되도록 한다.",
+   "일상의 날씨를 누그러뜨리는 바로 그 능력은 기후가 반응하는 속도 또한 느리게 만드는데, 대기가 내일 당장 따뜻해지기를 멈추더라도 바다는 수십 년 동안 계속 열을 흡수할 것이기 때문이다.",
+   "이러한 지연이 정책 입안자들에게 그토록 중요한 까닭은 오늘 지표면에서 측정된 기온이 수년 전에 배출된 물질을 반영한다는 점이며, 이는 우리의 행동과 그 눈에 보이는 결과 사이의 불일치를 설명해 준다.",
+   "바다가 수동적인 배경이 아니라 기후를 형성하는 능동적인 동반자임을 인식하면 우리는 단기적인 변화를 신중하게 해석하고, 아무리 먼 미래의 일이라 해도 이미 체계 안에 내장되어 있는 결과에 대비할 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach good habits.",
+    "exKo": "평범한 집안일도 좋은 습관을 가르쳐 줄 수 있다."
+   },
+   {
+    "w": "discrepancy",
+    "m": "불일치, 차이",
+    "adv": true,
+    "form": "discrepancy",
+    "ex": "There was a discrepancy between the two scores.",
+    "exKo": "두 점수 사이에 불일치가 있었다."
+   },
+   {
+    "w": "scorching",
+    "m": "몹시 뜨거운, 타는 듯한",
+    "adv": true,
+    "form": "scorching",
+    "ex": "We stayed inside during the scorching afternoon.",
+    "exKo": "우리는 타는 듯이 더운 오후에 실내에 머물렀다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Your result depends on how hard you try.",
+    "exKo": "결과는 네가 얼마나 열심히 노력하느냐에 달려 있다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I love sweet snacks such as cookies.",
+    "exKo": "나는 쿠키 같은 달콤한 간식을 아주 좋아한다."
+   },
+   {
+    "w": "in part",
+    "m": "부분적으로, 어느 정도",
+    "ex": "My success was due in part to luck.",
+    "exKo": "나의 성공은 어느 정도 운 덕분이었다."
+   },
+   {
+    "w": "keep -ing",
+    "m": "계속 ~하다",
+    "ex": "The baby kept crying all night.",
+    "exKo": "아기가 밤새 계속 울었다."
+   },
+   {
+    "w": "plan for ~",
+    "m": "~에 대비하다, ~을 계획하다",
+    "ex": "We should plan for the exam early.",
+    "exKo": "우리는 시험을 일찍부터 대비해야 한다."
+   },
+   {
+    "w": "allow A to V",
+    "m": "A가 ~하도록 허용하다",
+    "ex": "The rule allows students to use phones at lunch.",
+    "exKo": "그 규칙은 학생들이 점심시간에 휴대폰을 쓰도록 허용한다."
+   },
+   {
+    "w": "as much A as B",
+    "m": "B만큼 많은 A",
+    "ex": "I drank as much water as he did.",
+    "exKo": "나는 그가 마신 만큼 많은 물을 마셨다."
+   },
+   {
+    "w": "reservoir",
+    "m": "저장고, 저수지",
+    "ex": "The city gets its water from a large reservoir.",
+    "exKo": "그 도시는 큰 저수지에서 물을 얻는다."
+   },
+   {
+    "w": "inertia",
+    "m": "관성, 변화에 대한 저항",
+    "ex": "Inertia makes a heavy cart hard to stop.",
+    "exKo": "관성 때문에 무거운 수레는 멈추기 어렵다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "absorb",
+    "m": "흡수하다"
+   },
+   {
+    "w": "remarkable",
+    "m": "놀랄 만한"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "temperature",
+    "m": "온도"
+   },
+   {
+    "w": "slightly",
+    "m": "조금"
+   },
+   {
+    "w": "ocean",
+    "m": "바다, 해양"
+   },
+   {
+    "w": "cover",
+    "m": "덮다"
+   },
+   {
+    "w": "surface",
+    "m": "표면"
+   },
+   {
+    "w": "slowly",
+    "m": "천천히"
+   },
+   {
+    "w": "sunny",
+    "m": "화창한"
+   },
+   {
+    "w": "afternoon",
+    "m": "오후"
+   },
+   {
+    "w": "dune",
+    "m": "모래 언덕"
+   },
+   {
+    "w": "heat",
+    "m": "열"
+   },
+   {
+    "w": "barely",
+    "m": "거의 ~않다"
+   },
+   {
+    "w": "offshore",
+    "m": "앞바다에"
+   },
+   {
+    "w": "coastal",
+    "m": "해안의"
+   },
+   {
+    "w": "mild",
+    "m": "온화한"
+   },
+   {
+    "w": "inland",
+    "m": "내륙의"
+   },
+   {
+    "w": "latitude",
+    "m": "위도"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "describe",
+    "m": "설명하다"
+   },
+   {
+    "w": "resistance",
+    "m": "저항"
+   },
+   {
+    "w": "thermal",
+    "m": "열의"
+   },
+   {
+    "w": "property",
+    "m": "성질"
+   },
+   {
+    "w": "currently",
+    "m": "현재"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "unit",
+    "m": "단위"
+   },
+   {
+    "w": "mass",
+    "m": "질량"
+   },
+   {
+    "w": "roughly",
+    "m": "대략"
+   },
+   {
+    "w": "entire",
+    "m": "전체의"
+   },
+   {
+    "w": "atmosphere",
+    "m": "대기"
+   },
+   {
+    "w": "vast",
+    "m": "거대한"
+   },
+   {
+    "w": "current",
+    "m": "해류"
+   },
+   {
+    "w": "carry",
+    "m": "실어 나르다"
+   },
+   {
+    "w": "pole",
+    "m": "극지방"
+   },
+   {
+    "w": "release",
+    "m": "내보내다"
+   },
+   {
+    "w": "capacity",
+    "m": "능력"
+   },
+   {
+    "w": "soften",
+    "m": "누그러뜨리다"
+   },
+   {
+    "w": "climate",
+    "m": "기후"
+   },
+   {
+    "w": "respond",
+    "m": "반응하다"
+   },
+   {
+    "w": "decade",
+    "m": "십 년"
+   },
+   {
+    "w": "delay",
+    "m": "지연"
+   },
+   {
+    "w": "policymaker",
+    "m": "정책 입안자"
+   },
+   {
+    "w": "measure",
+    "m": "측정하다"
+   },
+   {
+    "w": "reflect",
+    "m": "반영하다"
+   },
+   {
+    "w": "emission",
+    "m": "배출(물)"
+   },
+   {
+    "w": "visible",
+    "m": "눈에 보이는"
+   },
+   {
+    "w": "effect",
+    "m": "결과, 영향"
+   },
+   {
+    "w": "recognize",
+    "m": "인식하다"
+   },
+   {
+    "w": "passive",
+    "m": "수동적인"
+   },
+   {
+    "w": "backdrop",
+    "m": "배경"
+   },
+   {
+    "w": "active",
+    "m": "능동적인"
+   },
+   {
+    "w": "partner",
+    "m": "동반자"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   },
+   {
+    "w": "interpret",
+    "m": "해석하다"
+   },
+   {
+    "w": "cautiously",
+    "m": "신중하게"
+   },
+   {
+    "w": "consequence",
+    "m": "결과"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "system",
+    "m": "체계"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "긴 부사절 + 삽입된 관계절이 낀 주어",
+    "sentence": "Because water must absorb a remarkable amount of energy before its temperature rises even slightly, the oceans, which cover over seventy percent of Earth's surface, warm and cool far more slowly than land.",
+    "explain": "Because절이 주절 앞에 길게 오고, 주절의 주어 the oceans와 동사 warm and cool 사이에 which절이 삽입되어 있습니다. 콤마 사이의 which절은 괄호로 묶고 the oceans ... warm and cool을 먼저 연결해 읽으세요.",
+    "ex": "Because the road was closed, my uncle, who drives a bus, came late.",
+    "exKo": "도로가 폐쇄되어서 버스를 운전하는 삼촌이 늦게 왔다."
+   },
+   {
+    "point": "not A but B + 의문사절 병렬",
+    "sentence": "a property that depends not on how hot the water currently is but on how much heat it can store per unit of mass",
+    "explain": "not on A but on B 구조로 전치사 on 뒤에 의문사절 두 개가 병렬되어 있습니다. 강조되는 것은 B이며, 각 의문사절은 '의문사 + 주어 + 동사'의 간접의문문 어순임에 주의하세요.",
+    "ex": "It depends not on what you say but on how you say it.",
+    "exKo": "그것은 네가 무엇을 말하느냐가 아니라 어떻게 말하느냐에 달려 있다."
+   },
+   {
+    "point": "분사구문 (연속 동작·부연 설명)",
+    "sentence": "Currents such as the Gulf Stream carry warm water thousands of kilometers toward the poles, releasing heat to the air along the way and keeping northwestern Europe far warmer",
+    "explain": "콤마 뒤의 releasing ... and keeping ...은 '~하면서, 그리고 ~하게 하면서'라는 뜻의 분사구문 두 개가 and로 연결된 것입니다. 주절의 주어 Currents가 분사의 의미상 주어입니다.",
+    "ex": "She walked home, humming a song and carrying a bag.",
+    "exKo": "그녀는 노래를 흥얼거리고 가방을 들고서 집으로 걸어갔다."
+   },
+   {
+    "point": "What절 주어 + 보어 that절",
+    "sentence": "What makes this delay so important to policymakers is that a temperature measured at the surface today reflects emissions released years earlier",
+    "explain": "What makes ... policymakers 전체가 '~하게 만드는 것'이라는 주어이고, 동사는 is, 보어는 that절입니다. that절 안의 measured와 released는 앞 명사를 뒤에서 꾸미는 과거분사입니다.",
+    "ex": "What surprised me was that the shop had already closed.",
+    "exKo": "나를 놀라게 한 것은 그 가게가 이미 문을 닫았다는 점이었다."
+   },
+   {
+    "point": "문장 삽입 단서: This + however",
+    "sentence": "This vast reservoir, however, does not simply sit in one place.",
+    "explain": "주어진 문장의 This vast reservoir는 앞 문장에서 설명된 '거대한 열의 저장고'를 가리키고, however는 '저장되어 있지만 가만히 있지는 않다'는 반전을 만듭니다. 그래서 저장고를 언급한 문장 뒤, 해류가 열을 옮기는 내용 앞이 정답입니다.",
+    "ex": "This old bridge, however, is still strong enough to use.",
+    "exKo": "하지만 이 오래된 다리는 여전히 사용할 만큼 튼튼하다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "This vast reservoir, however, does not simply sit in one place.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "주어진 문장의 This vast reservoir는 ③ 뒤 문장 끝의 'a vast reservoir of heat'(거대한 열의 저장고)를 가리키므로 그 문장 뒤에 와야 하고, however 뒤에서 '가만히 있지 않고' 움직인다는 내용이 이어지려면 해류가 따뜻한 물을 극지방으로 실어 나른다는 ④ 뒤 문장과 연결된다. ①~③ 앞에는 아직 '저장고'가 언급되지 않아 This vast reservoir의 지시 대상이 없고, ⑤ 앞에 두면 해류 문장이 주어진 문장과 이어지지 못해 흐름이 끊긴다."
+  },
+  "writing": [
+   {
+    "ko": "그 결과는 네가 얼마나 연습하느냐에 달려 있다.",
+    "hint": "depend on + how절",
+    "answer": "The result depends on how much you practice.",
+    "long": false
+   },
+   {
+    "ko": "그가 가장 중요하게 여기는 것은 돈이 아니라 시간이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What he values most is not money but time.",
+    "long": false
+   },
+   {
+    "ko": "그 호수는 도시 전체만큼 많은 물을 저장하고 있다.",
+    "hint": "as much A as B",
+    "answer": "The lake holds as much water as the whole city uses.",
+    "long": false
+   },
+   {
+    "ko": "비록 눈에 보이지는 않지만, 우리가 오늘 내리는 결정은 수년 뒤의 삶에 영향을 주면서 우리의 미래를 형성한다.",
+    "hint": "주어(관계사절) / 동사 / 분사구문 (affecting)",
+    "answer": "The decisions we make today shape our future, affecting our lives for years even though their effects are not visible now.",
+    "long": true
+   },
+   {
+    "ko": "좋은 독자는 글이 말하는 것을 그대로 받아들이는 것이 아니라 그 이유를 스스로에게 묻고, 그렇게 함으로써 더 깊이 이해하게 된다.",
+    "hint": "주어 / not A but B / , which(또는 분사구문) ~",
+    "answer": "A good reader does not simply accept what a text says but asks why it says so, which leads to deeper understanding.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "( ② ) Scientists describe this resistance to change as thermal inertia, a property that depends not on how hot the water currently is but on how much heat it can store per unit of mass.",
+    "chunks": [
+     {
+      "en": "Scientists describe this resistance to change",
+      "ko": "과학자들은 변화에 대한 이러한 저항을 설명한다"
+     },
+     {
+      "en": "as thermal inertia,",
+      "ko": "열관성이라고"
+     },
+     {
+      "en": "a property that depends",
+      "ko": "하나의 성질인데, 그것은 달려 있다"
+     },
+     {
+      "en": "not on how hot the water currently is",
+      "ko": "물이 현재 얼마나 뜨거운지에 달린 것이 아니라"
+     },
+     {
+      "en": "but on how much heat it can store",
+      "ko": "얼마나 많은 열을 저장할 수 있는지에"
+     },
+     {
+      "en": "per unit of mass.",
+      "ko": "단위 질량당"
+     }
+    ],
+    "core": "주어 Scientists / 동사 describe / 목적어 this resistance to change / 목적보어 as thermal inertia (동격 a property that depends not on A but on B)",
+    "tip": "describe A as B 구조를 먼저 잡고, 콤마 뒤 a property는 thermal inertia를 설명하는 동격입니다. not on A but on B 안의 두 의문사절은 각각 통째로 묶어 읽으세요."
+   },
+   {
+    "en": "( ④ ) Currents such as the Gulf Stream carry warm water thousands of kilometers toward the poles, releasing heat to the air along the way and keeping northwestern Europe far warmer than regions of Canada lying at similar latitudes.",
+    "chunks": [
+     {
+      "en": "Currents such as the Gulf Stream",
+      "ko": "걸프 해류 같은 해류는"
+     },
+     {
+      "en": "carry warm water",
+      "ko": "따뜻한 물을 실어 나른다"
+     },
+     {
+      "en": "thousands of kilometers toward the poles,",
+      "ko": "극지방 쪽으로 수천 킬로미터"
+     },
+     {
+      "en": "releasing heat to the air along the way",
+      "ko": "그 길을 따라 대기에 열을 내보내면서"
+     },
+     {
+      "en": "and keeping northwestern Europe far warmer",
+      "ko": "그리고 북서유럽을 훨씬 더 따뜻하게 유지하면서"
+     },
+     {
+      "en": "than regions of Canada lying at similar latitudes.",
+      "ko": "비슷한 위도에 놓인 캐나다 지역들보다"
+     }
+    ],
+    "core": "주어 Currents / 동사 carry / 목적어 warm water / 분사구문 releasing ... and keeping ... (keep A 형용사)",
+    "tip": "carry의 목적어 warm water 뒤 thousands of kilometers는 거리를 나타내는 부사구입니다. 콤마 뒤 releasing과 keeping은 분사구문이고, lying at ~은 regions of Canada를 꾸밉니다."
+   },
+   {
+    "en": "What makes this delay so important to policymakers is that a temperature measured at the surface today reflects emissions released years earlier, which explains the discrepancy between our actions and their visible effects.",
+    "chunks": [
+     {
+      "en": "What makes this delay so important to policymakers",
+      "ko": "이러한 지연을 정책 입안자들에게 그토록 중요하게 만드는 것은"
+     },
+     {
+      "en": "is that a temperature measured at the surface today",
+      "ko": "오늘 지표면에서 측정된 기온이"
+     },
+     {
+      "en": "reflects emissions",
+      "ko": "배출된 물질을 반영한다는 점이다"
+     },
+     {
+      "en": "released years earlier,",
+      "ko": "수년 전에 내보내진"
+     },
+     {
+      "en": "which explains the discrepancy",
+      "ko": "그리고 이것이 불일치를 설명해 준다"
+     },
+     {
+      "en": "between our actions and their visible effects.",
+      "ko": "우리의 행동과 그 눈에 보이는 결과 사이의"
+     }
+    ],
+    "core": "주어 What makes this delay so important to policymakers / 동사 is / 보어 that절 (주어 a temperature / 동사 reflects / 목적어 emissions), which explains ~",
+    "tip": "What절 전체가 주어이고 is가 동사입니다. that절 안에서 measured ~ today는 temperature를, released ~는 emissions를 꾸미는 과거분사구입니다."
+   },
+   {
+    "en": "Recognizing that the ocean is not a passive backdrop but an active partner in shaping climate allows us to interpret short-term changes cautiously and to plan for consequences that, however distant, are already built into the system.",
+    "chunks": [
+     {
+      "en": "Recognizing that the ocean is not a passive backdrop",
+      "ko": "바다가 수동적인 배경이 아니라는 것을 인식하는 것은"
+     },
+     {
+      "en": "but an active partner in shaping climate",
+      "ko": "기후를 형성하는 능동적인 동반자임을"
+     },
+     {
+      "en": "allows us to interpret short-term changes cautiously",
+      "ko": "우리가 단기적인 변화를 신중하게 해석하도록 해 준다"
+     },
+     {
+      "en": "and to plan for consequences",
+      "ko": "그리고 결과에 대비하도록"
+     },
+     {
+      "en": "that, however distant,",
+      "ko": "아무리 먼 일이라 해도"
+     },
+     {
+      "en": "are already built into the system.",
+      "ko": "이미 체계 안에 내장되어 있는"
+     }
+    ],
+    "core": "주어 Recognizing that ... / 동사 allows / 목적어 us / 목적보어 to interpret ... and to plan ... (consequences that are already built ...)",
+    "tip": "Recognizing부터 climate까지가 동명사 주어이고 진짜 동사는 allows입니다. that, however distant, are에서 however distant는 삽입구이므로 괄호로 묶고 that ... are를 연결하세요."
+   }
+  ],
+  "level": "고3",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-13"
  }
 ];
