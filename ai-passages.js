@@ -9871,5 +9871,1570 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-13"
+ },
+ {
+  "title": "Borrowed Words, Living Language",
+  "passage": [
+   "Whenever two communities meet through trade, travel, or conquest, their languages inevitably exchange words, and many people worry that such borrowing will gradually damage the purity of the language they have inherited from their ancestors.",
+   "(A) What matters, then, is not where a word came from but whether people keep using it to express ideas that no existing word can capture in their daily conversations, their stories, and their songs. A language that refuses to welcome newcomers may preserve its past, yet it risks becoming unable to describe the changing world in which its speakers actually live, a world filled with new tools, customs, and feelings.",
+   "(B) However, historians of language, who have traced the origins of words for centuries, argue that this process is not a sign of decay but evidence of vitality. English, for example, which began as a small Germanic dialect, absorbed thousands of words from French after 1066 and later welcomed others from Latin, Arabic, and Hindi as its speakers traveled the world.",
+   "(C) Because of this long history of mixing, many words that speakers now regard as perfectly native, such as sugar or algebra, turn out to have been imported from distant lands. Nobody today feels that these words are foreign, since generations of daily use have made them an ordinary part of life."
+  ],
+  "translation": [
+   "두 공동체가 무역, 여행, 또는 정복을 통해 만날 때마다 그들의 언어는 필연적으로 단어를 주고받으며, 많은 사람들은 그러한 차용이 조상에게서 물려받은 언어의 순수성을 서서히 해칠 것이라고 걱정한다.",
+   "(A) 그렇다면 중요한 것은 단어가 어디에서 왔는가가 아니라 사람들이 기존의 어떤 단어로도 담아낼 수 없는 생각을 일상 대화와 이야기, 노래 속에서 표현하기 위해 그 단어를 계속 쓰는가이다. 새로 들어오는 것을 받아들이기를 거부하는 언어는 자신의 과거를 보존할 수는 있겠지만, 그 화자들이 실제로 살아가는 변화하는 세상, 즉 새로운 도구와 관습과 감정으로 가득한 세상을 묘사하지 못하게 될 위험이 있다.",
+   "(B) 그러나 수 세기 동안 단어의 기원을 추적해 온 언어 역사학자들은 이 과정이 쇠퇴의 징후가 아니라 활력의 증거라고 주장한다. 예를 들어 작은 게르만어 방언으로 시작한 영어는 1066년 이후 프랑스어에서 수천 개의 단어를 흡수했고, 이후 라틴어, 아랍어, 힌디어에서 온 화자들이 세계를 누비면서 다른 단어들도 받아들였다.",
+   "(C) 이렇게 오랫동안 섞여 온 역사 때문에, 화자들이 지금은 완전히 토박이 말이라고 여기는 sugar나 algebra 같은 많은 단어들이 사실은 먼 나라에서 들여온 것임이 드러난다. 오늘날 아무도 이 단어들을 외래어라고 느끼지 않는데, 수 세대에 걸친 일상적인 사용이 그 단어들을 삶의 평범한 일부로 만들었기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "inevitably",
+    "m": "필연적으로, 불가피하게",
+    "adv": true,
+    "form": "inevitably",
+    "ex": "If you skip practice, you will inevitably fall behind.",
+    "exKo": "연습을 빼먹으면 필연적으로 뒤처지게 된다."
+   },
+   {
+    "w": "vitality",
+    "m": "활력, 생명력",
+    "adv": true,
+    "form": "vitality",
+    "ex": "Fresh air gave the old town new vitality.",
+    "exKo": "신선한 공기가 그 오래된 마을에 새로운 활력을 주었다."
+   },
+   {
+    "w": "absorb",
+    "m": "흡수하다, 받아들이다",
+    "adv": true,
+    "form": "absorbed",
+    "ex": "Sponges absorb water very quickly.",
+    "exKo": "스펀지는 물을 아주 빨리 흡수한다."
+   },
+   {
+    "w": "preserve",
+    "m": "보존하다",
+    "ex": "We should preserve old photos in a safe place.",
+    "exKo": "우리는 오래된 사진을 안전한 곳에 보존해야 한다."
+   },
+   {
+    "w": "inherit",
+    "m": "물려받다",
+    "ex": "She inherited her love of music from her mother.",
+    "exKo": "그녀는 음악에 대한 사랑을 어머니에게서 물려받았다."
+   },
+   {
+    "w": "be a sign of ~",
+    "m": "~의 징후이다",
+    "ex": "A red face can be a sign of fever.",
+    "exKo": "붉은 얼굴은 열의 징후일 수 있다."
+   },
+   {
+    "w": "regard A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Many students regard math as a hard subject.",
+    "exKo": "많은 학생들이 수학을 어려운 과목으로 여긴다."
+   },
+   {
+    "w": "turn out to V",
+    "m": "~인 것으로 드러나다",
+    "ex": "The rumor turned out to be false.",
+    "exKo": "그 소문은 거짓인 것으로 드러났다."
+   },
+   {
+    "w": "refuse to V",
+    "m": "~하기를 거부하다",
+    "ex": "My brother refuses to eat vegetables.",
+    "exKo": "내 남동생은 채소 먹기를 거부한다."
+   },
+   {
+    "w": "risk -ing",
+    "m": "~할 위험이 있다",
+    "ex": "You risk missing the bus if you stay.",
+    "exKo": "머물면 버스를 놓칠 위험이 있다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "The key is not talent but effort.",
+    "exKo": "핵심은 재능이 아니라 노력이다."
+   },
+   {
+    "w": "dialect",
+    "m": "방언",
+    "ex": "Grandma speaks a dialect I rarely hear.",
+    "exKo": "할머니는 내가 거의 듣지 못하는 방언을 쓰신다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "trade",
+    "m": "무역"
+   },
+   {
+    "w": "travel",
+    "m": "여행"
+   },
+   {
+    "w": "conquest",
+    "m": "정복"
+   },
+   {
+    "w": "language",
+    "m": "언어"
+   },
+   {
+    "w": "exchange",
+    "m": "주고받다"
+   },
+   {
+    "w": "worry",
+    "m": "걱정하다"
+   },
+   {
+    "w": "borrowing",
+    "m": "차용"
+   },
+   {
+    "w": "gradually",
+    "m": "서서히"
+   },
+   {
+    "w": "damage",
+    "m": "해치다, 손상시키다"
+   },
+   {
+    "w": "purity",
+    "m": "순수성"
+   },
+   {
+    "w": "ancestor",
+    "m": "조상"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "express",
+    "m": "표현하다"
+   },
+   {
+    "w": "existing",
+    "m": "기존의"
+   },
+   {
+    "w": "capture",
+    "m": "담아내다, 포착하다"
+   },
+   {
+    "w": "welcome",
+    "m": "환영하다, 받아들이다"
+   },
+   {
+    "w": "newcomer",
+    "m": "새로 온 것(사람)"
+   },
+   {
+    "w": "past",
+    "m": "과거"
+   },
+   {
+    "w": "unable",
+    "m": "~할 수 없는"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "changing",
+    "m": "변화하는"
+   },
+   {
+    "w": "speaker",
+    "m": "화자, 말하는 사람"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "historian",
+    "m": "역사학자"
+   },
+   {
+    "w": "trace",
+    "m": "추적하다"
+   },
+   {
+    "w": "origin",
+    "m": "기원"
+   },
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "process",
+    "m": "과정"
+   },
+   {
+    "w": "decay",
+    "m": "쇠퇴, 부패"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "Germanic",
+    "m": "게르만의"
+   },
+   {
+    "w": "thousand",
+    "m": "천"
+   },
+   {
+    "w": "later",
+    "m": "나중에"
+   },
+   {
+    "w": "mixing",
+    "m": "섞임"
+   },
+   {
+    "w": "perfectly",
+    "m": "완전히"
+   },
+   {
+    "w": "native",
+    "m": "토박이의, 원래의"
+   },
+   {
+    "w": "algebra",
+    "m": "대수학"
+   },
+   {
+    "w": "import",
+    "m": "들여오다"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "land",
+    "m": "나라, 땅"
+   },
+   {
+    "w": "foreign",
+    "m": "외국의"
+   },
+   {
+    "w": "generation",
+    "m": "세대"
+   },
+   {
+    "w": "daily",
+    "m": "일상의"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "sugar",
+    "m": "설탕"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not A but B 병렬 + whether절",
+    "sentence": "What matters, then, is not where a word came from but whether people keep using it",
+    "explain": "What matters ~ is는 What절이 주어, is가 동사인 구조예요. not A but B에서 A는 where절, B는 whether절로 둘 다 명사절 보어입니다. '단어가 어디서 왔는지가 아니라 사람들이 계속 쓰는지가 중요하다'로 해석해요. 순서 단서로는 then(그렇다면)이 결론을 이끌므로 (A)는 마지막이에요.",
+    "ex": "What counts is not how fast you run but whether you finish.",
+    "exKo": "중요한 것은 얼마나 빨리 달리느냐가 아니라 완주하느냐이다."
+   },
+   {
+    "point": "주어 + 계속적 관계절 삽입",
+    "sentence": "historians of language, who have traced the origins of words for centuries, argue that this process is not a sign of decay but evidence of vitality",
+    "explain": "주어 historians of language와 동사 argue 사이에 who절이 끼어 있어요. 콤마 사이를 괄호로 묶고 '주어 … argue that절'을 먼저 잡으세요. 문두의 However가 앞 글의 걱정에 반대되는 내용이 나온다는 순서 단서예요.",
+    "ex": "My uncle, who has lived abroad for years, speaks three languages.",
+    "exKo": "여러 해 동안 외국에 산 우리 삼촌은 세 가지 언어를 말한다."
+   },
+   {
+    "point": "동격 관계절 + 전치사구 병렬",
+    "sentence": "English, for example, which began as a small Germanic dialect, absorbed thousands of words from French after 1066 and later welcomed others from Latin, Arabic, and Hindi",
+    "explain": "English와 absorbed 사이의 which절은 삽입된 부연 설명이에요. absorbed와 welcomed가 and로 연결된 두 동사이고, 각각 from French와 from Latin, Arabic, and Hindi가 뒤따릅니다.",
+    "ex": "Our school, which opened in 1990, welcomed students from many countries.",
+    "exKo": "1990년에 문을 연 우리 학교는 여러 나라의 학생들을 받아들였다."
+   },
+   {
+    "point": "turn out to have p.p. (완료부정사)",
+    "sentence": "many words that speakers now regard as perfectly native, such as sugar or algebra, turn out to have been imported from distant lands",
+    "explain": "turn out to V는 '~로 드러나다'예요. to have been imported는 완료 수동 부정사로, 드러난 시점보다 이전에 '수입되었다'는 뜻을 나타냅니다. 주어와 동사 사이의 that절·such as절은 괄호로 묶으세요.",
+    "ex": "The old box turned out to have been empty all along.",
+    "exKo": "그 낡은 상자는 처음부터 비어 있었던 것으로 드러났다."
+   },
+   {
+    "point": "since 이유절 + make A B",
+    "sentence": "since generations of daily use have made them an ordinary part of life",
+    "explain": "since는 여기서 '~때문에'라는 이유를 나타내요. make A B는 'A를 B로 만들다'로, them이 A, an ordinary part of life가 B입니다. 지시어 these words는 앞에 나온 sugar·algebra를 받으므로 (C)는 (B) 뒤에 와요.",
+    "ex": "Practice made the hard song an easy part of my day.",
+    "exKo": "연습은 그 어려운 노래를 내 하루의 쉬운 일부로 만들었다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 2,
+   "explain": "주어진 글은 단어 차용이 언어의 순수성을 해칠까 봐 걱정한다는 내용이에요. (B)는 However로 반론을 시작하며 this process가 차용을 가리키고 영어의 예를 들어요. (C)는 this long history of mixing으로 (B)의 역사를 받아 sugar, algebra 같은 구체적 예를 이어 가요. (A)는 then으로 결론을 맺어 마지막이에요. (A)가 앞에 오면 지시어와 연결어가 맞지 않고, (C)가 (B)보다 앞서면 this long history가 가리킬 내용이 없어 오답이에요."
+  },
+  "writing": [
+   {
+    "ko": "중요한 것은 재능이 아니라 노력이다.",
+    "hint": "not A but B",
+    "answer": "What matters is not talent but effort.",
+    "long": false
+   },
+   {
+    "ko": "그 소문은 거짓인 것으로 드러났다.",
+    "hint": "turn out to V",
+    "answer": "The rumor turned out to be false.",
+    "long": false
+   },
+   {
+    "ko": "많은 학생들이 수학을 어려운 과목으로 여긴다.",
+    "hint": "regard A as B",
+    "answer": "Many students regard math as a difficult subject.",
+    "long": false
+   },
+   {
+    "ko": "몇 년 동안 외국에서 살아 온 내 사촌은 아침마다 새로운 단어를 외우는 것이 습관이 되었다고 말한다.",
+    "hint": "주어 + , who has p.p. ~, / 동사 say that절",
+    "answer": "My cousin, who has lived abroad for several years, says that memorizing new words every morning has become a habit.",
+    "long": true
+   },
+   {
+    "ko": "여러 세대에 걸친 사용이 그 노래를 우리 마을의 소중한 일부로 만들었기 때문에, 아무도 그것을 새로운 노래라고 느끼지 않는다.",
+    "hint": "since절 (make A B) / 주절 nobody feels ~",
+    "answer": "Since generations of use have made the song a precious part of our town, nobody feels that it is new.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Whenever two communities meet through trade, travel, or conquest, their languages inevitably exchange words, and many people worry that such borrowing will gradually damage the purity of the language they have inherited from their ancestors.",
+    "chunks": [
+     {
+      "en": "Whenever two communities meet through trade, travel, or conquest,",
+      "ko": "두 공동체가 무역, 여행, 정복을 통해 만날 때마다"
+     },
+     {
+      "en": "their languages inevitably exchange words,",
+      "ko": "그들의 언어는 필연적으로 단어를 주고받는다"
+     },
+     {
+      "en": "and many people worry",
+      "ko": "그리고 많은 사람들이 걱정한다"
+     },
+     {
+      "en": "that such borrowing will gradually damage the purity of the language",
+      "ko": "그러한 차용이 언어의 순수성을 서서히 해칠 것이라고"
+     },
+     {
+      "en": "they have inherited from their ancestors.",
+      "ko": "그들이 조상에게서 물려받은"
+     }
+    ],
+    "core": "주어 languages / 동사 exchange / 목적어 words ; 주어 many people / 동사 worry / 목적어 that절(borrowing will damage the purity)",
+    "tip": "Whenever절은 주절 앞 부사절이에요. the language 뒤에는 목적격 관계대명사가 생략된 they have inherited ~가 와서 language를 꾸밉니다."
+   },
+   {
+    "en": "(B) However, historians of language, who have traced the origins of words for centuries, argue that this process is not a sign of decay but evidence of vitality.",
+    "chunks": [
+     {
+      "en": "However,",
+      "ko": "그러나"
+     },
+     {
+      "en": "historians of language,",
+      "ko": "언어 역사학자들은"
+     },
+     {
+      "en": "who have traced the origins of words for centuries,",
+      "ko": "수 세기 동안 단어의 기원을 추적해 온"
+     },
+     {
+      "en": "argue",
+      "ko": "주장한다"
+     },
+     {
+      "en": "that this process is not a sign of decay",
+      "ko": "이 과정이 쇠퇴의 징후가 아니라"
+     },
+     {
+      "en": "but evidence of vitality.",
+      "ko": "활력의 증거라고"
+     }
+    ],
+    "core": "주어 historians / 동사 argue / 목적어 that절(this process is not a sign of decay but evidence of vitality)",
+    "tip": "who절을 괄호로 묶고 historians … argue를 먼저 잡으세요. not A but B는 a sign of decay와 evidence of vitality의 병렬입니다."
+   },
+   {
+    "en": "English, for example, which began as a small Germanic dialect, absorbed thousands of words from French after 1066 and later welcomed others from Latin, Arabic, and Hindi as its speakers traveled the world.",
+    "chunks": [
+     {
+      "en": "English, for example,",
+      "ko": "예를 들어 영어는"
+     },
+     {
+      "en": "which began as a small Germanic dialect,",
+      "ko": "작은 게르만어 방언으로 시작했는데"
+     },
+     {
+      "en": "absorbed thousands of words from French",
+      "ko": "프랑스어에서 수천 개의 단어를 흡수했다"
+     },
+     {
+      "en": "after 1066",
+      "ko": "1066년 이후에"
+     },
+     {
+      "en": "and later welcomed others",
+      "ko": "그리고 나중에 다른 단어들도 받아들였다"
+     },
+     {
+      "en": "from Latin, Arabic, and Hindi",
+      "ko": "라틴어, 아랍어, 힌디어에서 온"
+     },
+     {
+      "en": "as its speakers traveled the world.",
+      "ko": "화자들이 세계를 누비면서"
+     }
+    ],
+    "core": "주어 English / 동사 absorbed, welcomed / 목적어 thousands of words, others",
+    "tip": "English와 absorbed 사이의 which절을 괄호로 묶으세요. others는 other words를 뜻해요."
+   }
+  ],
+  "level": "고2",
+  "category": "언어·문학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-14"
+ },
+ {
+  "title": "The Invisible Partners Inside Us",
+  "passage": [
+   "Although most people think of bacteria only as germs that cause illness, scientists have discovered that the human intestine is home to trillions of microbes, many of which help the body in ways that researchers are only beginning to understand.",
+   "① These tiny residents break down fibers that our own cells cannot digest, and in doing so they produce substances that nourish the lining of the gut and strengthen its ability to block harmful invaders.",
+   "② Because a baby's intestine is nearly empty at birth, the microbes that settle there first, which come from the mother, from food, and from the surrounding environment, can shape how the immune system learns to tell friend from foe.",
+   "③ Studies suggest that a diverse community of microbes, much like a healthy garden, is more resilient than one dominated by a single species, since a variety of organisms can fill in when one of them declines.",
+   "④ For this reason, doctors warn that taking antibiotics unnecessarily may wipe out useful microbes along with harmful ones, leaving the gut vulnerable to infection for months afterward.",
+   "⑤ The human heart beats about one hundred thousand times a day, pumping blood through vessels that, if laid end to end, would circle the Earth twice.",
+   "Caring for our health, therefore, means not only fighting the germs that make us sick but also protecting the invisible partners that quietly keep us well."
+  ],
+  "translation": [
+   "대부분의 사람들은 박테리아를 병을 일으키는 세균으로만 생각하지만, 과학자들은 인간의 장에 수조 마리의 미생물이 살고 있으며 그중 많은 수가 연구자들이 이제 막 이해하기 시작한 방식으로 몸을 돕는다는 것을 발견했다.",
+   "이 작은 거주자들은 우리 자신의 세포가 소화할 수 없는 섬유질을 분해하고, 그렇게 함으로써 장의 안쪽 막에 영양을 공급하고 해로운 침입자를 막는 장의 능력을 강화하는 물질을 만들어 낸다.",
+   "아기의 장은 태어날 때 거의 비어 있기 때문에, 그곳에 가장 먼저 자리 잡는 미생물은 어머니, 음식, 그리고 주변 환경에서 오는데 면역 체계가 친구와 적을 구별하는 법을 배우는 방식을 형성할 수 있다.",
+   "연구들은 건강한 정원처럼 다양한 미생물 공동체가 하나의 종이 지배하는 공동체보다 회복력이 더 강하다고 시사하는데, 이는 한 종이 줄어들 때 다양한 생물이 그 자리를 채울 수 있기 때문이다.",
+   "이러한 이유로 의사들은 항생제를 불필요하게 복용하면 해로운 미생물과 함께 유용한 미생물까지 없애 버려 이후 몇 달 동안 장이 감염에 취약해질 수 있다고 경고한다.",
+   "사람의 심장은 하루에 약 십만 번 뛰며, 끝에서 끝까지 이으면 지구를 두 바퀴 돌 만한 혈관을 통해 피를 보낸다.",
+   "그러므로 우리의 건강을 돌보는 것은 우리를 아프게 하는 세균과 싸우는 것뿐만 아니라 조용히 우리를 건강하게 지켜 주는 보이지 않는 동반자를 보호하는 것도 의미한다."
+  ],
+  "vocab": [
+   {
+    "w": "nourish",
+    "m": "영양을 공급하다",
+    "adv": true,
+    "form": "nourish",
+    "ex": "Fresh fruit and sleep nourish a growing body.",
+    "exKo": "신선한 과일과 잠은 자라는 몸에 영양을 준다."
+   },
+   {
+    "w": "resilient",
+    "m": "회복력이 있는, 탄력 있는",
+    "adv": true,
+    "form": "resilient",
+    "ex": "She is a resilient player who never gives up.",
+    "exKo": "그녀는 결코 포기하지 않는 회복력 강한 선수이다."
+   },
+   {
+    "w": "vulnerable",
+    "m": "취약한, 상처받기 쉬운",
+    "adv": true,
+    "form": "vulnerable",
+    "ex": "Young plants are vulnerable to cold weather.",
+    "exKo": "어린 식물은 추운 날씨에 취약하다."
+   },
+   {
+    "w": "diverse",
+    "m": "다양한",
+    "ex": "Our class has students from diverse backgrounds.",
+    "exKo": "우리 반에는 다양한 배경의 학생들이 있다."
+   },
+   {
+    "w": "break down ~",
+    "m": "~을 분해하다",
+    "ex": "Enzymes break down food into smaller pieces.",
+    "exKo": "효소는 음식을 더 작은 조각으로 분해한다."
+   },
+   {
+    "w": "wipe out ~",
+    "m": "~을 없애다, 전멸시키다",
+    "ex": "The storm wiped out the whole crop.",
+    "exKo": "폭풍이 농작물 전체를 쓸어 버렸다."
+   },
+   {
+    "w": "be home to ~",
+    "m": "~의 서식지이다, ~이 살고 있다",
+    "ex": "This lake is home to many birds.",
+    "exKo": "이 호수에는 많은 새가 살고 있다."
+   },
+   {
+    "w": "fill in",
+    "m": "대신하다, 채우다",
+    "ex": "Can you fill in for me today?",
+    "exKo": "오늘 나 대신 일해 줄 수 있니?"
+   },
+   {
+    "w": "tell A from B",
+    "m": "A와 B를 구별하다",
+    "ex": "It is hard to tell twins from each other.",
+    "exKo": "쌍둥이를 서로 구별하기는 어렵다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "He is not only smart but also kind.",
+    "exKo": "그는 똑똑할 뿐만 아니라 친절하기도 하다."
+   },
+   {
+    "w": "immune system",
+    "m": "면역 체계",
+    "ex": "Sleep keeps your immune system strong.",
+    "exKo": "잠은 면역 체계를 튼튼하게 유지해 준다."
+   },
+   {
+    "w": "antibiotic",
+    "m": "항생제",
+    "ex": "The doctor gave me an antibiotic for my throat.",
+    "exKo": "의사는 내 목 때문에 항생제를 주었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "most",
+    "m": "대부분의"
+   },
+   {
+    "w": "bacteria",
+    "m": "박테리아, 세균"
+   },
+   {
+    "w": "germ",
+    "m": "세균"
+   },
+   {
+    "w": "illness",
+    "m": "질병"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "intestine",
+    "m": "장"
+   },
+   {
+    "w": "trillion",
+    "m": "조(兆)"
+   },
+   {
+    "w": "microbe",
+    "m": "미생물"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "begin",
+    "m": "시작하다"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "tiny",
+    "m": "아주 작은"
+   },
+   {
+    "w": "resident",
+    "m": "거주자"
+   },
+   {
+    "w": "fiber",
+    "m": "섬유질"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "digest",
+    "m": "소화하다"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "substance",
+    "m": "물질"
+   },
+   {
+    "w": "lining",
+    "m": "안쪽 막, 안감"
+   },
+   {
+    "w": "gut",
+    "m": "장, 소화관"
+   },
+   {
+    "w": "strengthen",
+    "m": "강화하다"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "block",
+    "m": "막다"
+   },
+   {
+    "w": "harmful",
+    "m": "해로운"
+   },
+   {
+    "w": "invader",
+    "m": "침입자"
+   },
+   {
+    "w": "baby",
+    "m": "아기"
+   },
+   {
+    "w": "nearly",
+    "m": "거의"
+   },
+   {
+    "w": "birth",
+    "m": "출생"
+   },
+   {
+    "w": "settle",
+    "m": "자리 잡다"
+   },
+   {
+    "w": "surrounding",
+    "m": "주변의"
+   },
+   {
+    "w": "environment",
+    "m": "환경"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   },
+   {
+    "w": "foe",
+    "m": "적"
+   },
+   {
+    "w": "study",
+    "m": "연구"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "community",
+    "m": "공동체, 군집"
+   },
+   {
+    "w": "dominate",
+    "m": "지배하다"
+   },
+   {
+    "w": "species",
+    "m": "종(種)"
+   },
+   {
+    "w": "variety",
+    "m": "다양성, 여러 가지"
+   },
+   {
+    "w": "organism",
+    "m": "생물"
+   },
+   {
+    "w": "decline",
+    "m": "줄어들다"
+   },
+   {
+    "w": "warn",
+    "m": "경고하다"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "infection",
+    "m": "감염"
+   },
+   {
+    "w": "afterward",
+    "m": "그 후에"
+   },
+   {
+    "w": "heart",
+    "m": "심장"
+   },
+   {
+    "w": "beat",
+    "m": "(심장이) 뛰다"
+   },
+   {
+    "w": "pump",
+    "m": "(액체를) 퍼 보내다"
+   },
+   {
+    "w": "vessel",
+    "m": "혈관"
+   },
+   {
+    "w": "circle",
+    "m": "빙 돌다"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "invisible",
+    "m": "보이지 않는"
+   },
+   {
+    "w": "partner",
+    "m": "동반자"
+   },
+   {
+    "w": "health",
+    "m": "건강"
+   },
+   {
+    "w": "unnecessarily",
+    "m": "불필요하게"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 many of which",
+    "sentence": "trillions of microbes, many of which help the body in ways that researchers are only beginning to understand",
+    "explain": "many of which는 '그중 많은 것들'이라는 뜻으로, 앞의 microbes를 받는 계속적 용법의 '수량 표현 + of + 관계대명사'예요. which절의 동사는 help이고, 뒤의 ways that ~은 방식(ways)을 꾸미는 관계절입니다.",
+    "ex": "I have ten books, some of which are old.",
+    "exKo": "나는 책이 열 권 있는데, 그중 몇 권은 낡았다."
+   },
+   {
+    "point": "삽입 관계절이 주어를 꾸미는 구조",
+    "sentence": "the microbes that settle there first, which come from the mother, from food, and from the surrounding environment, can shape how the immune system learns",
+    "explain": "주어 the microbes와 동사 can shape 사이에 that절과 which절이 길게 끼어 있어요. 콤마 사이를 괄호로 묶고 '주어 the microbes … can shape'를 먼저 잡으면 쉬워요. how절은 shape의 목적어예요.",
+    "ex": "The girl who sits next to me, who loves art, can draw well.",
+    "exKo": "내 옆에 앉은, 미술을 좋아하는 그 소녀는 그림을 잘 그린다."
+   },
+   {
+    "point": "비교급 + than one (대명사 one)",
+    "sentence": "is more resilient than one dominated by a single species",
+    "explain": "one은 앞에 나온 a diverse community를 대신하는 대명사예요. dominated by a single species는 one을 뒤에서 꾸미는 과거분사구입니다. '하나의 종이 지배하는 것보다 더 회복력이 있다'로 해석해요.",
+    "ex": "My new bag is lighter than the one made of leather.",
+    "exKo": "내 새 가방은 가죽으로 만든 것보다 더 가볍다."
+   },
+   {
+    "point": "분사구문 (연속동작·결과)",
+    "sentence": "may wipe out useful microbes along with harmful ones, leaving the gut vulnerable to infection for months afterward",
+    "explain": "leaving ~은 '그래서 ~하게 된다'는 결과를 나타내는 분사구문이에요. leave A B는 'A를 B인 상태로 두다'이고, 여기서 the gut이 A, vulnerable이 B입니다.",
+    "ex": "He closed the door, leaving the room dark.",
+    "exKo": "그는 문을 닫아 방을 어둡게 만들었다."
+   },
+   {
+    "point": "not only A but also B 병렬 (동명사)",
+    "sentence": "means not only fighting the germs that make us sick but also protecting the invisible partners",
+    "explain": "not only A but also B에서 A와 B는 문법 형태가 같아야 해요. 여기서는 fighting과 protecting이 동명사로 나란히 means의 목적어가 됩니다.",
+    "ex": "Learning means not only reading but also thinking.",
+    "exKo": "배움은 읽는 것뿐만 아니라 생각하는 것도 의미한다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 4,
+   "explain": "글 전체는 장 속 미생물이 우리 몸을 돕는 '보이지 않는 동반자'라는 내용이에요. ①은 소화와 장 보호, ②는 면역 체계 형성, ③은 다양성과 회복력, ④는 항생제로 인한 미생물 손실을 말해 모두 미생물 이야기입니다. ⑤는 심장 박동과 혈관 길이를 말해 같은 인체 소재이지만 미생물과 무관하므로 정답이에요."
+  },
+  "writing": [
+   {
+    "ko": "이 호수에는 많은 새가 살고 있다.",
+    "hint": "be home to ~",
+    "answer": "This lake is home to many birds.",
+    "long": false
+   },
+   {
+    "ko": "그는 문을 닫아 방을 어둡게 만들었다.",
+    "hint": "분사구문 leaving + A + B",
+    "answer": "He closed the door, leaving the room dark.",
+    "long": false
+   },
+   {
+    "ko": "배움은 읽는 것뿐만 아니라 생각하는 것도 의미한다.",
+    "hint": "not only A but also B (동명사)",
+    "answer": "Learning means not only reading but also thinking.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 만난 선생님들은, 그중 몇 분은 과학을 가르치시는데, 우리 학교에 새로 오신 분들이다.",
+    "hint": "주어 + 관계절 / 동사 / , some of whom ~",
+    "answer": "The teachers I met yesterday, some of whom teach science, are new to our school.",
+    "long": true
+   },
+   {
+    "ko": "충분히 잠을 자지 못하면 몸이 아플 수 있고, 그래서 시험 기간 내내 집중하기가 어려워질 수 있다.",
+    "hint": "If절 / 주절 , 분사구문 leaving ~",
+    "answer": "If you do not sleep enough, your body can get sick, leaving it hard to focus throughout the exam period.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although most people think of bacteria only as germs that cause illness, scientists have discovered that the human intestine is home to trillions of microbes, many of which help the body in ways that researchers are only beginning to understand.",
+    "chunks": [
+     {
+      "en": "Although most people think of bacteria only as germs",
+      "ko": "비록 대부분의 사람들이 박테리아를 오직 세균으로만 생각하지만"
+     },
+     {
+      "en": "that cause illness,",
+      "ko": "질병을 일으키는"
+     },
+     {
+      "en": "scientists have discovered",
+      "ko": "과학자들은 발견했다"
+     },
+     {
+      "en": "that the human intestine is home to trillions of microbes,",
+      "ko": "인간의 장에 수조 마리의 미생물이 살고 있다는 것을"
+     },
+     {
+      "en": "many of which help the body",
+      "ko": "그중 많은 수가 몸을 돕는데"
+     },
+     {
+      "en": "in ways that researchers are only beginning to understand.",
+      "ko": "연구자들이 이제 막 이해하기 시작한 방식으로"
+     }
+    ],
+    "core": "주어 scientists / 동사 have discovered / 목적어 that절(the intestine is home to microbes) + 관계절 many of which help the body",
+    "tip": "Although절은 주절 앞의 양보 부사절이니 콤마까지 묶고, that절 뒤 many of which ~를 '그중 많은 수가'로 풀어 읽으세요."
+   },
+   {
+    "en": "① These tiny residents break down fibers that our own cells cannot digest, and in doing so they produce substances that nourish the lining of the gut and strengthen its ability to block harmful invaders.",
+    "chunks": [
+     {
+      "en": "These tiny residents break down fibers",
+      "ko": "이 작은 거주자들은 섬유질을 분해한다"
+     },
+     {
+      "en": "that our own cells cannot digest,",
+      "ko": "우리 자신의 세포가 소화할 수 없는"
+     },
+     {
+      "en": "and in doing so",
+      "ko": "그리고 그렇게 함으로써"
+     },
+     {
+      "en": "they produce substances",
+      "ko": "그들은 물질을 만들어 낸다"
+     },
+     {
+      "en": "that nourish the lining of the gut",
+      "ko": "장의 안쪽 막에 영양을 주는"
+     },
+     {
+      "en": "and strengthen its ability to block harmful invaders.",
+      "ko": "그리고 해로운 침입자를 막는 장의 능력을 강화하는"
+     }
+    ],
+    "core": "주어 residents / 동사 break down / 목적어 fibers ; 주어 they / 동사 produce / 목적어 substances",
+    "tip": "that절 두 개가 각각 fibers와 substances를 꾸며요. nourish와 strengthen은 and로 연결된 같은 관계절의 동사입니다."
+   },
+   {
+    "en": "② Because a baby's intestine is nearly empty at birth, the microbes that settle there first, which come from the mother, from food, and from the surrounding environment, can shape how the immune system learns to tell friend from foe.",
+    "chunks": [
+     {
+      "en": "Because a baby's intestine is nearly empty at birth,",
+      "ko": "아기의 장은 태어날 때 거의 비어 있기 때문에"
+     },
+     {
+      "en": "the microbes that settle there first,",
+      "ko": "그곳에 가장 먼저 자리 잡는 미생물은"
+     },
+     {
+      "en": "which come from the mother, from food, and from the surrounding environment,",
+      "ko": "그것들은 어머니, 음식, 주변 환경에서 오는데"
+     },
+     {
+      "en": "can shape",
+      "ko": "형성할 수 있다"
+     },
+     {
+      "en": "how the immune system learns",
+      "ko": "면역 체계가 배우는 방식을"
+     },
+     {
+      "en": "to tell friend from foe.",
+      "ko": "친구와 적을 구별하는 법을"
+     }
+    ],
+    "core": "주어 the microbes / 동사 can shape / 목적어 how절",
+    "tip": "주어 the microbes와 동사 can shape 사이의 that절·which절을 괄호로 묶으면 뼈대가 보여요."
+   },
+   {
+    "en": "③ Studies suggest that a diverse community of microbes, much like a healthy garden, is more resilient than one dominated by a single species, since a variety of organisms can fill in when one of them declines.",
+    "chunks": [
+     {
+      "en": "Studies suggest",
+      "ko": "연구들은 시사한다"
+     },
+     {
+      "en": "that a diverse community of microbes,",
+      "ko": "다양한 미생물 공동체가"
+     },
+     {
+      "en": "much like a healthy garden,",
+      "ko": "건강한 정원처럼"
+     },
+     {
+      "en": "is more resilient",
+      "ko": "더 회복력이 있다고"
+     },
+     {
+      "en": "than one dominated by a single species,",
+      "ko": "하나의 종이 지배하는 것보다"
+     },
+     {
+      "en": "since a variety of organisms can fill in when one of them declines.",
+      "ko": "한 종이 줄어들 때 다양한 생물이 대신할 수 있기 때문에"
+     }
+    ],
+    "core": "주어 studies / 동사 suggest / 목적어 that절(community is more resilient) ; since절(organisms can fill in)",
+    "tip": "much like ~는 삽입구, one은 community를 대신해요. since절은 이유를 말하며 그 안에 when절이 또 들어 있습니다."
+   }
+  ],
+  "level": "고1",
+  "category": "생물·의학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-14"
+ },
+ {
+  "title": "Practice That Feels Harder, Works Better",
+  "passage": [
+   "When students prepare for an exam, most of them study one topic at a time, repeating the same type of problem until it feels effortless, an approach known as blocked practice that produces a satisfying sense of progress.",
+   "Yet cognitive psychologists, who have compared this habit with its alternatives in dozens of classroom experiments, report that the feeling of fluency it creates is ostensibly a sign of learning but is often little more than a sign of familiarity.",
+   "In one well-known study, students who mixed different kinds of problems within a single session, a method called interleaving, performed far worse during practice than those who studied each kind separately.",
+   "When both groups were tested a week later, however, the pattern reversed, and the students who had struggled through the mixed sessions answered substantially more questions correctly than their classmates did.",
+   "Researchers explain that mixing topics forces the brain to decide which strategy a problem requires, whereas repeating one topic lets students apply the same procedure automatically without ever choosing it.",
+   "Because that act of choosing is exactly what real exams demand, an environment in which practice feels slightly uncomfortable turns out to be more conducive to lasting learning than one in which every answer comes easily.",
+   "This does not mean, of course, that difficulty is always beneficial, since tasks that lie far beyond a learner's current ability merely produce frustration rather than growth.",
+   "What students should therefore pursue is not the comfortable feeling of getting better but the more demanding kind of practice that actually makes them better, even when it makes them feel less confident in the moment."
+  ],
+  "translation": [
+   "학생들은 시험을 준비할 때 대부분 한 번에 한 주제씩 공부하며, 같은 유형의 문제를 힘들지 않게 느껴질 때까지 반복하는데, 이는 블록 연습이라고 알려진 방식으로 만족스러운 발전감을 준다.",
+   "그러나 수십 건의 교실 실험에서 이 습관을 다른 방법들과 비교해 온 인지심리학자들은, 그것이 만들어 내는 유창하다는 느낌이 겉보기에는 학습의 징표이지만 흔히 익숙함의 징표에 지나지 않는다고 보고한다.",
+   "한 유명한 연구에서, 하나의 학습 시간 안에 여러 종류의 문제를 섞어 푼 학생들은, 즉 교차 학습이라고 불리는 방법을 쓴 학생들은, 연습 중에는 각 종류를 따로 공부한 학생들보다 훨씬 나쁜 성적을 냈다.",
+   "그러나 일주일 뒤 두 집단을 시험했을 때 양상이 뒤집혀서, 섞어서 하는 학습 시간을 힘겹게 거친 학생들이 급우들보다 훨씬 더 많은 문제를 맞혔다.",
+   "연구자들은 주제를 섞으면 뇌가 문제에 어떤 전략이 필요한지 결정해야 하는 반면, 한 주제를 반복하면 학생들이 전략을 선택하는 일 없이 같은 절차를 자동으로 적용할 수 있다고 설명한다.",
+   "그렇게 선택하는 행위야말로 실제 시험이 요구하는 것이기 때문에, 연습이 약간 불편하게 느껴지는 환경이 모든 답이 쉽게 나오는 환경보다 오래가는 학습에 더 도움이 되는 것으로 드러난다.",
+   "물론 이것이 어려움이 언제나 유익하다는 뜻은 아닌데, 학습자의 현재 능력을 훨씬 넘어서는 과제는 성장이 아니라 좌절만 낳기 때문이다.",
+   "따라서 학생들이 추구해야 할 것은 나아지고 있다는 편안한 느낌이 아니라, 당장은 자신감이 덜하게 느껴지더라도 실제로 자신을 나아지게 만드는 더 힘든 종류의 연습이다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "표면상, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly studying, but he was gaming.",
+    "exKo": "그는 겉보기에는 공부 중이었지만 사실 게임을 하고 있었다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는, ~에 좋은",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to deep focus.",
+    "exKo": "조용한 방은 깊은 집중에 도움이 된다."
+   },
+   {
+    "w": "substantially",
+    "m": "상당히, 크게",
+    "adv": true,
+    "form": "substantially",
+    "ex": "Her grades improved substantially after the summer.",
+    "exKo": "그녀의 성적은 여름 이후 상당히 올랐다."
+   },
+   {
+    "w": "at a time",
+    "m": "한 번에",
+    "ex": "Please enter the room two at a time.",
+    "exKo": "한 번에 두 명씩 방에 들어오세요."
+   },
+   {
+    "w": "be known as ~",
+    "m": "~로 알려져 있다",
+    "ex": "This street is known as Bakery Road.",
+    "exKo": "이 거리는 베이커리 로드로 알려져 있다."
+   },
+   {
+    "w": "turn out to V",
+    "m": "~인 것으로 드러나다",
+    "ex": "The test turned out to be easy.",
+    "exKo": "그 시험은 쉬운 것으로 드러났다."
+   },
+   {
+    "w": "struggle through ~",
+    "m": "~을 힘겹게 헤쳐 나가다",
+    "ex": "We struggled through the heavy rain to school.",
+    "exKo": "우리는 폭우를 힘겹게 뚫고 학교에 갔다."
+   },
+   {
+    "w": "little more than ~",
+    "m": "~에 지나지 않는",
+    "ex": "His speech was little more than a joke.",
+    "exKo": "그의 연설은 농담에 지나지 않았다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~이라기보다는, ~ 대신에",
+    "ex": "I chose tea rather than coffee.",
+    "exKo": "나는 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "fluency",
+    "m": "유창함, 막힘없음",
+    "ex": "Reading daily builds fluency in a new language.",
+    "exKo": "매일 읽는 것은 새 언어의 유창함을 키운다."
+   },
+   {
+    "w": "familiarity",
+    "m": "익숙함",
+    "ex": "Familiarity with the city made travel easy.",
+    "exKo": "그 도시에 익숙했기 때문에 여행이 쉬웠다."
+   },
+   {
+    "w": "frustration",
+    "m": "좌절감",
+    "ex": "Slow internet causes a lot of frustration.",
+    "exKo": "느린 인터넷은 많은 좌절감을 일으킨다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "prepare",
+    "m": "준비하다"
+   },
+   {
+    "w": "exam",
+    "m": "시험"
+   },
+   {
+    "w": "topic",
+    "m": "주제"
+   },
+   {
+    "w": "repeat",
+    "m": "반복하다"
+   },
+   {
+    "w": "type",
+    "m": "유형"
+   },
+   {
+    "w": "effortless",
+    "m": "힘들지 않은"
+   },
+   {
+    "w": "approach",
+    "m": "접근법"
+   },
+   {
+    "w": "blocked",
+    "m": "묶음식의"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "satisfying",
+    "m": "만족스러운"
+   },
+   {
+    "w": "progress",
+    "m": "발전"
+   },
+   {
+    "w": "cognitive",
+    "m": "인지의"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "compare",
+    "m": "비교하다"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "alternative",
+    "m": "대안"
+   },
+   {
+    "w": "dozens",
+    "m": "수십의"
+   },
+   {
+    "w": "classroom",
+    "m": "교실"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "report",
+    "m": "보고하다"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "sign",
+    "m": "징표, 신호"
+   },
+   {
+    "w": "learning",
+    "m": "학습"
+   },
+   {
+    "w": "study",
+    "m": "연구; 공부하다"
+   },
+   {
+    "w": "mix",
+    "m": "섞다"
+   },
+   {
+    "w": "session",
+    "m": "(활동) 시간"
+   },
+   {
+    "w": "method",
+    "m": "방법"
+   },
+   {
+    "w": "interleaving",
+    "m": "교차 학습"
+   },
+   {
+    "w": "perform",
+    "m": "수행하다, 성적을 내다"
+   },
+   {
+    "w": "separately",
+    "m": "따로"
+   },
+   {
+    "w": "group",
+    "m": "집단"
+   },
+   {
+    "w": "test",
+    "m": "시험하다"
+   },
+   {
+    "w": "pattern",
+    "m": "양상"
+   },
+   {
+    "w": "reverse",
+    "m": "뒤집히다"
+   },
+   {
+    "w": "classmate",
+    "m": "급우"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "force",
+    "m": "강요하다"
+   },
+   {
+    "w": "strategy",
+    "m": "전략"
+   },
+   {
+    "w": "require",
+    "m": "요구하다"
+   },
+   {
+    "w": "whereas",
+    "m": "반면에"
+   },
+   {
+    "w": "apply",
+    "m": "적용하다"
+   },
+   {
+    "w": "procedure",
+    "m": "절차"
+   },
+   {
+    "w": "automatically",
+    "m": "자동으로"
+   },
+   {
+    "w": "choose",
+    "m": "선택하다"
+   },
+   {
+    "w": "demand",
+    "m": "요구하다"
+   },
+   {
+    "w": "environment",
+    "m": "환경"
+   },
+   {
+    "w": "slightly",
+    "m": "약간"
+   },
+   {
+    "w": "uncomfortable",
+    "m": "불편한"
+   },
+   {
+    "w": "lasting",
+    "m": "오래가는"
+   },
+   {
+    "w": "easily",
+    "m": "쉽게"
+   },
+   {
+    "w": "difficulty",
+    "m": "어려움"
+   },
+   {
+    "w": "beneficial",
+    "m": "유익한"
+   },
+   {
+    "w": "task",
+    "m": "과제"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "growth",
+    "m": "성장"
+   },
+   {
+    "w": "pursue",
+    "m": "추구하다"
+   },
+   {
+    "w": "comfortable",
+    "m": "편안한"
+   },
+   {
+    "w": "demanding",
+    "m": "힘든, 요구가 많은"
+   },
+   {
+    "w": "confident",
+    "m": "자신감 있는"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "분사구문 (동시동작) + 동격 과거분사구",
+    "sentence": "most of them study one topic at a time, repeating the same type of problem until it feels effortless, an approach known as blocked practice that produces a satisfying sense of progress",
+    "explain": "repeating ~은 '~하면서'를 뜻하는 동시동작 분사구문이에요. 뒤의 an approach known as blocked practice는 앞 내용 전체를 다시 설명하는 동격이고, known as ~는 approach를 꾸미는 과거분사구, that produces ~는 approach를 꾸미는 관계절입니다.",
+    "ex": "She sat by the window, reading a book, a habit she loved.",
+    "exKo": "그녀는 창가에 앉아 책을 읽었는데, 그것은 그녀가 좋아하는 습관이었다."
+   },
+   {
+    "point": "주어 + 삽입 관계절 + 동사",
+    "sentence": "cognitive psychologists, who have compared this habit with its alternatives in dozens of classroom experiments, report that the feeling of fluency it creates is ostensibly a sign of learning",
+    "explain": "주어 psychologists와 동사 report 사이에 who절이 길게 끼어 있어요. 콤마 사이를 괄호로 묶고 '주어 report that절'을 먼저 잡으세요. the feeling of fluency it creates에서는 it 앞에 목적격 관계대명사가 생략됐어요.",
+    "ex": "My teacher, who has taught for years, says that the habit he built helped.",
+    "exKo": "여러 해 가르친 우리 선생님은 그가 만든 습관이 도움이 되었다고 말한다."
+   },
+   {
+    "point": "비교 구문 (than ~ did, far worse)",
+    "sentence": "performed far worse during practice than those who studied each kind separately",
+    "explain": "far는 비교급 worse를 강조하는 부사('훨씬')예요. than 뒤의 those는 the students를 대신하는 대명사이고, who studied ~가 those를 꾸밉니다. substantially more questions도 more를 강조해 '훨씬 더 많은'이라는 뜻이에요.",
+    "ex": "He ran far faster than those who started earlier.",
+    "exKo": "그는 더 일찍 시작한 사람들보다 훨씬 더 빨리 달렸다."
+   },
+   {
+    "point": "전치사 + 관계대명사 (in which)",
+    "sentence": "an environment in which practice feels slightly uncomfortable turns out to be more conducive to lasting learning than one in which every answer comes easily",
+    "explain": "in which는 '전치사 + 관계대명사'로, 뒤에 완전한 절(practice feels ~)이 와요. 두 개의 environment(one은 environment 대신)가 비교되며, turn out to be는 '~인 것으로 드러나다'입니다. be conducive to 뒤에는 명사(learning)가 옵니다.",
+    "ex": "I want a room in which I can study quietly.",
+    "exKo": "나는 조용히 공부할 수 있는 방을 원한다."
+   },
+   {
+    "point": "What절 주어 + not A but B",
+    "sentence": "What students should therefore pursue is not the comfortable feeling of getting better but the more demanding kind of practice",
+    "explain": "What students should pursue 전체가 주어이고 동사는 is예요. not A but B는 'A가 아니라 B'로, A와 B 모두 명사구입니다. 글의 결론이므로 주제를 고를 때 가장 중요한 단서가 돼요.",
+    "ex": "What I need is not rest but a clear plan.",
+    "exKo": "내게 필요한 것은 휴식이 아니라 분명한 계획이다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "Why effortful, mixed practice leads to better long-term learning than comfortable repetition",
+    "The role of teachers in reducing students' anxiety before important exams",
+    "The benefits of studying a single subject for a long, uninterrupted time",
+    "Why difficult tasks improve learning regardless of a student's current ability",
+    "The problem of measuring student progress through frequent weekly tests"
+   ],
+   "answer": 0,
+   "explain": "글 전체는 한 주제를 반복하는 편안한 연습보다 주제를 섞어 푸는 힘든 연습이 일주일 뒤 시험에서 더 좋은 결과를 낸다는 내용이에요. 마지막 문장에서도 편안한 느낌이 아니라 더 힘든 연습을 추구하라고 결론을 내립니다. ②는 불안 완화, ⑤는 평가 방식으로 글에 없는 내용이에요. ③은 글에서 비판하는 블록 연습을 옹호하는 함정이고, ④는 '능력을 훨씬 넘어선 과제는 좌절만 낳는다'는 7번째 문장과 모순돼 오답이에요."
+  },
+  "writing": [
+   {
+    "ko": "이 거리는 베이커리 로드로 알려져 있다.",
+    "hint": "be known as ~",
+    "answer": "This street is known as Bakery Road.",
+    "long": false
+   },
+   {
+    "ko": "내게 필요한 것은 휴식이 아니라 분명한 계획이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What I need is not rest but a clear plan.",
+    "long": false
+   },
+   {
+    "ko": "그는 더 일찍 시작한 사람들보다 훨씬 더 빨리 달렸다.",
+    "hint": "far + 비교급 + than those who ~",
+    "answer": "He ran far faster than those who started earlier.",
+    "long": false
+   },
+   {
+    "ko": "나는 조용히 공부할 수 있는 방이 있는 도서관을 좋아하는데, 그곳에서는 집중하기가 훨씬 쉽기 때문이다.",
+    "hint": "주어 + 동사 + 목적어(관계절: in which) / , since ~",
+    "answer": "I like the library that has a room in which I can study quietly, since it is much easier to focus there.",
+    "long": true
+   },
+   {
+    "ko": "여러 해 동안 같은 실수를 반복해 온 그 학생은 새로운 방법을 시도한 뒤 성적이 크게 올랐다.",
+    "hint": "주어 + , who had p.p. ~, / 동사 / after -ing",
+    "answer": "The student, who had repeated the same mistake for years, improved greatly after trying a new method.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When students prepare for an exam, most of them study one topic at a time, repeating the same type of problem until it feels effortless, an approach known as blocked practice that produces a satisfying sense of progress.",
+    "chunks": [
+     {
+      "en": "When students prepare for an exam,",
+      "ko": "학생들이 시험을 준비할 때"
+     },
+     {
+      "en": "most of them study one topic at a time,",
+      "ko": "그들 대부분은 한 번에 한 주제씩 공부한다"
+     },
+     {
+      "en": "repeating the same type of problem",
+      "ko": "같은 유형의 문제를 반복하면서"
+     },
+     {
+      "en": "until it feels effortless,",
+      "ko": "그것이 힘들지 않게 느껴질 때까지"
+     },
+     {
+      "en": "an approach known as blocked practice",
+      "ko": "블록 연습이라고 알려진 접근법인데"
+     },
+     {
+      "en": "that produces a satisfying sense of progress.",
+      "ko": "만족스러운 발전감을 만들어 내는"
+     }
+    ],
+    "core": "주어 most of them / 동사 study / 목적어 one topic ; 분사구문 repeating ~ ; 동격 an approach (that produces ~)",
+    "tip": "콤마 뒤 repeating은 동시동작 분사구문이고, an approach는 앞 내용 전체와 같은 말을 풀어 쓴 동격이에요. known as와 that절이 approach를 꾸밉니다."
+   },
+   {
+    "en": "Yet cognitive psychologists, who have compared this habit with its alternatives in dozens of classroom experiments, report that the feeling of fluency it creates is ostensibly a sign of learning but is often little more than a sign of familiarity.",
+    "chunks": [
+     {
+      "en": "Yet cognitive psychologists,",
+      "ko": "그러나 인지심리학자들은"
+     },
+     {
+      "en": "who have compared this habit with its alternatives",
+      "ko": "이 습관을 대안들과 비교해 온"
+     },
+     {
+      "en": "in dozens of classroom experiments,",
+      "ko": "수십 건의 교실 실험에서"
+     },
+     {
+      "en": "report that the feeling of fluency it creates",
+      "ko": "그것이 만들어 내는 유창하다는 느낌이"
+     },
+     {
+      "en": "is ostensibly a sign of learning",
+      "ko": "겉보기에는 학습의 징표이지만"
+     },
+     {
+      "en": "but is often little more than a sign of familiarity.",
+      "ko": "흔히 익숙함의 징표에 지나지 않는다고 보고한다"
+     }
+    ],
+    "core": "주어 psychologists / 동사 report / 목적어 that절(the feeling is a sign of learning but is little more than a sign of familiarity)",
+    "tip": "who절을 괄호로 묶고 psychologists … report를 먼저 잡으세요. is A but is B로 두 보어가 병렬이고, it creates는 feeling을 꾸미는 생략된 관계절이에요."
+   },
+   {
+    "en": "Because that act of choosing is exactly what real exams demand, an environment in which practice feels slightly uncomfortable turns out to be more conducive to lasting learning than one in which every answer comes easily.",
+    "chunks": [
+     {
+      "en": "Because that act of choosing is exactly what real exams demand,",
+      "ko": "그렇게 선택하는 행위가 바로 실제 시험이 요구하는 것이기 때문에"
+     },
+     {
+      "en": "an environment",
+      "ko": "환경이"
+     },
+     {
+      "en": "in which practice feels slightly uncomfortable",
+      "ko": "연습이 약간 불편하게 느껴지는"
+     },
+     {
+      "en": "turns out to be more conducive to lasting learning",
+      "ko": "오래가는 학습에 더 도움이 되는 것으로 드러난다"
+     },
+     {
+      "en": "than one in which every answer comes easily.",
+      "ko": "모든 답이 쉽게 나오는 환경보다"
+     }
+    ],
+    "core": "주어 an environment / 동사 turns out to be / 보어 more conducive ; Because절 (that act is what절)",
+    "tip": "Because절 안의 what real exams demand는 보어 역할의 명사절이에요. 주어 an environment 뒤 in which절을 괄호로 묶으면 동사 turns out이 보입니다."
+   },
+   {
+    "en": "What students should therefore pursue is not the comfortable feeling of getting better but the more demanding kind of practice that actually makes them better, even when it makes them feel less confident in the moment.",
+    "chunks": [
+     {
+      "en": "What students should therefore pursue",
+      "ko": "그러므로 학생들이 추구해야 할 것은"
+     },
+     {
+      "en": "is not the comfortable feeling of getting better",
+      "ko": "나아지고 있다는 편안한 느낌이 아니라"
+     },
+     {
+      "en": "but the more demanding kind of practice",
+      "ko": "더 힘든 종류의 연습이다"
+     },
+     {
+      "en": "that actually makes them better,",
+      "ko": "실제로 자신을 나아지게 만드는"
+     },
+     {
+      "en": "even when it makes them feel less confident in the moment.",
+      "ko": "그것이 당장은 자신감이 덜하게 느끼게 만들 때조차도"
+     }
+    ],
+    "core": "주어 What students should pursue / 동사 is / 보어 not A but B",
+    "tip": "What절 전체가 주어이고 is가 동사예요. not A but B의 B 뒤 that절과 even when절이 계속 이어지니 B를 중심으로 읽으세요."
+   }
+  ],
+  "level": "고3",
+  "category": "교육·학습",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-14"
  }
 ];
