@@ -11436,5 +11436,1325 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-14"
+ },
+ {
+  "title": "The Itch of Unfinished Tasks",
+  "passage": [
+   "Most of us have felt the strange discomfort of leaving a task half finished.",
+   "( ① ) In the 1920s, a psychologist named Bluma Zeigarnik noticed that waiters in a Vienna café could recall complicated orders perfectly while the meals were still being served.",
+   "( ② ) Once the bills were paid, however, the same waiters remembered almost nothing about what they had written down.",
+   "( ③ ) Zeigarnik then tested the pattern in a laboratory by interrupting people halfway through simple puzzles, and they later remembered the interrupted puzzles far better than the completed ones.",
+   "( ④ ) Once the goal is reached, the tension fades, and the related details can safely be forgotten.",
+   "( ⑤ ) This is why a series you stop watching during an exciting scene stays on your mind all day, while a finished one slips away so easily.",
+   "Knowing this can also help you study: starting a dull assignment for just five minutes often creates enough tension to carry you through to the end."
+  ],
+  "translation": [
+   "우리 대부분은 어떤 일을 반쯤 끝낸 채로 남겨 둘 때의 묘한 불편함을 느껴 본 적이 있다.",
+   "1920년대에 블루마 자이가르닉이라는 심리학자는 빈의 한 카페 웨이터들이 식사가 아직 제공되는 동안에는 복잡한 주문을 완벽하게 기억해 낼 수 있다는 것을 알아챘다.",
+   "그러나 계산이 끝나고 나면 같은 웨이터들이 자신이 적어 둔 내용에 대해 거의 아무것도 기억하지 못했다.",
+   "자이가르닉은 이어서 실험실에서 간단한 퍼즐을 푸는 도중에 사람들을 방해하는 방식으로 이 패턴을 검증했고, 사람들은 나중에 완료한 퍼즐보다 중단된 퍼즐을 훨씬 더 잘 기억했다.",
+   "[이 발견은 해결되지 않은 목표가 정신적 긴장을 만들어 관련 정보를 언제든 쓸 수 있는 상태로 유지시킨다는 것을 시사한다.] 목표가 달성되면 긴장은 사라지고, 관련된 세부 사항은 안심하고 잊힐 수 있다.",
+   "이 때문에 흥미진진한 장면에서 멈춘 드라마는 하루 종일 마음에 남는 반면, 끝까지 본 드라마는 그토록 쉽게 잊힌다.",
+   "이를 아는 것은 공부에도 도움이 될 수 있다. 지루한 과제를 단 5분만 시작해도 끝까지 나아가게 해 줄 만큼의 긴장이 생기는 경우가 많다."
+  ],
+  "vocab": [
+   {
+    "w": "recall",
+    "m": "기억해 내다, 회상하다",
+    "adv": true,
+    "form": "recall",
+    "ex": "I can't recall where I left my umbrella.",
+    "exKo": "나는 우산을 어디에 두었는지 기억나지 않는다."
+   },
+   {
+    "w": "interrupt",
+    "m": "방해하다, 중단시키다",
+    "adv": true,
+    "form": "interrupting",
+    "ex": "Please don't interrupt me while I'm reading.",
+    "exKo": "내가 책을 읽는 동안 방해하지 말아 줘."
+   },
+   {
+    "w": "tension",
+    "m": "긴장",
+    "adv": true,
+    "form": "tension",
+    "ex": "There was tension in the room before the test.",
+    "exKo": "시험 전 교실에는 긴장감이 흘렀다."
+   },
+   {
+    "w": "notice",
+    "m": "알아채다",
+    "ex": "Did you notice the new poster on the wall?",
+    "exKo": "벽에 붙은 새 포스터를 알아챘니?"
+   },
+   {
+    "w": "complicated",
+    "m": "복잡한",
+    "ex": "The rules of this game are too complicated.",
+    "exKo": "이 게임의 규칙은 너무 복잡하다."
+   },
+   {
+    "w": "pattern",
+    "m": "패턴, 양식",
+    "ex": "My sleep pattern changes during exam week.",
+    "exKo": "시험 기간에는 내 수면 패턴이 바뀐다."
+   },
+   {
+    "w": "related",
+    "m": "관련된",
+    "ex": "Write down any words related to this topic.",
+    "exKo": "이 주제와 관련된 단어를 적어 보세요."
+   },
+   {
+    "w": "fade",
+    "m": "사라지다, 희미해지다",
+    "ex": "The excitement faded after the first week.",
+    "exKo": "그 설렘은 첫 주가 지나자 사라졌다."
+   },
+   {
+    "w": "halfway through ~",
+    "m": "~의 도중에",
+    "ex": "She left halfway through the movie.",
+    "exKo": "그녀는 영화 도중에 떠났다."
+   },
+   {
+    "w": "stay on one's mind",
+    "m": "마음에 남아 있다",
+    "ex": "His kind words stayed on my mind.",
+    "exKo": "그의 친절한 말이 내 마음에 남았다."
+   },
+   {
+    "w": "slip away",
+    "m": "슬며시 사라지다",
+    "ex": "Good chances can slip away quickly.",
+    "exKo": "좋은 기회는 빨리 사라질 수 있다."
+   },
+   {
+    "w": "carry A through to ~",
+    "m": "A를 ~까지 끌고 가다",
+    "ex": "Hope carried him through to the finish line.",
+    "exKo": "희망이 그를 결승선까지 이끌었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "most",
+    "m": "대부분"
+   },
+   {
+    "w": "strange",
+    "m": "이상한"
+   },
+   {
+    "w": "discomfort",
+    "m": "불편함"
+   },
+   {
+    "w": "task",
+    "m": "일, 과제"
+   },
+   {
+    "w": "half",
+    "m": "반, 절반"
+   },
+   {
+    "w": "finish",
+    "m": "끝내다"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "name",
+    "m": "이름 짓다"
+   },
+   {
+    "w": "waiter",
+    "m": "웨이터"
+   },
+   {
+    "w": "café",
+    "m": "카페"
+   },
+   {
+    "w": "order",
+    "m": "주문"
+   },
+   {
+    "w": "perfectly",
+    "m": "완벽하게"
+   },
+   {
+    "w": "meal",
+    "m": "식사"
+   },
+   {
+    "w": "serve",
+    "m": "제공하다"
+   },
+   {
+    "w": "bill",
+    "m": "계산서"
+   },
+   {
+    "w": "pay",
+    "m": "지불하다"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "nothing",
+    "m": "아무것도 아닌 것"
+   },
+   {
+    "w": "write",
+    "m": "쓰다"
+   },
+   {
+    "w": "laboratory",
+    "m": "실험실"
+   },
+   {
+    "w": "test",
+    "m": "시험하다, 검증하다"
+   },
+   {
+    "w": "simple",
+    "m": "간단한"
+   },
+   {
+    "w": "puzzle",
+    "m": "퍼즐"
+   },
+   {
+    "w": "later",
+    "m": "나중에"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "complete",
+    "m": "완료하다"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "reach",
+    "m": "도달하다"
+   },
+   {
+    "w": "detail",
+    "m": "세부 사항"
+   },
+   {
+    "w": "safely",
+    "m": "안전하게, 안심하고"
+   },
+   {
+    "w": "forget",
+    "m": "잊다"
+   },
+   {
+    "w": "series",
+    "m": "연속물, 드라마 시리즈"
+   },
+   {
+    "w": "watch",
+    "m": "보다"
+   },
+   {
+    "w": "exciting",
+    "m": "흥미진진한"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "easily",
+    "m": "쉽게"
+   },
+   {
+    "w": "study",
+    "m": "공부하다"
+   },
+   {
+    "w": "dull",
+    "m": "지루한"
+   },
+   {
+    "w": "assignment",
+    "m": "과제"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "enough",
+    "m": "충분한"
+   },
+   {
+    "w": "end",
+    "m": "끝"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "leave",
+    "m": "남겨 두다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "once + 주어 + 동사 (접속사 once)",
+    "sentence": "Once the goal is reached, the tension fades",
+    "explain": "여기서 once는 '한 번'이 아니라 '일단 ~하면, ~하자마자'를 뜻하는 접속사입니다. 뒤에 주어와 동사가 이어지면 접속사로 보고, 콤마 뒤 주절과 연결해 해석합니다.",
+    "ex": "Once you start, you will enjoy it.",
+    "exKo": "일단 시작하면 너는 그것을 즐기게 될 것이다."
+   },
+   {
+    "point": "지각동사 notice + that절",
+    "sentence": "noticed that waiters in a Vienna café could recall complicated orders",
+    "explain": "noticed 뒤의 that절이 '~라는 것을'이라는 목적어 역할을 합니다. that 이하가 하나의 큰 덩어리이므로 waiters가 주어, could recall이 동사임을 찾으세요.",
+    "ex": "I noticed that my phone was missing.",
+    "exKo": "나는 내 휴대폰이 없어진 것을 알아챘다."
+   },
+   {
+    "point": "by + -ing (수단·방법)",
+    "sentence": "tested the pattern in a laboratory by interrupting people halfway through simple puzzles",
+    "explain": "by 뒤에 동명사가 오면 '~함으로써'라는 방법을 나타냅니다. 전치사 뒤이므로 interrupt가 아니라 interrupting 형태가 됩니다.",
+    "ex": "He improved his English by reading daily.",
+    "exKo": "그는 매일 읽음으로써 영어 실력을 높였다."
+   },
+   {
+    "point": "비교급 강조 far + 비교급",
+    "sentence": "remembered the interrupted puzzles far better than the completed ones",
+    "explain": "비교급 better를 강조할 때는 very가 아니라 far, much, even, still, a lot을 씁니다. the completed ones의 ones는 앞의 puzzles를 대신합니다.",
+    "ex": "This route is far faster than that one.",
+    "exKo": "이 길이 저 길보다 훨씬 더 빠르다."
+   },
+   {
+    "point": "문장 삽입 단서: This finding + 정신적 긴장",
+    "sentence": "This finding suggests that an unresolved goal creates a mental tension",
+    "explain": "주어진 문장의 This finding은 바로 앞에 나온 실험 결과를 가리킵니다. 또 뒤 문장의 the tension은 앞에서 먼저 소개된 tension을 받으므로, 주어진 문장이 그 앞에 와야 합니다.",
+    "ex": "This result suggests that sleep improves memory.",
+    "exKo": "이 결과는 수면이 기억력을 높인다는 것을 시사한다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "This finding suggests that an unresolved goal creates a mental tension, which keeps the relevant information ready to use.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "주어진 문장의 This finding은 ④ 앞 문장의 실험 결과(중단된 퍼즐을 더 잘 기억함)를 가리킵니다. 또 ④ 뒤 문장의 the tension은 주어진 문장에서 처음 소개된 '정신적 긴장'을 받습니다. ①~③ 자리에서는 실험 결과가 아직 나오지 않았고, ⑤는 tension이 이미 설명된 뒤라 부자연스럽습니다."
+  },
+  "writing": [
+   {
+    "ko": "일단 숙제를 끝내면 나는 쉴 수 있다.",
+    "hint": "Once + 주어 + 동사",
+    "answer": "Once I finish my homework, I can rest.",
+    "long": false
+   },
+   {
+    "ko": "그는 매일 연습함으로써 실력을 높였다.",
+    "hint": "by + -ing",
+    "answer": "He improved his skills by practicing every day.",
+    "long": false
+   },
+   {
+    "ko": "이 책은 저 책보다 훨씬 더 쉽다.",
+    "hint": "far + 비교급 + than",
+    "answer": "This book is far easier than that one.",
+    "long": false
+   },
+   {
+    "ko": "나는 친구가 시험 도중에 수업을 떠났다는 것을 알아챘고, 그것이 그를 훨씬 더 불안하게 만들었다.",
+    "hint": "주어 + noticed that + 주어 + 동사 / , which made + 목적어 + 비교급",
+    "answer": "I noticed that my friend left the room halfway through the exam, which made him far more nervous than before.",
+    "long": true
+   },
+   {
+    "ko": "일단 목표가 정해지면, 우리는 매일 조금씩 연습함으로써 그것을 이룰 수 있다.",
+    "hint": "Once + 주어 + 동사 / 주어 + can + 동사 + by + -ing",
+    "answer": "Once a goal is set, we can reach it by practicing a little every day without giving up.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-15"
+ },
+ {
+  "title": "What Catalysts Really Do",
+  "passage": [
+   "Although a chemical reaction may be perfectly favorable on paper, releasing energy and producing stable products, it can still proceed so slowly at room temperature that, for all practical purposes, nothing seems to happen at all.",
+   "The reason is that the molecules involved must first collide with enough energy to break their existing bonds, a threshold that chemists call the activation energy and that most collisions fail to reach.",
+   "A catalyst works not by pushing the molecules harder but by offering them an alternative route in which the barrier is lower, so that far more collisions succeed in the same amount of time.",
+   "Because the catalyst emerges from the reaction unchanged, a tiny amount can be used again and again, which explains why a few grams of platinum in a car's exhaust system can clean the gases from thousands of kilometers of driving.",
+   "Living things rely on the same principle, since enzymes, which are proteins shaped to fit particular molecules, allow reactions that would take years in a laboratory flask to finish within a fraction of a second.",
+   "What makes catalysts so remarkable, then, is not any dramatic power of their own but their ability to make the existing possibilities of nature reachable on a human time scale.",
+   "In short, a catalyst does not create change from nothing; it simply clears the way for change that the world was already prepared to make."
+  ],
+  "translation": [
+   "화학 반응이 에너지를 방출하고 안정적인 생성물을 만들어 내어 이론상으로는 완벽하게 유리할 수 있지만, 상온에서는 너무 느리게 진행되어 사실상 아무 일도 일어나지 않는 것처럼 보일 수 있다.",
+   "그 이유는 관련된 분자들이 기존의 결합을 끊을 만큼 충분한 에너지를 가지고 먼저 충돌해야 하기 때문인데, 화학자들이 활성화 에너지라고 부르는 이 문턱에 대부분의 충돌은 이르지 못한다.",
+   "촉매는 분자들을 더 세게 밀어붙임으로써가 아니라 장벽이 더 낮은 대안 경로를 제공함으로써 작용하며, 그래서 같은 시간 동안 훨씬 더 많은 충돌이 성공한다.",
+   "촉매는 반응이 끝나도 변하지 않은 채 남기 때문에 소량을 되풀이해서 사용할 수 있고, 이는 자동차 배기 장치 속 몇 그램의 백금이 수천 킬로미터를 달리는 동안의 배기가스를 정화할 수 있는 이유를 설명해 준다.",
+   "생명체도 같은 원리에 의존하는데, 특정 분자에 맞게 생긴 단백질인 효소가 실험실 플라스크에서는 수년이 걸릴 반응을 1초도 안 되는 시간 안에 끝나게 해 주기 때문이다.",
+   "그렇다면 촉매를 그토록 놀랍게 만드는 것은 촉매 자체의 극적인 힘이 아니라, 자연에 이미 존재하는 가능성을 인간의 시간 척도에서 이룰 수 있게 만드는 능력이다.",
+   "요컨대 촉매는 무에서 변화를 만들어 내는 것이 아니라, 세상이 이미 일으킬 준비가 되어 있던 변화를 위해 길을 열어 줄 뿐이다."
+  ],
+  "vocab": [
+   {
+    "w": "threshold",
+    "m": "문턱, 한계점",
+    "adv": true,
+    "form": "threshold",
+    "ex": "Her pain threshold is higher than mine.",
+    "exKo": "그녀의 통증 한계점은 나보다 높다."
+   },
+   {
+    "w": "emerge",
+    "m": "나오다, 드러나다",
+    "adv": true,
+    "form": "emerges",
+    "ex": "The sun emerged from behind the clouds.",
+    "exKo": "해가 구름 뒤에서 나왔다."
+   },
+   {
+    "w": "proceed",
+    "m": "진행되다, 나아가다",
+    "adv": true,
+    "form": "proceed",
+    "ex": "The meeting will proceed as planned.",
+    "exKo": "회의는 계획대로 진행될 것이다."
+   },
+   {
+    "w": "collide",
+    "m": "충돌하다",
+    "ex": "Two bikes collided at the school gate.",
+    "exKo": "학교 정문에서 자전거 두 대가 충돌했다."
+   },
+   {
+    "w": "barrier",
+    "m": "장벽",
+    "ex": "Language can be a barrier when you travel.",
+    "exKo": "여행할 때 언어가 장벽이 될 수 있다."
+   },
+   {
+    "w": "alternative",
+    "m": "대안의, 대안",
+    "ex": "We need an alternative plan for rainy days.",
+    "exKo": "우리는 비 오는 날을 위한 대안 계획이 필요하다."
+   },
+   {
+    "w": "for all practical purposes",
+    "m": "사실상, 실질적으로",
+    "ex": "For all practical purposes, the game is over.",
+    "exKo": "사실상 경기는 끝났다."
+   },
+   {
+    "w": "again and again",
+    "m": "되풀이해서",
+    "ex": "I read the message again and again.",
+    "exKo": "나는 그 메시지를 되풀이해서 읽었다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "Many students rely on their phones for alarms.",
+    "exKo": "많은 학생이 알람을 휴대폰에 의존한다."
+   },
+   {
+    "w": "a fraction of ~",
+    "m": "~의 극히 일부",
+    "ex": "The repair cost only a fraction of the price.",
+    "exKo": "수리비는 가격의 극히 일부밖에 들지 않았다."
+   },
+   {
+    "w": "make A reachable",
+    "m": "A를 도달 가능하게 만들다",
+    "ex": "Good teachers make hard goals reachable.",
+    "exKo": "좋은 선생님은 어려운 목표를 도달 가능하게 만든다."
+   },
+   {
+    "w": "in short",
+    "m": "요컨대",
+    "ex": "In short, we need more time.",
+    "exKo": "요컨대 우리는 시간이 더 필요하다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "chemical",
+    "m": "화학의"
+   },
+   {
+    "w": "reaction",
+    "m": "반응"
+   },
+   {
+    "w": "perfectly",
+    "m": "완벽하게"
+   },
+   {
+    "w": "favorable",
+    "m": "유리한"
+   },
+   {
+    "w": "release",
+    "m": "방출하다"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "stable",
+    "m": "안정적인"
+   },
+   {
+    "w": "product",
+    "m": "생성물"
+   },
+   {
+    "w": "slowly",
+    "m": "느리게"
+   },
+   {
+    "w": "room",
+    "m": "방"
+   },
+   {
+    "w": "temperature",
+    "m": "온도"
+   },
+   {
+    "w": "practical",
+    "m": "실용적인"
+   },
+   {
+    "w": "purpose",
+    "m": "목적"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "happen",
+    "m": "일어나다"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "molecule",
+    "m": "분자"
+   },
+   {
+    "w": "involve",
+    "m": "관련시키다"
+   },
+   {
+    "w": "break",
+    "m": "끊다, 깨뜨리다"
+   },
+   {
+    "w": "existing",
+    "m": "기존의"
+   },
+   {
+    "w": "bond",
+    "m": "결합"
+   },
+   {
+    "w": "chemist",
+    "m": "화학자"
+   },
+   {
+    "w": "activation",
+    "m": "활성화"
+   },
+   {
+    "w": "fail",
+    "m": "실패하다"
+   },
+   {
+    "w": "reach",
+    "m": "이르다"
+   },
+   {
+    "w": "catalyst",
+    "m": "촉매"
+   },
+   {
+    "w": "push",
+    "m": "밀다"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "route",
+    "m": "경로"
+   },
+   {
+    "w": "succeed",
+    "m": "성공하다"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "unchanged",
+    "m": "변하지 않은"
+   },
+   {
+    "w": "tiny",
+    "m": "아주 작은"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "platinum",
+    "m": "백금"
+   },
+   {
+    "w": "exhaust",
+    "m": "배기가스"
+   },
+   {
+    "w": "system",
+    "m": "장치, 체계"
+   },
+   {
+    "w": "gas",
+    "m": "기체"
+   },
+   {
+    "w": "kilometer",
+    "m": "킬로미터"
+   },
+   {
+    "w": "principle",
+    "m": "원리"
+   },
+   {
+    "w": "enzyme",
+    "m": "효소"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "protein",
+    "m": "단백질"
+   },
+   {
+    "w": "shape",
+    "m": "모양을 만들다"
+   },
+   {
+    "w": "particular",
+    "m": "특정한"
+   },
+   {
+    "w": "allow",
+    "m": "가능하게 하다"
+   },
+   {
+    "w": "laboratory",
+    "m": "실험실"
+   },
+   {
+    "w": "flask",
+    "m": "플라스크"
+   },
+   {
+    "w": "finish",
+    "m": "끝나다"
+   },
+   {
+    "w": "remarkable",
+    "m": "놀라운"
+   },
+   {
+    "w": "dramatic",
+    "m": "극적인"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "possibility",
+    "m": "가능성"
+   },
+   {
+    "w": "nature",
+    "m": "자연"
+   },
+   {
+    "w": "scale",
+    "m": "척도, 규모"
+   },
+   {
+    "w": "simply",
+    "m": "단지"
+   },
+   {
+    "w": "prepared",
+    "m": "준비된"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 접속사 Although + 분사구문 삽입",
+    "sentence": "Although a chemical reaction may be perfectly favorable on paper, releasing energy and producing stable products, it can still proceed so slowly",
+    "explain": "Although가 이끄는 양보절 뒤에 releasing ~, producing ~ 분사구문이 붙어 '~하면서'라는 부연을 합니다. 주절의 주어 it과 동사 can proceed는 콤마 뒤에서 찾으세요.",
+    "ex": "Although he was tired, he kept running, smiling at the crowd.",
+    "exKo": "그는 피곤했지만 관중에게 미소 지으며 계속 달렸다."
+   },
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "it can still proceed so slowly at room temperature that, for all practical purposes, nothing seems to happen at all",
+    "explain": "so slowly that ~은 '너무 느려서 ~할 정도로'라는 결과를 나타냅니다. that절 안에 삽입구(for all practical purposes)가 끼어 있으니 건너뛰고 nothing seems ~를 이어 읽습니다.",
+    "ex": "The line moved so slowly that we gave up.",
+    "exKo": "줄이 너무 느리게 움직여서 우리는 포기했다."
+   },
+   {
+    "point": "동격과 관계절의 병렬",
+    "sentence": "a threshold that chemists call the activation energy and that most collisions fail to reach",
+    "explain": "a threshold를 두 개의 that절이 and로 연결해 함께 꾸밉니다. 앞 that은 call의 목적어 자리가 비었고, 뒤 that은 reach의 목적어 자리가 비어 있는 목적격 관계대명사입니다.",
+    "ex": "It is a goal that I set and that I must reach.",
+    "exKo": "그것은 내가 세웠고 반드시 이뤄야 하는 목표이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "A catalyst works not by pushing the molecules harder but by offering them an alternative route",
+    "explain": "not by A but by B는 'A가 아니라 B로'라는 뜻이며 필자가 강조하는 내용은 B입니다. A와 B는 모두 by + -ing 형태로 대등하게 놓입니다.",
+    "ex": "She won not by luck but by practicing daily.",
+    "exKo": "그녀는 운이 아니라 매일 연습해서 이겼다."
+   },
+   {
+    "point": "What절 주어",
+    "sentence": "What makes catalysts so remarkable, then, is not any dramatic power of their own but their ability",
+    "explain": "What makes catalysts so remarkable 전체가 '~하게 만드는 것'이라는 명사절 주어이고, 동사는 is입니다. 삽입된 then은 건너뛰고, 뒤의 not A but B가 보어입니다. 글의 요지가 이 문장에 담겨 있습니다.",
+    "ex": "What matters most is not speed but accuracy.",
+    "exKo": "가장 중요한 것은 속도가 아니라 정확성이다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "촉매는 반응에 쓰여 점점 사라지므로 계속 보충해 주어야 한다.",
+    "화학 반응은 온도가 높을수록 항상 더 안정적인 물질을 만든다.",
+    "촉매는 더 낮은 장벽의 경로를 제공해 이미 가능한 반응을 현실적인 시간 안에 일어나게 한다.",
+    "효소는 실험실에서 만든 촉매보다 수천 배 빠르게 반응을 일으킨다.",
+    "촉매는 분자에 더 큰 에너지를 가해 새로운 물질을 만들어 낸다."
+   ],
+   "answer": 2,
+   "explain": "필자는 촉매가 분자를 더 세게 밀어붙이는 것이 아니라 활성화 에너지 장벽이 낮은 대안 경로를 제공해, 자연이 이미 허용하는 반응이 현실적인 시간 안에 일어나게 한다고 설명하며 마지막 문장에서 이를 요약합니다. ①은 촉매가 변하지 않고 되풀이해 쓰인다는 내용과 반대이고, ⑤는 not by pushing the molecules harder와 정면으로 충돌합니다. ②와 ④는 글에서 언급되지 않은 내용이거나 지나친 일반화입니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 말하는 것이 아니라 행동함으로써 우리를 이끌었다.",
+    "hint": "not by A but by B (by + -ing)",
+    "answer": "He led us not by talking but by acting.",
+    "long": false
+   },
+   {
+    "ko": "그 버스는 너무 느리게 달려서 우리는 늦었다.",
+    "hint": "so ~ that 구문",
+    "answer": "The bus ran so slowly that we were late.",
+    "long": false
+   },
+   {
+    "ko": "가장 중요한 것은 이기는 것이 아니라 최선을 다하는 것이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What matters most is not winning but doing your best.",
+    "long": false
+   },
+   {
+    "ko": "비록 그 길이 위험해 보였지만, 우리가 선택한 경로는 지도에 표시된 것이었고 대부분의 여행자가 피하는 길이었다.",
+    "hint": "Although + 주어 + 동사 / 주어 + 동사 + 보어 + that ~ and that ~ (관계절 병렬)",
+    "answer": "Although the road looked dangerous, the route we chose was one that the map showed and that most travelers avoid.",
+    "long": true
+   },
+   {
+    "ko": "좋은 교사를 만드는 것은 학생들을 밀어붙이는 능력이 아니라, 학생들이 스스로 배우고 싶어 하게 만드는 능력이다.",
+    "hint": "What절 주어 / not A but B / 사역동사 make + 목적어 + 동사원형",
+    "answer": "What makes a good teacher is not the ability to push students but the ability to make them want to learn for themselves.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although a chemical reaction may be perfectly favorable on paper, releasing energy and producing stable products, it can still proceed so slowly at room temperature that, for all practical purposes, nothing seems to happen at all.",
+    "chunks": [
+     {
+      "en": "Although a chemical reaction may be perfectly favorable on paper,",
+      "ko": "화학 반응이 이론상으로는 완벽하게 유리할 수 있지만"
+     },
+     {
+      "en": "releasing energy and producing stable products,",
+      "ko": "에너지를 방출하고 안정적인 생성물을 만들면서"
+     },
+     {
+      "en": "it can still proceed so slowly at room temperature",
+      "ko": "그것은 여전히 상온에서 너무 느리게 진행될 수 있어서"
+     },
+     {
+      "en": "that, for all practical purposes,",
+      "ko": "사실상"
+     },
+     {
+      "en": "nothing seems to happen at all.",
+      "ko": "아무 일도 일어나지 않는 것처럼 보인다"
+     }
+    ],
+    "core": "주어 a chemical reaction / 동사 may be / 보어 favorable (양보절) ; 주어 it / 동사 can proceed (주절) ; 주어 nothing / 동사 seems to happen (that절)",
+    "tip": "Although절 끝의 분사구문(releasing ~, producing ~)을 괄호로 묶고 콤마 뒤 주절 it can proceed를 찾으세요. so slowly ~ that ... 은 '너무 ~해서 ...하다'로 이어 읽고, for all practical purposes는 삽입구로 건너뜁니다."
+   },
+   {
+    "en": "The reason is that the molecules involved must first collide with enough energy to break their existing bonds, a threshold that chemists call the activation energy and that most collisions fail to reach.",
+    "chunks": [
+     {
+      "en": "The reason is that the molecules involved",
+      "ko": "그 이유는 관련된 분자들이"
+     },
+     {
+      "en": "must first collide with enough energy",
+      "ko": "먼저 충분한 에너지를 가지고 충돌해야 한다는 것인데"
+     },
+     {
+      "en": "to break their existing bonds,",
+      "ko": "기존의 결합을 끊기 위해서"
+     },
+     {
+      "en": "a threshold that chemists call the activation energy",
+      "ko": "화학자들이 활성화 에너지라고 부르는 문턱이며"
+     },
+     {
+      "en": "and that most collisions fail to reach.",
+      "ko": "대부분의 충돌이 도달하지 못하는 문턱이다"
+     }
+    ],
+    "core": "주어 The reason / 동사 is / 보어 that절 (the molecules must collide) ; a threshold를 두 개의 관계절이 수식",
+    "tip": "콤마 뒤 a threshold는 앞 내용 전체를 다시 설명하는 동격 명사구입니다. that chemists call ~ 와 and that most collisions fail to reach 두 관계절이 병렬로 threshold를 꾸민다는 점을 괄호로 묶어 확인하세요."
+   },
+   {
+    "en": "Because the catalyst emerges from the reaction unchanged, a tiny amount can be used again and again, which explains why a few grams of platinum in a car's exhaust system can clean the gases from thousands of kilometers of driving.",
+    "chunks": [
+     {
+      "en": "Because the catalyst emerges from the reaction unchanged,",
+      "ko": "촉매는 반응에서 변하지 않은 채 나오기 때문에"
+     },
+     {
+      "en": "a tiny amount can be used again and again,",
+      "ko": "소량을 되풀이해서 사용할 수 있고"
+     },
+     {
+      "en": "which explains why a few grams of platinum",
+      "ko": "이는 몇 그램의 백금이 왜 ~할 수 있는지 설명해 준다"
+     },
+     {
+      "en": "in a car's exhaust system",
+      "ko": "자동차 배기 장치 속의"
+     },
+     {
+      "en": "can clean the gases",
+      "ko": "배기가스를 정화할 수 있는지를"
+     },
+     {
+      "en": "from thousands of kilometers of driving.",
+      "ko": "수천 킬로미터 주행에서 나온"
+     }
+    ],
+    "core": "주어 a tiny amount / 동사 can be used (주절) ; , which explains + why절 (주어 a few grams of platinum / 동사 can clean / 목적어 the gases)",
+    "tip": "Because절 끝에서 끊고 주절을 찾은 뒤, 콤마 뒤 which는 앞 절 전체를 받는 계속적 용법입니다. why 이하는 explains의 목적어 명사절이며, 그 안의 주어 a few grams of platinum과 동사 can clean 사이의 in ~ system은 괄호로 묶습니다."
+   },
+   {
+    "en": "Living things rely on the same principle, since enzymes, which are proteins shaped to fit particular molecules, allow reactions that would take years in a laboratory flask to finish within a fraction of a second.",
+    "chunks": [
+     {
+      "en": "Living things rely on the same principle,",
+      "ko": "생명체는 같은 원리에 의존하는데"
+     },
+     {
+      "en": "since enzymes,",
+      "ko": "효소가 ~하기 때문이다"
+     },
+     {
+      "en": "which are proteins shaped to fit particular molecules,",
+      "ko": "특정 분자에 맞게 생긴 단백질인"
+     },
+     {
+      "en": "allow reactions that would take years in a laboratory flask",
+      "ko": "실험실 플라스크에서는 수년이 걸릴 반응이"
+     },
+     {
+      "en": "to finish within a fraction of a second.",
+      "ko": "1초도 안 되는 시간 안에 끝나게 해 준다"
+     }
+    ],
+    "core": "주어 Living things / 동사 rely on ; since절: 주어 enzymes / 동사 allow / 목적어 reactions / 목적격보어 to finish",
+    "tip": "enzymes와 allow 사이의 which 관계절은 삽입으로 보고 괄호로 묶으세요. allow + 목적어 + to V 구조에서 reactions를 that절이 꾸미고, to finish가 목적격보어입니다."
+   }
+  ],
+  "level": "고2",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-15"
+ },
+ {
+  "title": "Why We Stay for Bad Movies",
+  "passage": [
+   "Imagine you have paid for a movie ticket, only to discover ten minutes in that the film is terribly dull.",
+   "Many people stay anyway, reasoning that leaving would waste the money they have already spent.",
+   "Economists call this reasoning the sunk cost fallacy.",
+   "A sunk cost is money, time, or effort that has already been spent and cannot be recovered, no matter what you decide next.",
+   "Rationally, such costs should have no influence on a decision, because only future costs and benefits can still be changed.",
+   "The ticket price is gone whether you stay or leave, so the only real question is how to spend the next two hours.",
+   "In practice, however, humans feel strongly attached to what they have already invested.",
+   "Companies keep funding failing projects because cancelling them would mean admitting that earlier decisions were mistakes.",
+   "Governments continue to build unpopular projects for the same reason, long after the evidence has turned against them.",
+   "Researchers suggest that the pain of accepting a loss is so strong that people prefer to risk even greater losses.",
+   "Recognizing this bias is the first step toward overcoming it.",
+   "A useful habit is to ask, \"If I were starting fresh today, would I choose this?\"",
+   "If the answer is no, the wise choice is to walk away and let the past stay in the past."
+  ],
+  "translation": [
+   "영화표를 샀는데 10분이 지나서야 영화가 몹시 지루하다는 것을 알게 되었다고 상상해 보라.",
+   "많은 사람들은 그래도 남는데, 떠나면 이미 쓴 돈이 낭비될 것이라고 생각하기 때문이다.",
+   "경제학자들은 이러한 사고방식을 매몰비용의 오류라고 부른다.",
+   "매몰비용이란 이미 지출되어 다음에 무엇을 결정하든 회수할 수 없는 돈, 시간, 노력을 말한다.",
+   "합리적으로 보면 이런 비용은 결정에 아무런 영향도 미치지 않아야 하는데, 오직 미래의 비용과 이익만이 아직 바뀔 수 있기 때문이다.",
+   "영화표 값은 당신이 남든 떠나든 이미 사라졌으므로, 유일하게 진짜 중요한 질문은 앞으로 두 시간을 어떻게 보낼 것인가이다.",
+   "그러나 실제로는 인간은 이미 투자한 것에 강하게 애착을 느낀다.",
+   "기업들은 실패하는 프로젝트를 취소하면 이전의 결정이 실수였음을 인정하는 셈이 되기 때문에 계속 자금을 댄다.",
+   "정부도 같은 이유로, 증거가 불리하게 돌아선 지 한참 뒤에도 인기 없는 사업을 계속 짓는다.",
+   "연구자들은 손실을 받아들이는 고통이 너무 강해서 사람들이 더 큰 손실을 감수하는 쪽을 택한다고 말한다.",
+   "이 편향을 인식하는 것이 그것을 극복하기 위한 첫걸음이다.",
+   "유용한 습관은 '내가 오늘 처음부터 시작한다면 이것을 선택할까?'라고 자문하는 것이다.",
+   "답이 '아니요'라면, 현명한 선택은 그만두고 과거는 과거에 두는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "fallacy",
+    "m": "오류, 그릇된 믿음",
+    "adv": true,
+    "form": "fallacy",
+    "ex": "It is a fallacy that more hours mean better grades.",
+    "exKo": "공부 시간이 많을수록 성적이 좋다는 것은 오류이다."
+   },
+   {
+    "w": "bias",
+    "m": "편향, 편견",
+    "adv": true,
+    "form": "bias",
+    "ex": "A reporter should avoid bias in the news.",
+    "exKo": "기자는 뉴스에서 편향을 피해야 한다."
+   },
+   {
+    "w": "invest",
+    "m": "투자하다, 쏟다",
+    "adv": true,
+    "form": "invested",
+    "ex": "He invested a lot of time in his band.",
+    "exKo": "그는 밴드에 많은 시간을 쏟았다."
+   },
+   {
+    "w": "rationally",
+    "m": "합리적으로",
+    "ex": "Try to think rationally when you are angry.",
+    "exKo": "화가 날 때는 합리적으로 생각하려고 해 봐."
+   },
+   {
+    "w": "recover",
+    "m": "회수하다, 회복하다",
+    "ex": "It took her a week to recover from the flu.",
+    "exKo": "그녀가 독감에서 회복하는 데 일주일이 걸렸다."
+   },
+   {
+    "w": "no matter what ~",
+    "m": "~일지라도",
+    "ex": "No matter what happens, I will call you.",
+    "exKo": "무슨 일이 있어도 너에게 전화할게."
+   },
+   {
+    "w": "be attached to ~",
+    "m": "~에 애착을 느끼다",
+    "ex": "I am attached to my old backpack.",
+    "exKo": "나는 낡은 배낭에 애착이 있다."
+   },
+   {
+    "w": "in practice",
+    "m": "실제로는",
+    "ex": "In practice, the plan was hard to follow.",
+    "exKo": "실제로는 그 계획을 따르기 어려웠다."
+   },
+   {
+    "w": "turn against ~",
+    "m": "~에게 불리해지다, 등을 돌리다",
+    "ex": "The wind turned against the runners.",
+    "exKo": "바람이 주자들에게 불리하게 바뀌었다."
+   },
+   {
+    "w": "prefer to V",
+    "m": "V하는 쪽을 택하다",
+    "ex": "I prefer to walk home after school.",
+    "exKo": "나는 방과 후 걸어서 집에 가는 쪽을 택한다."
+   },
+   {
+    "w": "walk away",
+    "m": "그만두고 떠나다",
+    "ex": "It is hard to walk away from a friend.",
+    "exKo": "친구를 두고 떠나는 것은 어렵다."
+   },
+   {
+    "w": "the first step toward ~",
+    "m": "~를 향한 첫걸음",
+    "ex": "Asking for help is the first step toward growth.",
+    "exKo": "도움을 청하는 것은 성장을 향한 첫걸음이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "pay",
+    "m": "지불하다"
+   },
+   {
+    "w": "ticket",
+    "m": "표"
+   },
+   {
+    "w": "discover",
+    "m": "알게 되다"
+   },
+   {
+    "w": "film",
+    "m": "영화"
+   },
+   {
+    "w": "terribly",
+    "m": "몹시"
+   },
+   {
+    "w": "dull",
+    "m": "지루한"
+   },
+   {
+    "w": "anyway",
+    "m": "그래도"
+   },
+   {
+    "w": "reason",
+    "m": "추론하다, 이유"
+   },
+   {
+    "w": "waste",
+    "m": "낭비하다"
+   },
+   {
+    "w": "spend",
+    "m": "쓰다"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "reasoning",
+    "m": "추론, 사고방식"
+   },
+   {
+    "w": "sunk",
+    "m": "가라앉은, 매몰된"
+   },
+   {
+    "w": "cost",
+    "m": "비용"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "decide",
+    "m": "결정하다"
+   },
+   {
+    "w": "influence",
+    "m": "영향"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "future",
+    "m": "미래"
+   },
+   {
+    "w": "benefit",
+    "m": "이익"
+   },
+   {
+    "w": "change",
+    "m": "바꾸다"
+   },
+   {
+    "w": "price",
+    "m": "가격"
+   },
+   {
+    "w": "gone",
+    "m": "사라진"
+   },
+   {
+    "w": "question",
+    "m": "질문"
+   },
+   {
+    "w": "strongly",
+    "m": "강하게"
+   },
+   {
+    "w": "company",
+    "m": "기업"
+   },
+   {
+    "w": "fund",
+    "m": "자금을 대다"
+   },
+   {
+    "w": "fail",
+    "m": "실패하다"
+   },
+   {
+    "w": "project",
+    "m": "프로젝트, 사업"
+   },
+   {
+    "w": "cancel",
+    "m": "취소하다"
+   },
+   {
+    "w": "admit",
+    "m": "인정하다"
+   },
+   {
+    "w": "earlier",
+    "m": "이전의"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "government",
+    "m": "정부"
+   },
+   {
+    "w": "continue",
+    "m": "계속하다"
+   },
+   {
+    "w": "unpopular",
+    "m": "인기 없는"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "pain",
+    "m": "고통"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "loss",
+    "m": "손실"
+   },
+   {
+    "w": "risk",
+    "m": "감수하다, 위험을 무릅쓰다"
+   },
+   {
+    "w": "greater",
+    "m": "더 큰"
+   },
+   {
+    "w": "recognize",
+    "m": "인식하다"
+   },
+   {
+    "w": "overcome",
+    "m": "극복하다"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "fresh",
+    "m": "새로운"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "복합관계사 no matter what (양보)",
+    "sentence": "cannot be recovered, no matter what you decide next",
+    "explain": "no matter what은 whatever와 같은 뜻으로 '무엇을 ~하든'이라는 양보 부사절을 이끕니다. what 뒤의 you decide의 목적어가 빠져 있다는 점을 확인하세요.",
+    "ex": "No matter what she says, I trust her.",
+    "exKo": "그녀가 무슨 말을 하든 나는 그녀를 믿는다."
+   },
+   {
+    "point": "whether A or B (양보 부사절)",
+    "sentence": "The ticket price is gone whether you stay or leave",
+    "explain": "whether A or B는 'A이든 B이든'이라는 뜻의 양보절로, 결과가 둘 다 같다는 것을 강조합니다. so 뒤의 문장이 결론입니다.",
+    "ex": "The match will start whether it rains or not.",
+    "exKo": "비가 오든 안 오든 경기는 시작할 것이다."
+   },
+   {
+    "point": "because + would mean + 동명사 + that절",
+    "sentence": "because cancelling them would mean admitting that earlier decisions were mistakes",
+    "explain": "cancelling them은 동명사 주어이고 would mean 뒤의 admitting은 동명사 목적어입니다. admitting의 목적어는 that절이며 earlier decisions가 주어, were가 동사입니다.",
+    "ex": "Quitting now would mean losing everything we built.",
+    "exKo": "지금 그만두면 우리가 쌓은 모든 것을 잃는다는 뜻이 된다."
+   },
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "the pain of accepting a loss is so strong that people prefer to risk even greater losses",
+    "explain": "so strong that ~은 '너무 강해서 ~하다'로 해석하며, even은 비교급 greater를 강조합니다. the pain of accepting a loss가 주어이고 of 이하는 pain을 꾸밉니다.",
+    "ex": "The pain was so sharp that he stopped.",
+    "exKo": "통증이 너무 날카로워서 그는 멈췄다."
+   },
+   {
+    "point": "동명사 주어 + 단수 동사",
+    "sentence": "Recognizing this bias is the first step toward overcoming it",
+    "explain": "Recognizing this bias 전체가 주어이고 동사는 is입니다. toward는 전치사이므로 뒤에 overcoming처럼 동명사가 옵니다. 요약문 문제에서는 이 문장이 글의 결론 단서입니다.",
+    "ex": "Reading daily is a good way toward improving.",
+    "exKo": "매일 읽는 것은 향상되기 위한 좋은 방법이다."
+   }
+  ],
+  "question": {
+   "type": "요약문 완성",
+   "prompt": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "given": "People are often (A)______ to abandon failing choices because of what they have already invested, although a rational decision should be (B)______ of such past costs.",
+   "choices": [
+    "eager - independent",
+    "reluctant - aware",
+    "reluctant - independent",
+    "eager - careless",
+    "reluctant - fond"
+   ],
+   "answer": 2,
+   "explain": "글은 이미 쓴 비용(매몰비용) 때문에 실패하는 선택을 그만두기 싫어하는 경향(reluctant)을 설명하고, 합리적 결정은 과거 비용과 무관해야(independent of) 한다고 말합니다. eager는 글의 내용과 반대이고, aware는 과거 비용을 의식하라는 뜻이 되어 '아무 영향도 없어야 한다'는 5번째 문장과 맞지 않습니다. fond, careless도 근거가 없습니다."
+  },
+  "writing": [
+   {
+    "ko": "무슨 일이 일어나든 나는 계속 연습할 것이다.",
+    "hint": "no matter what + 주어 + 동사",
+    "answer": "No matter what happens, I will keep practicing.",
+    "long": false
+   },
+   {
+    "ko": "비가 오든 안 오든 우리는 소풍을 갈 것이다.",
+    "hint": "whether A or B",
+    "answer": "We will go on the picnic whether it rains or not.",
+    "long": false
+   },
+   {
+    "ko": "그 소식은 너무 충격적이어서 모두가 말을 잃었다.",
+    "hint": "so ~ that 구문",
+    "answer": "The news was so shocking that everyone lost their words.",
+    "long": false
+   },
+   {
+    "ko": "실패한 계획을 중단하면 그것이 실수였음을 인정하는 셈이 되기 때문에, 많은 팀이 이미 자원을 쏟은 일을 계속한다.",
+    "hint": "주어 + 동사 / because + 동명사 주어 + would mean + 동명사 + that절",
+    "answer": "Many teams continue work they have already invested in because stopping a failed plan would mean admitting that it was a mistake.",
+    "long": true
+   },
+   {
+    "ko": "무엇을 결정하든, 이 편향을 인식하는 것이 더 현명하게 선택하기 위한 첫걸음이다.",
+    "hint": "No matter what + 주어 + 동사 / 동명사 주어 + is the first step toward + 동명사",
+    "answer": "No matter what you decide, recognizing this bias is the first step toward choosing more wisely.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고3",
+  "category": "경제·경영",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-15"
  }
 ];
