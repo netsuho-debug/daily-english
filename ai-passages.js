@@ -12756,5 +12756,1418 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-15"
+ },
+ {
+  "title": "The Wisdom of Not Knowing",
+  "passage": [
+   "In ancient Athens, a man asked the oracle whether anyone ①[[was]] wiser than Socrates.",
+   "The oracle replied that no one was.",
+   "Socrates was puzzled, because he believed that he knew almost nothing.",
+   "To test the answer, he began to question people ②[[who]] were famous for their wisdom.",
+   "Politicians, poets, and craftsmen all spoke confidently about ③[[what]] they did not truly understand.",
+   "Worse, they were unaware of their own ignorance.",
+   "Socrates finally realized that he was wiser than they were in one small way: he, at least, was aware of what he did not know.",
+   "This idea may sound simple, but it is harder to practice than it seems.",
+   "When we feel certain, we stop asking questions, and learning stops with them.",
+   "Admitting the limits of our knowledge, on the other hand, ④[[open]] the door to curiosity.",
+   "A person who says \"I might be wrong\" is not weak but is ready to grow, because only an open mind can learn something new.",
+   "That is why the humility of Socrates is still admired today.",
+   "Real wisdom begins not with ⑤[[having]] all the answers but with asking better questions."
+  ],
+  "translation": [
+   "고대 아테네에서 한 남자가 신탁에게 소크라테스보다 더 지혜로운 사람이 있는지 물었다.",
+   "신탁은 아무도 없다고 답했다.",
+   "소크라테스는 자신이 거의 아무것도 모른다고 믿었기 때문에 어리둥절했다.",
+   "그 답을 시험하기 위해, 그는 지혜로 유명한 사람들에게 질문하기 시작했다.",
+   "정치인, 시인, 장인들은 모두 자신이 진정으로 이해하지 못하는 것에 대해 자신 있게 말했다.",
+   "더 나쁜 것은, 그들이 자신의 무지를 알지 못했다는 것이다.",
+   "소크라테스는 마침내 자신이 한 가지 작은 점에서 그들보다 더 지혜롭다는 것을 깨달았는데, 적어도 그는 자신이 무엇을 모르는지 알고 있었다는 점이다.",
+   "이 생각은 단순하게 들릴 수 있지만, 보이는 것보다 실천하기가 더 어렵다.",
+   "우리는 확신이 들면 질문하기를 멈추고, 배움도 그와 함께 멈춘다.",
+   "반면에 우리 지식의 한계를 인정하는 것은 호기심의 문을 연다.",
+   "\"내가 틀릴 수도 있다\"라고 말하는 사람은 약한 것이 아니라 성장할 준비가 된 것인데, 열린 마음만이 새로운 것을 배울 수 있기 때문이다.",
+   "그것이 소크라테스의 겸손이 오늘날에도 존경받는 이유이다.",
+   "진정한 지혜는 모든 답을 갖는 것이 아니라 더 나은 질문을 하는 것에서 시작된다."
+  ],
+  "vocab": [
+   {
+    "w": "ignorance",
+    "m": "무지",
+    "adv": true,
+    "form": "ignorance",
+    "ex": "Ignorance of the rules is no excuse.",
+    "exKo": "규칙을 몰랐다는 것은 변명이 되지 않는다."
+   },
+   {
+    "w": "humility",
+    "m": "겸손",
+    "adv": true,
+    "form": "humility",
+    "ex": "She showed humility after winning the contest.",
+    "exKo": "그녀는 대회에서 우승한 후에도 겸손함을 보였다."
+   },
+   {
+    "w": "admit",
+    "m": "인정하다",
+    "adv": true,
+    "form": "Admitting",
+    "ex": "He admitted that he had forgotten the homework.",
+    "exKo": "그는 숙제를 잊었다고 인정했다."
+   },
+   {
+    "w": "puzzled",
+    "m": "어리둥절한",
+    "ex": "I was puzzled by the strange message.",
+    "exKo": "나는 그 이상한 메시지에 어리둥절했다."
+   },
+   {
+    "w": "craftsman",
+    "m": "장인",
+    "ex": "The craftsman made a wooden chair by hand.",
+    "exKo": "그 장인은 손으로 나무 의자를 만들었다."
+   },
+   {
+    "w": "curiosity",
+    "m": "호기심",
+    "ex": "Curiosity made him open the old box.",
+    "exKo": "호기심 때문에 그는 낡은 상자를 열었다."
+   },
+   {
+    "w": "oracle",
+    "m": "신탁",
+    "ex": "People visited the oracle to ask about the future.",
+    "exKo": "사람들은 미래를 묻기 위해 신탁을 찾아갔다."
+   },
+   {
+    "w": "be famous for ~",
+    "m": "~로 유명하다",
+    "ex": "Our town is famous for its night market.",
+    "exKo": "우리 마을은 야시장으로 유명하다."
+   },
+   {
+    "w": "be aware of ~",
+    "m": "~을 알고 있다",
+    "ex": "Are you aware of the schedule change?",
+    "exKo": "일정이 바뀐 것을 알고 있니?"
+   },
+   {
+    "w": "on the other hand",
+    "m": "반면에",
+    "ex": "Math is hard; on the other hand, it is fun.",
+    "exKo": "수학은 어렵지만, 반면에 재미있다."
+   },
+   {
+    "w": "begin with ~",
+    "m": "~로 시작하다",
+    "ex": "Good habits begin with small steps.",
+    "exKo": "좋은 습관은 작은 걸음에서 시작된다."
+   },
+   {
+    "w": "be ready to V",
+    "m": "~할 준비가 되다",
+    "ex": "The team is ready to start the game.",
+    "exKo": "그 팀은 경기를 시작할 준비가 되어 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "ancient",
+    "m": "고대의"
+   },
+   {
+    "w": "ask",
+    "m": "묻다"
+   },
+   {
+    "w": "wise",
+    "m": "지혜로운"
+   },
+   {
+    "w": "reply",
+    "m": "답하다"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "nothing",
+    "m": "아무것도 ~ 않다"
+   },
+   {
+    "w": "test",
+    "m": "시험하다"
+   },
+   {
+    "w": "answer",
+    "m": "답, 대답"
+   },
+   {
+    "w": "question",
+    "m": "질문하다"
+   },
+   {
+    "w": "people",
+    "m": "사람들"
+   },
+   {
+    "w": "wisdom",
+    "m": "지혜"
+   },
+   {
+    "w": "politician",
+    "m": "정치인"
+   },
+   {
+    "w": "poet",
+    "m": "시인"
+   },
+   {
+    "w": "confidently",
+    "m": "자신 있게"
+   },
+   {
+    "w": "truly",
+    "m": "진정으로"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "worse",
+    "m": "더 나쁜 것은"
+   },
+   {
+    "w": "unaware",
+    "m": "알지 못하는"
+   },
+   {
+    "w": "own",
+    "m": "자신의"
+   },
+   {
+    "w": "finally",
+    "m": "마침내"
+   },
+   {
+    "w": "realize",
+    "m": "깨닫다"
+   },
+   {
+    "w": "least",
+    "m": "가장 적은"
+   },
+   {
+    "w": "idea",
+    "m": "생각"
+   },
+   {
+    "w": "sound",
+    "m": "~하게 들리다"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "practice",
+    "m": "실천하다"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "certain",
+    "m": "확신하는"
+   },
+   {
+    "w": "stop",
+    "m": "멈추다"
+   },
+   {
+    "w": "learning",
+    "m": "배움"
+   },
+   {
+    "w": "limit",
+    "m": "한계"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "door",
+    "m": "문"
+   },
+   {
+    "w": "wrong",
+    "m": "틀린"
+   },
+   {
+    "w": "weak",
+    "m": "약한"
+   },
+   {
+    "w": "grow",
+    "m": "성장하다"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "admire",
+    "m": "존경하다"
+   },
+   {
+    "w": "real",
+    "m": "진정한"
+   },
+   {
+    "w": "better",
+    "m": "더 나은"
+   },
+   {
+    "w": "whether",
+    "m": "~인지 아닌지"
+   },
+   {
+    "w": "athens",
+    "m": "아테네"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "간접의문문 whether",
+    "sentence": "a man asked the oracle whether anyone was wiser than Socrates",
+    "explain": "whether는 '~인지 아닌지'라는 뜻으로 간접의문문(명사절)을 이끌며 asked의 직접목적어 역할을 한다. 명사절 안은 '주어+동사' 순서이고 시제는 과거에 맞춰 was를 쓴다.",
+    "ex": "I asked her whether she needed any help.",
+    "exKo": "나는 그녀에게 도움이 필요한지 물었다."
+   },
+   {
+    "point": "주격 관계대명사 who",
+    "sentence": "he began to question people who were famous for their wisdom",
+    "explain": "선행사 people이 사람이고 관계절 안에서 주어 역할을 하므로 주격 관계대명사 who를 쓴다. 선행사가 복수이므로 동사도 were로 수일치한다.",
+    "ex": "The students who sit near me are friendly.",
+    "exKo": "내 근처에 앉는 학생들은 친절하다."
+   },
+   {
+    "point": "관계대명사 what",
+    "sentence": "spoke confidently about what they did not truly understand",
+    "explain": "what은 선행사를 포함하여 '~하는 것'이라는 뜻의 명사절을 만든다. 뒤에 understand의 목적어가 빠진 불완전한 절이 오는 것이 단서이다.",
+    "ex": "Don't judge people by what they wear.",
+    "exKo": "사람들이 입는 것으로 그들을 판단하지 마라."
+   },
+   {
+    "point": "동명사 주어의 수일치",
+    "sentence": "Admitting the limits of our knowledge, on the other hand, opens the door to curiosity",
+    "explain": "동명사구가 주어일 때는 단수로 취급하므로 동사에 -s를 붙여 opens로 쓴다. 중간의 of our knowledge나 삽입구에 속지 말고 핵심 주어 Admitting을 찾는다.",
+    "ex": "Reading books every day improves your vocabulary.",
+    "exKo": "매일 책을 읽는 것은 어휘력을 향상시킨다."
+   },
+   {
+    "point": "상관접속사 not A but B의 병렬",
+    "sentence": "Real wisdom begins not with having all the answers but with asking better questions",
+    "explain": "not A but B에서 A와 B는 문법적으로 같은 형태여야 한다. 전치사 with 뒤에 B가 asking(동명사)이므로 A도 having(동명사)로 쓴다.",
+    "ex": "Success comes not from luck but from effort.",
+    "exKo": "성공은 운이 아니라 노력에서 온다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "④ 동명사구 Admitting the limits of our knowledge가 주어이므로 단수 동사 opens가 필요하다. open은 틀렸다. ① whether가 이끄는 명사절의 주어 anyone에 과거 시제 was가 알맞다. ② people을 선행사로 하는 주격 관계대명사 who가 맞고 뒤에 동사 were가 이어진다. ③ 뒤에 understand의 목적어가 없는 불완전한 절이 오므로 선행사를 포함한 관계대명사 what이 맞다. ⑤ not with A but with asking에서 병렬 구조이므로 with 뒤에 동명사 having이 알맞다."
+  },
+  "writing": [
+   {
+    "ko": "나는 그에게 파티에 올 건지 물었다.",
+    "hint": "asked + 목적어 + whether ~",
+    "answer": "I asked him whether he would come to the party.",
+    "long": false
+   },
+   {
+    "ko": "저기 서 있는 소년은 내 남동생이다.",
+    "hint": "주격 관계대명사 who",
+    "answer": "The boy who is standing over there is my brother.",
+    "long": false
+   },
+   {
+    "ko": "그가 말한 것은 사실이 아니었다.",
+    "hint": "관계대명사 what",
+    "answer": "What he said was not true.",
+    "long": false
+   },
+   {
+    "ko": "새로운 언어를 배우는 것은 우리의 시야를 넓혀 주지만, 꾸준한 노력이 필요하다.",
+    "hint": "동명사 주어(단수 동사) / 등위접속사 but / 목적어 + 동사",
+    "answer": "Learning a new language widens our view of the world, but it requires steady effort.",
+    "long": true
+   },
+   {
+    "ko": "진정한 우정은 많은 친구를 갖는 것이 아니라 어려울 때 서로를 돕는 것에서 시작된다.",
+    "hint": "not A but B 병렬 / 동명사 / 전치사 with",
+    "answer": "True friendship begins not with having many friends but with helping each other in difficult times.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-16"
+ },
+ {
+  "title": "The Brain on the Move",
+  "passage": [
+   "For years, people believed that exercise mainly benefited the muscles, the heart, and the lungs.",
+   "( ① ) Recent research, however, suggests that the brain may be one of the biggest winners of a good workout.",
+   "( ② ) When we move vigorously, blood flow to the brain increases, delivering more oxygen and nutrients to its cells.",
+   "( ③ ) In addition, exercise stimulates the release of a protein that supports the growth of new connections between neurons.",
+   "( ④ ) Scientists have found that students who walk briskly for about twenty minutes before a test often perform better on tasks requiring attention and memory.",
+   "( ⑤ ) Long-term habits appear to matter even more, since regular activity may slow the decline of the cognitive abilities that accompanies aging.",
+   "This does not mean that athletes are automatically smarter than everyone else, nor that exercise can replace careful studying.",
+   "Rather, it means that a moving body creates conditions in which a thinking brain can flourish.",
+   "So the next time you feel stuck on a difficult problem, consider taking a short walk instead of staring harder at the page."
+  ],
+  "translation": [
+   "몇 년 동안 사람들은 운동이 주로 근육, 심장, 폐에 이롭다고 믿었다.",
+   "그러나 최근의 연구는 뇌가 좋은 운동의 가장 큰 수혜자 중 하나일지도 모른다고 시사한다.",
+   "우리가 활발하게 움직이면 뇌로 가는 혈류가 증가하여 뇌세포에 더 많은 산소와 영양분이 전달된다.",
+   "[이 추가적인 공급은 연료처럼 작용하여 뉴런이 더 효율적으로 일하게 해 준다.] 게다가 운동은 뉴런 사이에 새로운 연결이 자라는 것을 돕는 단백질의 분비를 자극한다.",
+   "과학자들은 시험 전에 약 20분 동안 빠르게 걷는 학생들이 주의력과 기억력을 요구하는 과제에서 종종 더 잘 해낸다는 것을 발견했다.",
+   "장기적인 습관은 훨씬 더 중요한 것으로 보이는데, 규칙적인 활동이 노화에 따르는 인지 능력의 쇠퇴를 늦출 수 있기 때문이다.",
+   "이것은 운동선수가 자동으로 다른 모든 사람보다 더 똑똑하다는 뜻도, 운동이 꼼꼼한 공부를 대신할 수 있다는 뜻도 아니다.",
+   "오히려 그것은 움직이는 몸이 생각하는 뇌가 번성할 수 있는 조건을 만든다는 뜻이다.",
+   "그러니 어려운 문제에 막힌 느낌이 들 때 다음번에는 페이지를 더 뚫어지게 쳐다보는 대신 잠깐 산책하는 것을 고려해 보라."
+  ],
+  "vocab": [
+   {
+    "w": "cognitive",
+    "m": "인지의",
+    "adv": true,
+    "form": "cognitive",
+    "ex": "Reading helps children build cognitive skills.",
+    "exKo": "독서는 아이들이 인지 능력을 기르는 데 도움이 된다."
+   },
+   {
+    "w": "vigorously",
+    "m": "활발하게, 격렬하게",
+    "adv": true,
+    "form": "vigorously",
+    "ex": "The coach shook his head vigorously.",
+    "exKo": "코치는 힘차게 고개를 저었다."
+   },
+   {
+    "w": "flourish",
+    "m": "번성하다",
+    "adv": true,
+    "form": "flourish",
+    "ex": "Flowers flourish in this warm garden.",
+    "exKo": "꽃들은 이 따뜻한 정원에서 잘 자란다."
+   },
+   {
+    "w": "oxygen",
+    "m": "산소",
+    "ex": "Fish take oxygen from the water.",
+    "exKo": "물고기는 물에서 산소를 얻는다."
+   },
+   {
+    "w": "nutrient",
+    "m": "영양분",
+    "ex": "Vegetables are full of important nutrients.",
+    "exKo": "채소에는 중요한 영양소가 가득하다."
+   },
+   {
+    "w": "stimulate",
+    "m": "자극하다",
+    "ex": "Music can stimulate your imagination.",
+    "exKo": "음악은 상상력을 자극할 수 있다."
+   },
+   {
+    "w": "briskly",
+    "m": "활기차게, 빠르게",
+    "ex": "We walked briskly to catch the bus.",
+    "exKo": "우리는 버스를 타려고 빠르게 걸었다."
+   },
+   {
+    "w": "decline",
+    "m": "쇠퇴, 감소",
+    "ex": "There was a decline in the number of visitors.",
+    "exKo": "방문객 수가 감소했다."
+   },
+   {
+    "w": "automatically",
+    "m": "자동적으로",
+    "ex": "The lights turn on automatically at night.",
+    "exKo": "불은 밤에 자동으로 켜진다."
+   },
+   {
+    "w": "in addition",
+    "m": "게다가",
+    "ex": "In addition, he plays the piano well.",
+    "exKo": "게다가 그는 피아노도 잘 친다."
+   },
+   {
+    "w": "instead of ~",
+    "m": "~ 대신에",
+    "ex": "Let's take the stairs instead of the elevator.",
+    "exKo": "엘리베이터 대신 계단으로 가자."
+   },
+   {
+    "w": "stare at ~",
+    "m": "~을 뚫어지게 쳐다보다",
+    "ex": "Don't stare at your phone all day.",
+    "exKo": "하루 종일 휴대폰만 쳐다보지 마라."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "year",
+    "m": "해, 년"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "exercise",
+    "m": "운동"
+   },
+   {
+    "w": "mainly",
+    "m": "주로"
+   },
+   {
+    "w": "benefit",
+    "m": "이롭게 하다"
+   },
+   {
+    "w": "muscle",
+    "m": "근육"
+   },
+   {
+    "w": "heart",
+    "m": "심장"
+   },
+   {
+    "w": "lung",
+    "m": "폐"
+   },
+   {
+    "w": "recent",
+    "m": "최근의"
+   },
+   {
+    "w": "research",
+    "m": "연구"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "brain",
+    "m": "뇌"
+   },
+   {
+    "w": "winner",
+    "m": "승자, 수혜자"
+   },
+   {
+    "w": "workout",
+    "m": "운동"
+   },
+   {
+    "w": "move",
+    "m": "움직이다"
+   },
+   {
+    "w": "blood",
+    "m": "피"
+   },
+   {
+    "w": "flow",
+    "m": "흐름"
+   },
+   {
+    "w": "increase",
+    "m": "증가하다"
+   },
+   {
+    "w": "deliver",
+    "m": "전달하다"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "release",
+    "m": "분비, 방출"
+   },
+   {
+    "w": "protein",
+    "m": "단백질"
+   },
+   {
+    "w": "support",
+    "m": "돕다, 뒷받침하다"
+   },
+   {
+    "w": "growth",
+    "m": "성장"
+   },
+   {
+    "w": "connection",
+    "m": "연결"
+   },
+   {
+    "w": "neuron",
+    "m": "뉴런, 신경세포"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "walk",
+    "m": "걷다, 산책"
+   },
+   {
+    "w": "test",
+    "m": "시험"
+   },
+   {
+    "w": "perform",
+    "m": "수행하다, 해내다"
+   },
+   {
+    "w": "task",
+    "m": "과제"
+   },
+   {
+    "w": "require",
+    "m": "요구하다"
+   },
+   {
+    "w": "attention",
+    "m": "주의력"
+   },
+   {
+    "w": "memory",
+    "m": "기억력"
+   },
+   {
+    "w": "long-term",
+    "m": "장기적인"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "appear",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "regular",
+    "m": "규칙적인"
+   },
+   {
+    "w": "activity",
+    "m": "활동"
+   },
+   {
+    "w": "slow",
+    "m": "늦추다"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "accompany",
+    "m": "동반하다"
+   },
+   {
+    "w": "aging",
+    "m": "노화"
+   },
+   {
+    "w": "athlete",
+    "m": "운동선수"
+   },
+   {
+    "w": "smart",
+    "m": "똑똑한"
+   },
+   {
+    "w": "replace",
+    "m": "대신하다"
+   },
+   {
+    "w": "careful",
+    "m": "꼼꼼한"
+   },
+   {
+    "w": "rather",
+    "m": "오히려"
+   },
+   {
+    "w": "body",
+    "m": "몸"
+   },
+   {
+    "w": "create",
+    "m": "만들다"
+   },
+   {
+    "w": "condition",
+    "m": "조건"
+   },
+   {
+    "w": "difficult",
+    "m": "어려운"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "consider",
+    "m": "고려하다"
+   },
+   {
+    "w": "stuck",
+    "m": "막힌"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "분사구문 (동시 상황·결과)",
+    "sentence": "blood flow to the brain increases, delivering more oxygen and nutrients to its cells",
+    "explain": "주절 뒤에 쉼표와 함께 현재분사 delivering이 오면 '그리고 ~하다'라는 결과·동시 동작을 나타낸다. 의미상 주어는 주절의 주어 blood flow이고, 능동 관계이므로 -ing를 쓴다.",
+    "ex": "She sat by the window, reading a short novel.",
+    "exKo": "그녀는 창가에 앉아 짧은 소설을 읽었다."
+   },
+   {
+    "point": "주격 관계대명사 that (선행사 a protein)",
+    "sentence": "a protein that supports the growth of new connections between neurons",
+    "explain": "선행사 a protein이 단수이고 관계절에서 주어 역할을 하므로 주격 관계대명사 that 뒤에 단수 동사 supports가 온다. 선행사의 수에 동사를 일치시키는 것이 핵심이다.",
+    "ex": "I read a book that explains how stars form.",
+    "exKo": "나는 별이 어떻게 생기는지 설명하는 책을 읽었다."
+   },
+   {
+    "point": "현재분사의 후치 수식",
+    "sentence": "tasks requiring attention and memory",
+    "explain": "requiring attention and memory가 앞의 명사 tasks를 뒤에서 꾸민다. tasks와 require가 능동 관계이므로 현재분사를 쓰며 'tasks that require ~'와 같은 뜻이다.",
+    "ex": "The students waiting outside are my classmates.",
+    "exKo": "밖에서 기다리는 학생들은 내 반 친구들이다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "conditions in which a thinking brain can flourish",
+    "explain": "관계절 안에서 a thinking brain can flourish in conditions의 in conditions가 관계절 앞으로 나와 in which가 되었다. in which 뒤에는 주어·동사를 갖춘 완전한 절이 온다.",
+    "ex": "This is the room in which we practice every day.",
+    "exKo": "이곳은 우리가 매일 연습하는 방이다."
+   },
+   {
+    "point": "consider + 동명사",
+    "sentence": "consider taking a short walk instead of staring harder at the page",
+    "explain": "consider는 동명사를 목적어로 취하는 동사이므로 to take가 아니라 taking을 쓴다. instead of 뒤에도 전치사의 목적어로 동명사 staring이 온다.",
+    "ex": "He considered joining the school band.",
+    "exKo": "그는 학교 밴드에 가입하는 것을 고려했다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "This extra supply acts like fuel, allowing neurons to work more efficiently.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 2,
+   "explain": "주어진 문장의 This extra supply는 ③ 앞 문장에서 말한 '뇌로 전달되는 더 많은 산소와 영양분'을 가리키고, 그것이 뉴런이 효율적으로 일하게 하는 연료라고 설명한다. 이어지는 In addition ~ 문장은 운동의 또 다른 효과(단백질 분비)를 덧붙이므로 ③ 위치가 자연스럽다. ①, ②는 This extra supply가 가리킬 대상이 아직 나오지 않았고, ④, ⑤는 In addition으로 이어지는 흐름이 끊긴 뒤라 앞 내용과 연결되지 않는다."
+  },
+  "writing": [
+   {
+    "ko": "그는 의자에 앉아 음악을 듣고 있었다.",
+    "hint": "분사구문(동시 동작)",
+    "answer": "He sat on the chair, listening to music.",
+    "long": false
+   },
+   {
+    "ko": "창가에 서 있는 소녀는 내 사촌이다.",
+    "hint": "현재분사의 후치 수식",
+    "answer": "The girl standing by the window is my cousin.",
+    "long": false
+   },
+   {
+    "ko": "우리는 방학 동안 여행을 가는 것을 고려했다.",
+    "hint": "consider + 동명사",
+    "answer": "We considered going on a trip during the vacation.",
+    "long": false
+   },
+   {
+    "ko": "이곳은 많은 학생들이 시험 전에 공부하는 도서관인데, 조용한 분위기를 제공한다.",
+    "hint": "주어 + 관계절(in which) / 동사 / 분사구문",
+    "answer": "This is the library in which many students study before exams, providing a quiet atmosphere.",
+    "long": true
+   },
+   {
+    "ko": "규칙적으로 운동하는 사람들은 스트레스를 줄이는 호르몬을 분비해서 기분이 더 좋아지는 경우가 많다.",
+    "hint": "주어 + 관계절(who) / 동사 / 목적격 관계절(that) 또는 분사구문",
+    "answer": "People who exercise regularly often feel better because their bodies release hormones that reduce stress.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고2",
+  "category": "스포츠·건강",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-16"
+ },
+ {
+  "title": "When Efficiency Backfires",
+  "passage": [
+   "Although it seems self-evident that a machine requiring less fuel to perform the same task should reduce the total amount of fuel a society consumes, the economist William Stanley Jevons observed in the 1860s that precisely the opposite had occurred in Britain.",
+   "When improved steam engines made it far cheaper to turn coal into useful work, factories, railways, and ships that had once been too costly to operate suddenly became profitable, and the nation's appetite for coal grew rather than shrank.",
+   "This pattern, which economists now call the rebound effect, is by no means confined to the steam age, for the same logic can be detected in the way that efficient light bulbs have encouraged people to illuminate buildings, streets, and screens that would otherwise have stayed dark.",
+   "What makes the effect so difficult to notice is that the savings are visible at the level of a single device, whereas the extra consumption they invite is scattered across millions of ordinary decisions that no one thinks to connect.",
+   "Engineers who celebrate a thirty percent improvement in efficiency are therefore not wrong about the machine in front of them; they are merely overlooking the fact that cheaper use changes how often, and how carelessly, that machine is used.",
+   "Some analysts, noting that the rebound is rarely large enough to cancel out the entire gain, conclude that efficiency remains a reliable path to conservation, yet even they admit that the actual outcome depends on how people respond once the cost falls.",
+   "Efficiency, in other words, is ____________, for the same technology can either conserve resources or accelerate their use, depending on whether the money and attention it frees are directed toward restraint or toward expansion.",
+   "If we hope to reduce our environmental burden, we must therefore pair every technical improvement with a deliberate decision about how much more we intend to use, because it is our choices, not our machines, that finally determine the result."
+  ],
+  "translation": [
+   "같은 일을 하는 데 연료가 더 적게 드는 기계는 사회가 소비하는 연료의 총량을 줄여야 한다는 것이 자명해 보이지만, 경제학자 윌리엄 스탠리 제번스는 1860년대에 영국에서 정확히 그 반대의 일이 일어났음을 관찰했다.",
+   "개량된 증기기관이 석탄을 유용한 일로 바꾸는 비용을 훨씬 낮추자, 한때는 운영비가 너무 많이 들었던 공장, 철도, 선박이 갑자기 수익성을 갖게 되었고, 그 나라의 석탄에 대한 욕구는 줄어들기는커녕 오히려 커졌다.",
+   "경제학자들이 오늘날 반동 효과라고 부르는 이 양상은 결코 증기 시대에만 국한되지 않는데, 효율적인 전구가 사람들로 하여금 그렇지 않았다면 어두운 채로 남았을 건물, 거리, 화면을 밝히도록 부추긴 방식에서도 같은 논리를 발견할 수 있기 때문이다.",
+   "그 효과를 알아차리기 어렵게 만드는 것은, 절약은 개별 기기 수준에서 눈에 보이는 반면 그것이 불러들이는 추가 소비는 아무도 연결하려 하지 않는 수백만 개의 평범한 결정들에 흩어져 있다는 점이다.",
+   "따라서 효율이 30퍼센트 향상되었다고 기뻐하는 기술자들은 눈앞의 기계에 대해서는 틀리지 않지만, 더 싸진 사용이 그 기계를 얼마나 자주, 그리고 얼마나 부주의하게 쓰는지를 바꾼다는 사실을 간과하고 있을 뿐이다.",
+   "일부 분석가들은 반동이 전체 이득을 완전히 상쇄할 만큼 큰 경우는 드물다는 점에 주목하여 효율이 여전히 보존으로 가는 믿을 만한 길이라고 결론짓지만, 그들조차 실제 결과는 비용이 떨어졌을 때 사람들이 어떻게 반응하느냐에 달려 있음을 인정한다.",
+   "바꿔 말하면 효율은 [약속이 아니라 가능성]인데, 같은 기술이라도 그것이 풀어 주는 돈과 관심이 절제로 향하는지 확대로 향하는지에 따라 자원을 아낄 수도 있고 그 사용을 가속시킬 수도 있기 때문이다.",
+   "환경 부담을 줄이기를 바란다면, 우리는 모든 기술적 개선을 얼마나 더 쓸 것인가에 대한 신중한 결정과 짝지어야 하는데, 결과를 최종적으로 결정하는 것은 기계가 아니라 우리의 선택이기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "self-evident",
+    "m": "자명한",
+    "adv": true,
+    "form": "self-evident",
+    "ex": "It is self-evident that sleep helps you study.",
+    "exKo": "수면이 공부에 도움이 된다는 것은 자명하다."
+   },
+   {
+    "w": "confine",
+    "m": "국한하다, 가두다",
+    "adv": true,
+    "form": "confined",
+    "ex": "Please confine your answer to two sentences.",
+    "exKo": "답을 두 문장으로 한정해 주세요."
+   },
+   {
+    "w": "accelerate",
+    "m": "가속하다",
+    "adv": true,
+    "form": "accelerate",
+    "ex": "Good sleep can accelerate your recovery after exams.",
+    "exKo": "충분한 수면은 시험 후 회복을 앞당길 수 있다."
+   },
+   {
+    "w": "appetite",
+    "m": "욕구, 식욕",
+    "ex": "Hard exercise gave him a huge appetite.",
+    "exKo": "격렬한 운동은 그에게 엄청난 식욕을 가져다주었다."
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다",
+    "ex": "Don't overlook small mistakes in your essay.",
+    "exKo": "에세이의 작은 실수들을 간과하지 마라."
+   },
+   {
+    "w": "deliberate",
+    "m": "신중한, 의도적인",
+    "ex": "She made a deliberate choice to study early.",
+    "exKo": "그녀는 일찍 공부하기로 신중하게 선택했다."
+   },
+   {
+    "w": "conservation",
+    "m": "보존, 절약",
+    "ex": "Water conservation matters in dry summers.",
+    "exKo": "물 절약은 건조한 여름에 중요하다."
+   },
+   {
+    "w": "by no means",
+    "m": "결코 ~ 아닌",
+    "ex": "The test is by no means easy.",
+    "exKo": "그 시험은 결코 쉽지 않다."
+   },
+   {
+    "w": "in other words",
+    "m": "바꿔 말하면",
+    "ex": "In other words, we need more time.",
+    "exKo": "바꿔 말하면 우리는 시간이 더 필요하다."
+   },
+   {
+    "w": "cancel out ~",
+    "m": "~을 상쇄하다",
+    "ex": "Late nights can cancel out a good diet.",
+    "exKo": "밤샘은 좋은 식단의 효과를 상쇄할 수 있다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Your grade depends on how much you practice.",
+    "exKo": "성적은 얼마나 연습하느냐에 달려 있다."
+   },
+   {
+    "w": "pair A with B",
+    "m": "A를 B와 짝짓다",
+    "ex": "The teacher paired each new student with a guide.",
+    "exKo": "선생님은 새 학생마다 안내자를 짝지어 주었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "machine",
+    "m": "기계"
+   },
+   {
+    "w": "require",
+    "m": "요구하다, 필요로 하다"
+   },
+   {
+    "w": "fuel",
+    "m": "연료"
+   },
+   {
+    "w": "perform",
+    "m": "수행하다"
+   },
+   {
+    "w": "task",
+    "m": "일, 과업"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "total",
+    "m": "총"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "consume",
+    "m": "소비하다"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "observe",
+    "m": "관찰하다"
+   },
+   {
+    "w": "precisely",
+    "m": "정확히"
+   },
+   {
+    "w": "opposite",
+    "m": "반대"
+   },
+   {
+    "w": "occur",
+    "m": "일어나다"
+   },
+   {
+    "w": "improved",
+    "m": "개량된"
+   },
+   {
+    "w": "steam",
+    "m": "증기"
+   },
+   {
+    "w": "engine",
+    "m": "엔진, 기관"
+   },
+   {
+    "w": "coal",
+    "m": "석탄"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "factory",
+    "m": "공장"
+   },
+   {
+    "w": "railway",
+    "m": "철도"
+   },
+   {
+    "w": "costly",
+    "m": "비용이 많이 드는"
+   },
+   {
+    "w": "operate",
+    "m": "운영하다"
+   },
+   {
+    "w": "suddenly",
+    "m": "갑자기"
+   },
+   {
+    "w": "profitable",
+    "m": "수익성 있는"
+   },
+   {
+    "w": "nation",
+    "m": "국가"
+   },
+   {
+    "w": "shrink",
+    "m": "줄어들다"
+   },
+   {
+    "w": "pattern",
+    "m": "양상, 패턴"
+   },
+   {
+    "w": "rebound",
+    "m": "반동, 되튐"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "logic",
+    "m": "논리"
+   },
+   {
+    "w": "detect",
+    "m": "발견하다, 감지하다"
+   },
+   {
+    "w": "efficient",
+    "m": "효율적인"
+   },
+   {
+    "w": "encourage",
+    "m": "부추기다, 장려하다"
+   },
+   {
+    "w": "illuminate",
+    "m": "밝히다"
+   },
+   {
+    "w": "otherwise",
+    "m": "그렇지 않으면"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "saving",
+    "m": "절약"
+   },
+   {
+    "w": "visible",
+    "m": "눈에 보이는"
+   },
+   {
+    "w": "device",
+    "m": "기기"
+   },
+   {
+    "w": "whereas",
+    "m": "반면에"
+   },
+   {
+    "w": "invite",
+    "m": "불러들이다, 초래하다"
+   },
+   {
+    "w": "scatter",
+    "m": "흩뜨리다"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "connect",
+    "m": "연결하다"
+   },
+   {
+    "w": "celebrate",
+    "m": "기뻐하다, 축하하다"
+   },
+   {
+    "w": "improvement",
+    "m": "향상"
+   },
+   {
+    "w": "efficiency",
+    "m": "효율"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "carelessly",
+    "m": "부주의하게"
+   },
+   {
+    "w": "analyst",
+    "m": "분석가"
+   },
+   {
+    "w": "note",
+    "m": "주목하다"
+   },
+   {
+    "w": "entire",
+    "m": "전체의"
+   },
+   {
+    "w": "gain",
+    "m": "이득"
+   },
+   {
+    "w": "conclude",
+    "m": "결론짓다"
+   },
+   {
+    "w": "reliable",
+    "m": "믿을 만한"
+   },
+   {
+    "w": "path",
+    "m": "길"
+   },
+   {
+    "w": "admit",
+    "m": "인정하다"
+   },
+   {
+    "w": "actual",
+    "m": "실제의"
+   },
+   {
+    "w": "outcome",
+    "m": "결과"
+   },
+   {
+    "w": "respond",
+    "m": "반응하다"
+   },
+   {
+    "w": "cost",
+    "m": "비용"
+   },
+   {
+    "w": "resource",
+    "m": "자원"
+   },
+   {
+    "w": "conserve",
+    "m": "아끼다, 보존하다"
+   },
+   {
+    "w": "free",
+    "m": "풀어 주다, 자유롭게 하다"
+   },
+   {
+    "w": "restraint",
+    "m": "절제"
+   },
+   {
+    "w": "expansion",
+    "m": "확대"
+   },
+   {
+    "w": "environmental",
+    "m": "환경의"
+   },
+   {
+    "w": "burden",
+    "m": "부담"
+   },
+   {
+    "w": "technical",
+    "m": "기술적인"
+   },
+   {
+    "w": "intend",
+    "m": "의도하다"
+   },
+   {
+    "w": "determine",
+    "m": "결정하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "가주어 it ~ that절 + 긴 부사절",
+    "sentence": "Although it seems self-evident that a machine requiring less fuel to perform the same task should reduce the total amount of fuel",
+    "explain": "it은 가주어이고 that 이하가 진주어(명사절)이다. that절 안의 주어 a machine을 현재분사구 requiring ~가 뒤에서 꾸미므로 주어가 길어지며, 동사는 should reduce이다. Although절 전체는 주절 앞에 놓인 양보 부사절이다.",
+    "ex": "It seems obvious that a student sleeping well learns faster.",
+    "exKo": "잘 자는 학생이 더 빨리 배운다는 것은 분명해 보인다."
+   },
+   {
+    "point": "계속적 용법의 관계대명사 which",
+    "sentence": "This pattern, which economists now call the rebound effect, is by no means confined to the steam age",
+    "explain": "주어 This pattern과 동사 is 사이에 which절이 삽입되어 주어와 동사가 멀어졌다. which는 This pattern에 대한 부연 설명이며 call의 목적어 역할을 한다. 쉼표 사이를 괄호로 묶고 읽으면 핵심 뼈대가 보인다.",
+    "ex": "Our school, which students call the Hill, is very old.",
+    "exKo": "학생들이 언덕이라고 부르는 우리 학교는 매우 오래되었다."
+   },
+   {
+    "point": "What절 주어와 명사절 보어",
+    "sentence": "What makes the effect so difficult to notice is that the savings are visible at the level of a single device",
+    "explain": "What makes ~ notice가 문장의 주어(명사절)이고 is가 동사, that절이 보어이다. What절은 단수 취급하므로 is로 받는다. that절 안은 whereas로 두 내용을 대비한다.",
+    "ex": "What surprised me most was that nobody noticed the error.",
+    "exKo": "나를 가장 놀라게 한 것은 아무도 그 오류를 알아차리지 못했다는 점이다."
+   },
+   {
+    "point": "분사구문과 접속사 yet",
+    "sentence": "Some analysts, noting that the rebound is rarely large enough to cancel out the entire gain, conclude that efficiency remains a reliable path to conservation",
+    "explain": "주어 Some analysts와 동사 conclude 사이에 분사구문 noting ~이 삽입되었다(이유: ~에 주목하여). 형용사 + enough to V는 '~할 만큼 충분히 ~한'이라는 뜻이다. 뒤의 yet은 앞 내용과 대조되는 내용을 이끈다.",
+    "ex": "The coach, knowing the team was tired, ended practice early.",
+    "exKo": "코치는 팀이 피곤하다는 것을 알고 연습을 일찍 끝냈다."
+   },
+   {
+    "point": "강조 구문 It is ~ that … 와 not A but B",
+    "sentence": "it is our choices, not our machines, that finally determine the result",
+    "explain": "it is ~ that 사이의 our choices를 강조하는 강조 구문이다. not our machines는 'A가 아니라 B'를 나타내는 삽입 표현으로, 결과를 결정하는 것은 기계가 아니라 선택임을 강조한다. 빈칸 문제에서는 이 결론 문장이 핵심 근거가 된다.",
+    "ex": "It is effort, not talent, that makes you improve.",
+    "exKo": "당신을 향상시키는 것은 재능이 아니라 노력이다."
+   }
+  ],
+  "question": {
+   "type": "빈칸 추론",
+   "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+   "choices": [
+    "a guarantee that total consumption will fall",
+    "the main reason industries began to decline",
+    "an engineering problem solved by better devices",
+    "a possibility rather than a promise",
+    "less valuable than inventing entirely new machines"
+   ],
+   "answer": 3,
+   "explain": "빈칸 뒤의 for 이하는 '같은 기술이 자원을 아낄 수도, 사용을 가속시킬 수도 있으며 그것은 절제로 향하느냐 확대로 향하느냐에 달려 있다'고 설명한다. 즉 효율은 절약을 보장하는 것이 아니라 사람들의 선택에 따라 실현될 수도 있는 가능성이므로 '약속이 아니라 가능성'인 ④가 정답이다. ①은 글 전체의 논지(리바운드 효과)와 정반대이다. ②는 산업의 쇠퇴를 다룬 적이 없고, ③은 마지막 문장의 '기계가 아니라 우리의 선택이 결과를 결정한다'와 어긋나며, ⑤는 새 기계의 발명과 효율을 비교하는 내용이 지문에 없다."
+  },
+  "writing": [
+   {
+    "ko": "그가 시험에 합격했다는 것은 분명해 보인다.",
+    "hint": "가주어 it ~ that절",
+    "answer": "It seems clear that he passed the exam.",
+    "long": false
+   },
+   {
+    "ko": "우리를 놀라게 한 것은 그의 침착함이었다.",
+    "hint": "What절 주어",
+    "answer": "What surprised us was his calm attitude.",
+    "long": false
+   },
+   {
+    "ko": "결과를 바꾸는 것은 재능이 아니라 노력이다.",
+    "hint": "It is A, not B, that ~ 강조 구문",
+    "answer": "It is effort, not talent, that changes the result.",
+    "long": false
+   },
+   {
+    "ko": "우리 선생님은 우리가 언덕이라고 부르는 그 도서관에서 매일 오후 책을 읽으시는데, 그곳은 언제나 조용하다.",
+    "hint": "주어 + 관계절 / 동사 / , which ~",
+    "answer": "Our teacher reads in the library that we call the Hill every afternoon, which is always quiet.",
+    "long": true
+   },
+   {
+    "ko": "비용이 낮아졌음을 알게 된 사람들은 그 서비스를 더 자주 이용하기 시작했고, 그 결과 전체 사용량이 오히려 늘어났다.",
+    "hint": "분사구문 / 주절 / and 결과절",
+    "answer": "Realizing that the cost had fallen, people began to use the service more often, and total use actually increased.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although it seems self-evident that a machine requiring less fuel to perform the same task should reduce the total amount of fuel a society consumes, the economist William Stanley Jevons observed in the 1860s that precisely the opposite had occurred in Britain.",
+    "chunks": [
+     {
+      "en": "Although it seems self-evident",
+      "ko": "비록 자명해 보이지만"
+     },
+     {
+      "en": "that a machine requiring less fuel to perform the same task",
+      "ko": "같은 일을 하는 데 연료를 덜 필요로 하는 기계가"
+     },
+     {
+      "en": "should reduce the total amount of fuel a society consumes,",
+      "ko": "사회가 소비하는 연료의 총량을 줄여야 한다는 것이"
+     },
+     {
+      "en": "the economist William Stanley Jevons observed in the 1860s",
+      "ko": "경제학자 윌리엄 스탠리 제번스는 1860년대에 관찰했다"
+     },
+     {
+      "en": "that precisely the opposite had occurred in Britain.",
+      "ko": "정확히 그 반대가 영국에서 일어났다는 것을"
+     }
+    ],
+    "core": "Although절: 주어 it(가주어) / 동사 seems / 보어 self-evident / 진주어 that절(주어 a machine, 동사 should reduce, 목적어 the total amount of fuel) // 주절: 주어 Jevons / 동사 observed / 목적어 that절(주어 the opposite, 동사 had occurred)",
+    "tip": "Although절이 끝나는 쉼표까지를 먼저 괄호로 묶고, 쉼표 뒤의 진짜 주어 the economist ~와 동사 observed를 찾는다. that절 안의 a machine requiring ~는 현재분사가 주어를 꾸미는 구조이다."
+   },
+   {
+    "en": "This pattern, which economists now call the rebound effect, is by no means confined to the steam age, for the same logic can be detected in the way that efficient light bulbs have encouraged people to illuminate buildings, streets, and screens that would otherwise have stayed dark.",
+    "chunks": [
+     {
+      "en": "This pattern, which economists now call the rebound effect,",
+      "ko": "경제학자들이 지금은 반동 효과라고 부르는 이 양상은"
+     },
+     {
+      "en": "is by no means confined to the steam age,",
+      "ko": "결코 증기 시대에만 국한되지 않는다"
+     },
+     {
+      "en": "for the same logic can be detected",
+      "ko": "왜냐하면 같은 논리가 발견될 수 있기 때문이다"
+     },
+     {
+      "en": "in the way that efficient light bulbs have encouraged people",
+      "ko": "효율적인 전구가 사람들을 부추긴 방식에서"
+     },
+     {
+      "en": "to illuminate buildings, streets, and screens",
+      "ko": "건물, 거리, 화면을 밝히도록"
+     },
+     {
+      "en": "that would otherwise have stayed dark.",
+      "ko": "그렇지 않았다면 어두운 채로 남았을"
+     }
+    ],
+    "core": "주어 This pattern / 동사 is confined / (삽입) which economists call the rebound effect // for절: 주어 the same logic / 동사 can be detected // 관계절: 주어 light bulbs / 동사 have encouraged / 목적어 people / 목적격보어 to illuminate ~",
+    "tip": "쉼표 사이의 which절을 괄호로 묶으면 This pattern ~ is confined가 바로 이어진다. for 이하는 이유절이고, that would otherwise have stayed dark는 buildings, streets, and screens를 꾸미는 관계절이다."
+   },
+   {
+    "en": "What makes the effect so difficult to notice is that the savings are visible at the level of a single device, whereas the extra consumption they invite is scattered across millions of ordinary decisions that no one thinks to connect.",
+    "chunks": [
+     {
+      "en": "What makes the effect so difficult to notice",
+      "ko": "그 효과를 알아차리기 그렇게 어렵게 만드는 것은"
+     },
+     {
+      "en": "is that the savings are visible",
+      "ko": "절약은 눈에 보인다는 점이다"
+     },
+     {
+      "en": "at the level of a single device,",
+      "ko": "하나의 기기 수준에서"
+     },
+     {
+      "en": "whereas the extra consumption they invite",
+      "ko": "반면에 그것들이 불러들이는 추가 소비는"
+     },
+     {
+      "en": "is scattered across millions of ordinary decisions",
+      "ko": "수백만 개의 평범한 결정들에 걸쳐 흩어져 있다"
+     },
+     {
+      "en": "that no one thinks to connect.",
+      "ko": "아무도 연결하려 생각하지 않는"
+     }
+    ],
+    "core": "주어 What절(What makes the effect so difficult to notice) / 동사 is / 보어 that절 // that절: 주어 the savings / 동사 are / 보어 visible, whereas 주어 the extra consumption / 동사 is scattered",
+    "tip": "What절 전체가 주어, is가 동사, that절이 보어이다. whereas를 기준으로 '절약은 눈에 보이지만 추가 소비는 흩어져 있다'는 대조 구조로 나눠 읽는다."
+   },
+   {
+    "en": "Some analysts, noting that the rebound is rarely large enough to cancel out the entire gain, conclude that efficiency remains a reliable path to conservation, yet even they admit that the actual outcome depends on how people respond once the cost falls.",
+    "chunks": [
+     {
+      "en": "Some analysts, noting that the rebound is rarely large enough",
+      "ko": "일부 분석가들은 반동이 거의 충분히 크지 않다는 점에 주목하여"
+     },
+     {
+      "en": "to cancel out the entire gain,",
+      "ko": "전체 이득을 상쇄할 만큼"
+     },
+     {
+      "en": "conclude that efficiency remains a reliable path to conservation,",
+      "ko": "효율이 여전히 보존으로 가는 믿을 만한 길이라고 결론짓는다"
+     },
+     {
+      "en": "yet even they admit",
+      "ko": "그러나 그들조차 인정한다"
+     },
+     {
+      "en": "that the actual outcome depends",
+      "ko": "실제 결과는 달려 있다고"
+     },
+     {
+      "en": "on how people respond once the cost falls.",
+      "ko": "비용이 떨어지면 사람들이 어떻게 반응하느냐에"
+     }
+    ],
+    "core": "주어 Some analysts / 동사 conclude / 목적어 that절(efficiency remains a path) // yet절: 주어 they / 동사 admit / 목적어 that절(주어 the outcome, 동사 depends on ~)",
+    "tip": "주어 Some analysts와 동사 conclude 사이의 분사구문 noting ~을 괄호로 묶는다. yet 앞뒤가 대조이고, 마지막 on how ~는 전치사 on의 목적어가 의문사절이다."
+   }
+  ],
+  "level": "고3",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-16"
  }
 ];
