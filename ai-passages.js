@@ -14169,5 +14169,1521 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-16"
+ },
+ {
+  "title": "What a Price Tells Us",
+  "passage": [
+   "When we think of a price, we usually see it as nothing more than the amount of money that we must hand over before something becomes ours.",
+   "However, a price is also a kind of message, one that quietly passes along information about how scarce a good is and how much people want it, even though no one has ever planned to send that information.",
+   "Imagine that a storm destroys much of the coffee crop in a distant country: without any announcement, the price of coffee beans rises, and that rise tells buyers to use less and tells farmers elsewhere to grow more.",
+   "Because this signal travels so quickly, millions of strangers who will never meet can adjust their behavior in a coordinated way, which no single planner, however intelligent, could have arranged by giving orders.",
+   "This is why interfering with prices, even with the kindest intentions, can be harmful, since doing so is like cutting the wire that carries the message to the people who most need to hear it.",
+   "In short, what a price offers us is not merely a number to pay but a piece of knowledge that helps scattered people make wiser decisions together."
+  ],
+  "translation": [
+   "우리는 가격을 생각할 때 보통 그것을 무언가가 우리의 것이 되기 전에 넘겨주어야 하는 돈의 액수에 불과한 것으로 여긴다.",
+   "그러나 가격은 일종의 메시지이기도 한데, 아무도 그 정보를 보내려고 계획한 적이 없음에도 어떤 재화가 얼마나 희소한지, 사람들이 그것을 얼마나 원하는지에 대한 정보를 조용히 전달한다.",
+   "폭풍이 먼 나라의 커피 작물 상당 부분을 파괴했다고 상상해 보라. 아무런 발표 없이도 커피콩 가격이 오르고, 그 상승은 구매자에게는 덜 쓰라고, 다른 곳의 농부에게는 더 재배하라고 알려 준다.",
+   "이 신호는 매우 빠르게 퍼지기 때문에, 서로 만날 일이 없는 수백만 명의 낯선 사람들이 협력적인 방식으로 행동을 조정할 수 있는데, 이는 아무리 똑똑한 계획자 한 명이라도 명령을 내려서는 마련할 수 없었을 것이다.",
+   "이것이 가장 선한 의도로라도 가격에 간섭하는 것이 해로울 수 있는 이유이며, 그렇게 하는 것은 그 메시지를 가장 필요로 하는 사람들에게 전하는 전선을 끊는 것과 같기 때문이다.",
+   "요컨대, 가격이 우리에게 주는 것은 단지 지불할 숫자가 아니라 흩어져 있는 사람들이 함께 더 현명한 결정을 내리도록 돕는 지식이다."
+  ],
+  "vocab": [
+   {
+    "w": "scarce",
+    "m": "부족한, 희소한",
+    "adv": true,
+    "form": "scarce",
+    "ex": "Fresh water is scarce in some parts of the world.",
+    "exKo": "세계 일부 지역에서는 깨끗한 물이 부족하다."
+   },
+   {
+    "w": "coordinated",
+    "m": "조화롭게 조정된",
+    "adv": true,
+    "form": "coordinated",
+    "ex": "The class made a coordinated effort to clean the room.",
+    "exKo": "학급은 교실을 청소하려고 조화로운 노력을 했다."
+   },
+   {
+    "w": "scattered",
+    "m": "흩어진, 산재한",
+    "adv": true,
+    "form": "scattered",
+    "ex": "Her books were scattered all over the floor.",
+    "exKo": "그녀의 책들이 바닥 여기저기에 흩어져 있었다."
+   },
+   {
+    "w": "hand over ~",
+    "m": "~을 넘겨주다",
+    "ex": "Please hand over your phone before the test starts.",
+    "exKo": "시험이 시작되기 전에 휴대폰을 내 주세요."
+   },
+   {
+    "w": "pass along ~",
+    "m": "~을 전달하다",
+    "ex": "Can you pass along this note to Minho?",
+    "exKo": "이 쪽지를 민호에게 전해 줄래?"
+   },
+   {
+    "w": "interfere with ~",
+    "m": "~을 방해하다, ~에 간섭하다",
+    "ex": "Loud noise can interfere with your sleep.",
+    "exKo": "큰 소음은 수면을 방해할 수 있다."
+   },
+   {
+    "w": "in short",
+    "m": "요컨대",
+    "ex": "In short, we need more time to finish.",
+    "exKo": "요컨대 우리는 끝내려면 시간이 더 필요하다."
+   },
+   {
+    "w": "even though",
+    "m": "비록 ~이지만",
+    "ex": "I went out even though it was raining.",
+    "exKo": "비가 오고 있었지만 나는 외출했다."
+   },
+   {
+    "w": "nothing more than ~",
+    "m": "~에 불과한",
+    "ex": "The rumor was nothing more than a joke.",
+    "exKo": "그 소문은 농담에 불과했다."
+   },
+   {
+    "w": "adjust",
+    "m": "조정하다, 적응하다",
+    "ex": "You can adjust the chair to fit your height.",
+    "exKo": "키에 맞게 의자를 조절할 수 있다."
+   },
+   {
+    "w": "intention",
+    "m": "의도",
+    "ex": "He had no intention of being rude.",
+    "exKo": "그는 무례할 의도가 전혀 없었다."
+   },
+   {
+    "w": "destroy",
+    "m": "파괴하다",
+    "ex": "The fire destroyed the old wooden bridge.",
+    "exKo": "화재가 낡은 나무 다리를 파괴했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "usually",
+    "m": "보통"
+   },
+   {
+    "w": "amount",
+    "m": "양, 액수"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "good",
+    "m": "재화, 상품"
+   },
+   {
+    "w": "planned",
+    "m": "계획했다"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "storm",
+    "m": "폭풍"
+   },
+   {
+    "w": "crop",
+    "m": "작물"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "country",
+    "m": "나라"
+   },
+   {
+    "w": "announcement",
+    "m": "발표"
+   },
+   {
+    "w": "bean",
+    "m": "콩"
+   },
+   {
+    "w": "rise",
+    "m": "상승; 오르다"
+   },
+   {
+    "w": "buyer",
+    "m": "구매자"
+   },
+   {
+    "w": "farmer",
+    "m": "농부"
+   },
+   {
+    "w": "elsewhere",
+    "m": "다른 곳에서"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   },
+   {
+    "w": "travel",
+    "m": "이동하다, 퍼지다"
+   },
+   {
+    "w": "million",
+    "m": "백만"
+   },
+   {
+    "w": "stranger",
+    "m": "낯선 사람"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "way",
+    "m": "방식"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "planner",
+    "m": "계획자"
+   },
+   {
+    "w": "however",
+    "m": "아무리 ~해도"
+   },
+   {
+    "w": "intelligent",
+    "m": "똑똑한"
+   },
+   {
+    "w": "arrange",
+    "m": "마련하다, 배치하다"
+   },
+   {
+    "w": "order",
+    "m": "명령"
+   },
+   {
+    "w": "harmful",
+    "m": "해로운"
+   },
+   {
+    "w": "kind",
+    "m": "친절한; 종류"
+   },
+   {
+    "w": "cut",
+    "m": "자르다"
+   },
+   {
+    "w": "wire",
+    "m": "전선"
+   },
+   {
+    "w": "carry",
+    "m": "나르다, 전하다"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "number",
+    "m": "숫자"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "together",
+    "m": "함께"
+   },
+   {
+    "w": "market",
+    "m": "시장"
+   },
+   {
+    "w": "money",
+    "m": "돈"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 that + must (선행사 수식)",
+    "sentence": "the amount of money that we must hand over before something becomes ours",
+    "explain": "that은 hand over의 목적어 역할을 하는 목적격 관계대명사로 money를 꾸며요. 'we must hand over (money)'에서 목적어가 빠진 불완전한 절이 뒤따르는 점이 단서예요.",
+    "ex": "The book that I borrowed was very interesting.",
+    "exKo": "내가 빌린 책은 매우 재미있었다."
+   },
+   {
+    "point": "동격·계속적 용법의 one that ~",
+    "sentence": "a price is also a kind of message, one that quietly passes along information",
+    "explain": "콤마 뒤 one은 앞의 message를 다시 가리키고, that절이 one을 수식해요. message를 보충 설명하는 구조예요.",
+    "ex": "He wrote a letter, one that made everyone smile.",
+    "exKo": "그는 모두를 미소 짓게 한 편지를 썼다."
+   },
+   {
+    "point": "의문사절(how + 형용사)이 전치사의 목적어",
+    "sentence": "information about how scarce a good is and how much people want it",
+    "explain": "how scarce a good is, how much people want it는 간접의문문이라 '의문사+주어+동사' 어순이에요. how 뒤 형용사는 의문사와 함께 앞으로 나와요.",
+    "ex": "I don't know how tall the building is.",
+    "exKo": "나는 그 건물이 얼마나 높은지 모른다."
+   },
+   {
+    "point": "however + 형용사 (양보)",
+    "sentence": "which no single planner, however intelligent, could have arranged",
+    "explain": "however intelligent는 '아무리 똑똑하더라도'라는 삽입 양보 표현이고, could have p.p.는 과거에 ~할 수 있었을 텐데 하지 못했다는 의미예요.",
+    "ex": "No one, however strong, can lift this rock alone.",
+    "exKo": "아무리 힘이 세도 아무도 이 바위를 혼자 들 수 없다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "not merely a number to pay but a piece of knowledge",
+    "explain": "not merely A but B는 'A뿐만 아니라 B'가 아니라 문맥상 'A가 아니라 B'를 강조하며, A와 B는 같은 형태(명사구)로 연결돼요.",
+    "ex": "She wants not a gift but your honest thanks.",
+    "exKo": "그녀는 선물이 아니라 너의 진심 어린 감사를 원한다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "Why governments should keep every price as low as possible",
+    "The risks of paying too much for scarce goods overseas",
+    "The role of prices as messages that coordinate people's decisions",
+    "How farmers can protect their crops from sudden storms",
+    "Ways consumers can compare prices before they shop"
+   ],
+   "answer": 2,
+   "explain": "글 전체가 가격이 희소성과 수요 정보를 전달하는 메시지로서 흩어진 사람들의 결정을 조정한다는 내용이므로 ③이 정답. ①은 가격을 낮춰야 한다는 언급이 없고, ②·④는 커피 사례의 일부 소재일 뿐이며, ⑤는 소비자 비교 쇼핑과 무관하다."
+  },
+  "writing": [
+   {
+    "ko": "가격은 우리에게 중요한 정보를 전달한다.",
+    "hint": "pass along ~ / 현재시제",
+    "answer": "A price passes along important information to us.",
+    "long": false
+   },
+   {
+    "ko": "그는 돈을 넘겨주기 전에 영수증을 확인했다.",
+    "hint": "hand over ~ / before",
+    "answer": "He checked the receipt before he handed over the money.",
+    "long": false
+   },
+   {
+    "ko": "아무리 바빠도 그녀는 매일 운동한다.",
+    "hint": "however + 형용사",
+    "answer": "However busy she is, she exercises every day.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 산 모자는 너무 커서, 나는 그것을 교환하기로 결정했다.",
+    "hint": "주어 + 관계절 / 동사 / 분사구문 또는 접속사절",
+    "answer": "The hat that I bought yesterday was too big, so I decided to exchange it for a smaller one.",
+    "long": true
+   },
+   {
+    "ko": "소음이 공부를 방해하기 때문에, 많은 학생들은 조용한 도서관이 어디에 있는지 알고 싶어 한다.",
+    "hint": "because절 / interfere with / 간접의문문",
+    "answer": "Because noise interferes with studying, many students want to know where a quiet library is.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "However, a price is also a kind of message, one that quietly passes along information about how scarce a good is and how much people want it, even though no one has ever planned to send that information.",
+    "chunks": [
+     {
+      "en": "However, a price is also a kind of message,",
+      "ko": "그러나 가격은 일종의 메시지이기도 하다,"
+     },
+     {
+      "en": "one that quietly passes along information",
+      "ko": "그것은 조용히 정보를 전달하는 것인데"
+     },
+     {
+      "en": "about how scarce a good is",
+      "ko": "어떤 재화가 얼마나 희소한지에 대한"
+     },
+     {
+      "en": "and how much people want it,",
+      "ko": "그리고 사람들이 그것을 얼마나 원하는지에 대한,"
+     },
+     {
+      "en": "even though no one has ever planned",
+      "ko": "비록 아무도 계획한 적이 없지만"
+     },
+     {
+      "en": "to send that information.",
+      "ko": "그 정보를 보내려고."
+     }
+    ],
+    "core": "주어 a price / 동사 is / 보어 a kind of message (one that ~ 수식) // 양보절: no one has planned to send ~",
+    "tip": "콤마 뒤 one that ~은 message를 꾸미는 관계절로 묶고, how절 두 개는 about의 목적어로 읽어요. even though부터는 양보절로 따로 끊어요."
+   },
+   {
+    "en": "Imagine that a storm destroys much of the coffee crop in a distant country: without any announcement, the price of coffee beans rises, and that rise tells buyers to use less and tells farmers elsewhere to grow more.",
+    "chunks": [
+     {
+      "en": "Imagine that a storm destroys much of the coffee crop",
+      "ko": "폭풍이 커피 작물 상당 부분을 파괴한다고 상상해 보라"
+     },
+     {
+      "en": "in a distant country:",
+      "ko": "먼 나라에서:"
+     },
+     {
+      "en": "without any announcement,",
+      "ko": "아무 발표 없이도"
+     },
+     {
+      "en": "the price of coffee beans rises,",
+      "ko": "커피콩 가격이 오르고,"
+     },
+     {
+      "en": "and that rise tells buyers to use less",
+      "ko": "그 상승은 구매자에게 덜 쓰라고 알려 주고"
+     },
+     {
+      "en": "and tells farmers elsewhere to grow more.",
+      "ko": "다른 곳의 농부에게 더 재배하라고 알려 준다."
+     }
+    ],
+    "core": "주어 (You) / 동사 Imagine / 목적어 that절 // 주어 that rise / 동사 tells, tells / 목적어 buyers, farmers (to V)",
+    "tip": "Imagine 뒤 that절을 하나로 묶고, 콜론 뒤는 새 문장처럼 읽어요. tells A to V 구조가 and로 두 번 병렬돼요."
+   },
+   {
+    "en": "Because this signal travels so quickly, millions of strangers who will never meet can adjust their behavior in a coordinated way, which no single planner, however intelligent, could have arranged by giving orders.",
+    "chunks": [
+     {
+      "en": "Because this signal travels so quickly,",
+      "ko": "이 신호는 매우 빠르게 퍼지기 때문에"
+     },
+     {
+      "en": "millions of strangers who will never meet",
+      "ko": "결코 만나지 않을 수백만 명의 낯선 사람들이"
+     },
+     {
+      "en": "can adjust their behavior",
+      "ko": "그들의 행동을 조정할 수 있다"
+     },
+     {
+      "en": "in a coordinated way,",
+      "ko": "조화로운 방식으로,"
+     },
+     {
+      "en": "which no single planner, however intelligent,",
+      "ko": "그런데 아무리 똑똑한 계획자 한 명도"
+     },
+     {
+      "en": "could have arranged by giving orders.",
+      "ko": "명령을 내려서는 마련할 수 없었을 것이다."
+     }
+    ],
+    "core": "주어 millions of strangers / 동사 can adjust / 목적어 their behavior // which 이하: 주어 no single planner / 동사 could have arranged",
+    "tip": "Because절 뒤 주절의 주어(strangers who ~)가 길어요. who절을 괄호로 묶고, which는 앞 절 전체를 받는 계속적 용법으로 읽어요."
+   },
+   {
+    "en": "This is why interfering with prices, even with the kindest intentions, can be harmful, since doing so is like cutting the wire that carries the message to the people who most need to hear it.",
+    "chunks": [
+     {
+      "en": "This is why",
+      "ko": "이것이 ~하는 이유이다"
+     },
+     {
+      "en": "interfering with prices,",
+      "ko": "가격에 간섭하는 것이"
+     },
+     {
+      "en": "even with the kindest intentions,",
+      "ko": "가장 선한 의도로라도"
+     },
+     {
+      "en": "can be harmful,",
+      "ko": "해로울 수 있는"
+     },
+     {
+      "en": "since doing so is like cutting the wire",
+      "ko": "그렇게 하는 것은 전선을 끊는 것과 같기 때문이다"
+     },
+     {
+      "en": "that carries the message to the people who most need to hear it.",
+      "ko": "그 메시지를 그것을 가장 들어야 하는 사람들에게 전하는"
+     }
+    ],
+    "core": "주어 This / 동사 is / 보어 why절 // why절: 주어 interfering with prices(동명사) / 동사 can be / 보어 harmful",
+    "tip": "why 뒤 절의 주어가 동명사구(interfering ~)이고 even with ~는 삽입이에요. since절은 이유, 끝의 that·who 관계절은 앞 명사를 각각 수식해요."
+   }
+  ],
+  "level": "고1",
+  "category": "경제·경영",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-17"
+ },
+ {
+  "title": "The Meaning Between the Shots",
+  "passage": [
+   "Early in the twentieth century, the Russian filmmaker Lev Kuleshov placed the same shot of an actor's calm face next to three different images: a bowl of soup, a coffin, and a woman on a sofa.",
+   "Audiences who watched the film later praised the actor's skill, saying that he had looked hungry in the first case, sad in the second, and full of desire in the third, although his expression had never changed at all.",
+   "What this simple trick revealed is that the meaning of an image does not live inside the image itself but is created in the mind of the viewer, who naturally connects one shot to the next.",
+   "Because we are strongly inclined to look for a story whenever two pieces of information appear together, editors can guide our emotions by deciding which shot comes before another, without ever forcing a single feeling on us.",
+   "This is why a film is never merely a record of what happened in front of the camera, but a carefully built arrangement of moments whose order shapes what we believe we have seen.",
+   "Modern directors still rely on this principle, and the next time a scene moves you to tears, it may be worth asking whether the feeling came from a single image or from the link between two of them."
+  ],
+  "translation": [
+   "20세기 초, 러시아의 영화감독 레프 쿨레쇼프는 배우의 차분한 얼굴을 담은 똑같은 장면을 세 가지 다른 이미지, 즉 수프 한 그릇, 관, 소파에 앉은 여인 옆에 나란히 놓았다.",
+   "나중에 그 영화를 본 관객들은 배우의 연기력을 칭찬하며, 그가 첫 번째에서는 배고파 보였고, 두 번째에서는 슬퍼 보였으며, 세 번째에서는 욕망으로 가득해 보였다고 말했지만, 그의 표정은 전혀 바뀌지 않았다.",
+   "이 단순한 속임수가 드러낸 것은 이미지의 의미가 이미지 자체 안에 있는 것이 아니라 관객의 마음속에서 만들어지며, 관객은 자연스럽게 한 장면을 다음 장면과 연결한다는 점이다.",
+   "우리는 두 정보가 함께 나타날 때마다 이야기를 찾으려는 강한 경향이 있기 때문에, 편집자는 어떤 장면을 다른 장면보다 앞에 둘지 결정함으로써 단 하나의 감정도 우리에게 강요하지 않고서 우리의 감정을 이끌 수 있다.",
+   "이것이 영화가 카메라 앞에서 일어난 일의 단순한 기록이 아니라, 그 순서가 우리가 본 것이라고 믿는 바를 형성하는 순간들의 공들여 만든 배열인 이유이다.",
+   "현대의 감독들도 여전히 이 원리에 의존하며, 다음에 어떤 장면이 당신을 눈물짓게 할 때 그 감정이 하나의 이미지에서 왔는지 아니면 두 이미지 사이의 연결에서 왔는지 물어볼 만하다."
+  ],
+  "vocab": [
+   {
+    "w": "reveal",
+    "m": "드러내다, 밝히다",
+    "adv": true,
+    "form": "revealed",
+    "ex": "The test results revealed a surprising problem.",
+    "exKo": "시험 결과는 놀라운 문제를 드러냈다."
+   },
+   {
+    "w": "inclined",
+    "m": "~하는 경향이 있는",
+    "adv": true,
+    "form": "inclined",
+    "ex": "I am inclined to skip breakfast on busy days.",
+    "exKo": "나는 바쁜 날에는 아침을 거르는 경향이 있다."
+   },
+   {
+    "w": "arrangement",
+    "m": "배열, 배치",
+    "adv": true,
+    "form": "arrangement",
+    "ex": "She changed the arrangement of the desks.",
+    "exKo": "그녀는 책상 배치를 바꿨다."
+   },
+   {
+    "w": "place A next to B",
+    "m": "A를 B 옆에 놓다",
+    "ex": "Place the chair next to the window.",
+    "exKo": "의자를 창문 옆에 놓아라."
+   },
+   {
+    "w": "be inclined to V",
+    "m": "~하는 경향이 있다",
+    "ex": "Teenagers are inclined to stay up late.",
+    "exKo": "십대들은 늦게까지 깨어 있는 경향이 있다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "You can rely on me for help.",
+    "exKo": "도움이 필요하면 나를 믿어도 된다."
+   },
+   {
+    "w": "in front of ~",
+    "m": "~ 앞에서",
+    "ex": "He waited in front of the school gate.",
+    "exKo": "그는 교문 앞에서 기다렸다."
+   },
+   {
+    "w": "be worth -ing",
+    "m": "~할 가치가 있다",
+    "ex": "This book is worth reading twice.",
+    "exKo": "이 책은 두 번 읽을 가치가 있다."
+   },
+   {
+    "w": "connect A to B",
+    "m": "A를 B에 연결하다",
+    "ex": "Connect the speaker to your phone.",
+    "exKo": "스피커를 휴대폰에 연결해라."
+   },
+   {
+    "w": "praise",
+    "m": "칭찬하다",
+    "ex": "The teacher praised her for working hard.",
+    "exKo": "선생님은 그녀가 열심히 한 것을 칭찬했다."
+   },
+   {
+    "w": "principle",
+    "m": "원리, 원칙",
+    "ex": "The machine works on a simple principle.",
+    "exKo": "그 기계는 단순한 원리로 작동한다."
+   },
+   {
+    "w": "guide",
+    "m": "이끌다, 안내하다",
+    "ex": "A map will guide you to the park.",
+    "exKo": "지도가 공원까지 안내해 줄 것이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "filmmaker",
+    "m": "영화감독"
+   },
+   {
+    "w": "shot",
+    "m": "(영화의) 장면, 컷"
+   },
+   {
+    "w": "actor",
+    "m": "배우"
+   },
+   {
+    "w": "calm",
+    "m": "차분한"
+   },
+   {
+    "w": "image",
+    "m": "이미지, 영상"
+   },
+   {
+    "w": "bowl",
+    "m": "그릇"
+   },
+   {
+    "w": "coffin",
+    "m": "관"
+   },
+   {
+    "w": "sofa",
+    "m": "소파"
+   },
+   {
+    "w": "audience",
+    "m": "관객"
+   },
+   {
+    "w": "skill",
+    "m": "기술, 연기력"
+   },
+   {
+    "w": "hungry",
+    "m": "배고픈"
+   },
+   {
+    "w": "case",
+    "m": "경우"
+   },
+   {
+    "w": "desire",
+    "m": "욕망"
+   },
+   {
+    "w": "expression",
+    "m": "표정"
+   },
+   {
+    "w": "change",
+    "m": "변하다"
+   },
+   {
+    "w": "trick",
+    "m": "속임수, 기법"
+   },
+   {
+    "w": "meaning",
+    "m": "의미"
+   },
+   {
+    "w": "inside",
+    "m": "~ 안에"
+   },
+   {
+    "w": "itself",
+    "m": "그 자체"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "viewer",
+    "m": "관객, 시청자"
+   },
+   {
+    "w": "naturally",
+    "m": "자연스럽게"
+   },
+   {
+    "w": "strongly",
+    "m": "강하게"
+   },
+   {
+    "w": "story",
+    "m": "이야기"
+   },
+   {
+    "w": "whenever",
+    "m": "~할 때마다"
+   },
+   {
+    "w": "piece",
+    "m": "조각, 한 가지"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "editor",
+    "m": "편집자"
+   },
+   {
+    "w": "emotion",
+    "m": "감정"
+   },
+   {
+    "w": "decide",
+    "m": "결정하다"
+   },
+   {
+    "w": "force",
+    "m": "강요하다"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "record",
+    "m": "기록"
+   },
+   {
+    "w": "camera",
+    "m": "카메라"
+   },
+   {
+    "w": "carefully",
+    "m": "공들여"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "order",
+    "m": "순서"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "modern",
+    "m": "현대의"
+   },
+   {
+    "w": "director",
+    "m": "감독"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "tear",
+    "m": "눈물"
+   },
+   {
+    "w": "whether",
+    "m": "~인지 아닌지"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "What절 주어 + that절 보어",
+    "sentence": "What this simple trick revealed is that the meaning of an image does not live inside the image itself",
+    "explain": "What this simple trick revealed(이 속임수가 드러낸 것)가 문장의 주어이고, 동사 is 뒤의 that절이 보어예요. What절은 명사절이라 단수 취급해요.",
+    "ex": "What I need now is that you listen to me.",
+    "exKo": "내가 지금 필요한 것은 네가 내 말을 들어 주는 것이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "does not live inside the image itself but is created in the mind of the viewer",
+    "explain": "not A but B로 두 동사구 does not live ~와 is created ~가 대등하게 연결돼요. 'A가 아니라 B'로 해석하고 B에 강조점이 있어요.",
+    "ex": "The prize is not given to talent but earned by effort.",
+    "exKo": "그 상은 재능에게 주어지는 것이 아니라 노력으로 얻어진다."
+   },
+   {
+    "point": "be inclined to V + whenever절",
+    "sentence": "Because we are strongly inclined to look for a story whenever two pieces of information appear together",
+    "explain": "be inclined to V는 '~하는 경향이 있다'이고, whenever는 '~할 때마다'의 부사절을 이끌어요. Because절 안에 whenever절이 겹쳐진 구조예요.",
+    "ex": "I am inclined to nap whenever it rains outside.",
+    "exKo": "나는 밖에 비가 올 때마다 낮잠 자는 경향이 있다."
+   },
+   {
+    "point": "의문사절 which shot comes before another (동명사 by -ing의 목적어)",
+    "sentence": "by deciding which shot comes before another",
+    "explain": "전치사 by 뒤 동명사 deciding의 목적어로 간접의문문(which+명사+동사)이 왔어요. 의문사 뒤 어순은 평서문과 같아요.",
+    "ex": "We argued about which movie starts first.",
+    "exKo": "우리는 어떤 영화가 먼저 시작하는지 말다툼했다."
+   },
+   {
+    "point": "관계대명사 whose",
+    "sentence": "a carefully built arrangement of moments whose order shapes what we believe we have seen",
+    "explain": "whose는 소유격 관계대명사로 moments를 선행사로 해 'whose order'가 '그 순간들의 순서'가 돼요. 뒤의 what절은 shapes의 목적어이고 what we believe (that) we have seen은 연속 구조예요.",
+    "ex": "I have a friend whose dream is to direct films.",
+    "exKo": "나에게는 영화를 감독하는 것이 꿈인 친구가 있다."
+   }
+  ],
+  "question": {
+   "type": "글의 제목",
+   "prompt": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Great Actors Must Control Their Faces",
+    "The History of Russian Cinema",
+    "How Cameras Record Reality Without Bias",
+    "Meaning Made by the Mind: The Power of Editing",
+    "Soup, Sofas, and the Cost of Film Sets"
+   ],
+   "answer": 3,
+   "explain": "같은 얼굴이어도 앞뒤 이미지에 따라 다르게 보인다는 실험을 통해 의미는 관객의 마음이 장면을 연결하며 만든다는 편집의 힘을 말하므로 ④가 정답. ①은 표정이 변하지 않았다는 점과 모순, ②는 역사 전반이 아닌 한 사례, ③은 영화가 객관적 기록이 아니라는 결론과 반대, ⑤는 제작비와 무관하다."
+  },
+  "writing": [
+   {
+    "ko": "그는 그녀의 말을 듣고 슬퍼 보였다.",
+    "hint": "look + 형용사 / after -ing 또는 분사구문",
+    "answer": "He looked sad after he heard her words.",
+    "long": false
+   },
+   {
+    "ko": "우리는 도움이 필요할 때마다 선생님께 의존한다.",
+    "hint": "rely on ~ / whenever",
+    "answer": "We rely on our teacher whenever we need help.",
+    "long": false
+   },
+   {
+    "ko": "이 영화는 두 번 볼 가치가 있다.",
+    "hint": "be worth -ing",
+    "answer": "This movie is worth watching twice.",
+    "long": false
+   },
+   {
+    "ko": "나는 어떤 책이 가장 도움이 될지 결정하는 데 도움을 준 친구에게 감사했다.",
+    "hint": "주어 + 동사 / 목적어(친구) + 관계절 / 간접의문문",
+    "answer": "I thanked the friend who helped me decide which book would be most useful.",
+    "long": true
+   },
+   {
+    "ko": "그것이 우리의 기억이 단순한 기록이 아니라 우리가 믿는 것을 만드는 이야기인 이유이다.",
+    "hint": "This is why ~ / not merely A but B / what절",
+    "answer": "This is why our memory is not merely a record but a story that creates what we believe.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Audiences who watched the film later praised the actor's skill, saying that he had looked hungry in the first case, sad in the second, and full of desire in the third, although his expression had never changed at all.",
+    "chunks": [
+     {
+      "en": "Audiences who watched the film later",
+      "ko": "그 영화를 나중에 본 관객들은"
+     },
+     {
+      "en": "praised the actor's skill,",
+      "ko": "배우의 연기력을 칭찬했다,"
+     },
+     {
+      "en": "saying that he had looked hungry in the first case,",
+      "ko": "그가 첫 번째 경우에는 배고파 보였다고 말하며,"
+     },
+     {
+      "en": "sad in the second,",
+      "ko": "두 번째에는 슬퍼 보였고,"
+     },
+     {
+      "en": "and full of desire in the third,",
+      "ko": "세 번째에는 욕망으로 가득해 보였다고,"
+     },
+     {
+      "en": "although his expression had never changed at all.",
+      "ko": "비록 그의 표정은 전혀 바뀌지 않았지만."
+     }
+    ],
+    "core": "주어 Audiences (who ~ 수식) / 동사 praised / 목적어 the actor's skill // 분사구문 saying that ~ // although절: his expression had never changed",
+    "tip": "saying 이하는 분사구문이고 that절 안에서 looked 뒤 보어가 hungry, sad, full of ~로 병렬돼요(중복된 looked 생략). although절은 맨 끝에서 따로 끊어요."
+   },
+   {
+    "en": "What this simple trick revealed is that the meaning of an image does not live inside the image itself but is created in the mind of the viewer, who naturally connects one shot to the next.",
+    "chunks": [
+     {
+      "en": "What this simple trick revealed",
+      "ko": "이 단순한 속임수가 드러낸 것은"
+     },
+     {
+      "en": "is that the meaning of an image",
+      "ko": "이미지의 의미가"
+     },
+     {
+      "en": "does not live inside the image itself",
+      "ko": "이미지 자체 안에 있는 것이 아니라"
+     },
+     {
+      "en": "but is created in the mind of the viewer,",
+      "ko": "관객의 마음속에서 만들어진다는 것이다,"
+     },
+     {
+      "en": "who naturally connects",
+      "ko": "그 관객은 자연스럽게 연결한다"
+     },
+     {
+      "en": "one shot to the next.",
+      "ko": "한 장면을 다음 장면에."
+     }
+    ],
+    "core": "주어 What절 / 동사 is / 보어 that절 (S the meaning / V does not live, is created) // who절: V connects, O one shot",
+    "tip": "What절 전체를 주어로 묶고 is 뒤 that절이 보어예요. does not live A but is created B는 not A but B 병렬이고, who절은 viewer를 보충해요."
+   },
+   {
+    "en": "Because we are strongly inclined to look for a story whenever two pieces of information appear together, editors can guide our emotions by deciding which shot comes before another, without ever forcing a single feeling on us.",
+    "chunks": [
+     {
+      "en": "Because we are strongly inclined",
+      "ko": "우리는 강하게 ~하는 경향이 있기 때문에"
+     },
+     {
+      "en": "to look for a story",
+      "ko": "이야기를 찾으려는"
+     },
+     {
+      "en": "whenever two pieces of information appear together,",
+      "ko": "두 정보가 함께 나타날 때마다"
+     },
+     {
+      "en": "editors can guide our emotions",
+      "ko": "편집자는 우리의 감정을 이끌 수 있다"
+     },
+     {
+      "en": "by deciding which shot comes before another,",
+      "ko": "어떤 장면이 다른 장면 앞에 올지 정함으로써"
+     },
+     {
+      "en": "without ever forcing a single feeling on us.",
+      "ko": "어떤 감정도 우리에게 강요하지 않고서."
+     }
+    ],
+    "core": "종속절: we are inclined to look for a story // 주절: 주어 editors / 동사 can guide / 목적어 our emotions // 수단 by deciding(목적어 which절)",
+    "tip": "Because절이 길게 앞에 오므로 콤마까지를 한 덩어리로 읽고, 주절은 by -ing(수단)와 without -ing(부대 상황)으로 이어져요."
+   },
+   {
+    "en": "This is why a film is never merely a record of what happened in front of the camera, but a carefully built arrangement of moments whose order shapes what we believe we have seen.",
+    "chunks": [
+     {
+      "en": "This is why",
+      "ko": "이것이 ~인 이유이다"
+     },
+     {
+      "en": "a film is never merely a record",
+      "ko": "영화는 결코 단순한 기록이 아니라"
+     },
+     {
+      "en": "of what happened in front of the camera,",
+      "ko": "카메라 앞에서 일어난 일의"
+     },
+     {
+      "en": "but a carefully built arrangement of moments",
+      "ko": "공들여 만든 순간들의 배열이다"
+     },
+     {
+      "en": "whose order shapes",
+      "ko": "그 순서가 형성하는"
+     },
+     {
+      "en": "what we believe we have seen.",
+      "ko": "우리가 봤다고 믿는 것을."
+     }
+    ],
+    "core": "주어 This / 동사 is / 보어 why절 // why절: 주어 a film / 동사 is / 보어 a record ~, but an arrangement ~ // whose절: 주어 order / 동사 shapes / 목적어 what절",
+    "tip": "never merely A but B로 A와 B를 짝지어 읽어요. whose order 이하는 moments를 꾸미고, 끝의 what절 안 we believe는 삽입처럼 지나가요."
+   }
+  ],
+  "level": "고2",
+  "category": "예술(음악·미술·영화)",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-17"
+ },
+ {
+  "title": "Touch Is Not a Thermometer",
+  "passage": [
+   "If you walk barefoot across a bathroom with a tile floor and a wooden mat, both of ①[[which]] have been sitting in the same room all night, the tile will feel far colder than the wood.",
+   "Yet a thermometer would show that the two surfaces share exactly the same temperature, which makes it clear that ②[[what]] our skin reports is not temperature itself but something else.",
+   "That something is the rate at which heat leaves our bodies, and it depends on how readily a material conducts heat away from the point of contact.",
+   "Because tile conducts heat far more efficiently than wood, which traps tiny pockets of air inside its fibers, the warmth of the foot drains rapidly into the floor.",
+   "The nerves in the skin, detecting this swift loss, send the brain a message of cold, even though the tile itself is no colder than the wood.",
+   "This explains why a metal spoon ③[[left]] in a cup of hot tea feels so much hotter to the fingers than a plastic one that has been left there just as long.",
+   "In both of these cases, our senses are not thermometers but detectors of change, ostensibly ④[[measured]] heat while actually tracking the flow of energy between the body and its surroundings.",
+   "Recognizing this limit of perception is valuable, since it reminds us that what feels obvious to the body may ⑤[[conceal]] a more complicated physical reality that only careful measurement can uncover."
+  ],
+  "translation": [
+   "욕실에서 타일 바닥과 나무 매트가 있는 곳을 맨발로 걸으면, 둘 다 밤새 같은 방에 놓여 있었는데도 타일이 나무보다 훨씬 더 차갑게 느껴질 것이다.",
+   "그러나 온도계는 두 표면이 정확히 같은 온도를 가지고 있음을 보여 줄 것이며, 이는 우리 피부가 알려 주는 것이 온도 자체가 아니라 다른 무언가임을 분명하게 해 준다.",
+   "그 무언가는 열이 우리 몸에서 빠져나가는 속도이며, 그것은 물질이 접촉 지점에서 열을 얼마나 쉽게 멀리 전도하는가에 달려 있다.",
+   "타일은 섬유 속에 작은 공기 주머니를 가두는 나무보다 열을 훨씬 더 효율적으로 전도하기 때문에, 발의 온기는 바닥으로 빠르게 빠져나간다.",
+   "피부의 신경은 이 급격한 손실을 감지하여, 타일 자체가 나무보다 더 차갑지 않은데도 뇌에 차가움의 신호를 보낸다.",
+   "이것은 뜨거운 차가 담긴 컵에 놓아둔 금속 숟가락이, 똑같은 시간 동안 놓아둔 플라스틱 숟가락보다 손가락에 훨씬 더 뜨겁게 느껴지는 이유를 설명해 준다.",
+   "이 두 경우 모두에서 우리의 감각은 온도계가 아니라 변화의 감지기이며, 겉보기에는 열을 측정하지만 실제로는 몸과 주변 사이의 에너지 흐름을 추적한다.",
+   "이러한 지각의 한계를 인식하는 것은 가치 있는데, 몸에 명백하게 느껴지는 것이 오직 세심한 측정만이 밝혀낼 수 있는 더 복잡한 물리적 현실을 가릴 수 있음을 상기시켜 주기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "readily",
+    "m": "쉽게, 선뜻",
+    "adv": true,
+    "form": "readily",
+    "ex": "She readily agreed to help with the project.",
+    "exKo": "그녀는 선뜻 프로젝트를 돕기로 동의했다."
+   },
+   {
+    "w": "ostensibly",
+    "m": "표면상으로는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He went out ostensibly to buy some milk.",
+    "exKo": "그는 표면상으로는 우유를 사러 나갔다."
+   },
+   {
+    "w": "perception",
+    "m": "지각, 인식",
+    "adv": true,
+    "form": "perception",
+    "ex": "Our perception of time changes when we are bored.",
+    "exKo": "지루할 때 우리의 시간 지각은 달라진다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Your grade depends on how much you practice.",
+    "exKo": "성적은 얼마나 연습하느냐에 달려 있다."
+   },
+   {
+    "w": "conduct",
+    "m": "(열·전기를) 전도하다",
+    "ex": "Copper conducts electricity very well.",
+    "exKo": "구리는 전기를 매우 잘 전도한다."
+   },
+   {
+    "w": "remind A that ~",
+    "m": "A에게 ~임을 상기시키다",
+    "ex": "The poster reminds us that the test is Friday.",
+    "exKo": "그 포스터는 시험이 금요일임을 상기시킨다."
+   },
+   {
+    "w": "drain",
+    "m": "빠져나가다, 빼내다",
+    "ex": "Water drained slowly from the sink.",
+    "exKo": "물이 싱크대에서 천천히 빠져나갔다."
+   },
+   {
+    "w": "trap",
+    "m": "가두다",
+    "ex": "Dark clothes trap heat on sunny days.",
+    "exKo": "어두운 옷은 맑은 날 열을 가둔다."
+   },
+   {
+    "w": "swift",
+    "m": "신속한",
+    "ex": "The bird made a swift turn in the air.",
+    "exKo": "그 새는 공중에서 재빠르게 방향을 틀었다."
+   },
+   {
+    "w": "detect",
+    "m": "감지하다",
+    "ex": "The alarm can detect smoke in the kitchen.",
+    "exKo": "그 경보기는 부엌의 연기를 감지할 수 있다."
+   },
+   {
+    "w": "surroundings",
+    "m": "주변 환경",
+    "ex": "Plants adapt to their surroundings over time.",
+    "exKo": "식물은 시간이 지나면서 주변 환경에 적응한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "barefoot",
+    "m": "맨발로"
+   },
+   {
+    "w": "bathroom",
+    "m": "욕실"
+   },
+   {
+    "w": "tile",
+    "m": "타일"
+   },
+   {
+    "w": "floor",
+    "m": "바닥"
+   },
+   {
+    "w": "wooden",
+    "m": "나무로 된"
+   },
+   {
+    "w": "mat",
+    "m": "매트"
+   },
+   {
+    "w": "sit",
+    "m": "놓여 있다"
+   },
+   {
+    "w": "colder",
+    "m": "더 차가운"
+   },
+   {
+    "w": "thermometer",
+    "m": "온도계"
+   },
+   {
+    "w": "surface",
+    "m": "표면"
+   },
+   {
+    "w": "share",
+    "m": "공유하다"
+   },
+   {
+    "w": "exactly",
+    "m": "정확히"
+   },
+   {
+    "w": "temperature",
+    "m": "온도"
+   },
+   {
+    "w": "clear",
+    "m": "분명한"
+   },
+   {
+    "w": "skin",
+    "m": "피부"
+   },
+   {
+    "w": "report",
+    "m": "알리다"
+   },
+   {
+    "w": "itself",
+    "m": "그 자체"
+   },
+   {
+    "w": "rate",
+    "m": "속도, 비율"
+   },
+   {
+    "w": "heat",
+    "m": "열"
+   },
+   {
+    "w": "leave",
+    "m": "떠나다, 빠져나가다"
+   },
+   {
+    "w": "material",
+    "m": "물질, 재료"
+   },
+   {
+    "w": "contact",
+    "m": "접촉"
+   },
+   {
+    "w": "efficiently",
+    "m": "효율적으로"
+   },
+   {
+    "w": "pocket",
+    "m": "주머니, 작은 공간"
+   },
+   {
+    "w": "fiber",
+    "m": "섬유"
+   },
+   {
+    "w": "warmth",
+    "m": "온기"
+   },
+   {
+    "w": "rapidly",
+    "m": "빠르게"
+   },
+   {
+    "w": "nerve",
+    "m": "신경"
+   },
+   {
+    "w": "loss",
+    "m": "손실"
+   },
+   {
+    "w": "brain",
+    "m": "뇌"
+   },
+   {
+    "w": "message",
+    "m": "신호, 메시지"
+   },
+   {
+    "w": "metal",
+    "m": "금속"
+   },
+   {
+    "w": "spoon",
+    "m": "숟가락"
+   },
+   {
+    "w": "plastic",
+    "m": "플라스틱"
+   },
+   {
+    "w": "finger",
+    "m": "손가락"
+   },
+   {
+    "w": "sense",
+    "m": "감각"
+   },
+   {
+    "w": "detector",
+    "m": "감지기"
+   },
+   {
+    "w": "change",
+    "m": "변화"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "track",
+    "m": "추적하다"
+   },
+   {
+    "w": "flow",
+    "m": "흐름"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "limit",
+    "m": "한계"
+   },
+   {
+    "w": "valuable",
+    "m": "가치 있는"
+   },
+   {
+    "w": "obvious",
+    "m": "명백한"
+   },
+   {
+    "w": "conceal",
+    "m": "숨기다, 가리다"
+   },
+   {
+    "w": "complicated",
+    "m": "복잡한"
+   },
+   {
+    "w": "physical",
+    "m": "물리적인"
+   },
+   {
+    "w": "reality",
+    "m": "현실"
+   },
+   {
+    "w": "careful",
+    "m": "세심한"
+   },
+   {
+    "w": "measurement",
+    "m": "측정"
+   },
+   {
+    "w": "uncover",
+    "m": "밝혀내다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "전치사 + 관계대명사 (both of which)",
+    "sentence": "both of ①[[which]] have been sitting in the same room all night",
+    "explain": "both of which는 '수량 표현 + of + 관계대명사' 구조로 앞의 a tile floor and a wooden mat를 받아요. 뒤 절은 완전해 보이지만 which가 주어 both of which로 쓰이고 있어요.",
+    "ex": "I have two cousins, both of whom live abroad.",
+    "exKo": "나는 사촌이 두 명 있는데, 둘 다 외국에 산다."
+   },
+   {
+    "point": "관계대명사 what + not A but B",
+    "sentence": "what our skin reports is not temperature itself but something else",
+    "explain": "what our skin reports(우리 피부가 알려 주는 것)는 명사절 주어이고, report의 목적어가 빠져 있어 what을 써요. that은 선행사가 필요해서 틀려요.",
+    "ex": "What she wants is not money but your honest advice.",
+    "exKo": "그녀가 원하는 것은 돈이 아니라 너의 솔직한 조언이다."
+   },
+   {
+    "point": "의문사 + how readily (간접의문문)",
+    "sentence": "it depends on how readily a material conducts heat away",
+    "explain": "전치사 on 뒤에 how readily a material conducts ~ 간접의문문이 와서 '어순은 의문사+주어+동사'예요.",
+    "ex": "Success depends on how often you practice.",
+    "exKo": "성공은 얼마나 자주 연습하느냐에 달려 있다."
+   },
+   {
+    "point": "과거분사의 후치 수식",
+    "sentence": "a metal spoon ③[[left]] in a cup of hot tea",
+    "explain": "spoon은 '놓아둔' 대상이므로 수동 의미의 과거분사 left가 뒤에서 수식해요. leaving이면 능동이 되어 틀려요.",
+    "ex": "The letter written by my sister arrived today.",
+    "exKo": "내 누나가 쓴 편지가 오늘 도착했다."
+   },
+   {
+    "point": "분사구문 (ostensibly + -ing, while -ing)",
+    "sentence": "ostensibly ④[[measured]] heat while actually tracking the flow of energy",
+    "explain": "문맥상 주절의 주어 our senses가 능동으로 '측정하는' 분사구문이므로 measuring이어야 해요. 접속사 while 뒤 tracking은 동시 동작을 나타내요.",
+    "ex": "She walked home, humming a song while looking at the sky.",
+    "exKo": "그녀는 하늘을 보며 노래를 흥얼거리면서 집으로 걸어갔다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "④ measured는 앞 절 our senses are ~ detectors of change 뒤에 접속사 없이 동사가 이어진 꼴이 되어 틀리며, '측정하면서'라는 능동 분사구문이므로 measuring이어야 한다. ① both of which: 앞의 두 대상을 받는 '수량+of+관계대명사'로 맞다. ② what: report의 목적어가 없는 명사절이므로 맞다(that이면 틀림). ③ left: spoon이 '놓아둔' 수동 관계이므로 과거분사가 맞다. ⑤ conceal: may 뒤 동사원형으로 맞다."
+  },
+  "writing": [
+   {
+    "ko": "내가 원하는 것은 휴식이 아니라 시간이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What I want is not rest but time.",
+    "long": false
+   },
+   {
+    "ko": "탁자 위에 놓인 책은 내 것이다.",
+    "hint": "과거분사 후치 수식",
+    "answer": "The book left on the table is mine.",
+    "long": false
+   },
+   {
+    "ko": "성공은 네가 얼마나 열심히 일하느냐에 달려 있다.",
+    "hint": "depend on how + 부사",
+    "answer": "Success depends on how hard you work.",
+    "long": false
+   },
+   {
+    "ko": "나는 반 친구가 두 명 있는데, 둘 다 매일 아침 나와 함께 운동한다.",
+    "hint": "주어 + 동사 / , both of whom + 동사",
+    "answer": "I have two classmates, both of whom exercise with me every morning.",
+    "long": true
+   },
+   {
+    "ko": "겉보기에는 쉬운 시험이었지만, 그 시험은 우리가 생각한 것보다 훨씬 더 많은 준비를 필요로 했다.",
+    "hint": "ostensibly + 형용사 / 비교급 강조 / than절",
+    "answer": "The test, ostensibly easy, required far more preparation than we had thought.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "If you walk barefoot across a bathroom with a tile floor and a wooden mat, both of ①[[which]] have been sitting in the same room all night, the tile will feel far colder than the wood.",
+    "chunks": [
+     {
+      "en": "If you walk barefoot",
+      "ko": "만약 당신이 맨발로 걷는다면"
+     },
+     {
+      "en": "across a bathroom with a tile floor and a wooden mat,",
+      "ko": "타일 바닥과 나무 매트가 있는 욕실을 가로질러,"
+     },
+     {
+      "en": "both of which have been sitting",
+      "ko": "그 둘 다 놓여 있었는데"
+     },
+     {
+      "en": "in the same room all night,",
+      "ko": "밤새 같은 방에,"
+     },
+     {
+      "en": "the tile will feel far colder",
+      "ko": "타일이 훨씬 더 차갑게 느껴질 것이다"
+     },
+     {
+      "en": "than the wood.",
+      "ko": "나무보다."
+     }
+    ],
+    "core": "종속절: you walk / 삽입 관계절: both of which have been sitting / 주절: 주어 the tile / 동사 will feel / 보어 far colder",
+    "tip": "If절 뒤 콤마 사이의 both of which절은 a tile floor and a wooden mat를 보충 설명하는 삽입이므로 괄호로 묶고 주절을 찾아요."
+   },
+   {
+    "en": "Yet a thermometer would show that the two surfaces share exactly the same temperature, which makes it clear that ②[[what]] our skin reports is not temperature itself but something else.",
+    "chunks": [
+     {
+      "en": "Yet a thermometer would show",
+      "ko": "그러나 온도계는 보여 줄 것이다"
+     },
+     {
+      "en": "that the two surfaces share exactly the same temperature,",
+      "ko": "두 표면이 정확히 같은 온도를 갖는다는 것을,"
+     },
+     {
+      "en": "which makes it clear",
+      "ko": "그리고 이는 분명하게 해 준다"
+     },
+     {
+      "en": "that what our skin reports",
+      "ko": "우리 피부가 알려 주는 것이"
+     },
+     {
+      "en": "is not temperature itself",
+      "ko": "온도 자체가 아니라"
+     },
+     {
+      "en": "but something else.",
+      "ko": "다른 무언가라는 것을."
+     }
+    ],
+    "core": "주어 a thermometer / 동사 would show / 목적어 that절 // which makes it(가목적어) clear that절(진목적어) // what절 주어 / 동사 is / not A but B",
+    "tip": "which 이하는 앞 절 전체를 받아요. makes it clear that ~에서 it은 가목적어, that절이 진목적어이며 안에서 what절이 주어예요."
+   },
+   {
+    "en": "Because tile conducts heat far more efficiently than wood, which traps tiny pockets of air inside its fibers, the warmth of the foot drains rapidly into the floor.",
+    "chunks": [
+     {
+      "en": "Because tile conducts heat",
+      "ko": "타일은 열을 전도하기 때문에"
+     },
+     {
+      "en": "far more efficiently than wood,",
+      "ko": "나무보다 훨씬 더 효율적으로,"
+     },
+     {
+      "en": "which traps tiny pockets of air",
+      "ko": "그런데 나무는 작은 공기 주머니를 가둔다"
+     },
+     {
+      "en": "inside its fibers,",
+      "ko": "그 섬유 속에,"
+     },
+     {
+      "en": "the warmth of the foot",
+      "ko": "발의 온기는"
+     },
+     {
+      "en": "drains rapidly into the floor.",
+      "ko": "바닥으로 빠르게 빠져나간다."
+     }
+    ],
+    "core": "종속절: tile conducts heat // 주절: 주어 the warmth (of the foot) / 동사 drains",
+    "tip": "Because절 속의 which는 wood를 선행사로 하는 계속적 용법이에요. 그 절이 끝나는 콤마 뒤에서 주절 주어 the warmth를 찾아요."
+   },
+   {
+    "en": "This explains why a metal spoon ③[[left]] in a cup of hot tea feels so much hotter to the fingers than a plastic one that has been left there just as long.",
+    "chunks": [
+     {
+      "en": "This explains why",
+      "ko": "이것은 ~인 이유를 설명해 준다"
+     },
+     {
+      "en": "a metal spoon left in a cup of hot tea",
+      "ko": "뜨거운 차가 담긴 컵에 놓아둔 금속 숟가락이"
+     },
+     {
+      "en": "feels so much hotter",
+      "ko": "훨씬 더 뜨겁게 느껴지는"
+     },
+     {
+      "en": "to the fingers",
+      "ko": "손가락에게"
+     },
+     {
+      "en": "than a plastic one",
+      "ko": "플라스틱 숟가락보다"
+     },
+     {
+      "en": "that has been left there just as long.",
+      "ko": "똑같이 오래 거기에 놓여 있었던."
+     }
+    ],
+    "core": "주어 This / 동사 explains / 목적어 why절 // why절: 주어 a metal spoon / 동사 feels / 보어 hotter than a plastic one",
+    "tip": "why절의 주어 a metal spoon에 분사구 left in ~가 붙어 길어져요. 비교 대상 one은 spoon을 대신하고 that절이 꾸며요."
+   }
+  ],
+  "level": "고3",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-17"
  }
 ];
