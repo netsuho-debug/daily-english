@@ -15685,5 +15685,1524 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-17"
+ },
+ {
+  "title": "Built to Be Opened",
+  "passage": [
+   "Although most of us rarely think about it while we scroll through our phones, the way a device is built quietly decides whether we remain mere users or become people who understand what we own.",
+   "When engineers seal a battery behind glue or hide a screw under a sticker, they are not simply saving space; they are sending a message that the inside of the machine is none of our business.",
+   "By contrast, a product that can be opened with a simple tool invites curiosity, and curiosity, once it is awakened, often leads people to fix what is broken instead of throwing it away.",
+   "This habit of repairing is potent, because it reduces waste, saves money, and, more importantly, teaches owners that technology is not a mysterious force but a set of choices made by ordinary people who can be questioned.",
+   "Some companies argue that sealed designs are safer and more elegant, which may be true in certain cases, yet a design that discourages understanding also weakens the trust that users place in it.",
+   "Therefore, engineers who build things to be opened are not only making better products but also helping society produce citizens who can anticipate problems rather than passively accept them."
+  ],
+  "translation": [
+   "우리 대부분은 휴대전화를 넘겨 보는 동안 거의 생각하지 않지만, 기기가 만들어진 방식은 우리가 단순한 사용자로 남을지, 아니면 자신이 가진 것을 이해하는 사람이 될지를 조용히 결정한다.",
+   "엔지니어가 배터리를 접착제 뒤에 봉하거나 나사를 스티커 밑에 숨길 때, 그들은 단지 공간을 아끼는 것이 아니라 기계의 내부는 우리가 상관할 일이 아니라는 메시지를 보내고 있는 것이다.",
+   "반면에, 간단한 도구로 열 수 있는 제품은 호기심을 불러일으키며, 일단 깨어난 호기심은 사람들이 고장 난 것을 버리는 대신 고치도록 이끄는 경우가 많다.",
+   "이러한 수리 습관은 폐기물을 줄이고 돈을 아끼며, 더 중요하게는 기술이 신비로운 힘이 아니라 의문을 제기할 수 있는 평범한 사람들이 내린 선택의 집합임을 소유자에게 가르쳐 주기 때문에 강력하다.",
+   "일부 기업은 밀폐형 설계가 더 안전하고 더 우아하다고 주장하는데, 어떤 경우에는 맞을 수도 있지만, 이해를 가로막는 설계는 사용자가 그것에 두는 신뢰도 약화시킨다.",
+   "따라서 열 수 있게 만드는 엔지니어들은 더 나은 제품을 만들 뿐 아니라, 사회가 문제를 수동적으로 받아들이기보다 미리 예상할 수 있는 시민을 길러 내도록 돕는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "potent",
+    "m": "강력한",
+    "adv": true,
+    "form": "potent",
+    "ex": "A potent medicine can work within minutes.",
+    "exKo": "강력한 약은 몇 분 안에 효과를 낼 수 있다."
+   },
+   {
+    "w": "anticipate",
+    "m": "예상하다, 내다보다",
+    "adv": true,
+    "form": "anticipate",
+    "ex": "Good students anticipate questions before the test begins.",
+    "exKo": "좋은 학생은 시험이 시작되기 전에 질문을 예상한다."
+   },
+   {
+    "w": "seal",
+    "m": "밀봉하다, 봉하다",
+    "adv": true,
+    "form": "seal",
+    "ex": "Please seal the envelope before you mail it.",
+    "exKo": "우편으로 보내기 전에 봉투를 봉해 주세요."
+   },
+   {
+    "w": "instead of -ing",
+    "m": "~하는 대신에",
+    "ex": "He walked home instead of taking the bus.",
+    "exKo": "그는 버스를 타는 대신 걸어서 집에 갔다."
+   },
+   {
+    "w": "lead A to V",
+    "m": "A가 ~하도록 이끌다",
+    "ex": "Hard work led her to win the contest.",
+    "exKo": "노력은 그녀가 대회에서 우승하도록 이끌었다."
+   },
+   {
+    "w": "by contrast",
+    "m": "그에 반해, 대조적으로",
+    "ex": "By contrast, my brother prefers quiet evenings at home.",
+    "exKo": "대조적으로 내 형은 집에서의 조용한 저녁을 선호한다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~하지 않고",
+    "ex": "I chose tea rather than coffee this morning.",
+    "exKo": "나는 오늘 아침 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "She is not only smart but also very kind.",
+    "exKo": "그녀는 똑똑할 뿐만 아니라 매우 친절하다."
+   },
+   {
+    "w": "discourage",
+    "m": "막다, 낙담시키다",
+    "ex": "Bad weather may discourage people from going outside.",
+    "exKo": "나쁜 날씨는 사람들이 밖에 나가는 것을 막을 수 있다."
+   },
+   {
+    "w": "curiosity",
+    "m": "호기심",
+    "ex": "His curiosity made him ask many questions in class.",
+    "exKo": "그의 호기심 때문에 그는 수업에서 많은 질문을 했다."
+   },
+   {
+    "w": "waste",
+    "m": "쓰레기, 낭비",
+    "ex": "We should reduce food waste at school lunch.",
+    "exKo": "우리는 학교 급식의 음식물 쓰레기를 줄여야 한다."
+   },
+   {
+    "w": "trust",
+    "m": "신뢰",
+    "ex": "Trust takes time to build between friends.",
+    "exKo": "친구 사이의 신뢰는 쌓는 데 시간이 걸린다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "although",
+    "m": "비록 ~이지만"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "scroll",
+    "m": "화면을 넘기다"
+   },
+   {
+    "w": "phone",
+    "m": "휴대전화"
+   },
+   {
+    "w": "device",
+    "m": "기기"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "decide",
+    "m": "결정하다"
+   },
+   {
+    "w": "remain",
+    "m": "남아 있다"
+   },
+   {
+    "w": "mere",
+    "m": "단순한"
+   },
+   {
+    "w": "user",
+    "m": "사용자"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "own",
+    "m": "소유하다"
+   },
+   {
+    "w": "engineer",
+    "m": "엔지니어, 기술자"
+   },
+   {
+    "w": "battery",
+    "m": "배터리"
+   },
+   {
+    "w": "glue",
+    "m": "접착제"
+   },
+   {
+    "w": "hide",
+    "m": "숨기다"
+   },
+   {
+    "w": "screw",
+    "m": "나사"
+   },
+   {
+    "w": "sticker",
+    "m": "스티커"
+   },
+   {
+    "w": "simply",
+    "m": "단지"
+   },
+   {
+    "w": "save",
+    "m": "아끼다"
+   },
+   {
+    "w": "space",
+    "m": "공간"
+   },
+   {
+    "w": "send",
+    "m": "보내다"
+   },
+   {
+    "w": "message",
+    "m": "메시지"
+   },
+   {
+    "w": "inside",
+    "m": "내부"
+   },
+   {
+    "w": "machine",
+    "m": "기계"
+   },
+   {
+    "w": "business",
+    "m": "상관할 일, 사업"
+   },
+   {
+    "w": "product",
+    "m": "제품"
+   },
+   {
+    "w": "simple",
+    "m": "간단한"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "invite",
+    "m": "불러일으키다, 초대하다"
+   },
+   {
+    "w": "awaken",
+    "m": "깨우다"
+   },
+   {
+    "w": "often",
+    "m": "자주"
+   },
+   {
+    "w": "fix",
+    "m": "고치다"
+   },
+   {
+    "w": "broken",
+    "m": "고장 난"
+   },
+   {
+    "w": "throw",
+    "m": "던지다, 버리다"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "repair",
+    "m": "수리하다"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "money",
+    "m": "돈"
+   },
+   {
+    "w": "owner",
+    "m": "소유자"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "mysterious",
+    "m": "신비로운"
+   },
+   {
+    "w": "force",
+    "m": "힘"
+   },
+   {
+    "w": "set",
+    "m": "집합, 한 벌"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "question",
+    "m": "의문을 제기하다"
+   },
+   {
+    "w": "company",
+    "m": "기업"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "safe",
+    "m": "안전한"
+   },
+   {
+    "w": "elegant",
+    "m": "우아한"
+   },
+   {
+    "w": "certain",
+    "m": "어떤, 확실한"
+   },
+   {
+    "w": "case",
+    "m": "경우"
+   },
+   {
+    "w": "design",
+    "m": "설계, 디자인"
+   },
+   {
+    "w": "understanding",
+    "m": "이해"
+   },
+   {
+    "w": "weaken",
+    "m": "약화시키다"
+   },
+   {
+    "w": "place",
+    "m": "(신뢰 등을) 두다"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "build",
+    "m": "만들다"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "produce",
+    "m": "길러 내다, 만들어 내다"
+   },
+   {
+    "w": "citizen",
+    "m": "시민"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "passively",
+    "m": "수동적으로"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "의문사절 + 관계대명사 (whether절 속 who, what절)",
+    "sentence": "the way a device is built quietly decides whether we remain mere users or become people who understand what we own",
+    "explain": "'the way a device is built'가 긴 주어이고 동사는 decides입니다. whether절은 decides의 목적어이며, who는 people을 꾸미는 주격 관계대명사, what we own은 understand의 목적어(~하는 것)입니다.",
+    "ex": "The way she speaks shows what she really thinks.",
+    "exKo": "그녀가 말하는 방식은 그녀가 진심으로 생각하는 것을 보여 준다."
+   },
+   {
+    "point": "동격의 that절",
+    "sentence": "they are sending a message that the inside of the machine is none of our business",
+    "explain": "message 뒤의 that절은 message의 내용을 설명하는 동격절입니다. that 뒤에 완전한 문장이 오면 동격(관계대명사 that이면 빈 자리가 있음).",
+    "ex": "He got the news that his team had won.",
+    "exKo": "그는 자기 팀이 이겼다는 소식을 들었다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "technology is not a mysterious force but a set of choices made by ordinary people",
+    "explain": "'A가 아니라 B'로 두 명사구를 대등하게 연결합니다. made by ordinary people은 choices를 뒤에서 꾸미는 과거분사구입니다.",
+    "ex": "Success is not luck but the result of effort.",
+    "exKo": "성공은 운이 아니라 노력의 결과다."
+   },
+   {
+    "point": "목적격 관계대명사 what절 / 주어 긴 구조",
+    "sentence": "often leads people to fix what is broken instead of throwing it away",
+    "explain": "what is broken은 '고장 난 것'이라는 뜻의 명사절(fix의 목적어)입니다. instead of 뒤에는 동명사가 오므로 throwing이 쓰였습니다.",
+    "ex": "She decided to mend what was torn instead of buying new.",
+    "exKo": "그녀는 새것을 사는 대신 찢어진 것을 고치기로 했다."
+   },
+   {
+    "point": "not only A but also B + 관계절",
+    "sentence": "engineers who build things to be opened are not only making better products but also helping society produce citizens who can anticipate problems",
+    "explain": "주어 engineers 뒤에 who절이 붙어 길어진 문장입니다. 동사는 are making/helping이며, help+목적어+원형부정사(produce) 구조도 확인하세요.",
+    "ex": "Exercise not only keeps us healthy but also improves our mood.",
+    "exKo": "운동은 우리를 건강하게 유지할 뿐 아니라 기분도 좋아지게 한다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "밀폐형 설계는 안전성과 디자인 면에서 열 수 있는 설계보다 우수하다.",
+    "기업은 고장 난 제품을 소비자에게 무상으로 수리해 주어야 한다.",
+    "열어서 고칠 수 있게 만든 제품은 사용자의 이해와 주체성을 키워 사회에 이롭다.",
+    "기술이 발전할수록 엔지니어는 사용자의 의견을 더 적극적으로 수용해야 한다.",
+    "스마트폰 사용 시간을 줄이면 기기의 구조에 대한 이해가 깊어진다."
+   ],
+   "answer": 2,
+   "explain": "글쓴이는 수리가 가능한(열 수 있는) 설계가 호기심과 수리 습관을 키우고, 기술이 선택의 결과임을 이해하는 시민을 길러 낸다고 주장하므로 ③이 요지입니다. ①은 일부 기업의 주장일 뿐 글쓴이는 이를 반박하며, ②는 무상 수리가 언급되지 않았고, ④는 사용자 의견 수용이 나오지 않으며, ⑤는 첫 문장의 휴대전화 소재만 가져온 함정입니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 버스를 타는 대신 걸어서 학교에 갔다.",
+    "hint": "instead of + -ing",
+    "answer": "He walked to school instead of taking the bus.",
+    "long": false
+   },
+   {
+    "ko": "호기심은 우리가 새로운 것을 배우도록 이끈다.",
+    "hint": "lead A to V",
+    "answer": "Curiosity leads us to learn new things.",
+    "long": false
+   },
+   {
+    "ko": "성공은 운이 아니라 꾸준한 노력의 결과다.",
+    "hint": "not A but B",
+    "answer": "Success is not luck but the result of steady effort.",
+    "long": false
+   },
+   {
+    "ko": "고장 난 것을 고치는 법을 배운 학생들은 물건이 어떻게 작동하는지 이해하게 되고, 그것은 그들이 더 신중하게 소비하도록 돕는다.",
+    "hint": "주어 + 관계절 / 동사 / , which ~",
+    "answer": "Students who learn how to fix what is broken come to understand how things work, which helps them spend more carefully.",
+    "long": true
+   },
+   {
+    "ko": "그 선생님은 학생들이 정답을 외우기보다 스스로 질문을 던지도록 격려했는데, 이것이 수업을 훨씬 더 흥미롭게 만들었다.",
+    "hint": "encourage A to V / rather than ~ / , which ~",
+    "answer": "The teacher encouraged students to ask their own questions rather than memorize answers, which made the class much more interesting.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although most of us rarely think about it while we scroll through our phones, the way a device is built quietly decides whether we remain mere users or become people who understand what we own.",
+    "chunks": [
+     {
+      "en": "Although most of us rarely think about it",
+      "ko": "우리 대부분이 그것에 대해 좀처럼 생각하지 않지만"
+     },
+     {
+      "en": "while we scroll through our phones,",
+      "ko": "휴대전화를 넘겨 보는 동안"
+     },
+     {
+      "en": "the way a device is built",
+      "ko": "기기가 만들어지는 방식이"
+     },
+     {
+      "en": "quietly decides",
+      "ko": "조용히 결정한다"
+     },
+     {
+      "en": "whether we remain mere users",
+      "ko": "우리가 단순한 사용자로 남을지"
+     },
+     {
+      "en": "or become people",
+      "ko": "아니면 사람이 될지"
+     },
+     {
+      "en": "who understand what we own.",
+      "ko": "우리가 가진 것을 이해하는"
+     }
+    ],
+    "core": "주어 the way a device is built / 동사 decides / 목적어 whether A or B (whether we remain ~ or become people)",
+    "tip": "Although절과 while절이 앞에 겹쳐 있으니 쉼표 뒤 주절 'the way ~ decides'를 먼저 찾으세요. whether A or B는 decides의 목적어, who는 people을 꾸밉니다."
+   },
+   {
+    "en": "When engineers seal a battery behind glue or hide a screw under a sticker, they are not simply saving space; they are sending a message that the inside of the machine is none of our business.",
+    "chunks": [
+     {
+      "en": "When engineers seal a battery behind glue",
+      "ko": "엔지니어가 배터리를 접착제 뒤에 봉하거나"
+     },
+     {
+      "en": "or hide a screw under a sticker,",
+      "ko": "나사를 스티커 밑에 숨길 때"
+     },
+     {
+      "en": "they are not simply saving space;",
+      "ko": "그들은 단지 공간을 아끼는 것이 아니라"
+     },
+     {
+      "en": "they are sending a message",
+      "ko": "메시지를 보내고 있다"
+     },
+     {
+      "en": "that the inside of the machine",
+      "ko": "기계의 내부가"
+     },
+     {
+      "en": "is none of our business.",
+      "ko": "우리가 상관할 일이 아니라는"
+     }
+    ],
+    "core": "주어 they / 동사 are sending / 목적어 a message (동격 that절: the inside ~ is none of our business)",
+    "tip": "세미콜론(;) 앞뒤를 두 개의 절로 나누고, message 뒤 that절은 내용을 설명하는 동격절로 묶어 읽으세요."
+   },
+   {
+    "en": "By contrast, a product that can be opened with a simple tool invites curiosity, and curiosity, once it is awakened, often leads people to fix what is broken instead of throwing it away.",
+    "chunks": [
+     {
+      "en": "By contrast,",
+      "ko": "반면에"
+     },
+     {
+      "en": "a product that can be opened with a simple tool",
+      "ko": "간단한 도구로 열 수 있는 제품은"
+     },
+     {
+      "en": "invites curiosity,",
+      "ko": "호기심을 불러일으키고"
+     },
+     {
+      "en": "and curiosity, once it is awakened,",
+      "ko": "호기심은, 일단 깨어나면"
+     },
+     {
+      "en": "often leads people to fix",
+      "ko": "사람들이 고치도록 이끈다"
+     },
+     {
+      "en": "what is broken",
+      "ko": "고장 난 것을"
+     },
+     {
+      "en": "instead of throwing it away.",
+      "ko": "그것을 버리는 대신"
+     }
+    ],
+    "core": "주어 a product (that ~ tool) / 동사 invites / 목적어 curiosity, 그리고 주어 curiosity / 동사 leads / 목적어 people (to fix ~)",
+    "tip": "a product that ~ tool은 관계절을 괄호로 묶고, 삽입된 once it is awakened도 괄호로 빼면 'curiosity often leads people to fix'가 보입니다."
+   },
+   {
+    "en": "This habit of repairing is potent, because it reduces waste, saves money, and, more importantly, teaches owners that technology is not a mysterious force but a set of choices made by ordinary people who can be questioned.",
+    "chunks": [
+     {
+      "en": "This habit of repairing is potent,",
+      "ko": "이러한 수리 습관은 강력하다"
+     },
+     {
+      "en": "because it reduces waste, saves money,",
+      "ko": "폐기물을 줄이고 돈을 아끼며"
+     },
+     {
+      "en": "and, more importantly,",
+      "ko": "더 중요하게는"
+     },
+     {
+      "en": "teaches owners",
+      "ko": "소유자들에게 가르쳐 주기 때문에"
+     },
+     {
+      "en": "that technology is not a mysterious force",
+      "ko": "기술은 신비로운 힘이 아니라"
+     },
+     {
+      "en": "but a set of choices",
+      "ko": "선택의 집합이라는 것을"
+     },
+     {
+      "en": "made by ordinary people who can be questioned.",
+      "ko": "의문을 제기할 수 있는 평범한 사람들이 내린"
+     }
+    ],
+    "core": "주어 This habit of repairing / 동사 is / 보어 potent, because절: it reduces, saves, and teaches owners that ~",
+    "tip": "because절 안에 세 동사(reduces, saves, teaches)가 병렬이며 사이에 삽입구가 있습니다. that절은 not A but B 구조로 읽으세요."
+   }
+  ],
+  "level": "고1",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-18"
+ },
+ {
+  "title": "The Night My Mind Went Blank",
+  "passage": [
+   "Although I had practiced the intricate cello piece every evening for two months, my hands were trembling so badly on the night of the school concert that I could barely hold the bow as I walked toward the stage.",
+   "The hall, which had seemed so small during rehearsals, now looked enormous, and as my imminent performance drew closer, I became convinced that everyone in the audience was waiting for me to make a mistake that would be remembered.",
+   "When I sat down and placed the bow on the strings, my mind suddenly went blank, and for several painful seconds I could not recall even the first note that I had played a thousand times.",
+   "Then I noticed my teacher, who was sitting in the front row, giving me a small nod that did more to alleviate my fear than any words could have done.",
+   "Taking a slow breath, I started to play, and, to my surprise, the music that had escaped my memory returned to my fingers as if it had never left.",
+   "By the time the last note faded into the silence, the fear that had tightened my chest all evening had melted away, replaced by a warm feeling that I had never experienced on any stage before.",
+   "As the audience rose to applaud, I realized that what I had been afraid of was not failure itself but the thought of being judged, and I smiled with relief."
+  ],
+  "translation": [
+   "나는 두 달 동안 저녁마다 그 정교한 첼로 곡을 연습했지만, 학교 음악회 날 밤에는 손이 너무 심하게 떨려서 무대를 향해 걸어가면서 활을 거의 쥘 수 없을 정도였다.",
+   "리허설 때는 아주 작아 보였던 그 홀이 이제는 거대해 보였고, 다가오는 공연이 임박하자 나는 객석의 모든 사람이 내가 기억에 남을 실수를 하기를 기다리고 있다고 확신하게 되었다.",
+   "자리에 앉아 활을 현 위에 올려놓았을 때 머릿속이 갑자기 하얘졌고, 몇 초 동안이나 괴롭게도 수없이 연주했던 첫 음조차 떠올릴 수 없었다.",
+   "그때 나는 맨 앞줄에 앉아 계신 선생님이 어떤 말보다도 내 두려움을 더 가라앉혀 주는 작은 끄덕임을 보내시는 것을 발견했다.",
+   "천천히 숨을 들이쉬고 연주를 시작하자, 놀랍게도 기억에서 달아났던 음악이 마치 떠난 적이 없었던 것처럼 내 손가락으로 돌아왔다.",
+   "마지막 음이 정적 속으로 사라질 즈음에는 저녁 내내 내 가슴을 죄던 두려움이 녹아 없어졌고, 그 자리를 어떤 무대에서도 느껴 본 적 없는 따뜻한 감정이 채웠다.",
+   "관객이 일어서서 박수를 보내자, 나는 내가 두려워했던 것이 실패 자체가 아니라 평가받는다는 생각이었음을 깨달았고 안도하며 미소 지었다."
+  ],
+  "vocab": [
+   {
+    "w": "intricate",
+    "m": "복잡하고 정교한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The intricate pattern took her hours to draw.",
+    "exKo": "그 정교한 무늬는 그녀가 그리는 데 몇 시간이 걸렸다."
+   },
+   {
+    "w": "imminent",
+    "m": "임박한",
+    "adv": true,
+    "form": "imminent",
+    "ex": "Dark clouds warned us that rain was imminent.",
+    "exKo": "먹구름은 비가 임박했음을 우리에게 알려 주었다."
+   },
+   {
+    "w": "alleviate",
+    "m": "완화하다, 덜어 주다",
+    "adv": true,
+    "form": "alleviate",
+    "ex": "A short walk can alleviate stress before exams.",
+    "exKo": "짧은 산책은 시험 전 스트레스를 덜어 줄 수 있다."
+   },
+   {
+    "w": "draw close",
+    "m": "다가오다",
+    "ex": "The holidays are drawing close at last.",
+    "exKo": "휴일이 마침내 다가오고 있다."
+   },
+   {
+    "w": "be convinced that ~",
+    "m": "~라고 확신하다",
+    "ex": "I am convinced that practice makes you better.",
+    "exKo": "나는 연습이 너를 더 낫게 만든다고 확신한다."
+   },
+   {
+    "w": "wait for A to V",
+    "m": "A가 ~하기를 기다리다",
+    "ex": "She waited for the bus to arrive.",
+    "exKo": "그녀는 버스가 도착하기를 기다렸다."
+   },
+   {
+    "w": "go blank",
+    "m": "(머릿속이) 하얘지다",
+    "ex": "My mind went blank during the quiz.",
+    "exKo": "퀴즈 중에 내 머릿속이 하얘졌다."
+   },
+   {
+    "w": "fade into ~",
+    "m": "~ 속으로 사라지다",
+    "ex": "The music faded into the quiet night.",
+    "exKo": "음악은 조용한 밤 속으로 사라졌다."
+   },
+   {
+    "w": "melt away",
+    "m": "녹아 없어지다",
+    "ex": "My worries melted away after the call.",
+    "exKo": "그 전화 뒤에 내 걱정은 녹아 없어졌다."
+   },
+   {
+    "w": "recall",
+    "m": "기억해 내다",
+    "ex": "I cannot recall where I left my keys.",
+    "exKo": "나는 열쇠를 어디에 뒀는지 기억나지 않는다."
+   },
+   {
+    "w": "applaud",
+    "m": "박수를 치다",
+    "ex": "Everyone stood up to applaud the team.",
+    "exKo": "모두가 일어나 팀에게 박수를 보냈다."
+   },
+   {
+    "w": "by the time ~",
+    "m": "~할 때쯤에는",
+    "ex": "By the time we arrived, the film had started.",
+    "exKo": "우리가 도착했을 때쯤 영화는 이미 시작했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "although",
+    "m": "비록 ~이지만"
+   },
+   {
+    "w": "practice",
+    "m": "연습하다"
+   },
+   {
+    "w": "cello",
+    "m": "첼로"
+   },
+   {
+    "w": "evening",
+    "m": "저녁"
+   },
+   {
+    "w": "tremble",
+    "m": "떨리다"
+   },
+   {
+    "w": "badly",
+    "m": "심하게"
+   },
+   {
+    "w": "concert",
+    "m": "음악회"
+   },
+   {
+    "w": "barely",
+    "m": "거의 ~않게"
+   },
+   {
+    "w": "bow",
+    "m": "(현악기의) 활"
+   },
+   {
+    "w": "stage",
+    "m": "무대"
+   },
+   {
+    "w": "hall",
+    "m": "홀, 강당"
+   },
+   {
+    "w": "rehearsal",
+    "m": "리허설"
+   },
+   {
+    "w": "enormous",
+    "m": "거대한"
+   },
+   {
+    "w": "audience",
+    "m": "관객"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "place",
+    "m": "놓다"
+   },
+   {
+    "w": "string",
+    "m": "현, 줄"
+   },
+   {
+    "w": "mind",
+    "m": "마음, 머리"
+   },
+   {
+    "w": "suddenly",
+    "m": "갑자기"
+   },
+   {
+    "w": "several",
+    "m": "몇몇의"
+   },
+   {
+    "w": "painful",
+    "m": "괴로운"
+   },
+   {
+    "w": "second",
+    "m": "초"
+   },
+   {
+    "w": "note",
+    "m": "음, 음표"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "teacher",
+    "m": "선생님"
+   },
+   {
+    "w": "row",
+    "m": "줄, 열"
+   },
+   {
+    "w": "nod",
+    "m": "끄덕임"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "breath",
+    "m": "숨"
+   },
+   {
+    "w": "surprise",
+    "m": "놀라움"
+   },
+   {
+    "w": "escape",
+    "m": "벗어나다, 달아나다"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "return",
+    "m": "돌아오다"
+   },
+   {
+    "w": "finger",
+    "m": "손가락"
+   },
+   {
+    "w": "silence",
+    "m": "정적"
+   },
+   {
+    "w": "tighten",
+    "m": "조이다"
+   },
+   {
+    "w": "chest",
+    "m": "가슴"
+   },
+   {
+    "w": "replace",
+    "m": "대신하다"
+   },
+   {
+    "w": "warm",
+    "m": "따뜻한"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "experience",
+    "m": "경험하다"
+   },
+   {
+    "w": "realize",
+    "m": "깨닫다"
+   },
+   {
+    "w": "failure",
+    "m": "실패"
+   },
+   {
+    "w": "judge",
+    "m": "평가하다"
+   },
+   {
+    "w": "relief",
+    "m": "안도"
+   },
+   {
+    "w": "smile",
+    "m": "미소 짓다"
+   },
+   {
+    "w": "rise",
+    "m": "일어서다"
+   },
+   {
+    "w": "fade",
+    "m": "사라지다"
+   },
+   {
+    "w": "melt",
+    "m": "녹다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "my hands were trembling so badly on the night of the school concert that I could barely hold the bow",
+    "explain": "'너무 ~해서 …하다'라는 결과 구문입니다. so badly 뒤의 that절이 결과를 나타내며, barely는 '거의 ~않다'는 부정의 뜻입니다.",
+    "ex": "The test was so hard that nobody finished it.",
+    "exKo": "시험이 너무 어려워서 아무도 끝내지 못했다."
+   },
+   {
+    "point": "계속적 용법의 관계절 (삽입)",
+    "sentence": "The hall, which had seemed so small during rehearsals, now looked enormous",
+    "explain": "콤마 사이의 which절은 The hall에 대한 부가 설명으로, 주어와 동사(looked) 사이에 끼어 있습니다. 괄호로 묶고 읽으면 주어-동사가 바로 보입니다.",
+    "ex": "My bike, which was brand new, broke down yesterday.",
+    "exKo": "새것이었던 내 자전거가 어제 고장 났다."
+   },
+   {
+    "point": "분사구문 (동시·연속 동작)",
+    "sentence": "Taking a slow breath, I started to play",
+    "explain": "Taking은 '(내가) 숨을 쉬며'라는 뜻의 분사구문으로, 주절의 주어 I와 같아 생략되었습니다. 'As I took ~'로 바꿔 읽을 수 있습니다.",
+    "ex": "Opening the door, she saw a surprise party.",
+    "exKo": "문을 열자 그녀는 깜짝 파티를 보았다."
+   },
+   {
+    "point": "과거완료 (대과거)",
+    "sentence": "the fear that had tightened my chest all evening had melted away",
+    "explain": "'녹아 없어진' 시점은 'By the time the last note faded' 시점보다 앞선 일이므로 had p.p.를 씁니다. that절은 the fear를 꾸밉니다.",
+    "ex": "By the time I called, he had already left.",
+    "exKo": "내가 전화했을 때 그는 이미 떠났다."
+   },
+   {
+    "point": "what절(명사절) + not A but B",
+    "sentence": "what I had been afraid of was not failure itself but the thought of being judged",
+    "explain": "what I had been afraid of(내가 두려워했던 것)가 문장 전체의 주어이고 동사는 was입니다. not A but B로 A가 아니라 B임을 말합니다.",
+    "ex": "What I need is not money but time.",
+    "exKo": "내게 필요한 것은 돈이 아니라 시간이다."
+   }
+  ],
+  "question": {
+   "type": "심경 변화",
+   "prompt": "다음 글에 드러난 'I'(또는 인물)의 심경 변화로 가장 적절한 것은?",
+   "choices": [
+    "indifferent → curious",
+    "confident → disappointed",
+    "jealous → ashamed",
+    "nervous → relieved",
+    "grateful → regretful"
+   ],
+   "answer": 3,
+   "explain": "음악회 전 손이 떨리고 머릿속이 하얘지는 장면에서 초반 심경은 nervous이고, 선생님의 끄덕임 뒤 연주를 마치고 두려움이 녹아 없어지며 안도하며 미소 짓는 결말에서 relieved로 바뀝니다. ②는 초반 심경이 정반대이고, ①·③·⑤는 글에 근거가 없는 감정입니다."
+  },
+  "writing": [
+   {
+    "ko": "그 가방은 너무 무거워서 나는 들 수가 없었다.",
+    "hint": "so ~ that",
+    "answer": "The bag was so heavy that I could not lift it.",
+    "long": false
+   },
+   {
+    "ko": "문을 열면서 그는 낯선 소리를 들었다.",
+    "hint": "분사구문",
+    "answer": "Opening the door, he heard a strange sound.",
+    "long": false
+   },
+   {
+    "ko": "내가 걱정했던 것은 시험이 아니라 결과였다.",
+    "hint": "What절 + not A but B",
+    "answer": "What I worried about was not the test but the result.",
+    "long": false
+   },
+   {
+    "ko": "우리 할머니는, 어릴 때 시골에서 자라셨는데, 우리가 도착했을 때쯤에는 이미 저녁을 준비해 놓으셨다.",
+    "hint": "주어 + , who ~, / 동사 / by the time ~ (과거완료)",
+    "answer": "My grandmother, who grew up in the countryside, had already prepared dinner by the time we arrived.",
+    "long": true
+   },
+   {
+    "ko": "버스를 놓쳐서 걱정하던 나는 친구가 보낸 문자를 보고 마음이 한결 가벼워졌다.",
+    "hint": "분사구문 / 주어 + 동사 / that절 또는 which절",
+    "answer": "Worried about missing the bus, I felt much lighter after I read the message that my friend had sent.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although I had practiced the intricate cello piece every evening for two months, my hands were trembling so badly on the night of the school concert that I could barely hold the bow as I walked toward the stage.",
+    "chunks": [
+     {
+      "en": "Although I had practiced the intricate cello piece",
+      "ko": "나는 그 정교한 첼로 곡을 연습했지만"
+     },
+     {
+      "en": "every evening for two months,",
+      "ko": "두 달 동안 저녁마다"
+     },
+     {
+      "en": "my hands were trembling so badly",
+      "ko": "내 손은 너무 심하게 떨리고 있었다"
+     },
+     {
+      "en": "on the night of the school concert",
+      "ko": "학교 음악회 날 밤에"
+     },
+     {
+      "en": "that I could barely hold the bow",
+      "ko": "내가 활을 거의 쥘 수 없을 정도로"
+     },
+     {
+      "en": "as I walked toward the stage.",
+      "ko": "무대를 향해 걸어가면서"
+     }
+    ],
+    "core": "주어 my hands / 동사 were trembling / so badly that I could barely hold the bow (결과 that절)",
+    "tip": "Although절을 괄호로 묶고 주절을 찾은 뒤, so ~ that을 짝으로 읽으세요."
+   },
+   {
+    "en": "The hall, which had seemed so small during rehearsals, now looked enormous, and as my imminent performance drew closer, I became convinced that everyone in the audience was waiting for me to make a mistake that would be remembered.",
+    "chunks": [
+     {
+      "en": "The hall,",
+      "ko": "그 홀은"
+     },
+     {
+      "en": "which had seemed so small during rehearsals,",
+      "ko": "리허설 때는 아주 작아 보였던"
+     },
+     {
+      "en": "now looked enormous,",
+      "ko": "이제 거대해 보였고"
+     },
+     {
+      "en": "and as my imminent performance drew closer,",
+      "ko": "다가오는 공연이 임박해 오자"
+     },
+     {
+      "en": "I became convinced",
+      "ko": "나는 확신하게 되었다"
+     },
+     {
+      "en": "that everyone in the audience was waiting for me to make a mistake",
+      "ko": "객석의 모든 사람이 내가 실수하기를 기다리고 있다고"
+     },
+     {
+      "en": "that would be remembered.",
+      "ko": "기억에 남을"
+     }
+    ],
+    "core": "주어 The hall / 동사 looked / 보어 enormous, 그리고 주어 I / 동사 became / 보어 convinced that ~",
+    "tip": "which절은 괄호로 빼고, and 뒤 as절 다음의 I became convinced가 두 번째 절의 뼈대입니다."
+   },
+   {
+    "en": "When I sat down and placed the bow on the strings, my mind suddenly went blank, and for several painful seconds I could not recall even the first note that I had played a thousand times.",
+    "chunks": [
+     {
+      "en": "When I sat down and placed the bow on the strings,",
+      "ko": "내가 앉아 활을 현 위에 올려놓았을 때"
+     },
+     {
+      "en": "my mind suddenly went blank,",
+      "ko": "머릿속이 갑자기 하얘졌고"
+     },
+     {
+      "en": "and for several painful seconds",
+      "ko": "몇 초 동안 괴롭게도"
+     },
+     {
+      "en": "I could not recall",
+      "ko": "나는 기억해 낼 수 없었다"
+     },
+     {
+      "en": "even the first note",
+      "ko": "첫 음조차"
+     },
+     {
+      "en": "that I had played a thousand times.",
+      "ko": "내가 수없이 연주했던"
+     }
+    ],
+    "core": "주어 my mind / 동사 went (blank), 주어 I / 동사 could not recall / 목적어 even the first note",
+    "tip": "When절 뒤 주절을 찾고, 마지막 that절은 note를 꾸미는 관계절로 묶으세요."
+   },
+   {
+    "en": "By the time the last note faded into the silence, the fear that had tightened my chest all evening had melted away, replaced by a warm feeling that I had never experienced on any stage before.",
+    "chunks": [
+     {
+      "en": "By the time the last note faded into the silence,",
+      "ko": "마지막 음이 정적 속으로 사라질 즈음에는"
+     },
+     {
+      "en": "the fear",
+      "ko": "두려움이"
+     },
+     {
+      "en": "that had tightened my chest all evening",
+      "ko": "저녁 내내 내 가슴을 죄던"
+     },
+     {
+      "en": "had melted away,",
+      "ko": "녹아 없어졌고"
+     },
+     {
+      "en": "replaced by a warm feeling",
+      "ko": "따뜻한 감정으로 대체되었다"
+     },
+     {
+      "en": "that I had never experienced on any stage before.",
+      "ko": "어떤 무대에서도 전에 경험한 적 없는"
+     }
+    ],
+    "core": "주어 the fear (that ~ evening) / 동사 had melted away, replaced by ~ (분사구문)",
+    "tip": "주어 the fear와 동사 had melted 사이의 관계절을 괄호로 묶고, 끝의 replaced by ~는 분사구문으로 읽으세요."
+   }
+  ],
+  "level": "고2",
+  "category": "일화·수필",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-18"
+ },
+ {
+  "title": "Recipes Travel Faster Than Armies",
+  "passage": [
+   "Foods rarely stay in the place where they were first made.",
+   "① When merchants crossed Asia along the Silk Road, they carried not only silk and spices but also recipes, cooking tools, and new tastes.",
+   "② Noodles, for example, appeared in many regions, and each community changed them to suit its own grain and climate.",
+   "③ A dish that was ostensibly foreign in one town soon became a mundane part of everyday meals in the next.",
+   "④ Many nutrition experts say that fresh vegetables and whole grains may lower the risk of heart disease.",
+   "⑤ Such changes show that borrowed foods are never copied exactly.",
+   "Cooks adjusted each recipe to the ingredients they could find, and the flavor of the new dish reflected local habits.",
+   "In this way, a meal became a record of contact between peoples.",
+   "Historians therefore study menus as carefully as they study treaties.",
+   "Even a simple bowl of soup can show how ideas travel from one culture to another over many generations.",
+   "An unusual spice in an old cookbook may reveal a trade route that no written map has ever shown.",
+   "Today, ubiquitous dishes such as pizza or curry are the result of countless small exchanges across borders.",
+   "Every plate quietly carries a short history of travel and adaptation."
+  ],
+  "translation": [
+   "음식은 처음 만들어진 곳에 좀처럼 머물러 있지 않는다.",
+   "상인들이 실크로드를 따라 아시아를 가로지를 때, 그들은 비단과 향신료뿐 아니라 요리법, 조리 도구, 새로운 맛도 함께 가져갔다.",
+   "예를 들어 국수는 여러 지역에 나타났으며, 각 공동체는 자기 지역의 곡물과 기후에 맞게 그것을 바꾸었다.",
+   "한 마을에서는 겉보기에 이국적이던 요리가 이웃 마을에서는 곧 일상적인 식사의 평범한 일부가 되었다.",
+   "많은 영양 전문가들은 신선한 채소와 통곡물이 심장병의 위험을 낮출 수 있다고 말한다.",
+   "이러한 변화는 빌려 온 음식이 결코 똑같이 복제되지 않음을 보여 준다.",
+   "요리사들은 구할 수 있는 재료에 맞춰 각 요리법을 조정했고, 새 요리의 풍미는 현지의 습관을 반영했다.",
+   "이렇게 해서 한 끼 식사는 민족 간 접촉의 기록이 되었다.",
+   "그래서 역사학자들은 조약을 연구하는 만큼 신중하게 메뉴를 연구한다.",
+   "단순한 수프 한 그릇도 생각이 여러 세대에 걸쳐 한 문화에서 다른 문화로 어떻게 이동하는지 보여 줄 수 있다.",
+   "오래된 요리책 속의 낯선 향신료는 어떤 기록된 지도도 보여 준 적 없는 교역로를 드러낼 수 있다.",
+   "오늘날 피자나 카레처럼 어디에나 있는 요리들은 국경을 넘은 수많은 작은 교류의 결과이다.",
+   "모든 접시는 이동과 적응의 짧은 역사를 조용히 담고 있다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "겉보기에는, 표면상",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly sick, but he just wanted to rest.",
+    "exKo": "그는 겉보기엔 아픈 척했지만 사실 쉬고 싶었을 뿐이다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Washing dishes is a mundane chore at home.",
+    "exKo": "설거지는 집에서 하는 평범한 일이다."
+   },
+   {
+    "w": "ubiquitous",
+    "m": "어디에나 있는",
+    "adv": true,
+    "form": "ubiquitous",
+    "ex": "Smartphones have become ubiquitous among students.",
+    "exKo": "스마트폰은 학생들 사이에 어디에나 있게 되었다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "He is not only funny but also very caring.",
+    "exKo": "그는 재미있을 뿐 아니라 매우 배려심도 깊다."
+   },
+   {
+    "w": "suit",
+    "m": "~에 맞추다, 어울리다",
+    "ex": "Choose a plan that suits your schedule.",
+    "exKo": "네 일정에 맞는 계획을 골라라."
+   },
+   {
+    "w": "adjust A to B",
+    "m": "A를 B에 맞추다",
+    "ex": "I adjusted my chair to my height.",
+    "exKo": "나는 의자를 내 키에 맞게 조정했다."
+   },
+   {
+    "w": "be the result of ~",
+    "m": "~의 결과이다",
+    "ex": "His success is the result of daily practice.",
+    "exKo": "그의 성공은 매일의 연습의 결과이다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "lower the risk of ~",
+    "m": "~의 위험을 낮추다",
+    "ex": "Regular sleep can lower the risk of illness.",
+    "exKo": "규칙적인 수면은 병의 위험을 낮출 수 있다."
+   },
+   {
+    "w": "in this way",
+    "m": "이렇게 해서",
+    "ex": "In this way, we saved a lot of time.",
+    "exKo": "이렇게 해서 우리는 많은 시간을 아꼈다."
+   },
+   {
+    "w": "reflect",
+    "m": "반영하다",
+    "ex": "Her paintings reflect her love of the sea.",
+    "exKo": "그녀의 그림은 바다에 대한 사랑을 반영한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "merchant",
+    "m": "상인"
+   },
+   {
+    "w": "cross",
+    "m": "가로지르다"
+   },
+   {
+    "w": "silk",
+    "m": "비단"
+   },
+   {
+    "w": "spice",
+    "m": "향신료"
+   },
+   {
+    "w": "recipe",
+    "m": "요리법"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "taste",
+    "m": "맛, 취향"
+   },
+   {
+    "w": "noodle",
+    "m": "국수"
+   },
+   {
+    "w": "region",
+    "m": "지역"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "grain",
+    "m": "곡물"
+   },
+   {
+    "w": "climate",
+    "m": "기후"
+   },
+   {
+    "w": "dish",
+    "m": "요리"
+   },
+   {
+    "w": "foreign",
+    "m": "외국의"
+   },
+   {
+    "w": "everyday",
+    "m": "일상의"
+   },
+   {
+    "w": "meal",
+    "m": "식사"
+   },
+   {
+    "w": "nutrition",
+    "m": "영양"
+   },
+   {
+    "w": "expert",
+    "m": "전문가"
+   },
+   {
+    "w": "vegetable",
+    "m": "채소"
+   },
+   {
+    "w": "whole",
+    "m": "통째의"
+   },
+   {
+    "w": "disease",
+    "m": "질병"
+   },
+   {
+    "w": "borrow",
+    "m": "빌리다"
+   },
+   {
+    "w": "copy",
+    "m": "복제하다"
+   },
+   {
+    "w": "exactly",
+    "m": "정확히"
+   },
+   {
+    "w": "cook",
+    "m": "요리사"
+   },
+   {
+    "w": "ingredient",
+    "m": "재료"
+   },
+   {
+    "w": "flavor",
+    "m": "풍미"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "record",
+    "m": "기록"
+   },
+   {
+    "w": "contact",
+    "m": "접촉"
+   },
+   {
+    "w": "historian",
+    "m": "역사학자"
+   },
+   {
+    "w": "menu",
+    "m": "메뉴"
+   },
+   {
+    "w": "treaty",
+    "m": "조약"
+   },
+   {
+    "w": "carefully",
+    "m": "신중하게"
+   },
+   {
+    "w": "unusual",
+    "m": "낯선"
+   },
+   {
+    "w": "cookbook",
+    "m": "요리책"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "route",
+    "m": "경로"
+   },
+   {
+    "w": "written",
+    "m": "기록된"
+   },
+   {
+    "w": "map",
+    "m": "지도"
+   },
+   {
+    "w": "countless",
+    "m": "셀 수 없이 많은"
+   },
+   {
+    "w": "exchange",
+    "m": "교류"
+   },
+   {
+    "w": "border",
+    "m": "국경"
+   },
+   {
+    "w": "plate",
+    "m": "접시"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "carry",
+    "m": "담다, 운반하다"
+   },
+   {
+    "w": "adaptation",
+    "m": "적응"
+   },
+   {
+    "w": "soup",
+    "m": "수프"
+   },
+   {
+    "w": "generation",
+    "m": "세대"
+   },
+   {
+    "w": "culture",
+    "m": "문화"
+   },
+   {
+    "w": "travel",
+    "m": "이동하다"
+   },
+   {
+    "w": "curry",
+    "m": "카레"
+   },
+   {
+    "w": "pizza",
+    "m": "피자"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not only A but also B",
+    "sentence": "they carried not only silk and spices but also recipes, cooking tools, and new tastes",
+    "explain": "A와 B는 문법적으로 같은 형태(여기서는 명사구)로 병렬됩니다. 'A뿐 아니라 B도'라는 뜻으로, B에 강조점이 있습니다.",
+    "ex": "She plays not only the piano but also the violin.",
+    "exKo": "그녀는 피아노뿐 아니라 바이올린도 연주한다."
+   },
+   {
+    "point": "목적 관계의 to부정사 suit",
+    "sentence": "each community changed them to suit its own grain and climate",
+    "explain": "to suit ~은 '~에 맞추기 위해'라는 목적의 부사적 용법입니다. its는 each community를 가리킵니다.",
+    "ex": "We changed the plan to suit everyone's schedule.",
+    "exKo": "우리는 모두의 일정에 맞추도록 계획을 바꿨다."
+   },
+   {
+    "point": "주격 관계대명사 that + 수식",
+    "sentence": "A dish that was ostensibly foreign in one town soon became a mundane part of everyday meals",
+    "explain": "주어 A dish를 that절이 뒤에서 꾸며 주어가 길어진 구조입니다. that절을 괄호로 묶으면 'A dish ~ became a ... part'가 보입니다.",
+    "ex": "A book that my friend lent me was very useful.",
+    "exKo": "내 친구가 빌려준 책은 매우 유용했다."
+   },
+   {
+    "point": "전치사+관계대명사 대용 관계절",
+    "sentence": "a trade route that no written map has ever shown",
+    "explain": "that절이 a trade route를 꾸미며, 관계절 안에서 that은 shown의 목적어입니다. ever는 부정문에서 '결코 ~한 적 없는'을 강조합니다.",
+    "ex": "This is a place that no tourist has ever visited.",
+    "exKo": "여기는 어떤 관광객도 가 본 적 없는 곳이다."
+   },
+   {
+    "point": "as ~ as 동등 비교",
+    "sentence": "Historians therefore study menus as carefully as they study treaties",
+    "explain": "'as 형용사/부사 as'는 '~만큼 …한'이라는 동등 비교입니다. 접속사 therefore는 앞 내용의 결과를 이끕니다.",
+    "ex": "He studies math as hard as he studies English.",
+    "exKo": "그는 영어를 공부하는 만큼 열심히 수학을 공부한다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "이 글은 음식이 교역을 따라 이동하며 지역마다 변형된다는 내용입니다. ④는 채소와 통곡물이 심장병 위험을 낮춘다는 영양 이야기로, 같은 '음식' 소재이지만 문화 교류와 변형이라는 글의 초점에서 벗어납니다. ①②③⑤는 모두 음식의 이동과 현지 적응을 다룹니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 영리할 뿐만 아니라 매우 친절하다.",
+    "hint": "not only A but also B",
+    "answer": "He is not only smart but also very kind.",
+    "long": false
+   },
+   {
+    "ko": "우리는 모두에게 맞도록 규칙을 바꿨다.",
+    "hint": "to부정사 목적 / suit",
+    "answer": "We changed the rules to suit everyone.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 나만큼 열심히 영어를 공부한다.",
+    "hint": "as ~ as",
+    "answer": "She studies English as hard as I do.",
+    "long": false
+   },
+   {
+    "ko": "내 친구가 추천해 준 책은 어떤 선생님도 설명한 적 없는 방식으로 역사를 보여 준다.",
+    "hint": "주어 + 관계절 / 동사 / 목적어 + 관계절",
+    "answer": "The book that my friend recommended shows history in a way that no teacher has ever explained.",
+    "long": true
+   },
+   {
+    "ko": "시장에서 산 재료를 자신의 입맛에 맞게 조정함으로써 그는 가족 모두가 좋아하는 요리를 만들었다.",
+    "hint": "분사구문 / adjust A to B / 관계절",
+    "answer": "By adjusting the ingredients he bought at the market to his own taste, he made a dish that the whole family liked.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고3",
+  "category": "역사·인류학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-18"
  }
 ];
