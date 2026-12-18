@@ -17204,5 +17204,1400 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-18"
+ },
+ {
+  "title": "Focus on What You Can Control",
+  "passage": [
+   "Long ago, the Greek philosopher Epictetus, who had once been a slave, taught a simple but powerful idea.",
+   "Some things are up to us, and other things are not.",
+   "Our opinions, choices, and efforts belong to the first group.",
+   "The weather, other people's behavior, and the result of a game belong to the second.",
+   "According to Epictetus, much of our suffering comes from treating the second group as if it were the first.",
+   "Imagine a student who worries about how difficult an exam will be.",
+   "Since she cannot control the questions, her worry only wastes energy that she could have used for preparation.",
+   "This does not mean that we should stop caring about results.",
+   "Rather, it means that we should place our deepest effort where it can actually make a difference.",
+   "When we calmly accept what is inevitable, we become less likely to blame others for our disappointments.",
+   "Moreover, we can act more prudently, because our attention is no longer divided between hope and fear.",
+   "In this sense, peace of mind is not the absence of problems but the habit of sorting them correctly."
+  ],
+  "translation": [
+   "오래전 그리스의 철학자 에픽테토스는, 한때 노예였는데, 단순하지만 강력한 생각을 가르쳤다.",
+   "어떤 것들은 우리에게 달려 있고, 다른 것들은 그렇지 않다.",
+   "우리의 의견, 선택, 노력은 첫 번째 집단에 속한다.",
+   "날씨, 다른 사람들의 행동, 경기의 결과는 두 번째 집단에 속한다.",
+   "에픽테토스에 따르면, 우리 고통의 상당 부분은 두 번째 집단을 마치 첫 번째 집단인 것처럼 대하는 데서 나온다.",
+   "시험이 얼마나 어려울지 걱정하는 한 학생을 상상해 보라.",
+   "그녀는 문제를 통제할 수 없으므로, 그녀의 걱정은 준비에 쓸 수 있었던 에너지를 낭비할 뿐이다.",
+   "이것은 우리가 결과에 신경 쓰는 것을 멈춰야 한다는 뜻이 아니다.",
+   "오히려 그것은 우리가 가장 깊은 노력을 실제로 변화를 만들 수 있는 곳에 쏟아야 한다는 뜻이다.",
+   "피할 수 없는 것을 차분히 받아들이면, 우리는 실망에 대해 다른 사람을 탓할 가능성이 줄어든다.",
+   "게다가 우리의 주의가 더 이상 희망과 두려움 사이에서 나뉘지 않기 때문에, 우리는 더 신중하게 행동할 수 있다.",
+   "이런 의미에서, 마음의 평화는 문제가 없는 상태가 아니라 문제를 올바르게 분류하는 습관이다."
+  ],
+  "vocab": [
+   {
+    "w": "inevitable",
+    "m": "피할 수 없는",
+    "adv": true,
+    "form": "inevitable",
+    "ex": "Some mistakes are inevitable when you learn something new.",
+    "exKo": "새로운 것을 배울 때는 어떤 실수들은 피할 수 없다."
+   },
+   {
+    "w": "prudently",
+    "m": "신중하게",
+    "adv": true,
+    "form": "prudently",
+    "ex": "She spent her allowance prudently and saved the rest.",
+    "exKo": "그녀는 용돈을 신중하게 쓰고 나머지는 저축했다."
+   },
+   {
+    "w": "absence",
+    "m": "없음, 부재",
+    "adv": true,
+    "form": "absence",
+    "ex": "His absence from class worried his friends.",
+    "exKo": "그가 수업에 없는 것이 친구들을 걱정시켰다."
+   },
+   {
+    "w": "belong to ~",
+    "m": "~에 속하다",
+    "ex": "This old notebook belongs to my brother.",
+    "exKo": "이 오래된 공책은 내 형의 것이다."
+   },
+   {
+    "w": "according to ~",
+    "m": "~에 따르면",
+    "ex": "According to the forecast, it will rain tomorrow.",
+    "exKo": "예보에 따르면 내일 비가 올 것이다."
+   },
+   {
+    "w": "as if",
+    "m": "마치 ~인 것처럼",
+    "ex": "He talks as if he knew everything.",
+    "exKo": "그는 마치 모든 것을 아는 것처럼 말한다."
+   },
+   {
+    "w": "make a difference",
+    "m": "변화를 만들다, 영향을 미치다",
+    "ex": "Even a small kind act can make a difference.",
+    "exKo": "작은 친절한 행동도 변화를 만들 수 있다."
+   },
+   {
+    "w": "blame A for B",
+    "m": "B에 대해 A를 탓하다",
+    "ex": "Don't blame your friend for your own mistake.",
+    "exKo": "네 실수를 친구 탓으로 돌리지 마라."
+   },
+   {
+    "w": "in this sense",
+    "m": "이런 의미에서",
+    "ex": "In this sense, failure is part of learning.",
+    "exKo": "이런 의미에서 실패는 배움의 일부이다."
+   },
+   {
+    "w": "be up to ~",
+    "m": "~에게 달려 있다",
+    "ex": "The final choice is up to you.",
+    "exKo": "최종 선택은 너에게 달려 있다."
+   },
+   {
+    "w": "stop -ing",
+    "m": "~하는 것을 멈추다",
+    "ex": "Please stop talking during the movie.",
+    "exKo": "영화 보는 동안에는 말하는 것을 멈춰 주세요."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "slave",
+    "m": "노예"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "idea",
+    "m": "생각"
+   },
+   {
+    "w": "opinion",
+    "m": "의견"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "group",
+    "m": "집단"
+   },
+   {
+    "w": "weather",
+    "m": "날씨"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "suffering",
+    "m": "고통"
+   },
+   {
+    "w": "treat",
+    "m": "대하다"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "worry",
+    "m": "걱정하다"
+   },
+   {
+    "w": "difficult",
+    "m": "어려운"
+   },
+   {
+    "w": "exam",
+    "m": "시험"
+   },
+   {
+    "w": "control",
+    "m": "통제하다"
+   },
+   {
+    "w": "question",
+    "m": "문제, 질문"
+   },
+   {
+    "w": "waste",
+    "m": "낭비하다"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "preparation",
+    "m": "준비"
+   },
+   {
+    "w": "care",
+    "m": "신경 쓰다"
+   },
+   {
+    "w": "deep",
+    "m": "깊은"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "calmly",
+    "m": "차분히"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "disappointment",
+    "m": "실망"
+   },
+   {
+    "w": "moreover",
+    "m": "게다가"
+   },
+   {
+    "w": "attention",
+    "m": "주의"
+   },
+   {
+    "w": "divide",
+    "m": "나누다"
+   },
+   {
+    "w": "hope",
+    "m": "희망"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "peace",
+    "m": "평화"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "sort",
+    "m": "분류하다"
+   },
+   {
+    "w": "correctly",
+    "m": "올바르게"
+   },
+   {
+    "w": "rather",
+    "m": "오히려"
+   },
+   {
+    "w": "place",
+    "m": "두다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 who (계속적 용법 삽입)",
+    "sentence": "the Greek philosopher Epictetus, who had once been a slave, taught a simple but powerful idea",
+    "explain": "who had once been a slave는 Epictetus를 보충 설명하는 관계절이에요. 쉼표 사이의 삽입절은 괄호로 묶고 주어(Epictetus)와 동사(taught)를 먼저 연결해 읽으세요. 과거보다 앞선 일이라 had been(과거완료)을 썼어요.",
+    "ex": "My uncle, who has lived abroad, speaks three languages.",
+    "exKo": "외국에서 살았던 우리 삼촌은 세 가지 언어를 말한다."
+   },
+   {
+    "point": "as if + 가정법 과거",
+    "sentence": "treating the second group as if it were the first",
+    "explain": "as if 뒤에 사실이 아닌 상황을 말할 때는 동사를 과거형으로 쓰고, be동사는 주어와 상관없이 were를 써요. '마치 ~인 것처럼'으로 해석해요.",
+    "ex": "She acts as if she were the leader of the team.",
+    "exKo": "그녀는 마치 팀의 리더인 것처럼 행동한다."
+   },
+   {
+    "point": "관계대명사 that + 과거완료 가정(could have p.p.)",
+    "sentence": "energy that she could have used for preparation",
+    "explain": "that은 energy를 꾸미는 목적격 관계대명사예요. could have p.p.는 '~할 수 있었는데 (하지 않았다)'라는 과거에 대한 아쉬움을 나타내요.",
+    "ex": "He missed the bus that he could have caught.",
+    "exKo": "그는 탈 수 있었는데 놓친 버스가 있었다."
+   },
+   {
+    "point": "관계부사 where",
+    "sentence": "we should place our deepest effort where it can actually make a difference",
+    "explain": "where는 '~하는 곳에'라는 뜻으로 장소를 나타내는 부사절을 이끌어요. it은 앞의 our deepest effort를 가리켜요.",
+    "ex": "Plant the seeds where they can get enough sunlight.",
+    "exKo": "씨앗을 햇빛을 충분히 받을 수 있는 곳에 심어라."
+   },
+   {
+    "point": "not A but B",
+    "sentence": "peace of mind is not the absence of problems but the habit of sorting them correctly",
+    "explain": "not A but B는 'A가 아니라 B'라는 뜻으로 B가 강조돼요. A와 B는 같은 형태(여기서는 명사구)로 이어져요.",
+    "ex": "Success is not luck but the result of effort.",
+    "exKo": "성공은 운이 아니라 노력의 결과이다."
+   }
+  ],
+  "question": {
+   "type": "글의 제목",
+   "prompt": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Life and Struggles of a Greek Slave",
+    "Why We Should Care Less About Results",
+    "Blame Others to Protect Your Peace of Mind",
+    "Focus on What You Can Control",
+    "How to Predict the Outcome of Any Exam"
+   ],
+   "answer": 3,
+   "explain": "에픽테토스의 핵심 주장은 우리가 통제할 수 있는 것에 노력을 쏟고 통제할 수 없는 것은 받아들이면 마음이 평온해진다는 것이므로 ④가 정답이에요. ①은 일화의 일부일 뿐이고, ②는 결과에 신경 쓰는 것을 멈추라는 뜻이 아니라고 분명히 말했으며, ③은 남을 탓할 가능성이 줄어든다는 내용과 반대이고, ⑤는 시험 결과를 예측하는 방법은 글에 없어요."
+  },
+  "writing": [
+   {
+    "ko": "그 결정은 전적으로 너에게 달려 있다.",
+    "hint": "be up to ~",
+    "answer": "The decision is entirely up to you.",
+    "long": false
+   },
+   {
+    "ko": "그는 마치 그 답을 아는 것처럼 말한다.",
+    "hint": "as if + 과거형",
+    "answer": "He talks as if he knew the answer.",
+    "long": false
+   },
+   {
+    "ko": "우리는 자신의 실수를 남의 탓으로 돌리면 안 된다.",
+    "hint": "blame A for B",
+    "answer": "We should not blame others for our own mistakes.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 산 책은 내가 가장 좋아하는 작가가 쓴 것인데, 매우 흥미롭다.",
+    "hint": "주어 + 관계절 / 동사 / , which ~",
+    "answer": "The book that I bought yesterday was written by my favorite writer, which makes it very interesting.",
+    "long": true
+   },
+   {
+    "ko": "우리가 통제할 수 없는 것을 받아들이면, 우리는 노력이 필요한 곳에 에너지를 쏟을 수 있다.",
+    "hint": "접속사절 / 주어 + 동사 + 목적어 + where ~",
+    "answer": "When we accept what we cannot control, we can put our energy where it is truly needed.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-19"
+ },
+ {
+  "title": "The Book You Read Twice",
+  "passage": [
+   "Many readers believe that a book holds a single meaning, and that finishing it once is enough.",
+   "However, anyone who has reread a favorite novel knows that the experience can feel surprisingly different the second time.",
+   "The words on the page have not changed, but the reader has.",
+   "On a first reading, we are busy following the plot, so we focus on what happens next.",
+   "Once we know the ending, we are free to notice intricate details that we had overlooked, such as a repeated image or a casual remark.",
+   "Our own experiences also change how we read.",
+   "A teenager who reads a story about friendship may later reread it after a painful quarrel and understand the characters' feelings far more profoundly.",
+   "In this sense, a text is not a fixed object but a conversation that continues as we change.",
+   "This is why great books are worth returning to throughout life.",
+   "Reading once tells us what a book says; rereading lets us discover what it can mean to us.",
+   "So the next time you finish a book you love, do not simply place it back on the shelf.",
+   "Open it again, and you may meet both a new book and a new version of yourself."
+  ],
+  "translation": [
+   "많은 독자는 책이 하나의 의미만 담고 있으며 한 번 다 읽으면 충분하다고 믿는다.",
+   "그러나 좋아하는 소설을 다시 읽어 본 사람이라면 누구나 그 경험이 두 번째에는 놀랄 만큼 다르게 느껴질 수 있다는 것을 안다.",
+   "지면 위의 단어들은 변하지 않았지만, 독자는 변했다.",
+   "처음 읽을 때 우리는 줄거리를 따라가느라 바빠서 다음에 무슨 일이 일어나는지에 집중한다.",
+   "결말을 알고 나면, 우리는 반복되는 이미지나 무심한 한마디 같은, 이전에 간과했던 정교한 세부 요소들을 자유롭게 알아차리게 된다.",
+   "우리 자신의 경험 또한 우리가 읽는 방식을 바꾼다.",
+   "우정에 관한 이야기를 읽은 십 대는 나중에 가슴 아픈 다툼을 겪은 뒤 그것을 다시 읽고 등장인물들의 감정을 훨씬 더 깊이 이해할 수도 있다.",
+   "이런 의미에서, 글은 고정된 물체가 아니라 우리가 변함에 따라 계속되는 대화이다.",
+   "이것이 훌륭한 책이 평생에 걸쳐 다시 찾아볼 가치가 있는 이유이다.",
+   "한 번 읽는 것은 책이 무엇을 말하는지 알려 주고, 다시 읽는 것은 그것이 우리에게 무엇을 의미할 수 있는지 발견하게 해 준다.",
+   "그러니 좋아하는 책을 다 읽은 다음에는, 그냥 책장에 다시 꽂아 두지 마라.",
+   "그것을 다시 펼치면, 새로운 책과 새로운 자신의 모습을 모두 만날지도 모른다."
+  ],
+  "vocab": [
+   {
+    "w": "intricate",
+    "m": "정교한, 복잡한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The artist drew an intricate pattern on the wall.",
+    "exKo": "그 화가는 벽에 정교한 무늬를 그렸다."
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다, 놓치다",
+    "adv": true,
+    "form": "overlooked",
+    "ex": "I overlooked a small mistake in my homework.",
+    "exKo": "나는 숙제에서 작은 실수 하나를 간과했다."
+   },
+   {
+    "w": "profoundly",
+    "m": "깊이, 심오하게",
+    "adv": true,
+    "form": "profoundly",
+    "ex": "The speech profoundly changed how I think about time.",
+    "exKo": "그 연설은 시간에 대한 내 생각을 깊이 바꿔 놓았다."
+   },
+   {
+    "w": "be busy -ing",
+    "m": "~하느라 바쁘다",
+    "ex": "My sister is busy preparing for her trip.",
+    "exKo": "내 여동생은 여행을 준비하느라 바쁘다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "in this sense",
+    "m": "이런 의미에서",
+    "ex": "In this sense, every failure teaches us something.",
+    "exKo": "이런 의미에서 모든 실패는 우리에게 무언가를 가르쳐 준다."
+   },
+   {
+    "w": "be worth -ing",
+    "m": "~할 가치가 있다",
+    "ex": "This old museum is worth visiting once.",
+    "exKo": "이 오래된 박물관은 한 번 방문할 가치가 있다."
+   },
+   {
+    "w": "return to ~",
+    "m": "~로 되돌아가다",
+    "ex": "After the break, we returned to our seats.",
+    "exKo": "쉬는 시간이 끝나고 우리는 자리로 돌아갔다."
+   },
+   {
+    "w": "focus on ~",
+    "m": "~에 집중하다",
+    "ex": "Try to focus on one task at a time.",
+    "exKo": "한 번에 한 가지 일에 집중하려고 해 봐."
+   },
+   {
+    "w": "plot",
+    "m": "줄거리",
+    "ex": "The plot of the movie was easy to follow.",
+    "exKo": "그 영화의 줄거리는 따라가기 쉬웠다."
+   },
+   {
+    "w": "fixed",
+    "m": "고정된",
+    "ex": "The desks in this room are fixed to the floor.",
+    "exKo": "이 방의 책상들은 바닥에 고정되어 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "reader",
+    "m": "독자"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "hold",
+    "m": "담다"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "meaning",
+    "m": "의미"
+   },
+   {
+    "w": "finish",
+    "m": "끝내다"
+   },
+   {
+    "w": "enough",
+    "m": "충분한"
+   },
+   {
+    "w": "reread",
+    "m": "다시 읽다"
+   },
+   {
+    "w": "favorite",
+    "m": "좋아하는"
+   },
+   {
+    "w": "novel",
+    "m": "소설"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "surprisingly",
+    "m": "놀랍게도"
+   },
+   {
+    "w": "different",
+    "m": "다른"
+   },
+   {
+    "w": "page",
+    "m": "쪽, 지면"
+   },
+   {
+    "w": "follow",
+    "m": "따라가다"
+   },
+   {
+    "w": "ending",
+    "m": "결말"
+   },
+   {
+    "w": "free",
+    "m": "자유로운"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "detail",
+    "m": "세부 사항"
+   },
+   {
+    "w": "repeated",
+    "m": "반복되는"
+   },
+   {
+    "w": "image",
+    "m": "이미지, 표현"
+   },
+   {
+    "w": "casual",
+    "m": "무심한, 가벼운"
+   },
+   {
+    "w": "remark",
+    "m": "말, 발언"
+   },
+   {
+    "w": "teenager",
+    "m": "십 대"
+   },
+   {
+    "w": "story",
+    "m": "이야기"
+   },
+   {
+    "w": "friendship",
+    "m": "우정"
+   },
+   {
+    "w": "painful",
+    "m": "고통스러운"
+   },
+   {
+    "w": "quarrel",
+    "m": "다툼"
+   },
+   {
+    "w": "character",
+    "m": "등장인물"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "text",
+    "m": "글, 본문"
+   },
+   {
+    "w": "object",
+    "m": "물체"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "continue",
+    "m": "계속되다"
+   },
+   {
+    "w": "change",
+    "m": "변하다"
+   },
+   {
+    "w": "throughout",
+    "m": "~내내"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "simply",
+    "m": "그저, 단순히"
+   },
+   {
+    "w": "shelf",
+    "m": "선반, 책장"
+   },
+   {
+    "w": "version",
+    "m": "모습, 판"
+   },
+   {
+    "w": "yourself",
+    "m": "너 자신"
+   },
+   {
+    "w": "later",
+    "m": "나중에"
+   },
+   {
+    "w": "once",
+    "m": "한 번 / ~하면"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "명사절 접속사 that (believe that ~)",
+    "sentence": "Many readers believe that a book holds a single meaning, and that finishing it once is enough.",
+    "explain": "believe 뒤의 that절이 목적어 역할을 해요. and that으로 두 개의 that절이 나란히 이어진 구조이고, 두 번째 that절의 주어는 동명사구 finishing it once예요.",
+    "ex": "I think that practice helps, and that rest matters too.",
+    "exKo": "나는 연습이 도움이 되고 휴식도 중요하다고 생각한다."
+   },
+   {
+    "point": "주격 관계대명사 who + 현재완료",
+    "sentence": "anyone who has reread a favorite novel knows that the experience can feel surprisingly different",
+    "explain": "who has reread ~ novel이 anyone을 꾸미고, 문장의 진짜 동사는 knows예요. 관계절을 괄호로 묶으면 anyone knows that ~ 구조가 보여요.",
+    "ex": "Anyone who has visited Jeju remembers its beautiful coast.",
+    "exKo": "제주도를 방문해 본 사람은 누구나 그곳의 아름다운 해안을 기억한다."
+   },
+   {
+    "point": "과거완료 (had p.p.)",
+    "sentence": "details that we had overlooked",
+    "explain": "'알아차린' 시점보다 더 이전에 놓쳤던 일이라 과거완료 had overlooked를 썼어요. that은 details를 꾸미는 목적격 관계대명사예요.",
+    "ex": "She found the key that she had lost.",
+    "exKo": "그녀는 잃어버렸던 열쇠를 찾았다."
+   },
+   {
+    "point": "be worth -ing",
+    "sentence": "great books are worth returning to throughout life",
+    "explain": "be worth 뒤에는 동명사를 써서 '~할 가치가 있다'를 나타내요. returning to의 목적어는 문장의 주어 books예요. 그래서 to 뒤에 목적어가 없어요.",
+    "ex": "This problem is worth thinking about carefully.",
+    "exKo": "이 문제는 신중히 생각해 볼 가치가 있다."
+   },
+   {
+    "point": "not A but B",
+    "sentence": "a text is not a fixed object but a conversation that continues as we change",
+    "explain": "'A가 아니라 B'라는 뜻으로, B(a conversation ~)에 글쓴이의 주장이 담겨요. 요지 문제에서 핵심 단서가 되는 표현이에요.",
+    "ex": "Learning is not memorizing but understanding.",
+    "exKo": "배움은 암기가 아니라 이해이다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "줄거리를 빠르게 파악하려면 결말부터 읽는 것이 좋다.",
+    "좋은 책을 고르려면 다른 독자의 평가를 참고해야 한다.",
+    "같은 책도 다시 읽으면 독자의 변화 덕분에 새로운 의미를 발견할 수 있다.",
+    "한 권의 책에는 모든 독자에게 공통된 하나의 의미가 담겨 있다.",
+    "책을 많이 읽을수록 등장인물의 감정을 이해하기 어려워진다."
+   ],
+   "answer": 2,
+   "explain": "글쓴이는 글이 고정된 대상이 아니라 독자가 변함에 따라 새로운 의미가 드러나는 대화라고 주장하므로 ③이 정답이에요. ①은 결말을 알면 세부 사항이 보인다는 내용을 왜곡한 것이고, ②는 글에 없는 내용이며, ④는 첫 문장의 통념으로 글쓴이가 반박하는 내용이고, ⑤는 오히려 다시 읽으면 감정을 더 깊이 이해한다는 내용과 반대예요."
+  },
+  "writing": [
+   {
+    "ko": "이 책은 읽어 볼 가치가 있다.",
+    "hint": "be worth -ing",
+    "answer": "This book is worth reading.",
+    "long": false
+   },
+   {
+    "ko": "나는 숙제를 하느라 바빴다.",
+    "hint": "be busy -ing",
+    "answer": "I was busy doing my homework.",
+    "long": false
+   },
+   {
+    "ko": "그것은 선물이 아니라 약속이었다.",
+    "hint": "not A but B",
+    "answer": "It was not a gift but a promise.",
+    "long": false
+   },
+   {
+    "ko": "어제 만난 소년은 내가 잃어버렸던 가방을 찾아 준 사람이었다.",
+    "hint": "주어 + 관계절 / 동사 / 과거완료 관계절",
+    "answer": "The boy I met yesterday was the one who found the bag that I had lost.",
+    "long": true
+   },
+   {
+    "ko": "그 영화를 두 번 본 사람이라면 누구나 마지막 장면이 처음과 다르다는 것을 안다.",
+    "hint": "anyone who has p.p. / 동사 + that절",
+    "answer": "Anyone who has watched the film twice knows that the last scene is different from the first.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Once we know the ending, we are free to notice intricate details that we had overlooked, such as a repeated image or a casual remark.",
+    "chunks": [
+     {
+      "en": "Once we know the ending,",
+      "ko": "일단 결말을 알고 나면"
+     },
+     {
+      "en": "we are free",
+      "ko": "우리는 자유롭다"
+     },
+     {
+      "en": "to notice intricate details",
+      "ko": "정교한 세부 요소를 알아차릴"
+     },
+     {
+      "en": "that we had overlooked,",
+      "ko": "우리가 간과했던"
+     },
+     {
+      "en": "such as a repeated image",
+      "ko": "반복되는 이미지와 같은"
+     },
+     {
+      "en": "or a casual remark.",
+      "ko": "혹은 무심한 한마디"
+     }
+    ],
+    "core": "주어 we / 동사 are / 보어 free (to notice ~) ; Once ~는 부사절, that we had overlooked는 details를 꾸미는 관계절",
+    "tip": "Once가 이끄는 부사절을 먼저 떼고, free to notice로 '알아차릴 자유'를 읽으세요. that절은 details를 꾸미고, such as 이하는 예시예요."
+   },
+   {
+    "en": "A teenager who reads a story about friendship may later reread it after a painful quarrel and understand the characters' feelings far more profoundly.",
+    "chunks": [
+     {
+      "en": "A teenager",
+      "ko": "한 십 대가"
+     },
+     {
+      "en": "who reads a story about friendship",
+      "ko": "우정에 관한 이야기를 읽은"
+     },
+     {
+      "en": "may later reread it",
+      "ko": "나중에 그것을 다시 읽을 수도 있다"
+     },
+     {
+      "en": "after a painful quarrel",
+      "ko": "가슴 아픈 다툼 뒤에"
+     },
+     {
+      "en": "and understand the characters' feelings",
+      "ko": "그리고 등장인물들의 감정을 이해할 (수도 있다)"
+     },
+     {
+      "en": "far more profoundly.",
+      "ko": "훨씬 더 깊이"
+     }
+    ],
+    "core": "주어 A teenager (who reads ~) / 동사 may reread, (may) understand / 목적어 it, the characters' feelings",
+    "tip": "who ~ friendship은 주어를 꾸미는 관계절이니 괄호로 묶으세요. may 뒤에 reread와 understand가 and로 연결돼요."
+   }
+  ],
+  "level": "고2",
+  "category": "언어·문학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-19"
+ },
+ {
+  "title": "Teach It to Learn It",
+  "passage": [
+   "Although it is widely assumed that teaching merely passes finished knowledge from those who know to those who do not, researchers have repeatedly found that the person who benefits most from a lesson is often the one who delivers it.",
+   "In one well-known experiment, students who were told that they would later teach a passage to a peer remembered more than students who expected only to take a test, even though both groups had read the same text.",
+   "Preparing to explain an idea forces learners to organize scattered facts into a coherent structure, a process that quietly exposes the tenuous understanding they had mistaken for mastery while merely reading.",
+   "It is this discovery of what one does not yet understand, rather than the simple repetition of what one already knows, that makes the effort so valuable.",
+   "Moreover, because a listener may interrupt with an unexpected question, the teacher must be ready to rephrase, to find an example, and to connect separate ideas, all of which demands more flexible thinking than passive review.",
+   "This does not mean, however, that learning should begin with teaching; the point is that explanation works best when it is used not as a final performance but as a tool for locating weak points.",
+   "Even students who study alone can borrow this benefit by explaining a lesson aloud to an imaginary classmate, a simple habit that is conducive to noticing mistakes before an exam does.",
+   "In this light, knowledge is not a possession that shrinks when it is shared, but a resource that deepens each time it is put into words."
+  ],
+  "translation": [
+   "가르치는 일이 단지 완성된 지식을 아는 사람에게서 모르는 사람에게로 전달하는 것이라고 널리 생각되지만, 연구자들은 수업으로부터 가장 많은 이익을 얻는 사람이 흔히 그 수업을 하는 사람이라는 것을 거듭 발견해 왔다.",
+   "한 유명한 실험에서, 나중에 또래에게 한 글을 가르치게 될 것이라는 말을 들은 학생들은, 두 집단이 같은 글을 읽었음에도 불구하고, 시험만 볼 것으로 예상한 학생들보다 더 많이 기억했다.",
+   "어떤 생각을 설명할 준비를 하는 것은 학습자가 흩어진 사실들을 일관된 구조로 정리하도록 만드는데, 이 과정은 읽기만 하는 동안 숙달이라고 착각했던 취약한 이해를 조용히 드러내 준다.",
+   "그 노력을 그토록 가치 있게 만드는 것은, 이미 아는 것의 단순한 반복이 아니라, 자신이 아직 이해하지 못하는 것을 발견하는 바로 이 일이다.",
+   "게다가 청자가 예상치 못한 질문으로 끼어들 수 있기 때문에, 가르치는 사람은 말을 바꿔 설명하고, 예를 찾고, 서로 다른 생각을 연결할 준비가 되어 있어야 하며, 이 모든 것은 수동적인 복습보다 더 유연한 사고를 요구한다.",
+   "그러나 이것이 학습이 가르치는 일로 시작되어야 한다는 뜻은 아니며, 요점은 설명이 최종 발표가 아니라 약점을 찾아내는 도구로 사용될 때 가장 효과가 좋다는 것이다.",
+   "혼자 공부하는 학생들조차 가상의 급우에게 수업 내용을 소리 내어 설명함으로써 이 이점을 얻을 수 있는데, 이는 시험이 알려 주기 전에 실수를 알아차리는 데 도움이 되는 간단한 습관이다.",
+   "이런 관점에서, 지식은 나누면 줄어드는 소유물이 아니라 말로 표현될 때마다 깊어지는 자원이다."
+  ],
+  "vocab": [
+   {
+    "w": "tenuous",
+    "m": "취약한, 보잘것없는",
+    "adv": true,
+    "form": "tenuous",
+    "ex": "Their friendship became tenuous after he moved away.",
+    "exKo": "그가 이사 간 뒤 그들의 우정은 약해졌다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to deep reading.",
+    "exKo": "조용한 방은 깊이 있는 독서에 도움이 된다."
+   },
+   {
+    "w": "coherent",
+    "m": "일관된, 논리적인",
+    "adv": true,
+    "form": "coherent",
+    "ex": "Her answer was clear and coherent from start to finish.",
+    "exKo": "그녀의 대답은 처음부터 끝까지 명확하고 일관되었다."
+   },
+   {
+    "w": "be ready to V",
+    "m": "~할 준비가 되어 있다",
+    "ex": "Are you ready to start the presentation?",
+    "exKo": "발표를 시작할 준비가 됐니?"
+   },
+   {
+    "w": "rather than ~",
+    "m": "~보다는, ~가 아니라",
+    "ex": "I prefer walking to school rather than taking the bus.",
+    "exKo": "나는 버스를 타기보다는 걸어서 등교하는 것을 선호한다."
+   },
+   {
+    "w": "mistake A for B",
+    "m": "A를 B로 착각하다",
+    "ex": "He mistook my sister for a famous singer.",
+    "exKo": "그는 내 여동생을 유명한 가수로 착각했다."
+   },
+   {
+    "w": "even though",
+    "m": "~임에도 불구하고",
+    "ex": "Even though I was tired, I finished my homework.",
+    "exKo": "피곤했지만 나는 숙제를 끝냈다."
+   },
+   {
+    "w": "put A into words",
+    "m": "A를 말로 표현하다",
+    "ex": "It is hard to put my feelings into words.",
+    "exKo": "내 감정을 말로 표현하기는 어렵다."
+   },
+   {
+    "w": "in this light",
+    "m": "이런 관점에서",
+    "ex": "In this light, her choice makes perfect sense.",
+    "exKo": "이런 관점에서 보면 그녀의 선택은 충분히 이해가 된다."
+   },
+   {
+    "w": "organize A into B",
+    "m": "A를 B로 정리하다",
+    "ex": "We organized the books into three groups.",
+    "exKo": "우리는 책들을 세 무리로 정리했다."
+   },
+   {
+    "w": "interrupt",
+    "m": "끼어들다, 방해하다",
+    "ex": "Please don't interrupt me while I'm speaking.",
+    "exKo": "내가 말하는 동안 끼어들지 마."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "widely",
+    "m": "널리"
+   },
+   {
+    "w": "assume",
+    "m": "가정하다"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "pass",
+    "m": "전달하다"
+   },
+   {
+    "w": "finished",
+    "m": "완성된"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "repeatedly",
+    "m": "거듭"
+   },
+   {
+    "w": "benefit",
+    "m": "이익을"
+   },
+   {
+    "w": "얻다"
+   },
+   {
+    "w": "lesson",
+    "m": "수업"
+   },
+   {
+    "w": "deliver",
+    "m": "전달하다"
+   },
+   {
+    "w": "well-known",
+    "m": "유명한"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "passage",
+    "m": "(글의)"
+   },
+   {
+    "w": "대목"
+   },
+   {
+    "w": "peer",
+    "m": "또래"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "expect",
+    "m": "예상하다"
+   },
+   {
+    "w": "text",
+    "m": "글"
+   },
+   {
+    "w": "prepare",
+    "m": "준비하다"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "force",
+    "m": "강요하다"
+   },
+   {
+    "w": "learner",
+    "m": "학습자"
+   },
+   {
+    "w": "organize",
+    "m": "정리하다"
+   },
+   {
+    "w": "scattered",
+    "m": "흩어진"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "structure",
+    "m": "구조"
+   },
+   {
+    "w": "process",
+    "m": "과정"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "expose",
+    "m": "드러내다"
+   },
+   {
+    "w": "understanding",
+    "m": "이해"
+   },
+   {
+    "w": "mastery",
+    "m": "숙달"
+   },
+   {
+    "w": "discovery",
+    "m": "발견"
+   },
+   {
+    "w": "repetition",
+    "m": "반복"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "valuable",
+    "m": "가치"
+   },
+   {
+    "w": "있는"
+   },
+   {
+    "w": "listener",
+    "m": "청자"
+   },
+   {
+    "w": "unexpected",
+    "m": "예상치"
+   },
+   {
+    "w": "못한"
+   },
+   {
+    "w": "rephrase",
+    "m": "바꿔"
+   },
+   {
+    "w": "말하다"
+   },
+   {
+    "w": "example",
+    "m": "예"
+   },
+   {
+    "w": "connect",
+    "m": "연결하다"
+   },
+   {
+    "w": "separate",
+    "m": "서로"
+   },
+   {
+    "w": "다른"
+   },
+   {
+    "w": "demand",
+    "m": "요구하다"
+   },
+   {
+    "w": "flexible",
+    "m": "유연한"
+   },
+   {
+    "w": "passive",
+    "m": "수동적인"
+   },
+   {
+    "w": "review",
+    "m": "복습"
+   },
+   {
+    "w": "begin",
+    "m": "시작하다"
+   },
+   {
+    "w": "performance",
+    "m": "발표"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "locate",
+    "m": "찾아내다"
+   },
+   {
+    "w": "weak",
+    "m": "약한"
+   },
+   {
+    "w": "alone",
+    "m": "혼자"
+   },
+   {
+    "w": "borrow",
+    "m": "빌리다"
+   },
+   {
+    "w": "aloud",
+    "m": "소리"
+   },
+   {
+    "w": "내어"
+   },
+   {
+    "w": "imaginary",
+    "m": "가상의"
+   },
+   {
+    "w": "classmate",
+    "m": "급우"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "exam",
+    "m": "시험"
+   },
+   {
+    "w": "possession",
+    "m": "소유물"
+   },
+   {
+    "w": "shrink",
+    "m": "줄어들다"
+   },
+   {
+    "w": "share",
+    "m": "나누다"
+   },
+   {
+    "w": "resource",
+    "m": "자원"
+   },
+   {
+    "w": "deepen",
+    "m": "깊어지다"
+   },
+   {
+    "w": "point",
+    "m": "요점"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 부사절 + that절 안의 관계절",
+    "sentence": "Although it is widely assumed that teaching merely passes finished knowledge from those who know to those who do not, researchers have repeatedly found that the person who benefits most from a lesson is often the one who delivers it.",
+    "explain": "Although절(it is assumed that ~)이 주절 앞에 길게 오고, 주절은 researchers have found that ~이에요. it은 가주어, that절이 진주어예요. 두 that절 모두 안쪽에 who 관계절이 있으니 괄호로 묶고 주절의 주어와 동사(researchers have found)를 먼저 찾으세요.",
+    "ex": "Although it is believed that sleep matters, many students stay up late.",
+    "exKo": "잠이 중요하다고 여겨지지만, 많은 학생이 늦게까지 깨어 있다."
+   },
+   {
+    "point": "주어와 동사 사이 / 비교 구문 (more ~ than)",
+    "sentence": "students who were told that they would later teach a passage to a peer remembered more than students who expected only to take a test",
+    "explain": "주어 students 뒤에 who were told that ~ peer가 길게 끼어 있고 진짜 동사는 remembered예요. remembered more than ~은 '~보다 더 많이 기억했다'라는 비교 구문이에요.",
+    "ex": "Students who read daily scored higher than students who rarely did.",
+    "exKo": "매일 읽는 학생들은 거의 읽지 않는 학생들보다 점수가 더 높았다."
+   },
+   {
+    "point": "동격의 콤마 + 관계대명사 (a process that ~)",
+    "sentence": "organize scattered facts into a coherent structure, a process that quietly exposes the tenuous understanding they had mistaken for mastery",
+    "explain": "콤마 뒤의 a process는 앞 문장 전체를 가리키는 동격 표현이에요. 그 뒤 they had mistaken for mastery는 understanding을 꾸미는 관계절(목적격 관계대명사 생략)로, mistake A for B 구문이에요.",
+    "ex": "She made a daily plan, a habit that saved her much time.",
+    "exKo": "그녀는 매일 계획을 세웠는데, 이는 많은 시간을 절약해 준 습관이었다."
+   },
+   {
+    "point": "강조 구문 It is ~ that ...",
+    "sentence": "It is this discovery of what one does not yet understand, rather than the simple repetition of what one already knows, that makes the effort so valuable.",
+    "explain": "It is와 that 사이에 강조하려는 말(this discovery of ~)이 들어가요. 그 안에 rather than ~이 끼어 있고 what절(what one does not yet understand)이 of의 목적어예요. that 뒤에 주어가 빠져 있으면 강조 구문이에요.",
+    "ex": "It is practice, not talent, that makes a good player.",
+    "exKo": "좋은 선수를 만드는 것은 재능이 아니라 연습이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "explanation works best when it is used not as a final performance but as a tool for locating weak points",
+    "explain": "not as A but as B 구조로 'A로가 아니라 B로'라는 뜻이에요. 글쓴이가 강조하는 쪽은 B(a tool for locating weak points)이고, 요지·요약문 문제의 핵심 단서가 돼요.",
+    "ex": "Use your phone not as a toy but as a tool.",
+    "exKo": "휴대폰을 장난감으로가 아니라 도구로 사용하라."
+   }
+  ],
+  "question": {
+   "type": "요약문 완성",
+   "prompt": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "given": "Explaining a lesson to others helps learners (A)______ weak points in their understanding, which makes teaching an effective way to (B)______.",
+   "choices": [
+    "hide - rest",
+    "repeat - test",
+    "ignore - learn",
+    "reveal - learn",
+    "reveal - perform"
+   ],
+   "answer": 3,
+   "explain": "글은 설명을 준비하는 과정이 자신이 이해하지 못한 부분(tenuous understanding)을 드러내 주어 가르치는 일이 학습에 효과적이라고 말해요. 따라서 (A)는 reveal, (B)는 learn이 알맞아 ④가 정답이에요. ①·③은 약점을 숨기거나 무시한다는 뜻이라 반대이고, ②는 단순 반복과 시험을 강조해 글과 어긋나며, ⑤는 마지막 문장에서 설명이 '최종 발표(final performance)'가 아니라 도구로 쓰여야 한다고 했으므로 (B)가 틀려요."
+  },
+  "writing": [
+   {
+    "ko": "그것은 선물이 아니라 약속이었다.",
+    "hint": "not A but B",
+    "answer": "It was not a gift but a promise.",
+    "long": false
+   },
+   {
+    "ko": "비가 왔음에도 불구하고 우리는 경기를 계속했다.",
+    "hint": "even though",
+    "answer": "Even though it rained, we continued the game.",
+    "long": false
+   },
+   {
+    "ko": "그는 자신의 감정을 말로 표현하기 어렵다고 느꼈다.",
+    "hint": "put A into words / 가목적어 it",
+    "answer": "He found it hard to put his feelings into words.",
+    "long": false
+   },
+   {
+    "ko": "숙제를 먼저 끝낸 학생들은 늦게 시작한 학생들보다 훨씬 더 많은 자유 시간을 즐겼다.",
+    "hint": "주어 + who 관계절 / 동사 / than ~",
+    "answer": "Students who finished their homework first enjoyed much more free time than students who started late.",
+    "long": true
+   },
+   {
+    "ko": "학생들이 자신의 약점을 발견하도록 돕는 것은 시험 점수가 아니라 질문을 던지는 습관이다.",
+    "hint": "It is ~ that 강조 / not A but B",
+    "answer": "It is not test scores but the habit of asking questions that helps students discover their weaknesses.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although it is widely assumed that teaching merely passes finished knowledge from those who know to those who do not, researchers have repeatedly found that the person who benefits most from a lesson is often the one who delivers it.",
+    "chunks": [
+     {
+      "en": "Although it is widely assumed",
+      "ko": "널리 가정되지만"
+     },
+     {
+      "en": "that teaching merely passes finished knowledge",
+      "ko": "가르침이 단지 완성된 지식을 전달한다고"
+     },
+     {
+      "en": "from those who know to those who do not,",
+      "ko": "아는 사람에게서 모르는 사람에게로"
+     },
+     {
+      "en": "researchers have repeatedly found",
+      "ko": "연구자들은 거듭 발견해 왔다"
+     },
+     {
+      "en": "that the person who benefits most from a lesson",
+      "ko": "수업에서 가장 이익을 얻는 사람이"
+     },
+     {
+      "en": "is often the one who delivers it.",
+      "ko": "흔히 그것을 전달하는 사람이라는 것을"
+     }
+    ],
+    "core": "[부사절] it(가주어) is assumed / that절(진주어) ; [주절] 주어 researchers / 동사 have found / 목적어 that절(주어 the person ~ / 동사 is / 보어 the one)",
+    "tip": "Although절 전체를 먼저 괄호로 묶고 콤마 뒤 주절(researchers have found)을 찾으세요. found의 목적어인 that절 안에서는 who benefits ~ lesson이 the person을 꾸며요."
+   },
+   {
+    "en": "In one well-known experiment, students who were told that they would later teach a passage to a peer remembered more than students who expected only to take a test, even though both groups had read the same text.",
+    "chunks": [
+     {
+      "en": "In one well-known experiment,",
+      "ko": "한 유명한 실험에서"
+     },
+     {
+      "en": "students who were told",
+      "ko": "들었던 학생들은"
+     },
+     {
+      "en": "that they would later teach a passage to a peer",
+      "ko": "나중에 또래에게 글을 가르칠 것이라고"
+     },
+     {
+      "en": "remembered more",
+      "ko": "더 많이 기억했다"
+     },
+     {
+      "en": "than students who expected only to take a test,",
+      "ko": "시험만 볼 것으로 예상한 학생들보다"
+     },
+     {
+      "en": "even though both groups had read the same text.",
+      "ko": "두 집단이 같은 글을 읽었음에도"
+     }
+    ],
+    "core": "주어 students (who were told that ~) / 동사 remembered / 목적어 more (than ~) ; [양보] even though both groups had read the same text",
+    "tip": "주어 students 뒤의 who절을 괄호로 묶으면 동사 remembered가 보여요. more than 이하는 비교 대상이고 even though절은 마지막에 덧붙은 양보예요."
+   },
+   {
+    "en": "Preparing to explain an idea forces learners to organize scattered facts into a coherent structure, a process that quietly exposes the tenuous understanding they had mistaken for mastery while merely reading.",
+    "chunks": [
+     {
+      "en": "Preparing to explain an idea",
+      "ko": "생각을 설명할 준비를 하는 것은"
+     },
+     {
+      "en": "forces learners",
+      "ko": "학습자들에게 강제한다"
+     },
+     {
+      "en": "to organize scattered facts into a coherent structure,",
+      "ko": "흩어진 사실을 일관된 구조로 정리하도록"
+     },
+     {
+      "en": "a process that quietly exposes the tenuous understanding",
+      "ko": "조용히 취약한 이해를 드러내는 과정이다"
+     },
+     {
+      "en": "they had mistaken for mastery",
+      "ko": "그들이 숙달로 착각했던"
+     },
+     {
+      "en": "while merely reading.",
+      "ko": "단지 읽는 동안"
+     }
+    ],
+    "core": "주어 Preparing to explain an idea / 동사 forces / 목적어 learners / 목적보어 to organize ~ ; 동격 a process that exposes ~",
+    "tip": "force A to V 구조를 잡고, 콤마 뒤 a process ~는 앞 내용 전체를 설명하는 동격으로 보세요. they had mistaken for mastery는 understanding을 꾸며요."
+   },
+   {
+    "en": "Moreover, because a listener may interrupt with an unexpected question, the teacher must be ready to rephrase, to find an example, and to connect separate ideas, all of which demands more flexible thinking than passive review.",
+    "chunks": [
+     {
+      "en": "Moreover, because a listener may interrupt",
+      "ko": "게다가 청자가 끼어들 수 있기 때문에"
+     },
+     {
+      "en": "with an unexpected question,",
+      "ko": "예상치 못한 질문으로"
+     },
+     {
+      "en": "the teacher must be ready",
+      "ko": "가르치는 사람은 준비되어 있어야 한다"
+     },
+     {
+      "en": "to rephrase, to find an example,",
+      "ko": "바꿔 말하고 예를 찾을"
+     },
+     {
+      "en": "and to connect separate ideas,",
+      "ko": "그리고 서로 다른 생각을 연결할"
+     },
+     {
+      "en": "all of which demands more flexible thinking than passive review.",
+      "ko": "이 모든 것은 수동적 복습보다 더 유연한 사고를 요구한다"
+     }
+    ],
+    "core": "[부사절] because a listener may interrupt ; [주절] 주어 the teacher / 동사 must be / 보어 ready to V ; [계속적 관계절] all of which demands ~",
+    "tip": "because절을 먼저 묶고 주절을 읽으세요. to rephrase / to find / to connect가 ready에 병렬로 이어지고, all of which는 앞의 세 가지를 모두 가리켜요."
+   }
+  ],
+  "level": "고3",
+  "category": "교육·학습",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-19"
  }
 ];
