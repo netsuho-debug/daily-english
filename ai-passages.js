@@ -18599,5 +18599,1849 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-19"
+ },
+ {
+  "title": "The Planning Fallacy",
+  "passage": [
+   "Although almost everyone has missed a deadline at least once, we keep making the same mistake of believing that this time the work will be finished exactly as quickly as we have planned.",
+   "① Psychologists call this habit the planning fallacy, a tendency to picture the best possible version of a task while ignoring the many small delays that accumulate and, taken together, usually decide how long it really takes.",
+   "② One reason is that people naturally focus on the steps they intend to take, not on the obstacles that may appear along the way, so their estimates feel realistic even though they rest on optimistic guesses.",
+   "③ Working in a quiet library is often recommended for students, because a calm place with few distractions helps the mind concentrate on difficult material for a long period of time.",
+   "④ Interestingly, when researchers asked students to predict how long their projects would take, those who were also asked to recall similar past projects gave estimates that were far more accurate than those who were not.",
+   "⑤ Therefore, the best way to protect ourselves from this bias is not to trust our feelings about the future but to examine what actually happened last time and to add a substantial amount of extra time to our plan."
+  ],
+  "translation": [
+   "거의 모든 사람이 적어도 한 번은 마감을 놓친 적이 있지만, 우리는 이번에는 일이 계획한 만큼 정확히 빨리 끝날 것이라고 믿는 똑같은 실수를 계속한다.",
+   "심리학자들은 이 습관을 계획 오류라고 부르는데, 이는 과제의 가능한 최선의 모습만 그리면서, 쌓이고 쌓여 합쳐지면 보통 실제 걸리는 시간을 결정하는 수많은 작은 지연들은 무시하는 경향이다.",
+   "한 가지 이유는 사람들이 길을 따라 나타날 수 있는 장애물이 아니라 자신이 밟으려는 단계에 자연스럽게 집중하기 때문이며, 그래서 그들의 예측은 낙관적인 추측에 근거하고 있는데도 현실적으로 느껴진다.",
+   "조용한 도서관에서 공부하는 것은 차분한 장소가 방해 요소를 줄여 마음이 어려운 내용에 오랜 시간 집중하도록 돕기 때문에 학생들에게 흔히 권장된다.",
+   "흥미롭게도, 연구자들이 학생들에게 자신의 과제가 얼마나 걸릴지 예측하라고 했을 때, 비슷한 과거 과제를 떠올리도록 함께 요청받은 학생들은 그렇지 않은 학생들보다 훨씬 더 정확한 예측을 내놓았다.",
+   "따라서 이 편향으로부터 우리를 보호하는 가장 좋은 방법은 미래에 대한 느낌을 믿는 것이 아니라 지난번에 실제로 무슨 일이 있었는지 살펴보고 계획에 상당한 양의 여유 시간을 더하는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "accumulate",
+    "m": "쌓이다, 축적하다",
+    "adv": true,
+    "form": "accumulate",
+    "ex": "Small savings accumulate if you keep them every week.",
+    "exKo": "작은 저축도 매주 계속하면 쌓인다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 많은",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial improvement in math this year.",
+    "exKo": "그녀는 올해 수학에서 상당한 향상을 이루었다."
+   },
+   {
+    "w": "optimistic",
+    "m": "낙관적인",
+    "adv": true,
+    "form": "optimistic",
+    "ex": "He felt optimistic about the result of the test.",
+    "exKo": "그는 시험 결과에 대해 낙관적이었다."
+   },
+   {
+    "w": "tendency",
+    "m": "경향",
+    "ex": "Most people have a tendency to forget names.",
+    "exKo": "대부분의 사람은 이름을 잊어버리는 경향이 있다."
+   },
+   {
+    "w": "picture",
+    "m": "그리다, 상상하다",
+    "ex": "I can picture my room without even looking.",
+    "exKo": "나는 보지 않고도 내 방을 떠올릴 수 있다."
+   },
+   {
+    "w": "ignore",
+    "m": "무시하다",
+    "ex": "Don't ignore the small mistakes in your notes.",
+    "exKo": "필기의 작은 실수를 무시하지 마라."
+   },
+   {
+    "w": "focus on ~",
+    "m": "~에 집중하다",
+    "ex": "Try to focus on one task at a time.",
+    "exKo": "한 번에 하나의 일에 집중하려고 해 보라."
+   },
+   {
+    "w": "rest on ~",
+    "m": "~에 근거하다",
+    "ex": "Her answer rests on a simple idea.",
+    "exKo": "그녀의 답은 간단한 생각에 근거한다."
+   },
+   {
+    "w": "concentrate on ~",
+    "m": "~에 집중하다",
+    "ex": "I can't concentrate on homework with the TV on.",
+    "exKo": "TV가 켜져 있으면 숙제에 집중할 수 없다."
+   },
+   {
+    "w": "far more ~",
+    "m": "훨씬 더 ~한",
+    "ex": "This book is far more fun than I expected.",
+    "exKo": "이 책은 내 예상보다 훨씬 더 재미있다."
+   },
+   {
+    "w": "protect A from B",
+    "m": "A를 B로부터 보호하다",
+    "ex": "Sunscreen protects your skin from strong sunlight.",
+    "exKo": "선크림은 피부를 강한 햇빛으로부터 보호한다."
+   },
+   {
+    "w": "add A to B",
+    "m": "A를 B에 더하다",
+    "ex": "Add some salt to the soup, please.",
+    "exKo": "수프에 소금을 좀 넣어 주세요."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "although",
+    "m": "비록 ~이지만"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "everyone",
+    "m": "모든 사람"
+   },
+   {
+    "w": "miss",
+    "m": "놓치다"
+   },
+   {
+    "w": "deadline",
+    "m": "마감"
+   },
+   {
+    "w": "least",
+    "m": "최소"
+   },
+   {
+    "w": "keep",
+    "m": "계속하다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "finish",
+    "m": "끝내다"
+   },
+   {
+    "w": "exactly",
+    "m": "정확히"
+   },
+   {
+    "w": "quickly",
+    "m": "빨리"
+   },
+   {
+    "w": "plan",
+    "m": "계획하다"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "fallacy",
+    "m": "오류"
+   },
+   {
+    "w": "best",
+    "m": "최선의"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "version",
+    "m": "모습"
+   },
+   {
+    "w": "task",
+    "m": "과제"
+   },
+   {
+    "w": "while",
+    "m": "~하는 동안"
+   },
+   {
+    "w": "small",
+    "m": "작은"
+   },
+   {
+    "w": "delay",
+    "m": "지연"
+   },
+   {
+    "w": "together",
+    "m": "함께"
+   },
+   {
+    "w": "usually",
+    "m": "보통"
+   },
+   {
+    "w": "decide",
+    "m": "결정하다"
+   },
+   {
+    "w": "really",
+    "m": "실제로"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "people",
+    "m": "사람들"
+   },
+   {
+    "w": "naturally",
+    "m": "자연스럽게"
+   },
+   {
+    "w": "step",
+    "m": "단계"
+   },
+   {
+    "w": "intend",
+    "m": "의도하다"
+   },
+   {
+    "w": "obstacle",
+    "m": "장애물"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "along",
+    "m": "~을 따라"
+   },
+   {
+    "w": "way",
+    "m": "길"
+   },
+   {
+    "w": "estimate",
+    "m": "추정(치)"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "realistic",
+    "m": "현실적인"
+   },
+   {
+    "w": "guess",
+    "m": "추측"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "library",
+    "m": "도서관"
+   },
+   {
+    "w": "recommend",
+    "m": "권하다"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "calm",
+    "m": "차분한"
+   },
+   {
+    "w": "place",
+    "m": "장소"
+   },
+   {
+    "w": "few",
+    "m": "거의 없는"
+   },
+   {
+    "w": "distraction",
+    "m": "방해 요소"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "difficult",
+    "m": "어려운"
+   },
+   {
+    "w": "material",
+    "m": "자료"
+   },
+   {
+    "w": "period",
+    "m": "기간"
+   },
+   {
+    "w": "time",
+    "m": "시간"
+   },
+   {
+    "w": "interestingly",
+    "m": "흥미롭게도"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "ask",
+    "m": "요청하다"
+   },
+   {
+    "w": "predict",
+    "m": "예측하다"
+   },
+   {
+    "w": "project",
+    "m": "과제"
+   },
+   {
+    "w": "recall",
+    "m": "떠올리다"
+   },
+   {
+    "w": "similar",
+    "m": "비슷한"
+   },
+   {
+    "w": "past",
+    "m": "과거의"
+   },
+   {
+    "w": "accurate",
+    "m": "정확한"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   },
+   {
+    "w": "bias",
+    "m": "편향"
+   },
+   {
+    "w": "trust",
+    "m": "믿다"
+   },
+   {
+    "w": "feeling",
+    "m": "느낌"
+   },
+   {
+    "w": "future",
+    "m": "미래"
+   },
+   {
+    "w": "examine",
+    "m": "살펴보다"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "extra",
+    "m": "추가의"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "동격 (명사, a tendency to V)",
+    "sentence": "the planning fallacy, a tendency to picture the best possible version of a task",
+    "explain": "콤마 뒤의 a tendency ~는 앞의 the planning fallacy를 다시 설명하는 동격이에요. 'tendency to V'는 ~하는 경향이라는 뜻으로 to부정사가 명사를 꾸밉니다.",
+    "ex": "Jim has a habit of checking his phone too often.",
+    "exKo": "짐은 휴대폰을 너무 자주 확인하는 습관이 있다."
+   },
+   {
+    "point": "관계절 + 삽입 분사구문",
+    "sentence": "the many small delays that accumulate and, taken together, usually decide how long it really takes",
+    "explain": "that절이 delays를 꾸미고, 그 안에 taken together라는 분사구문이 삽입되어 '함께 놓고 보면'이라는 뜻을 더해요. accumulate와 decide가 and로 병렬입니다.",
+    "ex": "The tasks that seem easy, taken one by one, often take hours.",
+    "exKo": "쉬워 보이는 일들도 하나씩 따로 보면 종종 몇 시간이 걸린다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "not to trust our feelings about the future but to examine what actually happened",
+    "explain": "'A가 아니라 B'를 뜻하며 A와 B는 같은 형태(to V)로 나란히 와요. 글의 결론을 말하는 핵심 구문입니다.",
+    "ex": "The goal is not to win but to enjoy the game.",
+    "exKo": "목표는 이기는 것이 아니라 경기를 즐기는 것이다."
+   },
+   {
+    "point": "so + 결과절 / even though 양보절",
+    "sentence": "so their estimates feel realistic even though they rest on optimistic guesses",
+    "explain": "so는 '그래서'로 결과를 이끌고, even though는 '~인데도'라는 양보를 나타내요. 두 접속사를 구분해 읽으면 문장이 쉬워집니다.",
+    "ex": "It was cold, so I wore a coat even though it was sunny.",
+    "exKo": "추웠기 때문에 해가 비쳤는데도 나는 코트를 입었다."
+   },
+   {
+    "point": "비교 강조 far more ~ than",
+    "sentence": "gave estimates that were far more accurate than those who were not",
+    "explain": "far는 비교급 more accurate를 강조해요('훨씬'). those who were not 뒤에는 asked to recall ~이 생략되어 있고, 비교 대상은 estimates가 아니라 학생들이라는 점에 주의하세요.",
+    "ex": "The new route was far more crowded than the old one.",
+    "exKo": "새 길은 옛 길보다 훨씬 더 붐볐다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 2,
+   "explain": "글의 핵심은 사람들이 일이 걸리는 시간을 낙관적으로 잘못 예측하는 '계획 오류'와 이를 줄이는 방법이다. ③은 조용한 도서관이 집중에 도움이 된다는 내용으로, 시간 예측의 오류와 무관하다. ①은 계획 오류의 정의, ②는 원인, ④는 과거 사례를 떠올리면 예측이 정확해진다는 연구, ⑤는 결론으로 모두 흐름에 맞는다. 같은 학생·공부 소재라서 고르기 쉬운 함정이다."
+  },
+  "writing": [
+   {
+    "ko": "그는 마감을 놓치지 않으려고 노력했다.",
+    "hint": "try not to V",
+    "answer": "He tried not to miss the deadline.",
+    "long": false
+   },
+   {
+    "ko": "그 계획은 낙관적인 추측에 근거한다.",
+    "hint": "rest on ~",
+    "answer": "The plan rests on optimistic guesses.",
+    "long": false
+   },
+   {
+    "ko": "우리는 실패를 두려워하는 것이 아니라 배우는 법을 익혀야 한다.",
+    "hint": "not A but B",
+    "answer": "We should learn not to fear failure but to learn from it.",
+    "long": false
+   },
+   {
+    "ko": "시험 준비에 필요한 시간을 과소평가하는 학생들은, 일을 나중으로 미루기 때문에, 종종 마지막 밤에 서두르게 된다.",
+    "hint": "주어 + 관계절 / 동사 / because절",
+    "answer": "Students who underestimate the time they need to prepare for exams often rush on the last night because they put the work off.",
+    "long": true
+   },
+   {
+    "ko": "전문가들은 우리가 결정하기 전에 과거에 실제로 일어난 일을 살펴보는 것이 도움이 된다고 말한다.",
+    "hint": "주어 + 동사 + that절 / what절 / 분사구문",
+    "answer": "Experts say that it helps to examine what actually happened in the past before we make a decision.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "① Psychologists call this habit the planning fallacy, a tendency to picture the best possible version of a task while ignoring the many small delays that accumulate and, taken together, usually decide how long it really takes.",
+    "chunks": [
+     {
+      "en": "Psychologists call this habit the planning fallacy,",
+      "ko": "심리학자들은 이 습관을 계획 오류라고 부른다,"
+     },
+     {
+      "en": "a tendency to picture the best possible version of a task",
+      "ko": "과제의 가능한 최선의 모습을 그리는 경향"
+     },
+     {
+      "en": "while ignoring the many small delays",
+      "ko": "수많은 작은 지연들을 무시하면서"
+     },
+     {
+      "en": "that accumulate",
+      "ko": "쌓이는"
+     },
+     {
+      "en": "and, taken together,",
+      "ko": "그리고 합쳐 놓고 보면"
+     },
+     {
+      "en": "usually decide how long it really takes.",
+      "ko": "보통 그것이 실제로 얼마나 걸리는지를 결정하는"
+     }
+    ],
+    "core": "주어 Psychologists / 동사 call / 목적어 this habit / 보어 the planning fallacy ; 관계절 that accumulate and decide ~",
+    "tip": "콤마 뒤 a tendency ~는 동격, while ignoring ~은 분사구문이에요. that절은 delays를 꾸미고 안의 taken together는 괄호로 묶고 읽으세요."
+   },
+   {
+    "en": "② One reason is that people naturally focus on the steps they intend to take, not on the obstacles that may appear along the way, so their estimates feel realistic even though they rest on optimistic guesses.",
+    "chunks": [
+     {
+      "en": "One reason is that people naturally focus on the steps",
+      "ko": "한 가지 이유는 사람들이 자연스럽게 단계들에 집중한다는 것이다"
+     },
+     {
+      "en": "they intend to take,",
+      "ko": "그들이 밟으려고 하는"
+     },
+     {
+      "en": "not on the obstacles",
+      "ko": "장애물이 아니라"
+     },
+     {
+      "en": "that may appear along the way,",
+      "ko": "길을 따라 나타날 수 있는"
+     },
+     {
+      "en": "so their estimates feel realistic",
+      "ko": "그래서 그들의 예측은 현실적으로 느껴진다"
+     },
+     {
+      "en": "even though they rest on optimistic guesses.",
+      "ko": "비록 낙관적인 추측에 근거하고 있지만"
+     }
+    ],
+    "core": "주어 One reason / 동사 is / 보어 that절(people focus on ~) ; 결과절 their estimates feel realistic",
+    "tip": "that절 안에서 focus on A, not on B 구조를 잡으세요. 콤마 뒤 so부터는 결과, even though는 양보로 끊어 읽습니다."
+   },
+   {
+    "en": "④ Interestingly, when researchers asked students to predict how long their projects would take, those who were also asked to recall similar past projects gave estimates that were far more accurate than those who were not.",
+    "chunks": [
+     {
+      "en": "Interestingly, when researchers asked students",
+      "ko": "흥미롭게도 연구자들이 학생들에게 요청했을 때"
+     },
+     {
+      "en": "to predict how long their projects would take,",
+      "ko": "자신의 과제가 얼마나 걸릴지 예측하라고"
+     },
+     {
+      "en": "those who were also asked",
+      "ko": "또한 요청받은 학생들은"
+     },
+     {
+      "en": "to recall similar past projects",
+      "ko": "비슷한 과거 과제를 떠올리라고"
+     },
+     {
+      "en": "gave estimates",
+      "ko": "예측을 내놓았다"
+     },
+     {
+      "en": "that were far more accurate than those who were not.",
+      "ko": "그렇지 않은 학생들보다 훨씬 더 정확한"
+     }
+    ],
+    "core": "주어 those who were also asked ~ / 동사 gave / 목적어 estimates ; 부사절 when researchers asked ~",
+    "tip": "긴 when절이 주절 앞에 와요. 이를 괄호로 묶으면 주어 those who ~ 와 동사 gave가 보입니다."
+   },
+   {
+    "en": "⑤ Therefore, the best way to protect ourselves from this bias is not to trust our feelings about the future but to examine what actually happened last time and to add a substantial amount of extra time to our plan.",
+    "chunks": [
+     {
+      "en": "Therefore, the best way to protect ourselves from this bias",
+      "ko": "따라서 이 편향으로부터 우리를 보호하는 가장 좋은 방법은"
+     },
+     {
+      "en": "is not to trust our feelings about the future",
+      "ko": "미래에 대한 느낌을 믿는 것이 아니라"
+     },
+     {
+      "en": "but to examine",
+      "ko": "살펴보는 것이다"
+     },
+     {
+      "en": "what actually happened last time",
+      "ko": "지난번에 실제로 무슨 일이 있었는지"
+     },
+     {
+      "en": "and to add a substantial amount of extra time",
+      "ko": "그리고 상당한 양의 추가 시간을 더하는 것이다"
+     },
+     {
+      "en": "to our plan.",
+      "ko": "우리의 계획에"
+     }
+    ],
+    "core": "주어 the best way / 동사 is / 보어 not to V but to V and to V",
+    "tip": "is 뒤에 not to A but to B가 오고 and to add가 B에 이어 붙어요. what절은 examine의 목적어입니다."
+   }
+  ],
+  "level": "고1",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-20"
+ },
+ {
+  "title": "The Sunk Cost Trap",
+  "passage": [
+   "Imagine that you have paid for a concert ticket weeks in advance, only to wake up on the day of the show with a fever and a strong wish to stay in bed.",
+   "Many people go anyway, reasoning that ①[[wasting]] the money already spent would be worse than suffering through an evening they would not enjoy, even though the money cannot be recovered whichever choice they make.",
+   "Economists call this mistake the sunk cost fallacy, and they argue that a cost that ②[[have]] already been paid and cannot be recovered should play no role in a rational decision about the future.",
+   "What matters is not ③[[how much]] was spent in the past but what each option will actually bring from now on, a principle that is simple to state yet surprisingly difficult to follow.",
+   "The difficulty arises partly because people feel a strong desire to avoid admitting that an earlier decision, ④[[made]] with good intentions, turned out to be a mistake.",
+   "Businesses fall into the same trap when managers, reluctant to abandon a project in which so much money has been invested, ⑤[[continue]] to fund it long after the evidence has shown that it will never succeed.",
+   "A wiser approach is to disregard what has already been lost and to ask, each time a choice arises, which path offers the greater benefit at the lowest additional cost."
+  ],
+  "translation": [
+   "당신이 몇 주 전에 미리 콘서트 표 값을 냈는데, 공연 당일 열이 나고 침대에 머물고 싶은 강한 바람과 함께 일어난다고 상상해 보라.",
+   "많은 사람들은 이미 쓴 돈을 낭비하는 것이 즐기지 못할 저녁을 견뎌 내는 것보다 더 나쁠 것이라고 판단하며, 어느 쪽을 택하든 그 돈은 되찾을 수 없는데도 어쨌든 간다.",
+   "경제학자들은 이 실수를 매몰 비용의 오류라고 부르며, 이미 지불되어 되찾을 수 없는 비용은 미래에 관한 합리적 결정에서 아무 역할도 해서는 안 된다고 주장한다.",
+   "중요한 것은 과거에 얼마가 쓰였는가가 아니라 지금부터 각 선택지가 실제로 무엇을 가져다줄 것인가이며, 이는 말하기는 간단하지만 따르기는 놀랄 만큼 어려운 원칙이다.",
+   "그 어려움은 부분적으로, 사람들이 좋은 의도로 내린 이전의 결정이 실수로 드러났음을 인정하는 것을 피하고 싶은 강한 욕구를 느끼기 때문에 생긴다.",
+   "기업도 관리자들이 많은 돈이 투입된 프로젝트를 포기하기를 꺼려서, 그것이 결코 성공하지 못할 것임을 증거가 보여 준 뒤에도 오랫동안 계속 자금을 대는 같은 함정에 빠진다.",
+   "더 현명한 접근법은 이미 잃은 것을 고려하지 않고, 선택이 생길 때마다 어느 길이 가장 낮은 추가 비용으로 더 큰 이익을 주는지를 묻는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "rational",
+    "m": "합리적인",
+    "adv": true,
+    "form": "rational",
+    "ex": "A rational person checks the price before buying.",
+    "exKo": "합리적인 사람은 사기 전에 가격을 확인한다."
+   },
+   {
+    "w": "reluctant",
+    "m": "꺼리는",
+    "adv": true,
+    "form": "reluctant",
+    "ex": "He was reluctant to share his old toys.",
+    "exKo": "그는 낡은 장난감을 나누기를 꺼렸다."
+   },
+   {
+    "w": "disregard",
+    "m": "무시하다, 고려하지 않다",
+    "adv": true,
+    "form": "disregard",
+    "ex": "Don't disregard the safety signs at the pool.",
+    "exKo": "수영장의 안전 표지판을 무시하지 마라."
+   },
+   {
+    "w": "in advance",
+    "m": "미리",
+    "ex": "Please book the tickets a week in advance.",
+    "exKo": "표는 일주일 전에 미리 예매해 주세요."
+   },
+   {
+    "w": "go anyway",
+    "m": "어쨌든 가다",
+    "ex": "It might rain, but we'll go anyway.",
+    "exKo": "비가 올 수도 있지만 우리는 어쨌든 갈 것이다."
+   },
+   {
+    "w": "play a role in ~",
+    "m": "~에서 역할을 하다",
+    "ex": "Sleep plays a role in good grades.",
+    "exKo": "수면은 좋은 성적에 역할을 한다."
+   },
+   {
+    "w": "turn out to be ~",
+    "m": "~으로 드러나다",
+    "ex": "The rumor turned out to be false.",
+    "exKo": "그 소문은 거짓으로 드러났다."
+   },
+   {
+    "w": "fall into a trap",
+    "m": "함정에 빠지다",
+    "ex": "Many shoppers fall into the sale trap.",
+    "exKo": "많은 손님이 할인의 함정에 빠진다."
+   },
+   {
+    "w": "abandon",
+    "m": "포기하다",
+    "ex": "They had to abandon the picnic because of rain.",
+    "exKo": "그들은 비 때문에 소풍을 포기해야 했다."
+   },
+   {
+    "w": "from now on",
+    "m": "지금부터",
+    "ex": "From now on, I will study every night.",
+    "exKo": "지금부터 나는 매일 밤 공부할 것이다."
+   },
+   {
+    "w": "arise",
+    "m": "생기다",
+    "ex": "Problems arise when we skip the planning.",
+    "exKo": "계획을 건너뛰면 문제가 생긴다."
+   },
+   {
+    "w": "invest A in B",
+    "m": "A를 B에 투자하다",
+    "ex": "She invested her allowance in a small business.",
+    "exKo": "그녀는 용돈을 작은 사업에 투자했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "pay",
+    "m": "지불하다"
+   },
+   {
+    "w": "concert",
+    "m": "콘서트"
+   },
+   {
+    "w": "ticket",
+    "m": "표"
+   },
+   {
+    "w": "week",
+    "m": "주"
+   },
+   {
+    "w": "wake",
+    "m": "깨다"
+   },
+   {
+    "w": "fever",
+    "m": "열"
+   },
+   {
+    "w": "wish",
+    "m": "바람"
+   },
+   {
+    "w": "stay",
+    "m": "머물다"
+   },
+   {
+    "w": "bed",
+    "m": "침대"
+   },
+   {
+    "w": "people",
+    "m": "사람들"
+   },
+   {
+    "w": "reason",
+    "m": "판단하다"
+   },
+   {
+    "w": "waste",
+    "m": "낭비하다"
+   },
+   {
+    "w": "money",
+    "m": "돈"
+   },
+   {
+    "w": "spend",
+    "m": "쓰다"
+   },
+   {
+    "w": "worse",
+    "m": "더 나쁜"
+   },
+   {
+    "w": "suffer",
+    "m": "견디다"
+   },
+   {
+    "w": "evening",
+    "m": "저녁"
+   },
+   {
+    "w": "enjoy",
+    "m": "즐기다"
+   },
+   {
+    "w": "recover",
+    "m": "되찾다"
+   },
+   {
+    "w": "whichever",
+    "m": "어느 쪽이든"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "sunk",
+    "m": "매몰된"
+   },
+   {
+    "w": "cost",
+    "m": "비용"
+   },
+   {
+    "w": "fallacy",
+    "m": "오류"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "future",
+    "m": "미래"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "past",
+    "m": "과거"
+   },
+   {
+    "w": "option",
+    "m": "선택지"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "bring",
+    "m": "가져오다"
+   },
+   {
+    "w": "principle",
+    "m": "원칙"
+   },
+   {
+    "w": "simple",
+    "m": "간단한"
+   },
+   {
+    "w": "state",
+    "m": "말하다"
+   },
+   {
+    "w": "surprisingly",
+    "m": "놀랍게도"
+   },
+   {
+    "w": "difficult",
+    "m": "어려운"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "difficulty",
+    "m": "어려움"
+   },
+   {
+    "w": "partly",
+    "m": "부분적으로"
+   },
+   {
+    "w": "desire",
+    "m": "욕구"
+   },
+   {
+    "w": "avoid",
+    "m": "피하다"
+   },
+   {
+    "w": "admit",
+    "m": "인정하다"
+   },
+   {
+    "w": "earlier",
+    "m": "이전의"
+   },
+   {
+    "w": "intention",
+    "m": "의도"
+   },
+   {
+    "w": "business",
+    "m": "기업"
+   },
+   {
+    "w": "manager",
+    "m": "관리자"
+   },
+   {
+    "w": "project",
+    "m": "프로젝트"
+   },
+   {
+    "w": "fund",
+    "m": "자금을 대다"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "show",
+    "m": "보여 주다"
+   },
+   {
+    "w": "succeed",
+    "m": "성공하다"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "approach",
+    "m": "접근법"
+   },
+   {
+    "w": "lose",
+    "m": "잃다"
+   },
+   {
+    "w": "benefit",
+    "m": "이익"
+   },
+   {
+    "w": "path",
+    "m": "길"
+   },
+   {
+    "w": "additional",
+    "m": "추가의"
+   },
+   {
+    "w": "low",
+    "m": "낮은"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "동명사 주어 (reasoning that + 동명사 주어)",
+    "sentence": "reasoning that wasting the money already spent would be worse",
+    "explain": "that절 안의 주어로 동명사구 wasting the money already spent가 쓰였어요. 동명사 주어는 단수 취급하며 뒤의 would be가 동사입니다.",
+    "ex": "Skipping breakfast every day is bad for your health.",
+    "exKo": "매일 아침을 거르는 것은 건강에 나쁘다."
+   },
+   {
+    "point": "주격 관계대명사 + 수일치",
+    "sentence": "a cost that has already been paid and cannot be recovered",
+    "explain": "관계대명사 that의 선행사는 단수 a cost이므로 동사는 has already been paid가 되어야 해요. 복수형 have를 쓰면 틀립니다. and 뒤 cannot be recovered도 같은 주어에 이어지는 병렬 동사입니다.",
+    "ex": "A bill that has not been paid will cause trouble.",
+    "exKo": "납부되지 않은 청구서는 문제를 일으킬 것이다."
+   },
+   {
+    "point": "What절 주어 / not A but B",
+    "sentence": "What matters is not how much was spent in the past but what each option will actually bring",
+    "explain": "What matters(중요한 것)가 주어이고 is 뒤에 not A but B가 와요. how much와 what은 모두 의문사/관계사로 이끄는 명사절입니다.",
+    "ex": "What matters is not how fast you run but how long you keep going.",
+    "exKo": "중요한 것은 얼마나 빨리 뛰느냐가 아니라 얼마나 오래 계속하느냐이다."
+   },
+   {
+    "point": "과거분사 수식 (분사구문식 삽입)",
+    "sentence": "an earlier decision, made with good intentions, turned out to be a mistake",
+    "explain": "콤마 사이의 made with good intentions는 decision을 뒤에서 꾸미는 과거분사구예요. 결정은 '만들어진' 것이므로 수동의 과거분사를 씁니다.",
+    "ex": "The cake, made by my brother, tasted great.",
+    "exKo": "내 동생이 만든 케이크는 맛이 훌륭했다."
+   },
+   {
+    "point": "전치사+관계대명사",
+    "sentence": "a project in which so much money has been invested",
+    "explain": "in which는 '전치사+관계대명사'로, invest money in a project에서 in a project가 which로 바뀌었어요. 뒤 절은 완전한 문장이 됩니다.",
+    "ex": "This is the room in which we hold our club meetings.",
+    "exKo": "이곳이 우리가 동아리 모임을 여는 방이다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 1,
+   "explain": "②의 have는 틀렸다. 관계대명사 that의 선행사가 단수 a cost이므로 동사는 has already been paid가 되어야 한다. ①은 reasoning that절의 주어인 동명사 wasting(단수 취급)으로 옳다. ③ how much was spent는 의문사절로 'not A but B'의 A에 해당해 옳다. ④ made는 decision을 수식하는 과거분사로, 결정이 '내려진' 수동 관계라 옳다. ⑤ continue는 주어 managers(복수)에 대한 동사로, 사이의 reluctant ~ invested는 삽입이라 옳다."
+  },
+  "writing": [
+   {
+    "ko": "매일 운동하는 것은 건강에 좋다.",
+    "hint": "동명사 주어 + 단수 동사",
+    "answer": "Exercising every day is good for your health.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 네가 얼마나 빨리 끝내느냐가 아니라 얼마나 잘 끝내느냐이다.",
+    "hint": "What matters is not A but B",
+    "answer": "What matters is not how fast you finish but how well you do it.",
+    "long": false
+   },
+   {
+    "ko": "그 계획은 거짓으로 드러났다.",
+    "hint": "turn out to be ~",
+    "answer": "The plan turned out to be false.",
+    "long": false
+   },
+   {
+    "ko": "우리가 어젯밤 이야기한 문제는 지금까지 해결되지 않은 채 남아 있다.",
+    "hint": "주어 + 관계절 / 동사 / 현재완료",
+    "answer": "The problem that we talked about last night has remained unsolved until now.",
+    "long": true
+   },
+   {
+    "ko": "학생들은 시간이 이미 많이 쓰인 과제를 포기하는 것을 꺼리는데, 이것이 같은 실수를 반복하게 만든다.",
+    "hint": "주어 + be reluctant to V / 전치사+관계대명사 / , which ~",
+    "answer": "Students are reluctant to abandon a task in which so much time has been spent, which makes them repeat the same mistake.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Economists call this mistake the sunk cost fallacy, and they argue that a cost that ②[[have]] already been paid and cannot be recovered should play no role in a rational decision about the future.",
+    "chunks": [
+     {
+      "en": "Economists call this mistake the sunk cost fallacy,",
+      "ko": "경제학자들은 이 실수를 매몰 비용의 오류라고 부르며,"
+     },
+     {
+      "en": "and they argue that",
+      "ko": "그리고 그들은 주장한다"
+     },
+     {
+      "en": "a cost that has already been paid",
+      "ko": "이미 지불된 비용은"
+     },
+     {
+      "en": "and cannot be recovered",
+      "ko": "그리고 되찾을 수 없는"
+     },
+     {
+      "en": "should play no role",
+      "ko": "아무 역할도 하지 않아야 한다고"
+     },
+     {
+      "en": "in a rational decision about the future.",
+      "ko": "미래에 관한 합리적인 결정에서"
+     }
+    ],
+    "core": "주어 Economists / 동사 call / 목적어 this mistake / 보어 the sunk cost fallacy ; 주어 they / 동사 argue / 목적어 that절(a cost ~ should play no role)",
+    "tip": "and they argue that 뒤 that절의 주어는 a cost이고 that ~ recovered는 그것을 꾸미는 관계절이에요. 관계절을 괄호로 묶으면 동사 should play가 보입니다."
+   },
+   {
+    "en": "What matters is not ③[[how much]] was spent in the past but what each option will actually bring from now on, a principle that is simple to state yet surprisingly difficult to follow.",
+    "chunks": [
+     {
+      "en": "What matters",
+      "ko": "중요한 것은"
+     },
+     {
+      "en": "is not how much was spent in the past",
+      "ko": "과거에 얼마가 쓰였는가가 아니라"
+     },
+     {
+      "en": "but what each option will actually bring",
+      "ko": "각 선택지가 실제로 무엇을 가져다줄 것인가이다"
+     },
+     {
+      "en": "from now on,",
+      "ko": "지금부터"
+     },
+     {
+      "en": "a principle that is simple to state",
+      "ko": "말하기는 간단한 원칙"
+     },
+     {
+      "en": "yet surprisingly difficult to follow.",
+      "ko": "그러나 따르기는 놀랄 만큼 어려운"
+     }
+    ],
+    "core": "주어 What matters / 동사 is / 보어 not how much ~ but what ~ ; 동격 a principle that is simple ~",
+    "tip": "What matters가 주어, is 뒤에 not A but B 구조예요. 콤마 뒤 a principle ~은 앞 내용 전체를 설명하는 동격입니다."
+   },
+   {
+    "en": "The difficulty arises partly because people feel a strong desire to avoid admitting that an earlier decision, ④[[made]] with good intentions, turned out to be a mistake.",
+    "chunks": [
+     {
+      "en": "The difficulty arises partly because",
+      "ko": "그 어려움은 부분적으로 ~ 때문에 생긴다"
+     },
+     {
+      "en": "people feel a strong desire",
+      "ko": "사람들이 강한 욕구를 느끼기"
+     },
+     {
+      "en": "to avoid admitting",
+      "ko": "인정하기를 피하려는"
+     },
+     {
+      "en": "that an earlier decision,",
+      "ko": "이전의 결정이"
+     },
+     {
+      "en": "made with good intentions,",
+      "ko": "좋은 의도로 내려졌더라도"
+     },
+     {
+      "en": "turned out to be a mistake.",
+      "ko": "실수로 드러났음을"
+     }
+    ],
+    "core": "주어 The difficulty / 동사 arises ; because절: 주어 people / 동사 feel / 목적어 a strong desire to avoid admitting ~",
+    "tip": "because절 안의 admitting 뒤 that절이 목적어예요. 그 주어 decision과 동사 turned out 사이에 made ~ 삽입구가 낀 것을 괄호로 묶으세요."
+   },
+   {
+    "en": "Businesses fall into the same trap when managers, reluctant to abandon a project in which so much money has been invested, ⑤[[continue]] to fund it long after the evidence has shown that it will never succeed.",
+    "chunks": [
+     {
+      "en": "Businesses fall into the same trap",
+      "ko": "기업도 같은 함정에 빠진다"
+     },
+     {
+      "en": "when managers,",
+      "ko": "관리자들이"
+     },
+     {
+      "en": "reluctant to abandon a project",
+      "ko": "프로젝트를 포기하기를 꺼려서"
+     },
+     {
+      "en": "in which so much money has been invested,",
+      "ko": "많은 돈이 투입된"
+     },
+     {
+      "en": "continue to fund it",
+      "ko": "계속 자금을 댄다"
+     },
+     {
+      "en": "long after the evidence has shown that it will never succeed.",
+      "ko": "그것이 결코 성공하지 못하리라고 증거가 보여 준 뒤에도 오래"
+     }
+    ],
+    "core": "주어 Businesses / 동사 fall ; when절: 주어 managers / 동사 continue ; after절: 주어 the evidence / 동사 has shown that ~",
+    "tip": "when절의 주어 managers와 동사 continue 사이에 형용사구와 관계절이 끼어 있어요. 삽입 부분을 괄호로 묶고 주어-동사를 먼저 연결하세요."
+   }
+  ],
+  "level": "고2",
+  "category": "경제·경영",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-20"
+ },
+ {
+  "title": "Who Pays for the News?",
+  "passage": [
+   "In an age when information is ubiquitous and most of it appears on our screens at no charge, it is easy to assume that news is simply a natural resource that anyone can use without giving anything back.",
+   "However, behind every report that a reader skims during a short break stands a team of reporters, editors, and fact-checkers whose salaries must be paid by someone, and the question of who pays is far from trivial.",
+   "When advertisers, rather than readers, supply most of the funding, publishers are tempted to chase clicks by favoring dramatic headlines over careful analysis, a shift that has gradually exacerbated the public's distrust of the press.",
+   "Local newspapers, which once monitored city councils and courts, have been disappearing in many regions, and where they vanish, studies suggest, public spending tends to rise while citizen participation declines.",
+   "Some argue that free content is ostensibly a gift to ordinary citizens, yet this view overlooks the fact that a society deprived of reliable reporting loses the shared facts on which sensible debate depends.",
+   "A democracy cannot function on rumors, because the link between what voters believe and what is actually happening becomes tenuous once trustworthy sources run out of money.",
+   "Readers, therefore, should stop regarding quality journalism as a free habit and begin treating it as a public good, worth supporting through subscriptions, donations, or at least a willingness to read beyond the headline.",
+   "Just as we do not expect roads or libraries to maintain themselves, we should not expect an informed public to appear without anyone being willing to sustain the work that makes it possible."
+  ],
+  "translation": [
+   "정보가 어디에나 있고 그 대부분이 요금 없이 화면에 나타나는 시대에는, 뉴스를 누구나 아무것도 돌려주지 않고 쓸 수 있는 자연 자원쯤으로 가정하기 쉽다.",
+   "그러나 독자가 짧은 휴식 시간에 훑어보는 모든 기사 뒤에는, 누군가가 급여를 지불해야 하는 기자, 편집자, 사실 확인 담당자로 이루어진 팀이 있으며, 누가 비용을 내느냐는 문제는 결코 사소하지 않다.",
+   "독자가 아니라 광고주가 자금 대부분을 대면, 발행인들은 신중한 분석보다 자극적인 제목을 선호하며 클릭을 쫓고 싶은 유혹을 받는데, 이러한 변화는 언론에 대한 대중의 불신을 서서히 악화시켜 왔다.",
+   "한때 시의회와 법원을 감시하던 지역 신문이 많은 지역에서 사라지고 있으며, 연구들에 따르면 신문이 사라진 곳에서는 공공 지출이 늘고 시민 참여는 줄어드는 경향이 있다.",
+   "어떤 사람들은 무료 콘텐츠가 겉보기에는 평범한 시민에게 주는 선물이라고 주장하지만, 이 견해는 믿을 만한 보도를 박탈당한 사회가 합리적인 토론이 의존하는 공유된 사실을 잃는다는 점을 간과한다.",
+   "민주주의는 소문으로는 작동할 수 없는데, 믿을 만한 정보원이 자금이 바닥나면 유권자가 믿는 것과 실제로 일어나는 일 사이의 연결이 희박해지기 때문이다.",
+   "따라서 독자는 양질의 언론을 공짜 습관으로 여기는 것을 멈추고, 구독이나 기부, 혹은 적어도 제목 너머까지 읽으려는 자세를 통해 지원할 가치가 있는 공공재로 대하기 시작해야 한다.",
+   "도로나 도서관이 저절로 유지되기를 기대하지 않는 것처럼, 우리는 그것을 가능하게 하는 일을 기꺼이 지속하려는 사람이 아무도 없는데 정보를 갖춘 대중이 나타나기를 기대해서는 안 된다."
+  ],
+  "vocab": [
+   {
+    "w": "ubiquitous",
+    "m": "어디에나 있는",
+    "adv": true,
+    "form": "ubiquitous",
+    "ex": "Smartphones are ubiquitous in every classroom now.",
+    "exKo": "스마트폰은 이제 모든 교실에 어디에나 있다."
+   },
+   {
+    "w": "exacerbate",
+    "m": "악화시키다",
+    "adv": true,
+    "form": "exacerbated",
+    "ex": "Staying up late can exacerbate your stress.",
+    "exKo": "늦게까지 깨어 있으면 스트레스가 악화될 수 있다."
+   },
+   {
+    "w": "tenuous",
+    "m": "희박한, 빈약한",
+    "adv": true,
+    "form": "tenuous",
+    "ex": "The link between the two events is tenuous.",
+    "exKo": "그 두 사건 사이의 연관성은 희박하다."
+   },
+   {
+    "w": "give back",
+    "m": "돌려주다",
+    "ex": "Please give back the book by Friday.",
+    "exKo": "금요일까지 책을 돌려주세요."
+   },
+   {
+    "w": "be far from ~",
+    "m": "결코 ~가 아닌",
+    "ex": "The test was far from easy.",
+    "exKo": "그 시험은 결코 쉽지 않았다."
+   },
+   {
+    "w": "be tempted to V",
+    "m": "~하고 싶은 유혹을 받다",
+    "ex": "I was tempted to skip the last class.",
+    "exKo": "나는 마지막 수업을 빼먹고 싶은 유혹을 받았다."
+   },
+   {
+    "w": "favor A over B",
+    "m": "B보다 A를 선호하다",
+    "ex": "Many teens favor video over text messages.",
+    "exKo": "많은 십대는 문자보다 영상을 선호한다."
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다",
+    "ex": "Don't overlook the small details in the question.",
+    "exKo": "문제의 작은 세부 사항을 간과하지 마라."
+   },
+   {
+    "w": "be deprived of ~",
+    "m": "~을 박탈당하다",
+    "ex": "A plant deprived of light will soon die.",
+    "exKo": "빛을 빼앗긴 식물은 곧 죽는다."
+   },
+   {
+    "w": "run out of ~",
+    "m": "~이 바닥나다",
+    "ex": "We ran out of time during the quiz.",
+    "exKo": "우리는 퀴즈 중에 시간이 다 떨어졌다."
+   },
+   {
+    "w": "regard A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Many people regard sleep as a waste of time.",
+    "exKo": "많은 사람이 잠을 시간 낭비로 여긴다."
+   },
+   {
+    "w": "sustain",
+    "m": "지속하다, 유지하다",
+    "ex": "Healthy meals help sustain your energy all day.",
+    "exKo": "건강한 식사는 하루 종일 에너지를 유지하게 해 준다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "age",
+    "m": "시대"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "screen",
+    "m": "화면"
+   },
+   {
+    "w": "charge",
+    "m": "요금"
+   },
+   {
+    "w": "easy",
+    "m": "쉬운"
+   },
+   {
+    "w": "assume",
+    "m": "가정하다"
+   },
+   {
+    "w": "news",
+    "m": "뉴스"
+   },
+   {
+    "w": "natural",
+    "m": "자연의"
+   },
+   {
+    "w": "resource",
+    "m": "자원"
+   },
+   {
+    "w": "however",
+    "m": "그러나"
+   },
+   {
+    "w": "report",
+    "m": "기사"
+   },
+   {
+    "w": "skim",
+    "m": "훑어보다"
+   },
+   {
+    "w": "break",
+    "m": "휴식"
+   },
+   {
+    "w": "team",
+    "m": "팀"
+   },
+   {
+    "w": "reporter",
+    "m": "기자"
+   },
+   {
+    "w": "editor",
+    "m": "편집자"
+   },
+   {
+    "w": "salary",
+    "m": "급여"
+   },
+   {
+    "w": "question",
+    "m": "문제"
+   },
+   {
+    "w": "trivial",
+    "m": "사소한"
+   },
+   {
+    "w": "advertiser",
+    "m": "광고주"
+   },
+   {
+    "w": "supply",
+    "m": "공급하다"
+   },
+   {
+    "w": "funding",
+    "m": "자금"
+   },
+   {
+    "w": "publisher",
+    "m": "발행인"
+   },
+   {
+    "w": "chase",
+    "m": "쫓다"
+   },
+   {
+    "w": "click",
+    "m": "클릭"
+   },
+   {
+    "w": "dramatic",
+    "m": "극적인"
+   },
+   {
+    "w": "headline",
+    "m": "제목"
+   },
+   {
+    "w": "careful",
+    "m": "신중한"
+   },
+   {
+    "w": "analysis",
+    "m": "분석"
+   },
+   {
+    "w": "shift",
+    "m": "변화"
+   },
+   {
+    "w": "gradually",
+    "m": "서서히"
+   },
+   {
+    "w": "public",
+    "m": "대중"
+   },
+   {
+    "w": "distrust",
+    "m": "불신"
+   },
+   {
+    "w": "press",
+    "m": "언론"
+   },
+   {
+    "w": "local",
+    "m": "지역의"
+   },
+   {
+    "w": "newspaper",
+    "m": "신문"
+   },
+   {
+    "w": "monitor",
+    "m": "감시하다"
+   },
+   {
+    "w": "council",
+    "m": "의회"
+   },
+   {
+    "w": "court",
+    "m": "법원"
+   },
+   {
+    "w": "disappear",
+    "m": "사라지다"
+   },
+   {
+    "w": "region",
+    "m": "지역"
+   },
+   {
+    "w": "vanish",
+    "m": "사라지다"
+   },
+   {
+    "w": "study",
+    "m": "연구"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "spending",
+    "m": "지출"
+   },
+   {
+    "w": "tend",
+    "m": "경향이 있다"
+   },
+   {
+    "w": "rise",
+    "m": "오르다"
+   },
+   {
+    "w": "citizen",
+    "m": "시민"
+   },
+   {
+    "w": "participation",
+    "m": "참여"
+   },
+   {
+    "w": "decline",
+    "m": "줄다"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "content",
+    "m": "콘텐츠"
+   },
+   {
+    "w": "ostensibly",
+    "m": "겉보기에는"
+   },
+   {
+    "w": "gift",
+    "m": "선물"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "view",
+    "m": "견해"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "reliable",
+    "m": "믿을 만한"
+   },
+   {
+    "w": "reporting",
+    "m": "보도"
+   },
+   {
+    "w": "share",
+    "m": "공유하다"
+   },
+   {
+    "w": "sensible",
+    "m": "합리적인"
+   },
+   {
+    "w": "debate",
+    "m": "토론"
+   },
+   {
+    "w": "depend",
+    "m": "의존하다"
+   },
+   {
+    "w": "democracy",
+    "m": "민주주의"
+   },
+   {
+    "w": "function",
+    "m": "작동하다"
+   },
+   {
+    "w": "rumor",
+    "m": "소문"
+   },
+   {
+    "w": "link",
+    "m": "연결"
+   },
+   {
+    "w": "voter",
+    "m": "유권자"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "trustworthy",
+    "m": "믿을 만한"
+   },
+   {
+    "w": "source",
+    "m": "정보원"
+   },
+   {
+    "w": "money",
+    "m": "돈"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "quality",
+    "m": "양질의"
+   },
+   {
+    "w": "journalism",
+    "m": "언론"
+   },
+   {
+    "w": "subscription",
+    "m": "구독"
+   },
+   {
+    "w": "donation",
+    "m": "기부"
+   },
+   {
+    "w": "willingness",
+    "m": "기꺼이 하는 마음"
+   },
+   {
+    "w": "road",
+    "m": "도로"
+   },
+   {
+    "w": "library",
+    "m": "도서관"
+   },
+   {
+    "w": "maintain",
+    "m": "유지하다"
+   },
+   {
+    "w": "informed",
+    "m": "정보를 갖춘"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "begin",
+    "m": "시작하다"
+   },
+   {
+    "w": "stop",
+    "m": "멈추다"
+   },
+   {
+    "w": "treat",
+    "m": "대하다"
+   },
+   {
+    "w": "worth",
+    "m": "가치 있는"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 whose + 동사의 주어",
+    "sentence": "a team of reporters, editors, and fact-checkers whose salaries must be paid by someone",
+    "explain": "whose는 소유격 관계대명사로 '그들의 급여'라는 뜻이에요. whose salaries가 주어이고 must be paid가 수동태 동사입니다. 선행사가 a team이라 앞 도치 문장의 주어-동사 stands a team을 놓치지 마세요.",
+    "ex": "I know a girl whose brother plays in a famous band.",
+    "exKo": "나는 오빠가 유명한 밴드에서 연주하는 소녀를 안다."
+   },
+   {
+    "point": "동격 (, a shift that ~)",
+    "sentence": "favoring dramatic headlines over careful analysis, a shift that has gradually exacerbated the public's distrust",
+    "explain": "콤마 뒤 a shift ~는 앞 절 전체의 내용을 한 단어로 요약해 설명하는 동격 표현이에요. that절은 a shift를 꾸미는 관계절입니다.",
+    "ex": "He quit the team, a decision that surprised everyone.",
+    "exKo": "그는 팀을 그만두었고, 그 결정은 모두를 놀라게 했다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "the shared facts on which sensible debate depends",
+    "explain": "on which는 depend on the shared facts에서 on the shared facts가 which로 바뀐 형태예요. 뒤 절은 완전한 문장이 됩니다.",
+    "ex": "This is the evidence on which the judge based her decision.",
+    "exKo": "이것은 판사가 판결의 근거로 삼은 증거이다."
+   },
+   {
+    "point": "의문사/관계대명사 what절 (전치사 between의 목적어)",
+    "sentence": "the link between what voters believe and what is actually happening",
+    "explain": "what voters believe와 what is actually happening은 둘 다 명사절로 and로 병렬되어 between의 목적어가 돼요. '~하는 것'으로 해석합니다.",
+    "ex": "There is a gap between what we say and what we do.",
+    "exKo": "우리가 말하는 것과 우리가 하는 것 사이에는 차이가 있다."
+   },
+   {
+    "point": "regard A as B / stop + -ing / begin + -ing",
+    "sentence": "stop regarding quality journalism as a free habit and begin treating it as a public good",
+    "explain": "regard A as B는 'A를 B로 여기다', treat A as B도 같은 뜻이에요. stop과 begin 뒤의 -ing가 and로 병렬됩니다. 필자 주장의 핵심 문장이니 should가 있는 이 문장을 주목하세요.",
+    "ex": "Don't regard failure as the end of the road.",
+    "exKo": "실패를 끝으로 여기지 마라."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "광고주가 언론사의 기사 내용에 미치는 영향력을 법으로 제한해야 한다.",
+    "지역 신문은 온라인 중심으로 전환하여 더 많은 독자를 확보해야 한다.",
+    "정부가 언론사에 직접 자금을 지원하여 보도의 독립성을 지켜야 한다.",
+    "독자는 양질의 언론을 공짜로 여기지 말고 공공재로 보아 대가를 지불하며 지원해야 한다.",
+    "독자는 제목만 읽는 습관을 버리고 모든 기사를 끝까지 읽어야 한다."
+   ],
+   "answer": 3,
+   "explain": "필자는 뉴스가 공짜라는 가정을 비판하며, 광고 의존이 신뢰를 해치고 지역 신문 소멸이 민주주의를 약화시킨다고 설명한 뒤 마지막에서 독자가 양질의 언론을 공공재로 대하고 구독·기부 등으로 지원해야 한다고 결론짓는다(④). ①은 광고 의존의 문제는 언급되지만 법적 제한을 주장하지 않고, ②는 온라인 전환 언급이 없다. ③ 정부 지원은 글에 나오지 않는 해결책이다. ⑤는 '제목 너머까지 읽으려는 자세'를 지원의 한 방식으로 든 것일 뿐 글 전체의 주장이 아니다."
+  },
+  "writing": [
+   {
+    "ko": "그 뉴스는 결코 믿을 만하지 않았다.",
+    "hint": "be far from ~",
+    "answer": "The news was far from reliable.",
+    "long": false
+   },
+   {
+    "ko": "나는 그 책을 단지 재미있는 이야기로 여겼다.",
+    "hint": "regard A as B",
+    "answer": "I regarded the book as just an interesting story.",
+    "long": false
+   },
+   {
+    "ko": "우리는 연료가 바닥나기 전에 도착해야 한다.",
+    "hint": "run out of ~ / before절",
+    "answer": "We must arrive before we run out of fuel.",
+    "long": false
+   },
+   {
+    "ko": "학생들이 의존하는 정보가 믿을 만하지 않다면, 그들의 토론은 쉽게 잘못된 결론으로 이어질 수 있다.",
+    "hint": "If절 / 전치사+관계대명사 / 주절",
+    "answer": "If the information on which students depend is not reliable, their discussions can easily lead to wrong conclusions.",
+    "long": true
+   },
+   {
+    "ko": "그 도시는 한때 박물관으로 유명했는데, 이는 많은 관광객을 끌어들였던 요인이다.",
+    "hint": "주어 + 관계절 / , a factor that ~",
+    "answer": "The city, which was once famous for its museums, attracted many tourists, a factor that helped its economy.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "In an age when information is ubiquitous and most of it appears on our screens at no charge, it is easy to assume that news is simply a natural resource that anyone can use without giving anything back.",
+    "chunks": [
+     {
+      "en": "In an age when information is ubiquitous",
+      "ko": "정보가 어디에나 있는 시대에"
+     },
+     {
+      "en": "and most of it appears on our screens at no charge,",
+      "ko": "그리고 그 대부분이 요금 없이 화면에 나타나는"
+     },
+     {
+      "en": "it is easy to assume",
+      "ko": "가정하기 쉽다"
+     },
+     {
+      "en": "that news is simply a natural resource",
+      "ko": "뉴스를 단지 자연 자원이라고"
+     },
+     {
+      "en": "that anyone can use",
+      "ko": "누구나 쓸 수 있는"
+     },
+     {
+      "en": "without giving anything back.",
+      "ko": "아무것도 돌려주지 않고"
+     }
+    ],
+    "core": "가주어 it / 동사 is / 보어 easy / 진주어 to assume that절(news is a natural resource) ; 관계절 that anyone can use",
+    "tip": "In an age when ~은 긴 부사구예요. 주절은 it is easy to assume ~이고 that절 속 resource를 that anyone can use가 꾸밉니다."
+   },
+   {
+    "en": "When advertisers, rather than readers, supply most of the funding, publishers are tempted to chase clicks by favoring dramatic headlines over careful analysis, a shift that has gradually exacerbated the public's distrust of the press.",
+    "chunks": [
+     {
+      "en": "When advertisers, rather than readers,",
+      "ko": "독자가 아니라 광고주가"
+     },
+     {
+      "en": "supply most of the funding,",
+      "ko": "자금 대부분을 대면"
+     },
+     {
+      "en": "publishers are tempted to chase clicks",
+      "ko": "발행인들은 클릭을 쫓고 싶은 유혹을 받는다"
+     },
+     {
+      "en": "by favoring dramatic headlines over careful analysis,",
+      "ko": "신중한 분석보다 극적인 제목을 선호함으로써"
+     },
+     {
+      "en": "a shift that has gradually exacerbated",
+      "ko": "서서히 악화시켜 온 변화"
+     },
+     {
+      "en": "the public's distrust of the press.",
+      "ko": "언론에 대한 대중의 불신을"
+     }
+    ],
+    "core": "주어 publishers / 동사 are tempted to chase / 목적어 clicks ; 부사절 When ~ funding ; 동격 a shift that ~",
+    "tip": "긴 When절이 앞에 오고 rather than readers는 삽입이에요. 마지막 a shift ~는 앞 내용 전체를 받는 동격이므로 따로 끊으세요."
+   },
+   {
+    "en": "Some argue that free content is ostensibly a gift to ordinary citizens, yet this view overlooks the fact that a society deprived of reliable reporting loses the shared facts on which sensible debate depends.",
+    "chunks": [
+     {
+      "en": "Some argue that free content is ostensibly a gift",
+      "ko": "어떤 사람들은 무료 콘텐츠가 겉보기에는 선물이라고 주장한다"
+     },
+     {
+      "en": "to ordinary citizens,",
+      "ko": "평범한 시민에게"
+     },
+     {
+      "en": "yet this view overlooks the fact",
+      "ko": "그러나 이 견해는 사실을 간과한다"
+     },
+     {
+      "en": "that a society deprived of reliable reporting",
+      "ko": "믿을 만한 보도를 박탈당한 사회가"
+     },
+     {
+      "en": "loses the shared facts",
+      "ko": "공유된 사실을 잃는다는"
+     },
+     {
+      "en": "on which sensible debate depends.",
+      "ko": "합리적인 토론이 의존하는"
+     }
+    ],
+    "core": "주어 Some / 동사 argue / 목적어 that절 ; 주어 this view / 동사 overlooks / 목적어 the fact that ~",
+    "tip": "yet 앞뒤로 두 절이 대조돼요. the fact that ~은 동격 that절이고 그 안에서 주어 a society deprived of ~ 와 동사 loses를 연결하세요."
+   },
+   {
+    "en": "Readers, therefore, should stop regarding quality journalism as a free habit and begin treating it as a public good, worth supporting through subscriptions, donations, or at least a willingness to read beyond the headline.",
+    "chunks": [
+     {
+      "en": "Readers, therefore, should stop regarding",
+      "ko": "따라서 독자는 여기는 것을 멈춰야 한다"
+     },
+     {
+      "en": "quality journalism as a free habit",
+      "ko": "양질의 언론을 공짜 습관으로"
+     },
+     {
+      "en": "and begin treating it as a public good,",
+      "ko": "그리고 그것을 공공재로 대하기 시작해야 한다"
+     },
+     {
+      "en": "worth supporting",
+      "ko": "지원할 가치가 있는"
+     },
+     {
+      "en": "through subscriptions, donations,",
+      "ko": "구독이나 기부를 통해"
+     },
+     {
+      "en": "or at least a willingness to read beyond the headline.",
+      "ko": "혹은 적어도 제목 너머까지 읽으려는 자세를 통해"
+     }
+    ],
+    "core": "주어 Readers / 동사 should stop regarding ~ and begin treating ~ ; 분사구문 worth supporting ~",
+    "tip": "should stop ~ and begin ~이 병렬이에요. worth supporting 이하는 a public good을 부연하는 수식이니 괄호로 묶으세요."
+   }
+  ],
+  "level": "고3",
+  "category": "사회·법·미디어",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-20"
  }
 ];
