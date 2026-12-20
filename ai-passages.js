@@ -20443,5 +20443,1567 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-20"
+ },
+ {
+  "title": "How Vaccines Teach the Body",
+  "passage": [
+   "Although the immune system is often described as an army that fights invaders, a more accurate picture may be that of a school in which the body learns to recognize its enemies before they ever arrive.",
+   "(A) If the real germ later enters the body, these memory cells recognize it so quickly that the infection is stopped before any serious symptoms can develop. In this sense, immunity is not something the body is simply born with but something it gradually acquires through experience, much as a student builds knowledge through repeated lessons.",
+   "(B) A vaccine works on exactly this principle, since it contains a harmless piece or weakened form of a germ that cannot make us sick but still carries the marks by which the body identifies it. When these marks are detected, special cells begin producing proteins called antibodies, which attach to the germ and signal other cells to destroy it.",
+   "(C) Once the lesson is over, most of these cells disappear, yet a small group known as memory cells remains in the body for years, ready to react at the first sign of danger."
+  ],
+  "translation": [
+   "면역 체계는 흔히 침입자와 싸우는 군대로 묘사되지만, 더 정확한 그림은 몸이 적들이 도착하기도 전에 그것들을 알아보는 법을 배우는 학교의 모습일지도 모른다.",
+   "(A) 나중에 실제 세균이 몸속에 들어오면, 이 기억 세포들은 그것을 매우 빠르게 알아보아서 심각한 증상이 나타나기 전에 감염이 저지된다. 이런 의미에서 면역은 몸이 단순히 타고나는 것이 아니라, 학생이 반복된 수업을 통해 지식을 쌓듯이 경험을 통해 서서히 얻는 것이다.",
+   "(B) 백신은 바로 이 원리로 작동하는데, 백신에는 우리를 아프게 할 수는 없지만 몸이 그것을 식별하는 표지는 여전히 지니고 있는 세균의 무해한 조각이나 약화된 형태가 들어 있기 때문이다. 이 표지가 감지되면 특별한 세포들이 항체라고 불리는 단백질을 만들기 시작하는데, 항체는 세균에 달라붙어 다른 세포들에게 그것을 파괴하라고 신호를 보낸다.",
+   "(C) 수업이 끝나면 이 세포들 대부분은 사라지지만, 기억 세포라고 알려진 작은 집단은 위험의 첫 징후에 반응할 준비를 한 채 몇 년 동안 몸속에 남는다."
+  ],
+  "vocab": [
+   {
+    "w": "accurate",
+    "m": "정확한",
+    "adv": true,
+    "form": "accurate",
+    "ex": "The map was not accurate, so we got lost.",
+    "exKo": "그 지도는 정확하지 않아서 우리는 길을 잃었다."
+   },
+   {
+    "w": "detect",
+    "m": "감지하다, 발견하다",
+    "adv": true,
+    "form": "detected",
+    "ex": "The alarm detected smoke in the kitchen.",
+    "exKo": "경보기가 부엌의 연기를 감지했다."
+   },
+   {
+    "w": "acquire",
+    "m": "얻다, 습득하다",
+    "adv": true,
+    "form": "acquires",
+    "ex": "She acquired good study habits in middle school.",
+    "exKo": "그녀는 중학교 때 좋은 공부 습관을 길렀다."
+   },
+   {
+    "w": "describe A as B",
+    "m": "A를 B라고 묘사하다",
+    "ex": "My friends describe me as a quiet person.",
+    "exKo": "친구들은 나를 조용한 사람이라고 말한다."
+   },
+   {
+    "w": "recognize",
+    "m": "알아보다, 인식하다",
+    "ex": "I didn't recognize him with his new haircut.",
+    "exKo": "나는 새 머리 모양을 한 그를 알아보지 못했다."
+   },
+   {
+    "w": "invader",
+    "m": "침입자",
+    "ex": "The castle walls kept out every invader.",
+    "exKo": "성벽이 모든 침입자를 막아 냈다."
+   },
+   {
+    "w": "in this sense",
+    "m": "이런 의미에서",
+    "ex": "In this sense, failure can be a useful teacher.",
+    "exKo": "이런 의미에서 실패는 유용한 스승이 될 수 있다."
+   },
+   {
+    "w": "attach to ~",
+    "m": "~에 달라붙다",
+    "ex": "The sticker will attach to almost any surface.",
+    "exKo": "그 스티커는 거의 모든 표면에 붙는다."
+   },
+   {
+    "w": "known as ~",
+    "m": "~라고 알려진",
+    "ex": "This street is known as Book Alley.",
+    "exKo": "이 거리는 북 앨리라고 알려져 있다."
+   },
+   {
+    "w": "infection",
+    "m": "감염",
+    "ex": "Washing your hands can prevent infection.",
+    "exKo": "손을 씻으면 감염을 예방할 수 있다."
+   },
+   {
+    "w": "symptom",
+    "m": "증상",
+    "ex": "A cough is a common symptom of a cold.",
+    "exKo": "기침은 감기의 흔한 증상이다."
+   },
+   {
+    "w": "antibody",
+    "m": "항체",
+    "ex": "The blood test checked for antibodies.",
+    "exKo": "혈액 검사로 항체를 확인했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "immune",
+    "m": "면역의"
+   },
+   {
+    "w": "system",
+    "m": "체계"
+   },
+   {
+    "w": "army",
+    "m": "군대"
+   },
+   {
+    "w": "fight",
+    "m": "싸우다"
+   },
+   {
+    "w": "picture",
+    "m": "그림, 모습"
+   },
+   {
+    "w": "school",
+    "m": "학교"
+   },
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "enemy",
+    "m": "적"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다"
+   },
+   {
+    "w": "germ",
+    "m": "세균"
+   },
+   {
+    "w": "enter",
+    "m": "들어가다"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "quickly",
+    "m": "빠르게"
+   },
+   {
+    "w": "stop",
+    "m": "멈추다, 막다"
+   },
+   {
+    "w": "serious",
+    "m": "심각한"
+   },
+   {
+    "w": "develop",
+    "m": "발달하다, 생기다"
+   },
+   {
+    "w": "immunity",
+    "m": "면역력"
+   },
+   {
+    "w": "simply",
+    "m": "단순히"
+   },
+   {
+    "w": "gradually",
+    "m": "서서히"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "build",
+    "m": "쌓다, 짓다"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "repeated",
+    "m": "반복된"
+   },
+   {
+    "w": "lesson",
+    "m": "수업, 교훈"
+   },
+   {
+    "w": "vaccine",
+    "m": "백신"
+   },
+   {
+    "w": "principle",
+    "m": "원리"
+   },
+   {
+    "w": "contain",
+    "m": "포함하다"
+   },
+   {
+    "w": "harmless",
+    "m": "무해한"
+   },
+   {
+    "w": "piece",
+    "m": "조각"
+   },
+   {
+    "w": "weakened",
+    "m": "약해진"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "sick",
+    "m": "아픈"
+   },
+   {
+    "w": "carry",
+    "m": "지니다, 나르다"
+   },
+   {
+    "w": "mark",
+    "m": "표지, 흔적"
+   },
+   {
+    "w": "identify",
+    "m": "식별하다"
+   },
+   {
+    "w": "special",
+    "m": "특별한"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "protein",
+    "m": "단백질"
+   },
+   {
+    "w": "signal",
+    "m": "신호를 보내다"
+   },
+   {
+    "w": "destroy",
+    "m": "파괴하다"
+   },
+   {
+    "w": "disappear",
+    "m": "사라지다"
+   },
+   {
+    "w": "group",
+    "m": "집단"
+   },
+   {
+    "w": "remain",
+    "m": "남아 있다"
+   },
+   {
+    "w": "react",
+    "m": "반응하다"
+   },
+   {
+    "w": "danger",
+    "m": "위험"
+   },
+   {
+    "w": "sign",
+    "m": "징후"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "these memory cells recognize it so quickly that the infection is stopped",
+    "explain": "so + 형용사/부사 + that ~은 '너무 ~해서 …하다'라는 결과를 나타냅니다. so quickly에서 끊고 that 뒤에 결과 절이 이어진다고 읽으면 됩니다.",
+    "ex": "She ran so fast that nobody could catch her.",
+    "exKo": "그녀는 너무 빨리 달려서 아무도 그녀를 잡을 수 없었다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "the marks by which the body identifies it",
+    "explain": "by which는 '그것에 의해'라는 뜻으로, 선행사 the marks를 수식하는 관계절을 이끕니다. which 뒤는 완전한 문장(주어+동사+목적어)이 옵니다.",
+    "ex": "This is the tool with which we fixed the bike.",
+    "exKo": "이것이 우리가 자전거를 고칠 때 쓴 도구이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "immunity is not something the body is simply born with but something it gradually acquires through experience",
+    "explain": "not A but B는 'A가 아니라 B'라는 뜻입니다. A와 B 자리에 같은 형태(something + 관계절)가 대등하게 놓입니다.",
+    "ex": "Success is not luck but the result of effort.",
+    "exKo": "성공은 운이 아니라 노력의 결과이다."
+   },
+   {
+    "point": "과거분사의 후치 수식",
+    "sentence": "proteins called antibodies",
+    "explain": "called antibodies는 앞의 proteins를 뒤에서 꾸며 주는 과거분사구로, '~라고 불리는'으로 해석합니다. (which are) called에서 which are가 생략된 형태로 볼 수 있습니다.",
+    "ex": "The song called Home is my favorite.",
+    "exKo": "'홈'이라고 불리는 그 노래가 내가 가장 좋아하는 곡이다."
+   },
+   {
+    "point": "순서 배열 단서: 지시어",
+    "sentence": "A vaccine works on exactly this principle",
+    "explain": "this principle은 앞 글에서 설명한 '학교처럼 미리 배운다'는 개념을 가리킵니다. 또 these memory cells는 기억 세포가 먼저 소개된 글 뒤에 와야 하므로 (B)-(C)-(A) 순서가 됩니다.",
+    "ex": "Tom lost his keys. This problem upset him.",
+    "exKo": "톰은 열쇠를 잃어버렸다. 이 문제는 그를 속상하게 했다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 2,
+   "explain": "주어진 글은 면역 체계를 '적을 미리 알아보는 법을 배우는 학교'에 비유한다. (B)의 this principle이 이 비유를 가리키며 백신으로 구체화하므로 (B)가 가장 먼저 온다. (C)는 these cells와 the lesson으로 (B)의 항체 만드는 세포와 학습 과정을 받아 기억 세포를 소개한다. (A)의 these memory cells는 (C)에서 소개된 뒤에야 쓸 수 있고, 실제 세균이 다시 들어왔을 때의 결과와 결론(In this sense)으로 글을 마무리한다. 따라서 (B)-(C)-(A)이다. (A)가 먼저 오면 these memory cells의 지시 대상이 없고, (C)가 먼저 오면 these cells와 the lesson의 지시 대상이 없다."
+  },
+  "writing": [
+   {
+    "ko": "그녀는 너무 피곤해서 일찍 잠자리에 들었다.",
+    "hint": "so ~ that 구문",
+    "answer": "She was so tired that she went to bed early.",
+    "long": false
+   },
+   {
+    "ko": "이것은 내가 어제 이야기했던 책이다.",
+    "hint": "전치사 + 관계대명사 (about which)",
+    "answer": "This is the book about which I talked yesterday.",
+    "long": false
+   },
+   {
+    "ko": "행복은 소유가 아니라 마음가짐이다.",
+    "hint": "not A but B",
+    "answer": "Happiness is not what you own but how you think.",
+    "long": false
+   },
+   {
+    "ko": "우리 반 친구들이 만든 영상은 너무 재미있어서 학교 전체가 그것을 보고 싶어 했는데, 그것은 선생님들의 칭찬도 받았다.",
+    "hint": "주어 + 과거분사구 / so ~ that / , which ~",
+    "answer": "The video made by my classmates was so funny that the whole school wanted to watch it, which also won praise from the teachers.",
+    "long": true
+   },
+   {
+    "ko": "우리가 어렸을 때 배운 습관은 우리가 그것에 의해 하루를 계획하는 기준이 되는 경우가 많다.",
+    "hint": "주어 + 관계절 / 동사 / 전치사 + 관계대명사",
+    "answer": "The habits we learn as children often become the standards by which we plan our days as adults.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although the immune system is often described as an army that fights invaders, a more accurate picture may be that of a school in which the body learns to recognize its enemies before they ever arrive.",
+    "chunks": [
+     {
+      "en": "Although the immune system is often described as an army",
+      "ko": "면역 체계는 흔히 군대로 묘사되지만"
+     },
+     {
+      "en": "that fights invaders,",
+      "ko": "침입자와 싸우는"
+     },
+     {
+      "en": "a more accurate picture may be that of a school",
+      "ko": "더 정확한 그림은 학교의 모습일지도 모른다"
+     },
+     {
+      "en": "in which the body learns",
+      "ko": "그 안에서 몸이 배우는"
+     },
+     {
+      "en": "to recognize its enemies",
+      "ko": "자신의 적들을 알아보는 것을"
+     },
+     {
+      "en": "before they ever arrive.",
+      "ko": "그것들이 도착하기도 전에"
+     }
+    ],
+    "core": "주어 a more accurate picture / 동사 may be / 보어 that of a school (that = the picture)",
+    "tip": "Although절(양보)을 먼저 괄호로 묶고, 주절의 that of a school에서 that은 the picture를 대신함을 확인하세요. in which는 school을 꾸미는 관계절입니다."
+   },
+   {
+    "en": "(B) A vaccine works on exactly this principle, since it contains a harmless piece or weakened form of a germ that cannot make us sick but still carries the marks by which the body identifies it.",
+    "chunks": [
+     {
+      "en": "(B) A vaccine works on exactly this principle,",
+      "ko": "백신은 바로 이 원리로 작동한다"
+     },
+     {
+      "en": "since it contains",
+      "ko": "왜냐하면 그것은 포함하기 때문이다"
+     },
+     {
+      "en": "a harmless piece or weakened form of a germ",
+      "ko": "세균의 무해한 조각이나 약화된 형태를"
+     },
+     {
+      "en": "that cannot make us sick",
+      "ko": "우리를 아프게 할 수는 없지만"
+     },
+     {
+      "en": "but still carries the marks",
+      "ko": "여전히 표지를 지니고 있는"
+     },
+     {
+      "en": "by which the body identifies it.",
+      "ko": "그것에 의해 몸이 그것을 식별하는"
+     }
+    ],
+    "core": "주어 A vaccine / 동사 works / since절: it contains ~ (a germ that cannot ... but still carries the marks)",
+    "tip": "since(이유) 앞에서 한 번 끊고, a germ을 꾸미는 that절 안의 cannot ~ but still carries ~ 병렬을 찾으세요. by which는 the marks를 꾸밉니다."
+   },
+   {
+    "en": "(C) Once the lesson is over, most of these cells disappear, yet a small group known as memory cells remains in the body for years, ready to react at the first sign of danger.",
+    "chunks": [
+     {
+      "en": "(C) Once the lesson is over,",
+      "ko": "수업이 끝나면"
+     },
+     {
+      "en": "most of these cells disappear,",
+      "ko": "이 세포들 대부분은 사라진다"
+     },
+     {
+      "en": "yet a small group known as memory cells",
+      "ko": "하지만 기억 세포라고 알려진 작은 집단은"
+     },
+     {
+      "en": "remains in the body for years,",
+      "ko": "몇 년 동안 몸속에 남는다"
+     },
+     {
+      "en": "ready to react",
+      "ko": "반응할 준비가 된 채"
+     },
+     {
+      "en": "at the first sign of danger.",
+      "ko": "위험의 첫 징후에"
+     }
+    ],
+    "core": "주절1 most of these cells disappear / 주절2 주어 a small group (known as memory cells) / 동사 remains",
+    "tip": "known as memory cells는 a small group을 뒤에서 꾸미는 과거분사구이고, ready to react ~는 분사구문 형태로 상태를 덧붙입니다. 괄호로 묶으면 주어와 동사 remains가 바로 보입니다."
+   },
+   {
+    "en": "In this sense, immunity is not something the body is simply born with but something it gradually acquires through experience, much as a student builds knowledge through repeated lessons.",
+    "chunks": [
+     {
+      "en": "In this sense,",
+      "ko": "이런 의미에서"
+     },
+     {
+      "en": "immunity is not something",
+      "ko": "면역은 ~가 아니다"
+     },
+     {
+      "en": "the body is simply born with",
+      "ko": "몸이 단순히 타고나는 것이"
+     },
+     {
+      "en": "but something it gradually acquires through experience,",
+      "ko": "오히려 경험을 통해 서서히 얻는 것이다"
+     },
+     {
+      "en": "much as a student builds knowledge",
+      "ko": "학생이 지식을 쌓듯이"
+     },
+     {
+      "en": "through repeated lessons.",
+      "ko": "반복된 수업을 통해"
+     }
+    ],
+    "core": "주어 immunity / 동사 is / 보어 not something (the body is born with) but something (it acquires ~)",
+    "tip": "something 뒤에는 관계대명사가 생략되어 있습니다(목적격). not A but B의 A, B를 각각 괄호로 묶고, much as ~는 '~하듯이'라는 비교 부사절입니다."
+   }
+  ],
+  "level": "고1",
+  "category": "생물·의학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-21"
+ },
+ {
+  "title": "The Ending That Rewrites the Story",
+  "passage": [
+   "When people look back on an experience, they like to believe that every minute of it counts equally, as if memory were a recording that could be replayed without any loss.",
+   "( ① ) Psychologists, however, have repeatedly shown that what we remember is not the total amount of pleasure or pain we felt but a few selected moments, above all the most intense one and the very last one.",
+   "( ② ) In one well-known study, volunteers endured two painfully cold-water trials, the second of which lasted thirty seconds longer because the water was warmed slightly during its final stage.",
+   "( ③ ) When offered a chance to repeat one of the two trials, most participants chose the longer one, even though it contained more total pain, simply because its ending felt less unpleasant.",
+   "( ④ ) The same logic has been applied in medicine, where doctors who end a procedure with a few minutes of lower discomfort often find that patients rate the whole experience as more tolerable.",
+   "( ⑤ ) Teachers and event planners can borrow the idea, since a lesson that closes with a rewarding moment is likely to be remembered more fondly than one that merely fades away.",
+   "Understanding this bias does not mean that we should distrust every memory, but it may encourage us to design endings with care, because how an experience closes can quietly shape what we choose next."
+  ],
+  "translation": [
+   "사람들은 어떤 경험을 되돌아볼 때, 기억이 아무 손실 없이 다시 재생될 수 있는 녹화물인 것처럼 그 경험의 모든 순간이 똑같이 중요하다고 믿고 싶어 한다.",
+   "그러나 심리학자들은 우리가 기억하는 것이 우리가 느낀 즐거움이나 고통의 총량이 아니라, 선택된 몇몇 순간, 특히 가장 강렬했던 순간과 맨 마지막 순간이라는 것을 반복해서 보여 주었다.",
+   "잘 알려진 한 연구에서, 자원자들은 차가운 물에 손을 담그는 고통스러운 시행을 두 번 견뎠는데, 두 번째 시행은 마지막 단계에서 물이 약간 데워져서 30초 더 길었다.",
+   "두 시행 중 하나를 다시 할 기회가 주어지자, 대부분의 참가자는 총 고통이 더 많았음에도 불구하고, 단지 끝이 덜 불쾌하게 느껴졌다는 이유만으로 더 긴 쪽을 선택했다.",
+   "[다시 말해, 자원자들의 기억은 전체 경험을 그 마지막으로 압축해 버렸고, 추가된 30초의 불편함은 거의 눈에 띄지 않게 되었다.] 같은 논리가 의학에도 적용되어 왔는데, 시술을 몇 분간 덜 불편한 상태로 끝내는 의사들은 환자들이 경험 전체를 더 견딜 만한 것으로 평가한다는 것을 종종 발견한다.",
+   "교사와 행사 기획자도 이 생각을 빌려 쓸 수 있는데, 보람 있는 순간으로 끝나는 수업은 그저 흐지부지 사라지는 수업보다 더 흐뭇하게 기억될 가능성이 높기 때문이다.",
+   "이 편향을 이해한다는 것이 모든 기억을 불신해야 한다는 뜻은 아니지만, 경험이 어떻게 끝나는지가 우리가 다음에 무엇을 선택할지를 은근히 좌우할 수 있으므로, 이 이해는 우리가 끝맺음을 신중하게 설계하도록 이끌 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "endure",
+    "m": "견디다",
+    "adv": true,
+    "form": "endured",
+    "ex": "The hikers endured the cold for three days.",
+    "exKo": "등산객들은 사흘 동안 추위를 견뎠다."
+   },
+   {
+    "w": "tolerable",
+    "m": "견딜 만한",
+    "adv": true,
+    "form": "tolerable",
+    "ex": "The heat was tolerable under the big tree.",
+    "exKo": "큰 나무 아래에서는 더위가 견딜 만했다."
+   },
+   {
+    "w": "intense",
+    "m": "강렬한, 극심한",
+    "adv": true,
+    "form": "intense",
+    "ex": "The final minutes of the game were intense.",
+    "exKo": "경기의 마지막 몇 분은 매우 치열했다."
+   },
+   {
+    "w": "look back on ~",
+    "m": "~을 되돌아보다",
+    "ex": "I like to look back on last summer.",
+    "exKo": "나는 지난여름을 되돌아보는 것을 좋아한다."
+   },
+   {
+    "w": "above all",
+    "m": "무엇보다도, 특히",
+    "ex": "Above all, get enough sleep before the exam.",
+    "exKo": "무엇보다도 시험 전에 충분히 자라."
+   },
+   {
+    "w": "even though",
+    "m": "비록 ~이지만",
+    "ex": "I went out even though it was raining.",
+    "exKo": "비가 오고 있었지만 나는 외출했다."
+   },
+   {
+    "w": "fade away",
+    "m": "서서히 사라지다",
+    "ex": "The sound of the bell faded away.",
+    "exKo": "종소리가 서서히 사라졌다."
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 높다",
+    "ex": "She is likely to win the speech contest.",
+    "exKo": "그녀는 말하기 대회에서 우승할 가능성이 높다."
+   },
+   {
+    "w": "close with ~",
+    "m": "~으로 끝나다",
+    "ex": "The concert closes with a quiet piano song.",
+    "exKo": "그 공연은 조용한 피아노곡으로 끝난다."
+   },
+   {
+    "w": "bias",
+    "m": "편향, 편견",
+    "ex": "News can show a bias without saying it.",
+    "exKo": "뉴스는 말하지 않고도 편향을 드러낼 수 있다."
+   },
+   {
+    "w": "discomfort",
+    "m": "불편함, 불쾌감",
+    "ex": "He felt some discomfort in his new shoes.",
+    "exKo": "그는 새 신발이 약간 불편했다."
+   },
+   {
+    "w": "participant",
+    "m": "참가자",
+    "ex": "Every participant received a small gift.",
+    "exKo": "모든 참가자가 작은 선물을 받았다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "people",
+    "m": "사람들"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "minute",
+    "m": "분, 순간"
+   },
+   {
+    "w": "count",
+    "m": "중요하다, 세다"
+   },
+   {
+    "w": "equally",
+    "m": "똑같이"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "recording",
+    "m": "녹화물, 녹음"
+   },
+   {
+    "w": "replay",
+    "m": "다시 재생하다"
+   },
+   {
+    "w": "loss",
+    "m": "손실"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "repeatedly",
+    "m": "반복해서"
+   },
+   {
+    "w": "show",
+    "m": "보여 주다"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "total",
+    "m": "전체의"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "pleasure",
+    "m": "즐거움"
+   },
+   {
+    "w": "pain",
+    "m": "고통"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "select",
+    "m": "선택하다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "last",
+    "m": "마지막의, 지속되다"
+   },
+   {
+    "w": "well-known",
+    "m": "잘 알려진"
+   },
+   {
+    "w": "study",
+    "m": "연구"
+   },
+   {
+    "w": "volunteer",
+    "m": "자원자"
+   },
+   {
+    "w": "painfully",
+    "m": "고통스럽게"
+   },
+   {
+    "w": "trial",
+    "m": "시행, 시도"
+   },
+   {
+    "w": "warm",
+    "m": "데우다"
+   },
+   {
+    "w": "slightly",
+    "m": "약간"
+   },
+   {
+    "w": "final",
+    "m": "마지막의"
+   },
+   {
+    "w": "stage",
+    "m": "단계"
+   },
+   {
+    "w": "offer",
+    "m": "제안하다, 주다"
+   },
+   {
+    "w": "chance",
+    "m": "기회"
+   },
+   {
+    "w": "repeat",
+    "m": "반복하다"
+   },
+   {
+    "w": "choose",
+    "m": "선택하다"
+   },
+   {
+    "w": "contain",
+    "m": "포함하다"
+   },
+   {
+    "w": "simply",
+    "m": "단지"
+   },
+   {
+    "w": "ending",
+    "m": "끝, 결말"
+   },
+   {
+    "w": "unpleasant",
+    "m": "불쾌한"
+   },
+   {
+    "w": "logic",
+    "m": "논리"
+   },
+   {
+    "w": "apply",
+    "m": "적용하다"
+   },
+   {
+    "w": "medicine",
+    "m": "의학"
+   },
+   {
+    "w": "doctor",
+    "m": "의사"
+   },
+   {
+    "w": "procedure",
+    "m": "시술, 절차"
+   },
+   {
+    "w": "patient",
+    "m": "환자"
+   },
+   {
+    "w": "rate",
+    "m": "평가하다"
+   },
+   {
+    "w": "whole",
+    "m": "전체의"
+   },
+   {
+    "w": "teacher",
+    "m": "교사"
+   },
+   {
+    "w": "planner",
+    "m": "기획자"
+   },
+   {
+    "w": "borrow",
+    "m": "빌리다"
+   },
+   {
+    "w": "lesson",
+    "m": "수업"
+   },
+   {
+    "w": "rewarding",
+    "m": "보람 있는"
+   },
+   {
+    "w": "fondly",
+    "m": "흐뭇하게, 다정하게"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "mean",
+    "m": "의미하다"
+   },
+   {
+    "w": "distrust",
+    "m": "불신하다"
+   },
+   {
+    "w": "encourage",
+    "m": "장려하다, 격려하다"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "quietly",
+    "m": "은근히, 조용히"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as if + 가정법",
+    "sentence": "as if memory were a recording that could be replayed without any loss",
+    "explain": "as if는 '마치 ~인 것처럼'이라는 뜻으로, 사실이 아닌 상황을 가정할 때 as if 뒤에 were(과거형)를 씁니다. 실제 기억은 녹화물이 아니므로 were가 쓰였습니다.",
+    "ex": "He talks as if he knew every answer.",
+    "exKo": "그는 마치 모든 답을 아는 것처럼 말한다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "what we remember is not the total amount of pleasure or pain we felt but a few selected moments",
+    "explain": "not A but B는 'A가 아니라 B'입니다. A(the total amount of ~)와 B(a few selected moments)가 같은 명사구로 대등하게 연결됩니다. what we remember는 문장의 주어(명사절)입니다.",
+    "ex": "What matters is not winning but doing your best.",
+    "exKo": "중요한 것은 이기는 것이 아니라 최선을 다하는 것이다."
+   },
+   {
+    "point": "전치사 + 관계대명사 (부분 표현)",
+    "sentence": "two painfully cold-water trials, the second of which lasted thirty seconds longer",
+    "explain": "the second of which는 '그중 두 번째'라는 뜻으로, 앞의 two trials를 받는 관계대명사 절입니다. of which 앞에 오는 말이 절의 주어 역할을 합니다.",
+    "ex": "We watched two movies, the second of which was boring.",
+    "exKo": "우리는 영화 두 편을 봤는데, 그중 두 번째는 지루했다."
+   },
+   {
+    "point": "비교급 + than one (대명사 one)",
+    "sentence": "a lesson that closes with a rewarding moment is likely to be remembered more fondly than one that merely fades away",
+    "explain": "than 뒤의 one은 앞에 나온 a lesson을 대신하는 대명사입니다. 비교 대상(a lesson that closes ~ / one that fades away)을 정확히 짝지어 읽으세요.",
+    "ex": "A book that teaches is better than one that only entertains.",
+    "exKo": "가르침을 주는 책이 오로지 즐겁게만 해 주는 책보다 낫다."
+   },
+   {
+    "point": "의문사절이 주어 / 문장 삽입 단서",
+    "sentence": "how an experience closes can quietly shape what we choose next",
+    "explain": "how an experience closes는 명사절 주어이고 what we choose next는 shape의 목적어인 명사절입니다. 문장 삽입 문제에서는 주어진 문장의 In other words와 the volunteers가 앞에 실험 결과(participants chose the longer one)가 나와야 함을 알려 주는 단서입니다.",
+    "ex": "How you start the day can shape what you do.",
+    "exKo": "하루를 어떻게 시작하느냐가 당신이 하는 일을 좌우할 수 있다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "In other words, the volunteers' memory had compressed the whole event into its ending, leaving the extra thirty seconds of discomfort almost unnoticed.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "주어진 문장은 In other words로 앞 내용을 다시 풀어 말하고, the volunteers와 the extra thirty seconds를 가리키므로 앞에 실험 내용과 그 결과가 모두 나와 있어야 한다. ③ 뒤 문장에서 참가자들이 더 긴 시행을 선택했다는 결과가 제시되고, 그 의미를 '기억이 끝으로 압축되었다'고 바꿔 말하는 것이 자연스러우므로 ④가 정답이다. ①, ②는 아직 실험(the extra thirty seconds)이 소개되기 전이거나 결과가 나오기 전이라 부적절하고, ③은 선택 결과 문장보다 앞이라 In other words가 가리킬 내용이 없다. ⑤는 의학 사례가 이미 나온 뒤라 실험 설명과 단절된다."
+  },
+  "writing": [
+   {
+    "ko": "그는 마치 모든 것을 아는 것처럼 말한다.",
+    "hint": "as if + 가정법 과거",
+    "answer": "He talks as if he knew everything.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 이기는 것이 아니라 최선을 다하는 것이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What matters is not winning but doing your best.",
+    "long": false
+   },
+   {
+    "ko": "시험이 어려웠음에도 불구하고 대부분의 학생들이 통과했다.",
+    "hint": "even though 양보절",
+    "answer": "Even though the test was difficult, most students passed.",
+    "long": false
+   },
+   {
+    "ko": "우리는 영화 두 편을 보았는데, 그중 두 번째 영화는 너무 길어서 많은 학생들이 중간에 잠들었다.",
+    "hint": "주어 + 동사 + 목적어 / , the second of which ~ / so ~ that",
+    "answer": "We watched two movies, the second of which was so long that many students fell asleep halfway through.",
+    "long": true
+   },
+   {
+    "ko": "칭찬으로 끝나는 수업은 불쾌한 말로 끝나는 수업보다 더 오래 기억될 가능성이 높다.",
+    "hint": "주어 + 관계절 / be likely to V / 비교급 than one",
+    "answer": "A class that ends with praise is likely to be remembered longer than one that ends with unpleasant words.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "( ① ) Psychologists, however, have repeatedly shown that what we remember is not the total amount of pleasure or pain we felt but a few selected moments, above all the most intense one and the very last one.",
+    "chunks": [
+     {
+      "en": "Psychologists, however, have repeatedly shown",
+      "ko": "그러나 심리학자들은 반복해서 보여 주었다"
+     },
+     {
+      "en": "that what we remember",
+      "ko": "우리가 기억하는 것이"
+     },
+     {
+      "en": "is not the total amount of pleasure or pain",
+      "ko": "즐거움이나 고통의 총량이 아니라"
+     },
+     {
+      "en": "we felt",
+      "ko": "우리가 느낀"
+     },
+     {
+      "en": "but a few selected moments,",
+      "ko": "선택된 몇몇 순간이라는 것을"
+     },
+     {
+      "en": "above all the most intense one",
+      "ko": "특히 가장 강렬한 순간"
+     },
+     {
+      "en": "and the very last one.",
+      "ko": "그리고 바로 마지막 순간"
+     }
+    ],
+    "core": "주어 Psychologists / 동사 have shown / 목적어 that절 (what we remember = not A but B)",
+    "tip": "shown 뒤 that절 안에서 what we remember가 주어, is가 동사입니다. not A but B의 A와 B를 괄호로 묶고, A 뒤의 we felt는 amount를 꾸미는 관계절입니다."
+   },
+   {
+    "en": "( ② ) In one well-known study, volunteers endured two painfully cold-water trials, the second of which lasted thirty seconds longer because the water was warmed slightly during its final stage.",
+    "chunks": [
+     {
+      "en": "In one well-known study,",
+      "ko": "잘 알려진 한 연구에서"
+     },
+     {
+      "en": "volunteers endured two painfully cold-water trials,",
+      "ko": "자원자들은 고통스러운 차가운 물 시행을 두 번 견뎠다"
+     },
+     {
+      "en": "the second of which",
+      "ko": "그중 두 번째는"
+     },
+     {
+      "en": "lasted thirty seconds longer",
+      "ko": "30초 더 길게 지속되었다"
+     },
+     {
+      "en": "because the water was warmed slightly",
+      "ko": "물이 약간 데워졌기 때문에"
+     },
+     {
+      "en": "during its final stage.",
+      "ko": "마지막 단계 동안"
+     }
+    ],
+    "core": "주어 volunteers / 동사 endured / 목적어 two trials / 관계절: the second of which lasted ~",
+    "tip": "콤마 뒤 the second of which부터가 관계절입니다. which = two trials이고 '그중 두 번째'로 읽은 뒤 because절까지 이어서 해석하세요."
+   },
+   {
+    "en": "( ④ ) The same logic has been applied in medicine, where doctors who end a procedure with a few minutes of lower discomfort often find that patients rate the whole experience as more tolerable.",
+    "chunks": [
+     {
+      "en": "The same logic has been applied in medicine,",
+      "ko": "같은 논리가 의학에 적용되어 왔다"
+     },
+     {
+      "en": "where doctors",
+      "ko": "그곳에서 의사들은"
+     },
+     {
+      "en": "who end a procedure",
+      "ko": "시술을 끝내는"
+     },
+     {
+      "en": "with a few minutes of lower discomfort",
+      "ko": "몇 분간 덜 불편한 상태로"
+     },
+     {
+      "en": "often find",
+      "ko": "종종 발견한다"
+     },
+     {
+      "en": "that patients rate the whole experience",
+      "ko": "환자들이 경험 전체를 평가한다는 것을"
+     },
+     {
+      "en": "as more tolerable.",
+      "ko": "더 견딜 만한 것으로"
+     }
+    ],
+    "core": "주절 The same logic has been applied / 관계절 where doctors ~ often find (that patients rate A as B)",
+    "tip": "where는 medicine을 선행사로 하는 관계부사이고, doctors who end ~ 전체가 주어입니다. who절을 괄호로 묶으면 주어 doctors와 동사 find가 바로 연결됩니다."
+   },
+   {
+    "en": "Understanding this bias does not mean that we should distrust every memory, but it may encourage us to design endings with care, because how an experience closes can quietly shape what we choose next.",
+    "chunks": [
+     {
+      "en": "Understanding this bias",
+      "ko": "이 편향을 이해하는 것은"
+     },
+     {
+      "en": "does not mean that we should distrust every memory,",
+      "ko": "모든 기억을 불신해야 한다는 뜻은 아니다"
+     },
+     {
+      "en": "but it may encourage us",
+      "ko": "그러나 그것은 우리를 이끌 수 있다"
+     },
+     {
+      "en": "to design endings with care,",
+      "ko": "끝맺음을 신중하게 설계하도록"
+     },
+     {
+      "en": "because how an experience closes",
+      "ko": "경험이 어떻게 끝나는지가"
+     },
+     {
+      "en": "can quietly shape",
+      "ko": "은근히 좌우할 수 있기 때문에"
+     },
+     {
+      "en": "what we choose next.",
+      "ko": "우리가 다음에 무엇을 선택할지를"
+     }
+    ],
+    "core": "주어 Understanding this bias(동명사) / 동사 does not mean / 목적어 that절 // but it may encourage us to V // because절: how ~ closes (주어) can shape (동사) what ~ (목적어)",
+    "tip": "동명사 주어 Understanding this bias에서 시작해 but에서 한 번, because에서 한 번 끊으세요. because절 안의 how절이 주어, what절이 목적어인 점을 확인합니다."
+   }
+  ],
+  "level": "고2",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-21"
+ },
+ {
+  "title": "Why Deserts Turn Cold at Night",
+  "passage": [
+   "A traveler who crosses a desert in summer often learns two lessons about temperature, and the second one is more surprising than the first.",
+   "By noon, the sand is hot enough to burn bare feet.",
+   "After sunset, however, the same place can become bitterly cold.",
+   "This daily discrepancy between day and night is far larger than the one found in most coastal cities.",
+   "The explanation lies mostly in the air above the ground.",
+   "Humid air holds a great deal of water vapor, which absorbs heat radiated by the Earth and sends part of it back downward.",
+   "In this way, a damp night stays relatively warm, as if covered by an invisible blanket.",
+   "Desert air, on the other hand, contains very little vapor, so conditions there are conducive to rapid cooling.",
+   "Once the sun disappears, heat escapes straight into space, and the ground loses its warmth within a few hours.",
+   "Dry soil and sand also play a part, because they heat up and cool down much faster than water does.",
+   "Oceans, by contrast, store enormous amounts of energy and release it slowly, which keeps nearby coasts mild.",
+   "Clouds can also soften the swings by trapping heat, which is why cloudy desert nights feel noticeably warmer.",
+   "Thus, what ostensibly looks like a matter of sunshine is, at its core, a story about water."
+  ],
+  "translation": [
+   "여름에 사막을 건너는 여행자는 온도에 관해 두 가지 교훈을 얻는 경우가 많은데, 두 번째 교훈이 첫 번째보다 더 놀랍다.",
+   "정오가 되면 모래는 맨발을 데일 만큼 뜨겁다.",
+   "그러나 해가 진 뒤에는 같은 장소가 몹시 추워질 수 있다.",
+   "낮과 밤 사이의 이 하루 기온 차이는 대부분의 해안 도시에서 나타나는 것보다 훨씬 더 크다.",
+   "그 설명은 대부분 땅 위의 공기에 있다.",
+   "습한 공기는 많은 양의 수증기를 머금고 있는데, 수증기는 지구가 방출한 열을 흡수하여 그 일부를 다시 아래로 돌려보낸다.",
+   "이렇게 해서 눅눅한 밤은 마치 보이지 않는 담요로 덮인 것처럼 비교적 따뜻하게 유지된다.",
+   "반면에 사막의 공기는 수증기를 거의 포함하고 있지 않아서, 그곳의 조건은 빠른 냉각에 도움이 된다.",
+   "해가 사라지면 열이 곧장 우주로 빠져나가고, 땅은 몇 시간 안에 온기를 잃는다.",
+   "마른 흙과 모래도 한몫하는데, 그것들은 물보다 훨씬 빨리 뜨거워지고 식기 때문이다.",
+   "반면 바다는 막대한 양의 에너지를 저장했다가 천천히 내놓으며, 이는 인근 해안을 온화하게 유지한다.",
+   "구름도 열을 가두어 기온 변화를 누그러뜨릴 수 있는데, 이것이 구름 낀 사막의 밤이 눈에 띄게 더 따뜻하게 느껴지는 이유이다.",
+   "따라서 겉보기에는 햇빛의 문제처럼 보이는 것이 사실 그 핵심에서는 물에 관한 이야기이다."
+  ],
+  "vocab": [
+   {
+    "w": "discrepancy",
+    "m": "차이, 불일치",
+    "adv": true,
+    "form": "discrepancy",
+    "ex": "There was a discrepancy between the two reports.",
+    "exKo": "두 보고서 사이에는 차이가 있었다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to deep focus.",
+    "exKo": "조용한 방은 깊은 집중에 도움이 된다."
+   },
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly studying, but he was gaming.",
+    "exKo": "그는 겉보기에는 공부 중이었지만 게임을 하고 있었다."
+   },
+   {
+    "w": "absorb",
+    "m": "흡수하다",
+    "ex": "Dark clothes absorb more heat from the sun.",
+    "exKo": "어두운 옷은 햇빛의 열을 더 많이 흡수한다."
+   },
+   {
+    "w": "radiate",
+    "m": "방출하다, 내뿜다",
+    "ex": "The stove radiates heat across the room.",
+    "exKo": "난로는 방 전체로 열을 내뿜는다."
+   },
+   {
+    "w": "vapor",
+    "m": "증기",
+    "ex": "Water vapor rose from the hot soup.",
+    "exKo": "뜨거운 수프에서 수증기가 올라왔다."
+   },
+   {
+    "w": "a great deal of ~",
+    "m": "많은 양의 ~",
+    "ex": "I spent a great deal of time on this.",
+    "exKo": "나는 이 일에 많은 시간을 썼다."
+   },
+   {
+    "w": "in this way",
+    "m": "이렇게 해서",
+    "ex": "In this way, we saved a lot of money.",
+    "exKo": "이렇게 해서 우리는 많은 돈을 아꼈다."
+   },
+   {
+    "w": "on the other hand",
+    "m": "반면에",
+    "ex": "I like soccer. On the other hand, my brother likes chess.",
+    "exKo": "나는 축구를 좋아한다. 반면에 내 동생은 체스를 좋아한다."
+   },
+   {
+    "w": "play a part",
+    "m": "한몫하다, 역할을 하다",
+    "ex": "Sleep plays a part in good grades.",
+    "exKo": "수면은 좋은 성적에 한몫한다."
+   },
+   {
+    "w": "heat up",
+    "m": "뜨거워지다",
+    "ex": "The pan will heat up in a minute.",
+    "exKo": "프라이팬은 1분 뒤에 뜨거워질 것이다."
+   },
+   {
+    "w": "by contrast",
+    "m": "대조적으로",
+    "ex": "By contrast, winter here is mild and short.",
+    "exKo": "대조적으로 이곳의 겨울은 온화하고 짧다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "traveler",
+    "m": "여행자"
+   },
+   {
+    "w": "cross",
+    "m": "건너다"
+   },
+   {
+    "w": "desert",
+    "m": "사막"
+   },
+   {
+    "w": "summer",
+    "m": "여름"
+   },
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "lesson",
+    "m": "교훈"
+   },
+   {
+    "w": "temperature",
+    "m": "온도"
+   },
+   {
+    "w": "surprising",
+    "m": "놀라운"
+   },
+   {
+    "w": "noon",
+    "m": "정오"
+   },
+   {
+    "w": "sand",
+    "m": "모래"
+   },
+   {
+    "w": "burn",
+    "m": "데게 하다, 태우다"
+   },
+   {
+    "w": "bare",
+    "m": "맨, 벌거벗은"
+   },
+   {
+    "w": "sunset",
+    "m": "해 질 녘"
+   },
+   {
+    "w": "bitterly",
+    "m": "몹시, 혹독하게"
+   },
+   {
+    "w": "daily",
+    "m": "하루의, 매일의"
+   },
+   {
+    "w": "coastal",
+    "m": "해안의"
+   },
+   {
+    "w": "explanation",
+    "m": "설명"
+   },
+   {
+    "w": "lie",
+    "m": "있다, 놓여 있다"
+   },
+   {
+    "w": "mostly",
+    "m": "대부분"
+   },
+   {
+    "w": "humid",
+    "m": "습한"
+   },
+   {
+    "w": "hold",
+    "m": "머금다, 잡다"
+   },
+   {
+    "w": "heat",
+    "m": "열"
+   },
+   {
+    "w": "downward",
+    "m": "아래로"
+   },
+   {
+    "w": "damp",
+    "m": "눅눅한"
+   },
+   {
+    "w": "relatively",
+    "m": "비교적"
+   },
+   {
+    "w": "invisible",
+    "m": "보이지 않는"
+   },
+   {
+    "w": "blanket",
+    "m": "담요"
+   },
+   {
+    "w": "contain",
+    "m": "포함하다"
+   },
+   {
+    "w": "condition",
+    "m": "조건, 상태"
+   },
+   {
+    "w": "rapid",
+    "m": "빠른"
+   },
+   {
+    "w": "cooling",
+    "m": "냉각"
+   },
+   {
+    "w": "escape",
+    "m": "빠져나가다"
+   },
+   {
+    "w": "straight",
+    "m": "곧장"
+   },
+   {
+    "w": "space",
+    "m": "우주"
+   },
+   {
+    "w": "ground",
+    "m": "땅"
+   },
+   {
+    "w": "warmth",
+    "m": "온기"
+   },
+   {
+    "w": "soil",
+    "m": "흙"
+   },
+   {
+    "w": "ocean",
+    "m": "바다"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "enormous",
+    "m": "막대한"
+   },
+   {
+    "w": "amount",
+    "m": "양"
+   },
+   {
+    "w": "release",
+    "m": "내놓다, 방출하다"
+   },
+   {
+    "w": "slowly",
+    "m": "천천히"
+   },
+   {
+    "w": "nearby",
+    "m": "인근의"
+   },
+   {
+    "w": "coast",
+    "m": "해안"
+   },
+   {
+    "w": "mild",
+    "m": "온화한"
+   },
+   {
+    "w": "cloud",
+    "m": "구름"
+   },
+   {
+    "w": "soften",
+    "m": "누그러뜨리다"
+   },
+   {
+    "w": "swing",
+    "m": "변동, 흔들림"
+   },
+   {
+    "w": "trap",
+    "m": "가두다"
+   },
+   {
+    "w": "cloudy",
+    "m": "구름 낀"
+   },
+   {
+    "w": "noticeably",
+    "m": "눈에 띄게"
+   },
+   {
+    "w": "matter",
+    "m": "문제, 사안"
+   },
+   {
+    "w": "sunshine",
+    "m": "햇빛"
+   },
+   {
+    "w": "core",
+    "m": "핵심"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as if + 분사구문 (생략)",
+    "sentence": "a damp night stays relatively warm, as if covered by an invisible blanket",
+    "explain": "as if 뒤에 'it were'이 생략되어 과거분사 covered가 바로 왔습니다. '마치 ~로 덮인 것처럼'으로 해석하며, 주어(a damp night)와 수동 관계일 때 쓰는 형태입니다.",
+    "ex": "He stood still, as if frozen by the cold.",
+    "exKo": "그는 마치 추위에 얼어붙은 것처럼 가만히 서 있었다."
+   },
+   {
+    "point": "계속적 용법의 관계대명사 which",
+    "sentence": "water vapor, which absorbs heat radiated by the Earth and sends part of it back downward",
+    "explain": "콤마 뒤 which는 water vapor를 보충 설명하며 '그런데 그것은 ~'으로 풉니다. 관계절 안에서 absorbs와 sends가 and로 병렬 연결됩니다. 또 radiated by the Earth는 heat를 꾸미는 과거분사구입니다.",
+    "ex": "I met Mina, who plays the violin in our band.",
+    "exKo": "나는 우리 밴드에서 바이올린을 연주하는 미나를 만났다."
+   },
+   {
+    "point": "비교급 + than the one + 과거분사",
+    "sentence": "far larger than the one found in most coastal cities",
+    "explain": "far는 비교급을 강조하는 부사('훨씬')입니다. the one은 앞의 discrepancy를 대신하고, found in most coastal cities가 그것을 뒤에서 꾸밉니다.",
+    "ex": "This test was much harder than the one given last week.",
+    "exKo": "이번 시험은 지난주에 본 시험보다 훨씬 더 어려웠다."
+   },
+   {
+    "point": "대동사 does (비교 구문)",
+    "sentence": "they heat up and cool down much faster than water does",
+    "explain": "than 뒤의 does는 앞 동사구(heats up and cools down)를 대신하는 대동사입니다. 일반동사 반복을 피하기 위해 do/does/did를 씁니다.",
+    "ex": "She sings much better than I do.",
+    "exKo": "그녀는 나보다 훨씬 노래를 잘한다."
+   },
+   {
+    "point": "which is why ~ (이유의 결과 표현)",
+    "sentence": "which is why cloudy desert nights feel noticeably warmer",
+    "explain": "which는 앞 절 전체(구름이 열을 가둔다는 내용)를 가리키고, why 이하는 '~하는 이유'입니다. '그것이 ~하는 이유이다'로 해석합니다.",
+    "ex": "I missed the bus, which is why I was late.",
+    "exKo": "나는 버스를 놓쳤고, 그것이 내가 늦은 이유이다."
+   }
+  ],
+  "question": {
+   "type": "요약문 완성",
+   "prompt": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "given": "Because dry desert air contains little (A)______, the ground quickly (B)______ its heat after sunset, which leads to a large day-night temperature gap.",
+   "choices": [
+    "sunlight - loses",
+    "water vapor - loses",
+    "water vapor - gains",
+    "oxygen - stores",
+    "dust - gains"
+   ],
+   "answer": 1,
+   "explain": "글은 습한 공기의 수증기가 열을 흡수해 일부를 되돌려 보내므로 밤이 덜 추운 반면, 사막 공기는 수증기가 거의 없어 열이 곧장 우주로 빠져나가 땅이 몇 시간 안에 온기를 잃는다고 설명한다. 따라서 (A)는 water vapor, (B)는 loses이다. sunlight는 핵심 원인이 아니라 겉보기 원인(ostensibly)일 뿐이고, gains/stores는 열이 빠져나간다는 내용과 반대이며, oxygen과 dust는 글에 나오지 않는다."
+  },
+  "writing": [
+   {
+    "ko": "그는 마치 아무 일도 없었던 것처럼 웃었다.",
+    "hint": "as if + 가정법 과거완료",
+    "answer": "He smiled as if nothing had happened.",
+    "long": false
+   },
+   {
+    "ko": "나는 내 동생보다 훨씬 더 빨리 달릴 수 있다.",
+    "hint": "much + 비교급 than + 대동사",
+    "answer": "I can run much faster than my brother does.",
+    "long": false
+   },
+   {
+    "ko": "그것이 내가 일찍 일어나는 이유이다.",
+    "hint": "that is why ~",
+    "answer": "That is why I get up early.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 여러 나라에서 사용되는 앱을 만들었는데, 그것은 학생들이 영어를 이전보다 훨씬 더 빨리 배우도록 돕는다.",
+    "hint": "주어 + 동사 + 목적어(+ 과거분사구) / , which ~",
+    "answer": "She created an app used in many countries, which helps students learn English much faster than before.",
+    "long": true
+   },
+   {
+    "ko": "체육관 근처에 있는 도서관은 대부분의 학교 도서관보다 훨씬 조용한데, 그것이 시험 기간에 학생들로 가득 찬 이유이다.",
+    "hint": "주어 + 전치사구 / 비교급 than / , which is why ~",
+    "answer": "The library near the gym is much quieter than most school libraries, which is why it is full of students during exams.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "A traveler who crosses a desert in summer often learns two lessons about temperature, and the second one is more surprising than the first.",
+    "chunks": [
+     {
+      "en": "A traveler",
+      "ko": "여행자는"
+     },
+     {
+      "en": "who crosses a desert in summer",
+      "ko": "여름에 사막을 건너는"
+     },
+     {
+      "en": "often learns two lessons about temperature,",
+      "ko": "온도에 관해 두 가지 교훈을 자주 얻는다"
+     },
+     {
+      "en": "and the second one",
+      "ko": "그리고 두 번째 교훈은"
+     },
+     {
+      "en": "is more surprising",
+      "ko": "더 놀랍다"
+     },
+     {
+      "en": "than the first.",
+      "ko": "첫 번째보다"
+     }
+    ],
+    "core": "주어 A traveler (who crosses ~) / 동사 learns / 목적어 two lessons // 주어 the second one / 동사 is / 보어 more surprising",
+    "tip": "who crosses a desert in summer를 괄호로 묶으면 주어 A traveler와 동사 learns가 이어집니다. and 뒤는 별개의 절이며 the first = the first lesson입니다."
+   },
+   {
+    "en": "Humid air holds a great deal of water vapor, which absorbs heat radiated by the Earth and sends part of it back downward.",
+    "chunks": [
+     {
+      "en": "Humid air holds",
+      "ko": "습한 공기는 머금고 있다"
+     },
+     {
+      "en": "a great deal of water vapor,",
+      "ko": "많은 양의 수증기를"
+     },
+     {
+      "en": "which absorbs heat",
+      "ko": "그런데 그것은 열을 흡수한다"
+     },
+     {
+      "en": "radiated by the Earth",
+      "ko": "지구가 방출한"
+     },
+     {
+      "en": "and sends part of it",
+      "ko": "그리고 그 일부를 보낸다"
+     },
+     {
+      "en": "back downward.",
+      "ko": "다시 아래로"
+     }
+    ],
+    "core": "주어 Humid air / 동사 holds / 목적어 water vapor // 관계절: which absorbs heat and sends part of it back",
+    "tip": "which의 선행사는 water vapor입니다. absorbs와 sends가 and로 묶인 병렬 동사이고, radiated by the Earth는 heat를 꾸미는 과거분사구이므로 괄호로 묶으세요."
+   }
+  ],
+  "level": "고3",
+  "category": "물리·화학·지구과학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-21"
  }
 ];
