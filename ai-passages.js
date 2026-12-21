@@ -22005,5 +22005,1469 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-21"
+ },
+ {
+  "title": "Walls That Belong to Everyone",
+  "passage": [
+   "Walk through almost any large city, and you will find walls covered with huge paintings.",
+   "These murals are not hidden in museums, so anyone can enjoy them without buying a ticket.",
+   "A mural is painted for a particular neighborhood, and its subjects often come from the lives of local people.",
+   "In one town, for example, painters asked residents to share old photographs before they began to sketch.",
+   "The final image showed a fisherman, a baker, and a schoolteacher who had lived on the same street for decades.",
+   "Neighbors who watched the work grow day by day began to feel that the wall belonged to them.",
+   "Murals can also make a dull or unsafe place feel welcoming, and some shop owners say that more visitors now stop to look.",
+   "However, rain, sunlight, and pollution slowly fade the colors, so artists must choose durable paint and protective coatings.",
+   "Some works are even painted over when a building is sold, which reminds us that public art is temporary.",
+   "Still, many artists accept this fact, believing that a mural's value lies in the shared experience it creates rather than in its permanence."
+  ],
+  "translation": [
+   "거의 어느 대도시를 걸어 다니더라도 거대한 그림으로 뒤덮인 벽을 발견할 것이다.",
+   "이러한 벽화는 미술관 안에 숨겨져 있지 않아서 누구나 입장권을 사지 않고도 즐길 수 있다.",
+   "벽화는 특정한 동네를 위해 그려지며, 그 소재는 흔히 지역 사람들의 삶에서 나온다.",
+   "예를 들어 한 마을에서는 화가들이 스케치를 시작하기 전에 주민들에게 오래된 사진을 공유해 달라고 부탁했다.",
+   "완성된 그림에는 같은 거리에서 수십 년간 살아온 어부, 제빵사, 학교 교사가 담겼다.",
+   "작업이 하루하루 자라나는 모습을 지켜본 이웃들은 그 벽이 자신들의 것이라고 느끼기 시작했다.",
+   "벽화는 또한 칙칙하거나 위험한 장소를 반기는 곳처럼 느끼게 만들 수 있으며, 일부 가게 주인들은 이제 멈춰 서서 구경하는 방문객이 더 많아졌다고 말한다.",
+   "하지만 비, 햇빛, 오염이 색을 서서히 바래게 하므로 화가들은 내구성 있는 페인트와 보호 코팅을 골라야 한다.",
+   "어떤 작품은 건물이 팔릴 때 아예 덧칠되어 사라지기도 하는데, 이는 공공 미술이 일시적임을 상기시킨다.",
+   "그럼에도 많은 화가들은 이 사실을 받아들이며, 벽화의 가치는 영속성이 아니라 그것이 만들어 내는 공유된 경험에 있다고 믿는다."
+  ],
+  "vocab": [
+   {
+    "w": "durable",
+    "m": "내구성 있는, 오래가는",
+    "adv": true,
+    "form": "durable",
+    "ex": "I bought a durable bag for school.",
+    "exKo": "나는 학교에 갈 내구성 있는 가방을 샀다."
+   },
+   {
+    "w": "permanence",
+    "m": "영속성, 영구성",
+    "adv": true,
+    "form": "permanence",
+    "ex": "Nothing in life has complete permanence.",
+    "exKo": "삶에서 완전한 영속성을 가진 것은 없다."
+   },
+   {
+    "w": "resident",
+    "m": "주민",
+    "ex": "Every resident received a letter from the city.",
+    "exKo": "모든 주민이 시청에서 온 편지를 받았다."
+   },
+   {
+    "w": "particular",
+    "m": "특정한",
+    "ex": "Is there a particular song you like?",
+    "exKo": "네가 좋아하는 특정한 노래가 있니?"
+   },
+   {
+    "w": "coating",
+    "m": "(표면을 덮는) 코팅, 막",
+    "ex": "The pan has a non-stick coating.",
+    "exKo": "그 팬에는 눌어붙지 않는 코팅이 되어 있다."
+   },
+   {
+    "w": "welcoming",
+    "m": "환영하는, 아늑한",
+    "ex": "Our new classroom feels bright and welcoming.",
+    "exKo": "우리 새 교실은 밝고 아늑하게 느껴진다."
+   },
+   {
+    "w": "ask A to V",
+    "m": "A에게 V해 달라고 부탁하다",
+    "ex": "She asked me to open the window.",
+    "exKo": "그녀는 내게 창문을 열어 달라고 부탁했다."
+   },
+   {
+    "w": "belong to ~",
+    "m": "~의 것이다, ~에 속하다",
+    "ex": "This umbrella belongs to my sister.",
+    "exKo": "이 우산은 내 여동생의 것이다."
+   },
+   {
+    "w": "paint over ~",
+    "m": "~을 덧칠해 가리다",
+    "ex": "They painted over the old graffiti.",
+    "exKo": "그들은 오래된 낙서 위에 덧칠을 했다."
+   },
+   {
+    "w": "lie in ~",
+    "m": "~에 있다(놓여 있다)",
+    "ex": "The answer lies in careful practice.",
+    "exKo": "답은 꼼꼼한 연습에 있다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~보다는, ~이 아니라",
+    "ex": "I walk to school rather than take a bus.",
+    "exKo": "나는 버스를 타기보다는 걸어서 학교에 간다."
+   },
+   {
+    "w": "for example",
+    "m": "예를 들어",
+    "ex": "For example, you can start by reading short stories.",
+    "exKo": "예를 들어 짧은 이야기를 읽는 것으로 시작할 수 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "walk",
+    "m": "걷다"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "cover",
+    "m": "덮다"
+   },
+   {
+    "w": "huge",
+    "m": "거대한"
+   },
+   {
+    "w": "painting",
+    "m": "그림"
+   },
+   {
+    "w": "mural",
+    "m": "벽화"
+   },
+   {
+    "w": "hide",
+    "m": "숨기다"
+   },
+   {
+    "w": "museum",
+    "m": "미술관, 박물관"
+   },
+   {
+    "w": "enjoy",
+    "m": "즐기다"
+   },
+   {
+    "w": "ticket",
+    "m": "입장권"
+   },
+   {
+    "w": "neighborhood",
+    "m": "동네"
+   },
+   {
+    "w": "subject",
+    "m": "소재, 주제"
+   },
+   {
+    "w": "local",
+    "m": "지역의"
+   },
+   {
+    "w": "town",
+    "m": "마을"
+   },
+   {
+    "w": "painter",
+    "m": "화가"
+   },
+   {
+    "w": "photograph",
+    "m": "사진"
+   },
+   {
+    "w": "sketch",
+    "m": "스케치하다"
+   },
+   {
+    "w": "final",
+    "m": "최종의"
+   },
+   {
+    "w": "image",
+    "m": "이미지, 그림"
+   },
+   {
+    "w": "fisherman",
+    "m": "어부"
+   },
+   {
+    "w": "baker",
+    "m": "제빵사"
+   },
+   {
+    "w": "schoolteacher",
+    "m": "학교 교사"
+   },
+   {
+    "w": "decade",
+    "m": "10년"
+   },
+   {
+    "w": "neighbor",
+    "m": "이웃"
+   },
+   {
+    "w": "watch",
+    "m": "지켜보다"
+   },
+   {
+    "w": "grow",
+    "m": "자라다"
+   },
+   {
+    "w": "dull",
+    "m": "칙칙한, 따분한"
+   },
+   {
+    "w": "unsafe",
+    "m": "안전하지 않은"
+   },
+   {
+    "w": "owner",
+    "m": "주인"
+   },
+   {
+    "w": "visitor",
+    "m": "방문객"
+   },
+   {
+    "w": "rain",
+    "m": "비"
+   },
+   {
+    "w": "sunlight",
+    "m": "햇빛"
+   },
+   {
+    "w": "pollution",
+    "m": "오염"
+   },
+   {
+    "w": "fade",
+    "m": "바래다"
+   },
+   {
+    "w": "protective",
+    "m": "보호하는"
+   },
+   {
+    "w": "work",
+    "m": "작품"
+   },
+   {
+    "w": "remind",
+    "m": "상기시키다"
+   },
+   {
+    "w": "public",
+    "m": "공공의"
+   },
+   {
+    "w": "temporary",
+    "m": "일시적인"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "value",
+    "m": "가치"
+   },
+   {
+    "w": "shared",
+    "m": "공유된"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "sell",
+    "m": "팔다"
+   },
+   {
+    "w": "building",
+    "m": "건물"
+   },
+   {
+    "w": "hidden",
+    "m": "숨겨진"
+   },
+   {
+    "w": "choose",
+    "m": "고르다"
+   },
+   {
+    "w": "color",
+    "m": "색"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 who (주격)",
+    "sentence": "a fisherman, a baker, and a schoolteacher who had lived on the same street for decades",
+    "explain": "who는 앞의 사람 명사(a fisherman, a baker, a schoolteacher)를 꾸미는 주격 관계대명사절을 이끈다. who 뒤에 had lived(과거완료)가 와서 그림이 완성된 시점보다 더 이전부터 살아 온 상황을 나타낸다.",
+    "ex": "I met a girl who plays the cello.",
+    "exKo": "나는 첼로를 연주하는 소녀를 만났다."
+   },
+   {
+    "point": "관계대명사 which의 계속적 용법",
+    "sentence": "Some works are even painted over when a building is sold, which reminds us that public art is temporary.",
+    "explain": "콤마 뒤 which는 앞 절 전체(작품이 덧칠되는 일)를 가리키며 '이는 ~이다'로 해석한다. remind A that ~은 'A에게 ~임을 상기시키다'이다.",
+    "ex": "He passed the test, which made his parents proud.",
+    "exKo": "그는 시험에 통과했고, 이는 부모님을 자랑스럽게 했다."
+   },
+   {
+    "point": "사역동사 make + 목적어 + 동사원형",
+    "sentence": "Murals can also make a dull or unsafe place feel welcoming",
+    "explain": "make A V는 'A가 V하게 만들다'이다. 목적어 a dull or unsafe place 뒤에 동사원형 feel이 오고, feel의 보어로 형용사 welcoming이 쓰였다.",
+    "ex": "Good music makes me feel calm.",
+    "exKo": "좋은 음악은 나를 차분하게 느끼게 한다."
+   },
+   {
+    "point": "believing that ~ (분사구문 + 명사절)",
+    "sentence": "believing that a mural's value lies in the shared experience it creates rather than in its permanence",
+    "explain": "believing은 '~라고 믿으면서'를 뜻하는 분사구문이고 that절이 목적어이다. experience 뒤에는 목적격 관계대명사 that/which가 생략되어 it creates가 experience를 꾸민다. A rather than B는 'B가 아니라 A'로 병렬 구조에 유의한다.",
+    "ex": "She stayed home, hoping that the rain would stop.",
+    "exKo": "그녀는 비가 그치기를 바라며 집에 머물렀다."
+   },
+   {
+    "point": "asked + 목적어 + to부정사",
+    "sentence": "painters asked residents to share old photographs before they began to sketch",
+    "explain": "ask A to V는 'A에게 V해 달라고 부탁하다'이다. before가 이끄는 시간 부사절이 뒤에 붙어 부탁한 시점을 알려 준다.",
+    "ex": "The teacher asked us to finish the report.",
+    "exKo": "선생님은 우리에게 보고서를 끝내라고 요청하셨다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "벽화는 미술관 밖에 있어서 입장권 없이도 누구나 즐길 수 있다.",
+    "한 마을에서 화가들은 스케치를 시작하기 전에 주민들에게 옛 사진을 부탁했다.",
+    "작업 과정을 지켜본 이웃들은 그 벽이 자신들의 것이라고 느끼기 시작했다.",
+    "일부 가게 주인들은 벽화 때문에 방문객이 줄었다고 말한다.",
+    "많은 화가들은 벽화의 가치가 영속성보다 공유된 경험에 있다고 믿는다."
+   ],
+   "answer": 3,
+   "explain": "7번째 문장에서 일부 가게 주인들은 멈춰 서서 구경하는 방문객이 '더 많아졌다'고 말한다. 따라서 '줄었다'는 ④는 글의 내용과 일치하지 않는다. ①은 2번째, ②는 4번째, ③은 6번째, ⑤는 마지막 문장과 일치한다."
+  },
+  "writing": [
+   {
+    "ko": "나는 친구에게 사진을 보내 달라고 부탁했다.",
+    "hint": "ask A to V",
+    "answer": "I asked my friend to send me the photos.",
+    "long": false
+   },
+   {
+    "ko": "이 자전거는 내 오빠의 것이다.",
+    "hint": "belong to ~",
+    "answer": "This bike belongs to my brother.",
+    "long": false
+   },
+   {
+    "ko": "그 음악은 나를 편안하게 느끼게 한다.",
+    "hint": "make + 목적어 + 동사원형",
+    "answer": "The music makes me feel relaxed.",
+    "long": false
+   },
+   {
+    "ko": "그는 매일 달리기를 하는 소년을 만났고, 이는 그에게 운동을 시작하게 했다.",
+    "hint": "주어 + 관계절 / , which ~",
+    "answer": "He met a boy who runs every day, which made him start exercising.",
+    "long": true
+   },
+   {
+    "ko": "그 학생들은 연습의 가치가 결과가 아니라 노력에 있다고 믿으며 매일 열심히 연습했다.",
+    "hint": "분사구문 believing that ~ / lie in ~ / rather than ~",
+    "answer": "The students practiced hard every day, believing that the value of practice lies in effort rather than in results.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Still, many artists accept this fact, believing that a mural's value lies in the shared experience it creates rather than in its permanence.",
+    "chunks": [
+     {
+      "en": "Still,",
+      "ko": "그럼에도"
+     },
+     {
+      "en": "many artists accept this fact,",
+      "ko": "많은 화가들은 이 사실을 받아들인다"
+     },
+     {
+      "en": "believing that a mural's value lies",
+      "ko": "벽화의 가치가 ~에 있다고 믿으며"
+     },
+     {
+      "en": "in the shared experience",
+      "ko": "공유된 경험에"
+     },
+     {
+      "en": "it creates",
+      "ko": "그것이 만들어 내는"
+     },
+     {
+      "en": "rather than in its permanence.",
+      "ko": "영속성에 있는 것이 아니라"
+     }
+    ],
+    "core": "주어 many artists / 동사 accept / 목적어 this fact (분사구문: believing that 주어 a mural's value / 동사 lies)",
+    "tip": "콤마 뒤 believing부터는 분사구문이다. it creates는 experience를 꾸미는 관계절이고, rather than in ~으로 두 전치사구가 대비된다."
+   },
+   {
+    "en": "Murals can also make a dull or unsafe place feel welcoming, and some shop owners say that more visitors now stop to look.",
+    "chunks": [
+     {
+      "en": "Murals can also make",
+      "ko": "벽화는 또한 ~하게 만들 수 있다"
+     },
+     {
+      "en": "a dull or unsafe place",
+      "ko": "칙칙하거나 위험한 장소가"
+     },
+     {
+      "en": "feel welcoming,",
+      "ko": "반기는 듯 느껴지게"
+     },
+     {
+      "en": "and some shop owners say",
+      "ko": "그리고 일부 가게 주인들은 말한다"
+     },
+     {
+      "en": "that more visitors now stop",
+      "ko": "더 많은 방문객이 이제 멈춰 선다고"
+     },
+     {
+      "en": "to look.",
+      "ko": "보기 위해"
+     }
+    ],
+    "core": "주어 Murals / 동사 make / 목적어 a place / 보어 feel welcoming; 주어 some shop owners / 동사 say / 목적어 that절",
+    "tip": "and를 기준으로 두 절로 나눈다. 앞 절은 make A V 구조, 뒤 절은 say that ~ 구조이며 to look은 '보기 위해'의 부사적 용법이다."
+   }
+  ],
+  "level": "고1",
+  "category": "예술(음악·미술·영화)",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-22"
+ },
+ {
+  "title": "The Audition Room",
+  "passage": [
+   "On the morning of the school orchestra audition, I could hardly swallow my breakfast.",
+   "My part was a short solo from a piece with an intricate rhythm that I had practiced for three weeks.",
+   "Even so, as I waited outside the music room, my hands were shaking so badly that I worried I would drop my bow.",
+   "Every time the door opened, another student walked out smiling, which only made my heart pound faster.",
+   "When my name was finally called, my legs felt as heavy as stone.",
+   "I closed my eyes, took a deep breath, and began to play.",
+   "The first few notes came out thin and uneven, and I was certain that everything was ruined.",
+   "Then, to my surprise, Ms. Park nodded gently, as if to tell me to keep going.",
+   "That small gesture seemed to alleviate the pressure in my chest, and the music slowly started to flow.",
+   "By the final bar, my fingers had stopped trembling, and I was playing with a steady hand.",
+   "When I lowered my bow, the teachers smiled, and I let out a long breath I had been holding for weeks.",
+   "Walking out into the bright hallway, I felt as light as a feather."
+  ],
+  "translation": [
+   "학교 오케스트라 오디션이 있던 날 아침, 나는 아침 식사를 거의 삼킬 수가 없었다.",
+   "내가 맡은 부분은 복잡한 리듬이 있는 곡의 짧은 독주였고, 나는 그것을 3주 동안 연습해 왔다.",
+   "그런데도 음악실 밖에서 기다리는 동안 손이 너무 심하게 떨려서 활을 떨어뜨릴까 봐 걱정이 되었다.",
+   "문이 열릴 때마다 다른 학생이 웃으며 걸어 나왔고, 그것은 내 심장을 더 빨리 뛰게 할 뿐이었다.",
+   "마침내 내 이름이 불렸을 때, 다리가 돌처럼 무겁게 느껴졌다.",
+   "나는 눈을 감고 심호흡을 한 뒤 연주를 시작했다.",
+   "처음 몇 음은 가늘고 고르지 않게 나왔고, 나는 모든 것이 망쳤다고 확신했다.",
+   "그때 놀랍게도 박 선생님이 계속하라고 말하는 듯 부드럽게 고개를 끄덕이셨다.",
+   "그 작은 몸짓은 가슴을 짓누르던 압박감을 덜어 주는 듯했고, 음악이 서서히 흐르기 시작했다.",
+   "마지막 마디에 이르자 손가락 떨림이 멈췄고 나는 안정된 손길로 연주하고 있었다.",
+   "내가 활을 내려놓자 선생님들은 미소를 지었고, 나는 몇 주 동안 참고 있던 긴 숨을 내쉬었다.",
+   "밝은 복도로 걸어 나오면서 나는 깃털처럼 가볍게 느꼈다."
+  ],
+  "vocab": [
+   {
+    "w": "intricate",
+    "m": "복잡한, 정교한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The watch has an intricate design inside.",
+    "exKo": "그 시계는 안쪽에 정교한 디자인이 있다."
+   },
+   {
+    "w": "alleviate",
+    "m": "덜다, 완화하다",
+    "adv": true,
+    "form": "alleviate",
+    "ex": "A short walk can alleviate your stress.",
+    "exKo": "짧은 산책은 스트레스를 덜어 줄 수 있다."
+   },
+   {
+    "w": "audition",
+    "m": "오디션",
+    "ex": "She has an audition for the school play.",
+    "exKo": "그녀는 학교 연극 오디션이 있다."
+   },
+   {
+    "w": "gesture",
+    "m": "몸짓, 제스처",
+    "ex": "His kind gesture made everyone smile.",
+    "exKo": "그의 친절한 몸짓은 모두를 미소 짓게 했다."
+   },
+   {
+    "w": "steady",
+    "m": "안정된, 꾸준한",
+    "ex": "Keep the camera steady when you film.",
+    "exKo": "촬영할 때는 카메라를 안정되게 잡아라."
+   },
+   {
+    "w": "even so",
+    "m": "그렇기는 하지만, 그런데도",
+    "ex": "It was raining. Even so, we went out.",
+    "exKo": "비가 오고 있었다. 그런데도 우리는 외출했다."
+   },
+   {
+    "w": "take a deep breath",
+    "m": "심호흡을 하다",
+    "ex": "Take a deep breath before you speak.",
+    "exKo": "말하기 전에 심호흡을 해라."
+   },
+   {
+    "w": "to one's surprise",
+    "m": "놀랍게도",
+    "ex": "To my surprise, the test was easy.",
+    "exKo": "놀랍게도 그 시험은 쉬웠다."
+   },
+   {
+    "w": "as if to V",
+    "m": "마치 V하려는 듯이",
+    "ex": "He raised his hand as if to ask something.",
+    "exKo": "그는 뭔가 물으려는 듯 손을 들었다."
+   },
+   {
+    "w": "keep -ing",
+    "m": "계속 ~하다",
+    "ex": "Keep practicing, and you will improve.",
+    "exKo": "계속 연습하면 나아질 것이다."
+   },
+   {
+    "w": "let out ~",
+    "m": "~을 내쉬다, 내보내다",
+    "ex": "She let out a happy laugh.",
+    "exKo": "그녀는 즐거운 웃음을 터뜨렸다."
+   },
+   {
+    "w": "walk out",
+    "m": "걸어 나오다",
+    "ex": "Fans walk out of the stadium slowly.",
+    "exKo": "팬들이 경기장에서 천천히 걸어 나온다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "orchestra",
+    "m": "오케스트라"
+   },
+   {
+    "w": "hardly",
+    "m": "거의 ~않다"
+   },
+   {
+    "w": "swallow",
+    "m": "삼키다"
+   },
+   {
+    "w": "breakfast",
+    "m": "아침 식사"
+   },
+   {
+    "w": "part",
+    "m": "(맡은) 부분, 파트"
+   },
+   {
+    "w": "solo",
+    "m": "독주"
+   },
+   {
+    "w": "piece",
+    "m": "(음악) 곡"
+   },
+   {
+    "w": "rhythm",
+    "m": "리듬"
+   },
+   {
+    "w": "practice",
+    "m": "연습하다"
+   },
+   {
+    "w": "wait",
+    "m": "기다리다"
+   },
+   {
+    "w": "shake",
+    "m": "떨다, 흔들리다"
+   },
+   {
+    "w": "badly",
+    "m": "심하게"
+   },
+   {
+    "w": "worry",
+    "m": "걱정하다"
+   },
+   {
+    "w": "drop",
+    "m": "떨어뜨리다"
+   },
+   {
+    "w": "bow",
+    "m": "(현악기의) 활"
+   },
+   {
+    "w": "pound",
+    "m": "(심장이) 쿵쿵 뛰다"
+   },
+   {
+    "w": "faster",
+    "m": "더 빨리"
+   },
+   {
+    "w": "finally",
+    "m": "마침내"
+   },
+   {
+    "w": "call",
+    "m": "부르다"
+   },
+   {
+    "w": "heavy",
+    "m": "무거운"
+   },
+   {
+    "w": "stone",
+    "m": "돌"
+   },
+   {
+    "w": "close",
+    "m": "감다, 닫다"
+   },
+   {
+    "w": "note",
+    "m": "음, 음표"
+   },
+   {
+    "w": "thin",
+    "m": "가는, 얇은"
+   },
+   {
+    "w": "uneven",
+    "m": "고르지 않은"
+   },
+   {
+    "w": "certain",
+    "m": "확신하는"
+   },
+   {
+    "w": "ruin",
+    "m": "망치다"
+   },
+   {
+    "w": "nod",
+    "m": "고개를 끄덕이다"
+   },
+   {
+    "w": "gently",
+    "m": "부드럽게"
+   },
+   {
+    "w": "pressure",
+    "m": "압박감"
+   },
+   {
+    "w": "chest",
+    "m": "가슴"
+   },
+   {
+    "w": "flow",
+    "m": "흐르다"
+   },
+   {
+    "w": "final",
+    "m": "마지막의"
+   },
+   {
+    "w": "bar",
+    "m": "(악보의) 마디"
+   },
+   {
+    "w": "finger",
+    "m": "손가락"
+   },
+   {
+    "w": "tremble",
+    "m": "떨다"
+   },
+   {
+    "w": "lower",
+    "m": "내리다"
+   },
+   {
+    "w": "breath",
+    "m": "숨"
+   },
+   {
+    "w": "hold",
+    "m": "참다, 잡고 있다"
+   },
+   {
+    "w": "bright",
+    "m": "밝은"
+   },
+   {
+    "w": "hallway",
+    "m": "복도"
+   },
+   {
+    "w": "feather",
+    "m": "깃털"
+   },
+   {
+    "w": "light",
+    "m": "가벼운"
+   },
+   {
+    "w": "seem",
+    "m": "~인 것 같다"
+   },
+   {
+    "w": "slowly",
+    "m": "서서히"
+   },
+   {
+    "w": "smile",
+    "m": "미소 짓다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so + 형용사/부사 + that ~ (결과)",
+    "sentence": "my hands were shaking so badly that I worried I would drop my bow",
+    "explain": "so badly that ~은 '너무 심하게 ~해서 …하다'라는 결과 구문이다. that절 안의 worried 뒤에는 접속사 that이 생략되어 I would drop my bow가 목적어 절이 된다.",
+    "ex": "The movie was so long that I fell asleep.",
+    "exKo": "그 영화는 너무 길어서 나는 잠이 들었다."
+   },
+   {
+    "point": "관계대명사 which (계속적 용법)",
+    "sentence": "another student walked out smiling, which only made my heart pound faster",
+    "explain": "콤마 뒤 which는 앞 절 전체의 내용을 받는다. make + 목적어 + 동사원형 구문이라 my heart 뒤에 동사원형 pound가 온다.",
+    "ex": "She won the prize, which made her family proud.",
+    "exKo": "그녀는 상을 받았고, 이는 가족을 자랑스럽게 했다."
+   },
+   {
+    "point": "as if to V",
+    "sentence": "Ms. Park nodded gently, as if to tell me to keep going",
+    "explain": "as if to V는 '마치 V하려는 듯이'라는 뜻이다. tell A to V(A에게 V하라고 말하다)가 이어져 '계속하라고 말하려는 듯'으로 해석한다.",
+    "ex": "He waved his hand as if to say goodbye.",
+    "exKo": "그는 작별 인사를 하려는 듯 손을 흔들었다."
+   },
+   {
+    "point": "목적격 관계대명사의 생략",
+    "sentence": "I let out a long breath I had been holding for weeks",
+    "explain": "a long breath 뒤에 목적격 관계대명사 that/which가 생략되어 있다. I had been holding은 과거완료진행형으로, 숨을 내쉬기 이전부터 계속 참고 있었음을 나타낸다.",
+    "ex": "This is the book I have wanted to read.",
+    "exKo": "이것이 내가 읽고 싶었던 책이다."
+   },
+   {
+    "point": "분사구문",
+    "sentence": "Walking out into the bright hallway, I felt as light as a feather.",
+    "explain": "Walking out ~은 '걸어 나오면서'의 뜻으로, 주절의 주어 I와 같아서 접속사와 주어를 생략한 분사구문이다. as light as a feather는 원급 비교 as ~ as 구문이다.",
+    "ex": "Walking home, I listened to my favorite song.",
+    "exKo": "집으로 걸어가면서 나는 좋아하는 노래를 들었다."
+   }
+  ],
+  "question": {
+   "type": "심경 변화",
+   "prompt": "다음 글에 드러난 'I'(또는 인물)의 심경 변화로 가장 적절한 것은?",
+   "choices": [
+    "bored → curious",
+    "angry → ashamed",
+    "nervous → relieved",
+    "excited → disappointed",
+    "lonely → grateful"
+   ],
+   "answer": 2,
+   "explain": "오디션 전에는 손이 떨리고 심장이 뛰며 다리가 무거운 긴장(nervous) 상태였다. 선생님의 끄덕임 이후 압박감이 사라지고 연주를 마친 뒤 숨을 내쉬며 가볍게 느꼈으므로 안도(relieved)로 바뀐다. ④ 흥분 → 실망은 마지막 장면과 반대이고, 나머지는 글에 근거가 없다."
+  },
+  "writing": [
+   {
+    "ko": "그 영화는 너무 길어서 나는 잠이 들었다.",
+    "hint": "so ~ that ...",
+    "answer": "The movie was so long that I fell asleep.",
+    "long": false
+   },
+   {
+    "ko": "그는 작별 인사를 하려는 듯 손을 흔들었다.",
+    "hint": "as if to V",
+    "answer": "He waved his hand as if to say goodbye.",
+    "long": false
+   },
+   {
+    "ko": "집으로 걸어가면서 나는 음악을 들었다.",
+    "hint": "분사구문",
+    "answer": "Walking home, I listened to music.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 며칠 동안 연습해 온 노래를 불렀고, 이는 관객을 감동시켰다.",
+    "hint": "주어 + 동사 + 목적어 + 관계절(생략) / , which ~",
+    "answer": "She sang the song she had practiced for days, which moved the audience.",
+    "long": true
+   },
+   {
+    "ko": "비가 너무 심하게 와서 우리는 계속 기다리면서 버스가 오기를 바랐다.",
+    "hint": "so ~ that ... / keep -ing / 분사구문",
+    "answer": "It rained so hard that we kept waiting, hoping that the bus would come soon.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Even so, as I waited outside the music room, my hands were shaking so badly that I worried I would drop my bow.",
+    "chunks": [
+     {
+      "en": "Even so,",
+      "ko": "그런데도"
+     },
+     {
+      "en": "as I waited outside the music room,",
+      "ko": "내가 음악실 밖에서 기다리는 동안"
+     },
+     {
+      "en": "my hands were shaking",
+      "ko": "내 손은 떨리고 있었다"
+     },
+     {
+      "en": "so badly",
+      "ko": "너무 심하게"
+     },
+     {
+      "en": "that I worried",
+      "ko": "그래서 나는 걱정했다"
+     },
+     {
+      "en": "I would drop my bow.",
+      "ko": "활을 떨어뜨릴까 봐"
+     }
+    ],
+    "core": "주어 my hands / 동사 were shaking (so ~ that절: 주어 I / 동사 worried / 목적어 절 I would drop my bow)",
+    "tip": "so badly that에서 '너무 ~해서 …'로 끊고, worried 뒤에는 생략된 that으로 명사절이 이어진다고 보면 된다."
+   },
+   {
+    "en": "When I lowered my bow, the teachers smiled, and I let out a long breath I had been holding for weeks.",
+    "chunks": [
+     {
+      "en": "When I lowered my bow,",
+      "ko": "내가 활을 내리자"
+     },
+     {
+      "en": "the teachers smiled,",
+      "ko": "선생님들은 미소를 지었다"
+     },
+     {
+      "en": "and I let out",
+      "ko": "그리고 나는 내쉬었다"
+     },
+     {
+      "en": "a long breath",
+      "ko": "긴 숨을"
+     },
+     {
+      "en": "I had been holding",
+      "ko": "내가 참아 오고 있던"
+     },
+     {
+      "en": "for weeks.",
+      "ko": "몇 주 동안"
+     }
+    ],
+    "core": "주어 the teachers / 동사 smiled; 주어 I / 동사 let out / 목적어 a long breath (관계절: I had been holding)",
+    "tip": "and로 두 절을 나누고, a long breath 뒤의 I had been holding은 생략된 목적격 관계대명사절로 breath를 꾸민다."
+   }
+  ],
+  "level": "고2",
+  "category": "일화·수필",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-22"
+ },
+ {
+  "title": "The Night Before the Test",
+  "passage": [
+   "For many years, students who stayed up all night before an examination were praised for their dedication, as though the number of hours spent awake were a direct measure of how much a person could learn. Yet research on sleep, which has accumulated steadily over the past few decades, suggests that this familiar habit may work against the very goal it is meant to serve.",
+   "(A) This helps explain why a student who sacrifices sleep to review extra material may remember less the next day than one who studies and then rests, because the information was never given time to settle. In one well-known experiment, volunteers who slept after memorizing word pairs recalled substantially more of them than those who stayed awake for the same period.",
+   "(B) This does not mean, however, that effort is unimportant; it means that learning is not something that happens only at a desk but also something that unfolds during the quiet hours when we appear to be doing nothing. Treating sleep as an essential part of the study plan, rather than as a luxury to be traded away, is therefore among the most practical decisions a serious student can make.",
+   "(C) The reason lies in what the brain does during the hours after learning, when newly formed memories, which are still fragile and easily disrupted, are gradually transferred to more stable storage. This process, known as consolidation, is most active during deep sleep, a stage in which the brain replays the day's experiences and strengthens the connections that matter most."
+  ],
+  "translation": [
+   "수년 동안, 시험 전날 밤을 새운 학생들은 깨어 있는 시간의 길이가 한 사람이 얼마나 많이 배울 수 있는지를 직접 보여 주는 척도라도 되는 양 그 헌신을 칭찬받았다. 그러나 지난 수십 년에 걸쳐 꾸준히 축적되어 온 수면 연구는 이 익숙한 습관이 오히려 그것이 이루려는 바로 그 목표에 반하여 작용할 수 있음을 시사한다.",
+   "(A) 이는 수면을 희생하며 추가 자료를 복습한 학생이 같은 내용을 공부한 뒤 쉰 학생보다 다음 날 더 적게 기억할 수 있는 이유를 설명해 주는데, 그 정보가 자리 잡는 데 필요한 시간을 결코 얻지 못했기 때문이다. 한 유명한 실험에서, 단어 쌍을 외운 뒤 잠을 잔 참가자들은 같은 시간 동안 깨어 있던 참가자들보다 훨씬 더 많이 기억해 냈다.",
+   "(B) 그러나 이것이 노력이 중요하지 않다는 뜻은 아니다. 학습은 책상에 앉아 있는 동안에만 일어나는 것이 아니라, 우리가 아무것도 하지 않는 것처럼 보이는 고요한 시간에도 펼쳐지는 것이라는 뜻이다. 따라서 수면을 포기해도 되는 사치가 아니라 학습 계획의 필수적인 부분으로 대하는 것은 진지한 학생이 내릴 수 있는 가장 실용적인 결정 중 하나이다.",
+   "(C) 그 이유는 학습 후 몇 시간 동안 뇌가 하는 일에 있는데, 이때 새로 형성되어 아직 약하고 쉽게 방해받는 기억이 점차 더 안정적인 저장 공간으로 옮겨진다. 공고화라고 알려진 이 과정은 깊은 잠을 자는 동안 가장 활발한데, 이 단계에서 뇌는 하루의 경험을 되풀이하여 재생하고 가장 중요한 연결을 강화한다."
+  ],
+  "vocab": [
+   {
+    "w": "accumulate",
+    "m": "축적하다",
+    "adv": true,
+    "form": "accumulated",
+    "ex": "Dust began to accumulate on the old shelf.",
+    "exKo": "낡은 선반에 먼지가 쌓이기 시작했다."
+   },
+   {
+    "w": "disrupt",
+    "m": "방해하다, 지장을 주다",
+    "adv": true,
+    "form": "disrupted",
+    "ex": "Loud noise can disrupt your sleep at night.",
+    "exKo": "큰 소음은 밤에 수면을 방해할 수 있다."
+   },
+   {
+    "w": "substantially",
+    "m": "상당히, 크게",
+    "adv": true,
+    "form": "substantially",
+    "ex": "Her grades improved substantially this semester.",
+    "exKo": "그녀의 성적이 이번 학기에 크게 향상되었다."
+   },
+   {
+    "w": "consolidation",
+    "m": "공고화, 굳히기",
+    "ex": "Sleep supports the consolidation of what you studied.",
+    "exKo": "수면은 공부한 내용의 공고화를 돕는다."
+   },
+   {
+    "w": "sacrifice",
+    "m": "희생하다",
+    "ex": "Don't sacrifice your health for a high score.",
+    "exKo": "높은 점수를 위해 건강을 희생하지 마라."
+   },
+   {
+    "w": "stay up",
+    "m": "밤새 깨어 있다",
+    "ex": "I stayed up late to finish my homework.",
+    "exKo": "나는 숙제를 끝내려고 늦게까지 깨어 있었다."
+   },
+   {
+    "w": "be meant to V",
+    "m": "V하도록 의도되다",
+    "ex": "This app is meant to help you focus.",
+    "exKo": "이 앱은 네가 집중하도록 돕기 위한 것이다."
+   },
+   {
+    "w": "work against ~",
+    "m": "~에 불리하게 작용하다",
+    "ex": "Stress can work against your efforts to learn.",
+    "exKo": "스트레스는 배우려는 노력에 불리하게 작용할 수 있다."
+   },
+   {
+    "w": "lie in ~",
+    "m": "~에 있다",
+    "ex": "The secret of success lies in daily practice.",
+    "exKo": "성공의 비결은 매일의 연습에 있다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~보다는, ~이 아니라",
+    "ex": "I chose tea rather than coffee.",
+    "exKo": "나는 커피보다 차를 골랐다."
+   },
+   {
+    "w": "be known as ~",
+    "m": "~로 알려져 있다",
+    "ex": "This place is known as the quiet library.",
+    "exKo": "이곳은 조용한 도서관으로 알려져 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "stay up",
+    "m": "밤새 깨어 있다"
+   },
+   {
+    "w": "all",
+    "m": "모든"
+   },
+   {
+    "w": "night",
+    "m": "밤"
+   },
+   {
+    "w": "examination",
+    "m": "시험"
+   },
+   {
+    "w": "praise",
+    "m": "칭찬하다"
+   },
+   {
+    "w": "dedication",
+    "m": "헌신"
+   },
+   {
+    "w": "hour",
+    "m": "시간"
+   },
+   {
+    "w": "spend",
+    "m": "보내다"
+   },
+   {
+    "w": "awake",
+    "m": "깨어 있는"
+   },
+   {
+    "w": "direct",
+    "m": "직접적인"
+   },
+   {
+    "w": "measure",
+    "m": "척도"
+   },
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "research",
+    "m": "연구"
+   },
+   {
+    "w": "sleep",
+    "m": "잠, 수면"
+   },
+   {
+    "w": "steadily",
+    "m": "꾸준히"
+   },
+   {
+    "w": "decade",
+    "m": "10년"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "familiar",
+    "m": "익숙한"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "serve",
+    "m": "이루어 주다, 기여하다"
+   },
+   {
+    "w": "sacrifice",
+    "m": "희생하다"
+   },
+   {
+    "w": "review",
+    "m": "복습하다"
+   },
+   {
+    "w": "extra",
+    "m": "추가의"
+   },
+   {
+    "w": "material",
+    "m": "자료"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "rest",
+    "m": "쉬다"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "settle",
+    "m": "자리 잡다"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "volunteer",
+    "m": "참가자"
+   },
+   {
+    "w": "memorize",
+    "m": "외우다"
+   },
+   {
+    "w": "pair",
+    "m": "쌍"
+   },
+   {
+    "w": "recall",
+    "m": "기억해 내다"
+   },
+   {
+    "w": "period",
+    "m": "기간"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "unimportant",
+    "m": "중요하지 않은"
+   },
+   {
+    "w": "desk",
+    "m": "책상"
+   },
+   {
+    "w": "unfold",
+    "m": "펼쳐지다"
+   },
+   {
+    "w": "quiet",
+    "m": "고요한"
+   },
+   {
+    "w": "appear",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "essential",
+    "m": "필수적인"
+   },
+   {
+    "w": "luxury",
+    "m": "사치"
+   },
+   {
+    "w": "trade",
+    "m": "맞바꾸다"
+   },
+   {
+    "w": "practical",
+    "m": "실용적인"
+   },
+   {
+    "w": "decision",
+    "m": "결정"
+   },
+   {
+    "w": "serious",
+    "m": "진지한"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "brain",
+    "m": "뇌"
+   },
+   {
+    "w": "form",
+    "m": "형성하다"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "stable",
+    "m": "안정적인"
+   },
+   {
+    "w": "storage",
+    "m": "저장 공간"
+   },
+   {
+    "w": "transfer",
+    "m": "옮기다"
+   },
+   {
+    "w": "process",
+    "m": "과정"
+   },
+   {
+    "w": "deep",
+    "m": "깊은"
+   },
+   {
+    "w": "stage",
+    "m": "단계"
+   },
+   {
+    "w": "replay",
+    "m": "재생하다"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "strengthen",
+    "m": "강화하다"
+   },
+   {
+    "w": "connection",
+    "m": "연결"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   },
+   {
+    "w": "easily",
+    "m": "쉽게"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as though + 가정법 과거",
+    "sentence": "as though the number of hours spent awake were a direct measure of how much a person could learn",
+    "explain": "as though는 '마치 ~인 것처럼'으로 사실과 다른 상황을 나타내며, 이때 동사는 were처럼 가정법 과거형을 쓴다. 안의 how much a person could learn은 전치사 of의 목적어인 의문사절이다.",
+    "ex": "He talks as though he were a famous singer.",
+    "exKo": "그는 마치 유명한 가수인 것처럼 말한다."
+   },
+   {
+    "point": "주어와 동사 사이의 관계절 삽입",
+    "sentence": "research on sleep, which has accumulated steadily over the past few decades, suggests that this familiar habit may work against the very goal",
+    "explain": "주어 research on sleep과 동사 suggests 사이에 계속적 용법의 관계절 which ~ decades가 끼어 있다. 삽입된 절을 괄호로 묶으면 '연구는 ~을 시사한다'는 뼈대가 보인다.",
+    "ex": "My uncle, who lives in Busan, runs a small cafe.",
+    "exKo": "부산에 사는 삼촌은 작은 카페를 운영한다."
+   },
+   {
+    "point": "what절 (명사절) + 전치사의 목적어",
+    "sentence": "The reason lies in what the brain does during the hours after learning",
+    "explain": "what the brain does는 '뇌가 하는 일'이라는 명사절로 전치사 in의 목적어 역할을 한다. what은 선행사를 포함한 관계대명사이다.",
+    "ex": "Her success depends on what she does every day.",
+    "exKo": "그녀의 성공은 그녀가 매일 하는 일에 달려 있다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "learning is not something that happens only while we are sitting at a desk but also something that unfolds during the quiet hours",
+    "explain": "not only A but also B 형태로 A와 B(둘 다 something that ~)가 병렬을 이룬다. 두 관계절이 각각 something을 꾸미는 점에 유의한다.",
+    "ex": "Reading is not only fun but also useful.",
+    "exKo": "독서는 재미있을 뿐만 아니라 유용하기도 하다."
+   },
+   {
+    "point": "동격과 분사 (known as ~)",
+    "sentence": "This process, known as consolidation, is most active during deep sleep, a stage in which the brain replays the day's experiences",
+    "explain": "known as consolidation은 This process를 꾸미는 과거분사구이고, a stage는 deep sleep의 동격이다. in which는 '전치사 + 관계대명사'로 a stage를 꾸미는 관계절을 이끈다.",
+    "ex": "The festival, known as Chuseok, is held in autumn.",
+    "exKo": "추석으로 알려진 그 명절은 가을에 열린다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 3,
+   "explain": "주어진 글 마지막에서 수면 연구가 밤샘 습관이 목표에 반한다고 했으므로 그 이유(The reason)를 설명하는 (C)가 먼저 온다. (C)의 공고화 과정을 This로 받아 결과와 실험 사례를 드는 (A)가 이어지고, 마지막으로 however로 오해를 정리하고 결론을 내리는 (B)가 온다. (A)는 This가 (C)를 가리키므로 (C) 앞에 올 수 없다."
+  },
+  "writing": [
+   {
+    "ko": "그는 마치 그 일을 이미 아는 것처럼 말한다.",
+    "hint": "as though + 가정법 과거",
+    "answer": "He talks as though he knew everything about it.",
+    "long": false
+   },
+   {
+    "ko": "나의 사촌은 서울에 사는데 의사이다.",
+    "hint": "관계절 삽입 (, who ~,)",
+    "answer": "My cousin, who lives in Seoul, is a doctor.",
+    "long": false
+   },
+   {
+    "ko": "그 문제의 답은 네가 지금 하는 일에 달려 있다.",
+    "hint": "what절 + 전치사",
+    "answer": "The answer depends on what you do now.",
+    "long": false
+   },
+   {
+    "ko": "학교에서 배우는 것은 지식일 뿐만 아니라 다른 사람과 함께 사는 법이기도 하다.",
+    "hint": "not only A but also B / 관계절",
+    "answer": "What we learn at school is not only knowledge but also how to live with other people.",
+    "long": true
+   },
+   {
+    "ko": "깊은 잠으로 알려진 단계에서 뇌는 낮에 경험한 것들을 정리하고 가장 중요한 기억을 강화한다.",
+    "hint": "주어, known as ~, 동사 / 동격 a stage in which ~",
+    "answer": "The brain, in a stage known as deep sleep, organizes what it experienced during the day and strengthens the most important memories.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "For many years, students who stayed up all night before an examination were praised for their dedication, as though the number of hours spent awake were a direct measure of how much a person could learn.",
+    "chunks": [
+     {
+      "en": "For many years,",
+      "ko": "수년 동안"
+     },
+     {
+      "en": "students who stayed up all night before an examination",
+      "ko": "시험 전날 밤을 샌 학생들은"
+     },
+     {
+      "en": "were praised for their dedication,",
+      "ko": "그 헌신으로 칭찬받았다"
+     },
+     {
+      "en": "as though the number of hours spent awake",
+      "ko": "마치 깨어 있던 시간의 수가 ~인 양"
+     },
+     {
+      "en": "were a direct measure",
+      "ko": "직접적인 척도인 것처럼"
+     },
+     {
+      "en": "of how much a person could learn.",
+      "ko": "한 사람이 얼마나 많이 배울 수 있는지의"
+     }
+    ],
+    "core": "주어 students / 동사 were praised (as though절: 주어 the number of hours / 동사 were / 보어 a direct measure)",
+    "tip": "주어 students에 붙은 관계절 who ~ examination을 괄호로 묶고, as though부터는 '마치 ~인 양'으로 새 절로 끊어 읽는다."
+   },
+   {
+    "en": "This helps explain why a student who sacrifices sleep to review extra material may remember less the next day than one who studies and then rests, because the information was never given time to settle.",
+    "chunks": [
+     {
+      "en": "This helps explain why",
+      "ko": "이것은 ~인 이유를 설명하는 데 도움이 된다"
+     },
+     {
+      "en": "a student who sacrifices sleep to review extra material",
+      "ko": "추가 자료를 복습하려고 잠을 희생하는 학생이"
+     },
+     {
+      "en": "may remember less the next day",
+      "ko": "다음 날 더 적게 기억할 수 있는"
+     },
+     {
+      "en": "than one who studies and then rests,",
+      "ko": "공부한 뒤 쉬는 학생보다"
+     },
+     {
+      "en": "because the information was never given time to settle.",
+      "ko": "정보가 자리 잡을 시간을 결코 얻지 못했기 때문에"
+     }
+    ],
+    "core": "주어 This / 동사 helps explain / 목적어 why절(주어 a student / 동사 may remember) + because절",
+    "tip": "why절 안의 주어 a student 뒤 관계절을 괄호로 묶고, than one은 one = a student로 읽는다. because는 이유를 덧붙이는 절이다."
+   },
+   {
+    "en": "This does not mean, however, that effort is unimportant; it means that learning is not something that happens only at a desk but also something that unfolds during the quiet hours when we appear to be doing nothing.",
+    "chunks": [
+     {
+      "en": "This does not mean, however, that effort is unimportant;",
+      "ko": "그러나 이것이 노력이 중요하지 않다는 뜻은 아니다"
+     },
+     {
+      "en": "it means that learning is not something",
+      "ko": "그것은 학습이 ~이 아니라는 뜻이다"
+     },
+     {
+      "en": "that happens only at a desk",
+      "ko": "책상에서만 일어나는"
+     },
+     {
+      "en": "but also something",
+      "ko": "~일 뿐만 아니라 ~이기도 하다"
+     },
+     {
+      "en": "that unfolds during the quiet hours",
+      "ko": "고요한 시간에 펼쳐지는"
+     },
+     {
+      "en": "when we appear to be doing nothing.",
+      "ko": "우리가 아무것도 하지 않는 것처럼 보이는"
+     }
+    ],
+    "core": "주어 This / 동사 does not mean / 목적어 that절; 주어 it / 동사 means / 목적어 that learning is not something ~ but also something ~",
+    "tip": "세미콜론을 기준으로 두 문장으로 나누고, not ~ but also ~로 병렬된 두 something을 각각 that절이 꾸민다고 읽는다."
+   },
+   {
+    "en": "The reason lies in what the brain does during the hours after learning, when newly formed memories, which are still fragile and easily disrupted, are gradually transferred to more stable storage.",
+    "chunks": [
+     {
+      "en": "The reason lies in what the brain does",
+      "ko": "그 이유는 뇌가 하는 일에 있다"
+     },
+     {
+      "en": "during the hours after learning,",
+      "ko": "학습 후 몇 시간 동안"
+     },
+     {
+      "en": "when newly formed memories,",
+      "ko": "그때 새로 형성된 기억이"
+     },
+     {
+      "en": "which are still fragile and easily disrupted,",
+      "ko": "아직 약하고 쉽게 방해받는"
+     },
+     {
+      "en": "are gradually transferred",
+      "ko": "점차 옮겨진다"
+     },
+     {
+      "en": "to more stable storage.",
+      "ko": "더 안정적인 저장 공간으로"
+     }
+    ],
+    "core": "주어 The reason / 동사 lies in / 목적어 what절; 주어 memories / 동사 are transferred",
+    "tip": "in 뒤 what절이 전치사의 목적어이고, when 이하는 hours를 꾸미는 관계부사절이다. memories와 동사 사이의 which절을 괄호로 묶는다."
+   }
+  ],
+  "level": "고3",
+  "category": "스포츠·건강",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-22"
  }
 ];
