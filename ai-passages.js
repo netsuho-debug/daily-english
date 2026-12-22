@@ -23469,5 +23469,1805 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-22"
+ },
+ {
+  "title": "Painting the Light, Not the Object",
+  "passage": [
+   "Before the 1860s, European painters worked mostly inside studios, arranging models carefully so that every shadow and color would follow the rules that teachers had handed down for generations.",
+   "( ① ) When young French artists began carrying their canvases outdoors, however, they soon noticed that a field or a river never looks the same for more than a few minutes, because the light keeps shifting.",
+   "( ② ) Since what they saw was changing faster than they could copy it, these painters concluded that an object does not own one fixed color, and that painting it as permanent would mean painting what they had never seen.",
+   "( ③ ) Critics who were used to smooth, polished surfaces mocked the results as unfinished sketches, and one reviewer, borrowing the title of a Monet painting, called the whole group Impressionists as a joke.",
+   "( ④ ) Yet the name, which was meant as an insult, was soon accepted by the artists themselves, because it described what they valued: not the object itself but the experience of seeing it.",
+   "( ⑤ ) What began as an argument about brushstrokes thus changed how we understand art, since it suggested that a painting can be not a window onto a fixed world but a record of a living moment."
+  ],
+  "translation": [
+   "1860년대 이전에 유럽의 화가들은 주로 실내 작업실에서 작업하며, 모든 그림자와 색이 스승들이 여러 세대에 걸쳐 전해 내려온 규칙을 따르도록 모델을 신중하게 배치했다.",
+   "그러나 젊은 프랑스 화가들이 캔버스를 야외로 가지고 나가기 시작하자, 그들은 들판이나 강이 빛이 계속 변하기 때문에 몇 분 이상 같은 모습으로 보이지 않는다는 것을 곧 알아차렸다.",
+   "눈에 보이는 것이 베껴 그릴 수 있는 속도보다 더 빨리 변했으므로, 이 화가들은 사물이 하나의 고정된 색을 갖고 있지 않으며, 사물을 영구적인 것으로 그리는 것은 자신들이 결코 본 적 없는 것을 그리는 셈이 될 것이라고 결론지었다.",
+   "[대신에 그들은 장면이 눈에 남기는 순간적인 인상을 기록하려 했고, 순수한 색의 빠른 붓질을 나란히 놓아 보는 사람의 시각이 그것들을 섞도록 했다.] 매끄럽고 윤이 나는 표면에 익숙했던 비평가들은 그 결과물을 미완성 스케치라며 조롱했고, 한 평론가는 모네 그림의 제목을 빌려 와 농담 삼아 그 집단 전체를 인상주의자라고 불렀다.",
+   "하지만 모욕의 의미로 붙여진 그 이름은 곧 화가들 스스로에게 받아들여졌는데, 그것이 그들이 소중히 여긴 것, 즉 대상 자체가 아니라 그것을 보는 경험을 정확히 설명했기 때문이다.",
+   "붓질을 둘러싼 논쟁으로 시작된 것은 이렇게 해서 우리가 예술을 이해하는 방식을 바꾸었는데, 그림이 고정된 세계로 난 창이 아니라 살아 있는 한순간의 기록일 수 있음을 시사했기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "fleeting",
+    "m": "순식간의, 덧없는",
+    "adv": true,
+    "form": "fleeting",
+    "ex": "We caught a fleeting glimpse of the train.",
+    "exKo": "우리는 기차를 얼핏 잠깐 보았다."
+   },
+   {
+    "w": "permanent",
+    "m": "영구적인",
+    "adv": true,
+    "form": "permanent",
+    "ex": "A permanent marker will not wash off easily.",
+    "exKo": "유성 마커는 쉽게 지워지지 않는다."
+   },
+   {
+    "w": "mock",
+    "m": "조롱하다",
+    "adv": true,
+    "form": "mocked",
+    "ex": "Some kids mocked his old bike.",
+    "exKo": "몇몇 아이들이 그의 낡은 자전거를 놀렸다."
+   },
+   {
+    "w": "hand down ~",
+    "m": "~을 전해 주다, 물려주다",
+    "ex": "My uncle handed down his guitar to me.",
+    "exKo": "삼촌은 내게 기타를 물려주었다."
+   },
+   {
+    "w": "be used to ~",
+    "m": "~에 익숙하다",
+    "ex": "I am used to waking up early.",
+    "exKo": "나는 일찍 일어나는 데 익숙하다."
+   },
+   {
+    "w": "side by side",
+    "m": "나란히",
+    "ex": "The two friends walked side by side.",
+    "exKo": "두 친구는 나란히 걸었다."
+   },
+   {
+    "w": "keep -ing",
+    "m": "계속 ~하다",
+    "ex": "The phone keeps ringing during class.",
+    "exKo": "수업 중에 전화가 계속 울린다."
+   },
+   {
+    "w": "as a joke",
+    "m": "농담으로",
+    "ex": "He said it only as a joke.",
+    "exKo": "그는 그것을 단지 농담으로 말했다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "I want not money but time.",
+    "exKo": "나는 돈이 아니라 시간을 원한다."
+   },
+   {
+    "w": "so that ~",
+    "m": "~하도록, ~하기 위해",
+    "ex": "Speak slowly so that everyone can follow.",
+    "exKo": "모두가 따라올 수 있도록 천천히 말해라."
+   },
+   {
+    "w": "insult",
+    "m": "모욕, 모욕하다",
+    "ex": "Calling him lazy was an insult.",
+    "exKo": "그를 게으르다고 부른 것은 모욕이었다."
+   },
+   {
+    "w": "blend",
+    "m": "섞다, 어우러지다",
+    "ex": "Blend the paint until it looks smooth.",
+    "exKo": "물감이 매끄러워질 때까지 섞어라."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "painter",
+    "m": "화가"
+   },
+   {
+    "w": "studio",
+    "m": "작업실"
+   },
+   {
+    "w": "arrange",
+    "m": "배열하다"
+   },
+   {
+    "w": "model",
+    "m": "모델"
+   },
+   {
+    "w": "carefully",
+    "m": "신중하게"
+   },
+   {
+    "w": "shadow",
+    "m": "그림자"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "rule",
+    "m": "규칙"
+   },
+   {
+    "w": "teacher",
+    "m": "스승"
+   },
+   {
+    "w": "generation",
+    "m": "세대"
+   },
+   {
+    "w": "young",
+    "m": "젊은"
+   },
+   {
+    "w": "artist",
+    "m": "예술가"
+   },
+   {
+    "w": "canvas",
+    "m": "캔버스"
+   },
+   {
+    "w": "outdoors",
+    "m": "야외로"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "field",
+    "m": "들판"
+   },
+   {
+    "w": "river",
+    "m": "강"
+   },
+   {
+    "w": "light",
+    "m": "빛"
+   },
+   {
+    "w": "shift",
+    "m": "바뀌다"
+   },
+   {
+    "w": "copy",
+    "m": "베끼다"
+   },
+   {
+    "w": "conclude",
+    "m": "결론짓다"
+   },
+   {
+    "w": "object",
+    "m": "사물"
+   },
+   {
+    "w": "own",
+    "m": "가지고"
+   },
+   {
+    "w": "있다"
+   },
+   {
+    "w": "fixed",
+    "m": "고정된"
+   },
+   {
+    "w": "color",
+    "m": "색"
+   },
+   {
+    "w": "paint",
+    "m": "그리다"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "record",
+    "m": "기록하다"
+   },
+   {
+    "w": "impression",
+    "m": "인상"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "stroke",
+    "m": "붓질"
+   },
+   {
+    "w": "pure",
+    "m": "순수한"
+   },
+   {
+    "w": "viewer",
+    "m": "보는"
+   },
+   {
+    "w": "사람"
+   },
+   {
+    "w": "vision",
+    "m": "시각"
+   },
+   {
+    "w": "critic",
+    "m": "비평가"
+   },
+   {
+    "w": "smooth",
+    "m": "매끄러운"
+   },
+   {
+    "w": "polished",
+    "m": "윤이"
+   },
+   {
+    "w": "나는"
+   },
+   {
+    "w": "surface",
+    "m": "표면"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "unfinished",
+    "m": "미완성의"
+   },
+   {
+    "w": "sketch",
+    "m": "스케치"
+   },
+   {
+    "w": "reviewer",
+    "m": "평론가"
+   },
+   {
+    "w": "title",
+    "m": "제목"
+   },
+   {
+    "w": "group",
+    "m": "집단"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "value",
+    "m": "소중히"
+   },
+   {
+    "w": "여기다"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "argument",
+    "m": "논쟁"
+   },
+   {
+    "w": "brushstroke",
+    "m": "붓질"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "window",
+    "m": "창"
+   },
+   {
+    "w": "world",
+    "m": "세계"
+   },
+   {
+    "w": "living",
+    "m": "살아"
+   },
+   {
+    "w": "있는"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "european",
+    "m": "유럽의"
+   },
+   {
+    "w": "mostly",
+    "m": "주로"
+   },
+   {
+    "w": "french",
+    "m": "프랑스의"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "so that 목적 부사절",
+    "sentence": "arranging models carefully so that every shadow and color would follow the rules",
+    "explain": "so that ~은 '~하도록'이라는 목적의 부사절입니다. 뒤에 would 같은 조동사가 오고, 앞 동작의 목적을 나타냅니다.",
+    "ex": "She left early so that she could catch the bus.",
+    "exKo": "그녀는 버스를 탈 수 있도록 일찍 떠났다."
+   },
+   {
+    "point": "관계대명사 that + 과거완료",
+    "sentence": "the rules that teachers had handed down for generations",
+    "explain": "that teachers had handed down은 the rules를 꾸미는 관계절입니다. 전해 준 시점이 would follow보다 앞서므로 과거완료(had p.p.)를 썼습니다.",
+    "ex": "I lost the pen that my aunt had given me.",
+    "exKo": "나는 이모가 내게 주었던 펜을 잃어버렸다."
+   },
+   {
+    "point": "문장 삽입 단서: Instead + they",
+    "sentence": "Instead, they tried to record the fleeting impression",
+    "explain": "Instead는 바로 앞 문장에 '~하지 않았다'는 부정 내용이 있어야 자연스럽습니다. 앞에서 '사물을 고정된 색으로 그리지 않겠다'고 한 뒤에 '대신 순간의 인상을 기록하려 했다'가 이어집니다.",
+    "ex": "He did not call; instead, he sent a text.",
+    "exKo": "그는 전화하지 않고 대신 문자를 보냈다."
+   },
+   {
+    "point": "관계대명사 계속적 용법 which",
+    "sentence": "the name, which was meant as an insult, was soon accepted",
+    "explain": "콤마 사이의 which절은 the name에 대한 추가 설명으로, 삽입된 구조입니다. 주어(the name)와 동사(was accepted)를 먼저 잡고 삽입절을 괄호로 묶으세요.",
+    "ex": "The song, which I love, was played twice.",
+    "exKo": "내가 좋아하는 그 노래는 두 번 연주되었다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "not the object itself but the experience of seeing it",
+    "explain": "not A but B는 'A가 아니라 B'입니다. A(the object itself)와 B(the experience of seeing it)가 같은 명사구로 대등하게 이어집니다.",
+    "ex": "Success comes not from luck but from effort.",
+    "exKo": "성공은 운이 아니라 노력에서 온다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "Instead, they tried to record the fleeting impression that a scene made on their eyes, placing quick strokes of pure color side by side and letting the viewer's vision blend them.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 2,
+   "explain": "주어진 문장의 Instead는 앞 문장에 '사물을 고정된 색으로 그리지 않는다'는 부정 내용이 있어야 자연스럽고, 뒤 문장의 the results(그 결과물)가 주어진 문장에서 말한 순간의 인상 기록 작품을 가리킵니다. 따라서 ③이 정답입니다. ①은 앞이 작업실 그림이라 they가 야외 화가를 가리킬 수 없고, ②는 앞에 대신할 부정 내용이 없으며, ④·⑤는 the results의 지시 대상이 이미 나와 있어야 하므로 맞지 않습니다."
+  },
+  "writing": [
+   {
+    "ko": "그녀는 내가 들을 수 있도록 천천히 말했다.",
+    "hint": "so that ~ 목적 부사절",
+    "answer": "She spoke slowly so that I could hear her.",
+    "long": false
+   },
+   {
+    "ko": "그는 마치 모든 것을 아는 것처럼 말한다.",
+    "hint": "not A but B 아님 — 대신 as if + 과거형",
+    "answer": "He talks as if he knew everything.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 이기는 것이 아니라 즐기는 것이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What matters is not winning but enjoying the game.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 빌린 책은 작가가 젊었을 때 쓴 이야기들을 담고 있는데, 그 이야기들은 나를 놀라게 했다.",
+    "hint": "주어 + 관계절 / 동사 / , which ~",
+    "answer": "The book that I borrowed yesterday contains stories that the writer wrote when he was young, which surprised me.",
+    "long": true
+   },
+   {
+    "ko": "학생들은 시험이 어려울 것이라고 생각했기 때문에, 시험 결과가 좋다는 것을 알았을 때 놀랐다.",
+    "hint": "because절 / when절 / 명사절 that",
+    "answer": "Because the students thought that the test would be difficult, they were surprised when they found that the results were good.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "( ① ) When young French artists began carrying their canvases outdoors, however, they soon noticed that a field or a river never looks the same for more than a few minutes, because the light keeps shifting.",
+    "chunks": [
+     {
+      "en": "( ① ) When young French artists began carrying their canvases outdoors, however,",
+      "ko": "젊은 프랑스 화가들이 캔버스를 야외로 가지고 나가기 시작했을 때,"
+     },
+     {
+      "en": "they soon noticed",
+      "ko": "그들은 곧 알아차렸다"
+     },
+     {
+      "en": "that a field or a river never looks the same",
+      "ko": "들판이나 강이 결코 같은 모습으로 보이지 않는다는 것을"
+     },
+     {
+      "en": "for more than a few minutes,",
+      "ko": "몇 분 이상 동안,"
+     },
+     {
+      "en": "because the light keeps shifting.",
+      "ko": "빛이 계속 바뀌기 때문에."
+     }
+    ],
+    "core": "주어 they / 동사 noticed / 목적어 that절(a field or a river never looks the same) / because절 이유",
+    "tip": "When절을 먼저 괄호로 묶고 주절 they noticed부터 읽으세요. that절 안에도 because절이 붙으니 끊어서 이해하세요."
+   },
+   {
+    "en": "( ② ) Since what they saw was changing faster than they could copy it, these painters concluded that an object does not own one fixed color, and that painting it as permanent would mean painting what they had never seen.",
+    "chunks": [
+     {
+      "en": "( ② ) Since what they saw was changing faster than they could copy it,",
+      "ko": "그들이 본 것이 베낄 수 있는 속도보다 더 빨리 변하고 있었으므로,"
+     },
+     {
+      "en": "these painters concluded",
+      "ko": "이 화가들은 결론지었다"
+     },
+     {
+      "en": "that an object does not own one fixed color,",
+      "ko": "사물은 하나의 고정된 색을 갖고 있지 않으며,"
+     },
+     {
+      "en": "and that painting it as permanent",
+      "ko": "그리고 그것을 영구적인 것으로 그리는 것은"
+     },
+     {
+      "en": "would mean painting",
+      "ko": "~을 그리는 셈이 될 것이라고"
+     },
+     {
+      "en": "what they had never seen.",
+      "ko": "자신들이 결코 본 적 없는 것을."
+     }
+    ],
+    "core": "주어 these painters / 동사 concluded / 목적어 that절 두 개(A, and that B)",
+    "tip": "and that이 두 번째 that절을 이끕니다. Since절 안의 what은 '~하는 것'으로 읽고, 마지막 what절은 painting의 목적어입니다."
+   },
+   {
+    "en": "( ③ ) Critics who were used to smooth, polished surfaces mocked the results as unfinished sketches, and one reviewer, borrowing the title of a Monet painting, called the whole group Impressionists as a joke.",
+    "chunks": [
+     {
+      "en": "( ③ ) Critics who were used to smooth, polished surfaces",
+      "ko": "매끄럽고 윤이 나는 표면에 익숙했던 비평가들은"
+     },
+     {
+      "en": "mocked the results as unfinished sketches,",
+      "ko": "그 결과물을 미완성 스케치라며 조롱했고,"
+     },
+     {
+      "en": "and one reviewer,",
+      "ko": "한 평론가는"
+     },
+     {
+      "en": "borrowing the title of a Monet painting,",
+      "ko": "모네 그림의 제목을 빌려 와서"
+     },
+     {
+      "en": "called the whole group Impressionists",
+      "ko": "그 집단 전체를 인상주의자라고 불렀다"
+     },
+     {
+      "en": "as a joke.",
+      "ko": "농담으로."
+     }
+    ],
+    "core": "주어 critics (who절이 수식) / 동사 mocked / 목적어 the results // 주어 one reviewer / 동사 called / 목적어 the whole group / 보어 Impressionists",
+    "tip": "주어 critics 뒤의 who절은 괄호로 묶으세요. borrowing ~은 분사구문(동시 동작)으로, 콤마 사이에 끼어 있습니다."
+   },
+   {
+    "en": "( ⑤ ) What began as an argument about brushstrokes thus changed how we understand art, since it suggested that a painting can be not a window onto a fixed world but a record of a living moment.",
+    "chunks": [
+     {
+      "en": "( ⑤ ) What began as an argument about brushstrokes",
+      "ko": "붓질에 관한 논쟁으로 시작된 것은"
+     },
+     {
+      "en": "thus changed",
+      "ko": "이렇게 해서 바꾸었다"
+     },
+     {
+      "en": "how we understand art,",
+      "ko": "우리가 예술을 이해하는 방식을,"
+     },
+     {
+      "en": "since it suggested",
+      "ko": "그것이 시사했기 때문에"
+     },
+     {
+      "en": "that a painting can be",
+      "ko": "그림이 ~일 수 있음을"
+     },
+     {
+      "en": "not a window onto a fixed world",
+      "ko": "고정된 세계로 난 창이 아니라"
+     },
+     {
+      "en": "but a record of a living moment.",
+      "ko": "살아 있는 한순간의 기록"
+     }
+    ],
+    "core": "주어 What began ~ / 동사 changed / 목적어 how절 // since절: it suggested that a painting can be not A but B",
+    "tip": "What절이 문장 전체의 주어입니다. since절 안 that절에서 not A but B 구조를 찾으면 쉽게 읽힙니다."
+   }
+  ],
+  "level": "고1",
+  "category": "예술(음악·미술·영화)",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-23"
+ },
+ {
+  "title": "Answers That Need Checking",
+  "passage": [
+   "Because modern language tools can produce a smooth, confident answer to almost any question within seconds, many students have begun to treat what appears on the screen as if it were a verified fact.",
+   "The problem, however, is that fluency and accuracy are not the same thing, since a system trained to predict likely words has no built-in way of knowing whether the sentence it writes is true.",
+   "Engineers who build these tools openly admit that they sometimes fabricate details, which means that an answer sounding perfectly plausible may still contain an error that only a careful reader would notice.",
+   "This does not suggest that we should reject such technology, for a tool that saves hours of searching can be enormously useful when it is used for what it does well, such as organizing ideas or suggesting new directions.",
+   "What we must refuse to do, however, is hand over our judgment along with our workload, because the habit of accepting answers without checking them gradually erodes the very skills that make checking possible.",
+   "Whenever a claim matters, whether it concerns a historical date or a health warning, we should compare it with at least two reliable sources and ask where the information originally came from.",
+   "In short, the wisest way to benefit from intelligent machines is to treat their answers not as final conclusions but as first drafts that deserve our questions, since a society that stops doubting cannot correct its own mistakes."
+  ],
+  "translation": [
+   "현대의 언어 도구는 거의 모든 질문에 몇 초 만에 매끄럽고 자신감 있는 답을 내놓을 수 있기 때문에, 많은 학생들이 화면에 나타난 것을 마치 검증된 사실인 것처럼 대하기 시작했다.",
+   "그러나 문제는 유창함과 정확성이 같은 것이 아니라는 점인데, 그럴듯한 단어를 예측하도록 훈련된 시스템에는 자신이 쓰는 문장이 사실인지 알 수 있는 내장된 방법이 없기 때문이다.",
+   "이런 도구를 만드는 엔지니어들은 그것이 때때로 세부 사항을 지어낸다는 것을 공개적으로 인정하는데, 이는 완벽하게 그럴듯하게 들리는 답에도 주의 깊은 독자만이 알아챌 오류가 여전히 들어 있을 수 있다는 뜻이다.",
+   "이것이 우리가 그런 기술을 거부해야 한다는 뜻은 아니다. 검색에 드는 몇 시간을 아껴 주는 도구는 아이디어를 정리하거나 새로운 방향을 제안하는 것처럼 그것이 잘하는 일에 쓰일 때 엄청나게 유용할 수 있기 때문이다.",
+   "그러나 우리가 하지 말아야 할 것은 일의 부담과 함께 우리의 판단까지 넘겨주는 것인데, 확인하지 않고 답을 받아들이는 습관은 확인을 가능하게 하는 바로 그 능력을 서서히 약화시키기 때문이다.",
+   "주장이 중요할 때마다, 그것이 역사적 날짜에 관한 것이든 건강 경고에 관한 것이든, 우리는 그것을 믿을 만한 출처 최소 두 곳과 비교하고 그 정보가 원래 어디에서 왔는지 물어야 한다.",
+   "요컨대 지능형 기계의 도움을 받는 가장 현명한 방법은 그 답을 최종 결론이 아니라 우리의 질문을 받을 만한 초안으로 대하는 것인데, 의심하기를 멈춘 사회는 자신의 실수를 바로잡을 수 없기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "plausible",
+    "m": "그럴듯한",
+    "adv": true,
+    "form": "plausible",
+    "ex": "His excuse sounded plausible at first.",
+    "exKo": "그의 변명은 처음에는 그럴듯하게 들렸다."
+   },
+   {
+    "w": "fabricate",
+    "m": "지어내다, 조작하다",
+    "adv": true,
+    "form": "fabricate",
+    "ex": "Never fabricate data in a science report.",
+    "exKo": "과학 보고서에 데이터를 절대 지어내지 마라."
+   },
+   {
+    "w": "erode",
+    "m": "서서히 약화시키다, 침식하다",
+    "adv": true,
+    "form": "erodes",
+    "ex": "Constant doubt can erode your confidence.",
+    "exKo": "끊임없는 의심은 자신감을 서서히 약화시킬 수 있다."
+   },
+   {
+    "w": "treat A as B",
+    "m": "A를 B로 대하다",
+    "ex": "Please treat this as a rule, not advice.",
+    "exKo": "이것을 조언이 아니라 규칙으로 여기세요."
+   },
+   {
+    "w": "as if ~",
+    "m": "마치 ~인 것처럼",
+    "ex": "She smiled as if nothing had happened.",
+    "exKo": "그녀는 아무 일도 없었던 것처럼 웃었다."
+   },
+   {
+    "w": "hand over ~",
+    "m": "~을 넘겨주다",
+    "ex": "Please hand over your phone before the test.",
+    "exKo": "시험 전에 휴대폰을 제출하세요."
+   },
+   {
+    "w": "along with ~",
+    "m": "~와 함께",
+    "ex": "I packed a map along with my snacks.",
+    "exKo": "나는 간식과 함께 지도를 챙겼다."
+   },
+   {
+    "w": "come from ~",
+    "m": "~에서 나오다, 유래하다",
+    "ex": "Where does this word come from?",
+    "exKo": "이 단어는 어디에서 유래했나요?"
+   },
+   {
+    "w": "refuse to V",
+    "m": "~하기를 거부하다",
+    "ex": "He refused to leave without his friend.",
+    "exKo": "그는 친구 없이 떠나기를 거부했다."
+   },
+   {
+    "w": "benefit from ~",
+    "m": "~에서 이익을 얻다",
+    "ex": "Students benefit from regular sleep.",
+    "exKo": "학생들은 규칙적인 수면에서 이익을 얻는다."
+   },
+   {
+    "w": "accuracy",
+    "m": "정확성",
+    "ex": "Speed matters, but accuracy matters more.",
+    "exKo": "속도도 중요하지만 정확성이 더 중요하다."
+   },
+   {
+    "w": "judgment",
+    "m": "판단(력)",
+    "ex": "Use your own judgment when you choose.",
+    "exKo": "선택할 때는 스스로의 판단을 사용해라."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "modern",
+    "m": "현대의"
+   },
+   {
+    "w": "language",
+    "m": "언어"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "produce",
+    "m": "만들어"
+   },
+   {
+    "w": "내",
+    "m": "내다"
+   },
+   {
+    "w": "smooth",
+    "m": "매끄러운"
+   },
+   {
+    "w": "confident",
+    "m": "자신감"
+   },
+   {
+    "w": "있",
+    "m": "있는"
+   },
+   {
+    "w": "answer",
+    "m": "답"
+   },
+   {
+    "w": "question",
+    "m": "질문"
+   },
+   {
+    "w": "second",
+    "m": "초"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "screen",
+    "m": "화면"
+   },
+   {
+    "w": "verified",
+    "m": "검증된"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "fluency",
+    "m": "유창함"
+   },
+   {
+    "w": "system",
+    "m": "시스템"
+   },
+   {
+    "w": "train",
+    "m": "훈련하다"
+   },
+   {
+    "w": "predict",
+    "m": "예측하다"
+   },
+   {
+    "w": "likely",
+    "m": "그럴듯한"
+   },
+   {
+    "w": "built-in",
+    "m": "내장된"
+   },
+   {
+    "w": "sentence",
+    "m": "문장"
+   },
+   {
+    "w": "true",
+    "m": "사실인"
+   },
+   {
+    "w": "engineer",
+    "m": "엔지니어"
+   },
+   {
+    "w": "build",
+    "m": "만들다"
+   },
+   {
+    "w": "openly",
+    "m": "공개적으로"
+   },
+   {
+    "w": "admit",
+    "m": "인정하다"
+   },
+   {
+    "w": "sometimes",
+    "m": "때때로"
+   },
+   {
+    "w": "detail",
+    "m": "세부"
+   },
+   {
+    "w": "사",
+    "m": "사항"
+   },
+   {
+    "w": "mean",
+    "m": "의미하다"
+   },
+   {
+    "w": "perfectly",
+    "m": "완벽하게"
+   },
+   {
+    "w": "contain",
+    "m": "포함하다"
+   },
+   {
+    "w": "error",
+    "m": "오류"
+   },
+   {
+    "w": "careful",
+    "m": "주의"
+   },
+   {
+    "w": "깊",
+    "m": "깊은"
+   },
+   {
+    "w": "notice",
+    "m": "알아채다"
+   },
+   {
+    "w": "suggest",
+    "m": "제안하다"
+   },
+   {
+    "w": "reject",
+    "m": "거부하다"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "save",
+    "m": "아끼다"
+   },
+   {
+    "w": "search",
+    "m": "검색"
+   },
+   {
+    "w": "enormously",
+    "m": "엄청나게"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "organize",
+    "m": "정리하다"
+   },
+   {
+    "w": "direction",
+    "m": "방향"
+   },
+   {
+    "w": "workload",
+    "m": "업무량"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "gradually",
+    "m": "서서히"
+   },
+   {
+    "w": "skill",
+    "m": "능력"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "claim",
+    "m": "주장"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "concern",
+    "m": "~에"
+   },
+   {
+    "w": "관",
+    "m": "관한"
+   },
+   {
+    "w": "것이",
+    "m": "것이다"
+   },
+   {
+    "w": "historical",
+    "m": "역사적인"
+   },
+   {
+    "w": "warning",
+    "m": "경고"
+   },
+   {
+    "w": "compare",
+    "m": "비교하다"
+   },
+   {
+    "w": "reliable",
+    "m": "믿을"
+   },
+   {
+    "w": "만",
+    "m": "만한"
+   },
+   {
+    "w": "source",
+    "m": "출처"
+   },
+   {
+    "w": "information",
+    "m": "정보"
+   },
+   {
+    "w": "originally",
+    "m": "원래"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "intelligent",
+    "m": "지능적인"
+   },
+   {
+    "w": "machine",
+    "m": "기계"
+   },
+   {
+    "w": "conclusion",
+    "m": "결론"
+   },
+   {
+    "w": "draft",
+    "m": "초안"
+   },
+   {
+    "w": "deserve",
+    "m": "~할"
+   },
+   {
+    "w": "만하",
+    "m": "만하다"
+   },
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "doubt",
+    "m": "의심하다"
+   },
+   {
+    "w": "correct",
+    "m": "바로잡다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "as if 가정법",
+    "sentence": "treat what appears on the screen as if it were a verified fact",
+    "explain": "as if + 과거형(were)은 '마치 ~인 것처럼'으로, 실제와 다른 상황을 가정합니다. treat A as B 구조 속에서 what appears on the screen이 A(명사절)입니다.",
+    "ex": "He acts as if he were the team leader.",
+    "exKo": "그는 마치 팀장인 것처럼 행동한다."
+   },
+   {
+    "point": "동격·관계절 주어 (주어가 긴 문장)",
+    "sentence": "Engineers who build these tools openly admit that they sometimes fabricate details",
+    "explain": "주어 Engineers 뒤에 who절이 붙어 길어집니다. who절을 괄호로 묶고 동사 admit을 찾은 뒤, that절이 목적어임을 파악하세요.",
+    "ex": "People who live near the sea often enjoy fishing.",
+    "exKo": "바다 근처에 사는 사람들은 흔히 낚시를 즐긴다."
+   },
+   {
+    "point": "계속적 용법 which (앞 절 전체를 받음)",
+    "sentence": "they sometimes fabricate details, which means that an answer sounding perfectly plausible may still contain an error",
+    "explain": "콤마 뒤 which는 앞 절 전체의 내용을 받아 '이는 ~을 의미한다'로 해석합니다. sounding perfectly plausible은 an answer를 꾸미는 현재분사구입니다.",
+    "ex": "She won the race, which surprised everyone.",
+    "exKo": "그녀가 경주에서 이겼는데, 이는 모두를 놀라게 했다."
+   },
+   {
+    "point": "What절 주어 + 보어 to-V 생략 구조",
+    "sentence": "What we must refuse to do, however, is hand over our judgment",
+    "explain": "What we must refuse to do가 문장의 주어(명사절)이고 is 뒤에 보어로 동사원형 hand over가 옵니다. 주어에 do가 있으면 보어에서 to를 생략할 수 있습니다.",
+    "ex": "What I want to do is take a nap.",
+    "exKo": "내가 하고 싶은 것은 낮잠을 자는 것이다."
+   },
+   {
+    "point": "not A but B 병렬 (글의 주장 단서)",
+    "sentence": "treat their answers not as final conclusions but as first drafts",
+    "explain": "not A but B에서 강조되는 쪽은 B입니다. 필자의 주장을 찾는 문제에서 In short, 뒤 문장과 not A but B는 핵심 단서입니다.",
+    "ex": "Treat mistakes not as failures but as lessons.",
+    "exKo": "실수를 실패가 아니라 교훈으로 여겨라."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "언어 도구는 오류가 많으므로 학습에 사용하지 말아야 한다.",
+    "엔지니어들이 오류를 완전히 없앨 때까지 기술 사용을 미뤄야 한다.",
+    "시간을 아끼기 위해 언어 도구의 답을 곧바로 믿고 활용해야 한다.",
+    "언어 도구의 답은 최종 결론이 아니라 초안으로 여기고 직접 확인해야 한다.",
+    "여러 언어 도구를 비교하여 가장 빠른 답을 고르는 것이 현명하다."
+   ],
+   "answer": 3,
+   "explain": "마지막 문장 In short ~ not as final conclusions but as first drafts에서 답을 초안으로 보고 의문을 제기·확인해야 한다고 주장합니다. ①은 필자가 기술을 거부할 필요는 없다고 했고, ②는 사용을 미루자는 언급이 없으며, ③은 확인 없이 믿는 태도를 비판한 내용과 반대이고, ⑤는 도구끼리 비교하는 내용이 아니라 믿을 만한 출처와 비교하라는 내용이라 틀립니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 마치 모든 것을 아는 것처럼 말한다.",
+    "hint": "as if + 과거형",
+    "answer": "He talks as if he knew everything.",
+    "long": false
+   },
+   {
+    "ko": "그 소식은 우리가 걱정하게 만들었다.",
+    "hint": "which / 계속적 용법 대신 make A V",
+    "answer": "The news made us worry.",
+    "long": false
+   },
+   {
+    "ko": "내가 가장 하고 싶은 것은 푹 자는 것이다.",
+    "hint": "What절 주어 + 동사원형 보어",
+    "answer": "What I most want to do is sleep well.",
+    "long": false
+   },
+   {
+    "ko": "그 가수는 새 앨범을 낼 계획이라고 말했는데, 이는 팬들을 매우 기쁘게 했다.",
+    "hint": "주어 + said that절 / , which ~",
+    "answer": "The singer said that she planned to release a new album, which made her fans very happy.",
+    "long": true
+   },
+   {
+    "ko": "공부하는 학생들이 시험 전에 충분히 자지 않으면, 배운 것을 기억하기가 어려워진다.",
+    "hint": "주어 + 관계절 / 조건절 / 가목적어",
+    "answer": "If students who study hard do not sleep enough before the exam, they find it difficult to remember what they learned.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Because modern language tools can produce a smooth, confident answer to almost any question within seconds, many students have begun to treat what appears on the screen as if it were a verified fact.",
+    "chunks": [
+     {
+      "en": "Because modern language tools can produce a smooth, confident answer",
+      "ko": "현대의 언어 도구는 매끄럽고 자신감 있는 답을 만들어 낼 수 있기 때문에"
+     },
+     {
+      "en": "to almost any question within seconds,",
+      "ko": "거의 모든 질문에 몇 초 만에,"
+     },
+     {
+      "en": "many students have begun to treat",
+      "ko": "많은 학생들이 대하기 시작했다"
+     },
+     {
+      "en": "what appears on the screen",
+      "ko": "화면에 나타난 것을"
+     },
+     {
+      "en": "as if it were a verified fact.",
+      "ko": "마치 검증된 사실인 것처럼."
+     }
+    ],
+    "core": "주어 many students / 동사 have begun to treat / 목적어 what절 / as if절",
+    "tip": "긴 Because절을 먼저 괄호로 묶고 주절 many students have begun으로 넘어가세요. what appears ~는 treat의 목적어입니다."
+   },
+   {
+    "en": "The problem, however, is that fluency and accuracy are not the same thing, since a system trained to predict likely words has no built-in way of knowing whether the sentence it writes is true.",
+    "chunks": [
+     {
+      "en": "The problem, however, is",
+      "ko": "그러나 문제는 ~이다"
+     },
+     {
+      "en": "that fluency and accuracy are not the same thing,",
+      "ko": "유창함과 정확성이 같은 것이 아니라는 점"
+     },
+     {
+      "en": "since a system trained to predict likely words",
+      "ko": "그럴듯한 단어를 예측하도록 훈련된 시스템에는"
+     },
+     {
+      "en": "has no built-in way",
+      "ko": "내장된 방법이 없기 때문이다"
+     },
+     {
+      "en": "of knowing",
+      "ko": "아는"
+     },
+     {
+      "en": "whether the sentence it writes is true.",
+      "ko": "자신이 쓰는 문장이 사실인지."
+     }
+    ],
+    "core": "주어 The problem / 동사 is / 보어 that절 // since절: 주어 a system / 동사 has / 목적어 no built-in way",
+    "tip": "trained to ~는 a system을 꾸미는 과거분사구이고, it writes는 sentence를 꾸미는 관계절(목적격 생략)입니다."
+   },
+   {
+    "en": "Engineers who build these tools openly admit that they sometimes fabricate details, which means that an answer sounding perfectly plausible may still contain an error that only a careful reader would notice.",
+    "chunks": [
+     {
+      "en": "Engineers who build these tools",
+      "ko": "이런 도구를 만드는 엔지니어들은"
+     },
+     {
+      "en": "openly admit",
+      "ko": "공개적으로 인정하는데"
+     },
+     {
+      "en": "that they sometimes fabricate details,",
+      "ko": "그것이 때때로 세부 사항을 지어낸다는 것을"
+     },
+     {
+      "en": "which means",
+      "ko": "이는 ~을 의미한다"
+     },
+     {
+      "en": "that an answer sounding perfectly plausible",
+      "ko": "완벽하게 그럴듯하게 들리는 답에도"
+     },
+     {
+      "en": "may still contain an error",
+      "ko": "여전히 오류가 들어 있을 수 있다는 것을"
+     },
+     {
+      "en": "that only a careful reader would notice.",
+      "ko": "주의 깊은 독자만이 알아챌."
+     }
+    ],
+    "core": "주어 Engineers (who절 수식) / 동사 admit / 목적어 that절 // which means that절",
+    "tip": "which means는 앞 절 전체를 받습니다. 마지막 that은 an error를 꾸미는 관계대명사로, 뒤에 주어가 없으니 관계절입니다."
+   },
+   {
+    "en": "What we must refuse to do, however, is hand over our judgment along with our workload, because the habit of accepting answers without checking them gradually erodes the very skills that make checking possible.",
+    "chunks": [
+     {
+      "en": "What we must refuse to do, however,",
+      "ko": "그러나 우리가 하지 말아야 할 것은"
+     },
+     {
+      "en": "is hand over our judgment",
+      "ko": "우리의 판단을 넘겨주는 것인데"
+     },
+     {
+      "en": "along with our workload,",
+      "ko": "업무의 부담과 함께,"
+     },
+     {
+      "en": "because the habit of accepting answers without checking them",
+      "ko": "확인하지 않고 답을 받아들이는 습관이"
+     },
+     {
+      "en": "gradually erodes the very skills",
+      "ko": "바로 그 능력을 서서히 약화시키기 때문이다"
+     },
+     {
+      "en": "that make checking possible.",
+      "ko": "확인을 가능하게 하는."
+     }
+    ],
+    "core": "주어 What we must refuse to do / 동사 is / 보어 hand over ~ // because절: 주어 the habit / 동사 erodes / 목적어 the very skills",
+    "tip": "What절 전체가 주어입니다. because절의 주어 the habit of accepting ~ 에서 of ~ 부분을 묶어 동사 erodes를 찾으세요."
+   }
+  ],
+  "level": "고2",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-23"
+ },
+ {
+  "title": "The Ship and the Self",
+  "passage": [
+   "If a wooden ship is repaired one plank at a time until not a single original board remains, most of us hesitate to say that it has become a different ship, even though nothing but its shape has survived.",
+   "The puzzle becomes sharper, and considerably more personal, when we recall that nearly every cell in a human body is eventually replaced, so that the person who walks into a classroom today shares almost no material with the child photographed twenty years ago.",
+   "Some philosophers, impressed by this ubiquitous turnover, have argued that identity is ultimately an illusion, a convenient label we attach to a stream of ever-changing events.",
+   "Others, however, insist that what makes us the same person is not the matter we are made of but the continuity of memories, habits, and commitments that link one moment of our lives to the next.",
+   "According to this view, which was famously developed by John Locke, a person remains the same so long as the later self can remember, and take responsibility for, what the earlier self did.",
+   "Yet memory alone is a tenuous foundation, because forgetting is common, and a man who has lost all recollection of his youth does not thereby cease to be accountable for the promises he made then.",
+   "A more promising proposal is that identity resembles a river, whose water is never the same twice but whose course remains recognizable because each moment inherits its direction from the one before.",
+   "Seen in this light, to ask which plank or which cell makes us who we are is to misunderstand the question, since sameness over time is a matter of pattern and continuity rather than of unchanging parts."
+  ],
+  "translation": [
+   "널빤지를 하나씩 수리하여 원래의 판자가 하나도 남지 않게 된 나무 배에 대해, 모양 말고는 아무것도 살아남지 않았는데도 우리 대부분은 그것이 다른 배가 되었다고 말하기를 망설인다.",
+   "인간 몸의 거의 모든 세포가 결국 교체되어, 오늘 교실로 걸어 들어오는 사람이 20년 전 사진 속 아이와 물질적으로 거의 아무것도 공유하지 않는다는 것을 떠올리면, 이 퍼즐은 더 날카로워지고 훨씬 더 개인적인 문제가 된다.",
+   "어떤 철학자들은 이 어디에나 있는 교체 현상에 깊은 인상을 받아, 정체성이 결국 환상이며 끊임없이 변하는 사건들의 흐름에 우리가 붙인 편리한 이름표일 뿐이라고 주장해 왔다.",
+   "그러나 다른 이들은 우리를 같은 사람으로 만드는 것은 우리를 이루는 물질이 아니라 우리 삶의 한순간을 다음 순간과 이어 주는 기억, 습관, 헌신의 연속성이라고 주장한다.",
+   "존 로크가 유명하게 발전시킨 이 관점에 따르면, 나중의 자아가 이전의 자아가 한 일을 기억하고 그에 대해 책임질 수 있는 한 사람은 같은 사람으로 남는다.",
+   "그러나 기억만으로는 약한 토대인데, 망각은 흔하고 젊은 시절의 기억을 모두 잃은 사람이 그렇다고 해서 그때 한 약속에 대한 책임이 없어지는 것은 아니기 때문이다.",
+   "더 유망한 제안은 정체성이 강과 같다는 것인데, 강의 물은 결코 두 번 같지 않지만 각 순간이 앞선 순간으로부터 방향을 물려받기 때문에 그 흐름은 알아볼 수 있는 채로 남는다.",
+   "이렇게 보면 어느 널빤지나 어느 세포가 우리를 우리이게 하는지 묻는 것은 질문을 오해하는 것인데, 시간에 걸친 동일성은 변하지 않는 부분의 문제가 아니라 패턴과 연속성의 문제이기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "tenuous",
+    "m": "빈약한, 근거가 약한",
+    "adv": true,
+    "form": "tenuous",
+    "ex": "The link between the two events is tenuous.",
+    "exKo": "두 사건 사이의 연관은 빈약하다."
+   },
+   {
+    "w": "ubiquitous",
+    "m": "어디에나 있는",
+    "adv": true,
+    "form": "ubiquitous",
+    "ex": "Smartphones are ubiquitous in our school.",
+    "exKo": "스마트폰은 우리 학교 어디에나 있다."
+   },
+   {
+    "w": "accountable",
+    "m": "책임이 있는",
+    "adv": true,
+    "form": "accountable",
+    "ex": "Everyone is accountable for their own choices.",
+    "exKo": "모두가 자신의 선택에 책임이 있다."
+   },
+   {
+    "w": "hesitate to V",
+    "m": "~하기를 망설이다",
+    "ex": "Don't hesitate to ask me for help.",
+    "exKo": "망설이지 말고 내게 도움을 청해라."
+   },
+   {
+    "w": "so long as ~",
+    "m": "~하는 한",
+    "ex": "You can stay so long as you are quiet.",
+    "exKo": "조용히 하는 한 있어도 된다."
+   },
+   {
+    "w": "take responsibility for ~",
+    "m": "~에 대해 책임지다",
+    "ex": "He took responsibility for the broken window.",
+    "exKo": "그는 깨진 창문에 대해 책임졌다."
+   },
+   {
+    "w": "cease to V",
+    "m": "~하는 것을 그만두다",
+    "ex": "The noise ceased to bother me.",
+    "exKo": "그 소음은 더 이상 나를 괴롭히지 않았다."
+   },
+   {
+    "w": "insist that ~",
+    "m": "~라고 주장하다",
+    "ex": "She insists that the answer is correct.",
+    "exKo": "그녀는 답이 맞다고 주장한다."
+   },
+   {
+    "w": "a matter of ~",
+    "m": "~의 문제",
+    "ex": "Learning a language is a matter of practice.",
+    "exKo": "언어 학습은 연습의 문제다."
+   },
+   {
+    "w": "illusion",
+    "m": "환상, 착각",
+    "ex": "The mirror created an illusion of more space.",
+    "exKo": "거울이 더 넓은 공간이라는 착각을 만들었다."
+   },
+   {
+    "w": "continuity",
+    "m": "연속성",
+    "ex": "Daily routines give life a sense of continuity.",
+    "exKo": "일상의 루틴은 삶에 연속성을 준다."
+   },
+   {
+    "w": "inherit",
+    "m": "물려받다",
+    "ex": "She inherited her mother's calm voice.",
+    "exKo": "그녀는 어머니의 차분한 목소리를 물려받았다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "wooden",
+    "m": "나무로"
+   },
+   {
+    "w": "",
+    "m": "된"
+   },
+   {
+    "w": "ship",
+    "m": "배"
+   },
+   {
+    "w": "repair",
+    "m": "수리하다"
+   },
+   {
+    "w": "plank",
+    "m": "널빤지"
+   },
+   {
+    "w": "original",
+    "m": "원래의"
+   },
+   {
+    "w": "board",
+    "m": "판자"
+   },
+   {
+    "w": "remain",
+    "m": "남다"
+   },
+   {
+    "w": "become",
+    "m": "되다"
+   },
+   {
+    "w": "different",
+    "m": "다른"
+   },
+   {
+    "w": "shape",
+    "m": "모양"
+   },
+   {
+    "w": "survive",
+    "m": "살아남다"
+   },
+   {
+    "w": "puzzle",
+    "m": "수수께끼"
+   },
+   {
+    "w": "sharp",
+    "m": "날카로운"
+   },
+   {
+    "w": "considerably",
+    "m": "상당히"
+   },
+   {
+    "w": "personal",
+    "m": "개인적인"
+   },
+   {
+    "w": "recall",
+    "m": "떠올리다"
+   },
+   {
+    "w": "cell",
+    "m": "세포"
+   },
+   {
+    "w": "eventually",
+    "m": "결국"
+   },
+   {
+    "w": "replace",
+    "m": "교체하다"
+   },
+   {
+    "w": "human",
+    "m": "인간의"
+   },
+   {
+    "w": "classroom",
+    "m": "교실"
+   },
+   {
+    "w": "share",
+    "m": "공유하다"
+   },
+   {
+    "w": "material",
+    "m": "물질"
+   },
+   {
+    "w": "photograph",
+    "m": "사진"
+   },
+   {
+    "w": "찍",
+    "m": "찍다"
+   },
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "impress",
+    "m": "깊은"
+   },
+   {
+    "w": "인상",
+    "m": "인상을"
+   },
+   {
+    "w": "주",
+    "m": "주다"
+   },
+   {
+    "w": "turnover",
+    "m": "교체"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "identity",
+    "m": "정체성"
+   },
+   {
+    "w": "ultimately",
+    "m": "궁극적으로"
+   },
+   {
+    "w": "convenient",
+    "m": "편리한"
+   },
+   {
+    "w": "label",
+    "m": "이름표"
+   },
+   {
+    "w": "attach",
+    "m": "붙이다"
+   },
+   {
+    "w": "stream",
+    "m": "흐름"
+   },
+   {
+    "w": "ever-changing",
+    "m": "끊임없이"
+   },
+   {
+    "w": "변하",
+    "m": "변하는"
+   },
+   {
+    "w": "event",
+    "m": "사건"
+   },
+   {
+    "w": "matter",
+    "m": "물질"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "commitment",
+    "m": "헌신"
+   },
+   {
+    "w": "link",
+    "m": "잇다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "view",
+    "m": "관점"
+   },
+   {
+    "w": "famously",
+    "m": "유명하게"
+   },
+   {
+    "w": "develop",
+    "m": "발전시키다"
+   },
+   {
+    "w": "person",
+    "m": "사람"
+   },
+   {
+    "w": "earlier",
+    "m": "이전의"
+   },
+   {
+    "w": "forget",
+    "m": "잊다"
+   },
+   {
+    "w": "foundation",
+    "m": "토대"
+   },
+   {
+    "w": "recollection",
+    "m": "기억"
+   },
+   {
+    "w": "youth",
+    "m": "젊은"
+   },
+   {
+    "w": "시",
+    "m": "시절"
+   },
+   {
+    "w": "promise",
+    "m": "약속"
+   },
+   {
+    "w": "promising",
+    "m": "유망한"
+   },
+   {
+    "w": "proposal",
+    "m": "제안"
+   },
+   {
+    "w": "resemble",
+    "m": "닮다"
+   },
+   {
+    "w": "course",
+    "m": "흐름"
+   },
+   {
+    "w": "recognizable",
+    "m": "알아볼"
+   },
+   {
+    "w": "",
+    "m": "수"
+   },
+   {
+    "w": "있",
+    "m": "있는"
+   },
+   {
+    "w": "direction",
+    "m": "방향"
+   },
+   {
+    "w": "misunderstand",
+    "m": "오해하다"
+   },
+   {
+    "w": "sameness",
+    "m": "동일성"
+   },
+   {
+    "w": "pattern",
+    "m": "패턴"
+   },
+   {
+    "w": "unchanging",
+    "m": "변하지"
+   },
+   {
+    "w": "않",
+    "m": "않는"
+   },
+   {
+    "w": "part",
+    "m": "부분"
+   },
+   {
+    "w": "hesitate",
+    "m": "망설이다"
+   },
+   {
+    "w": "forgetting",
+    "m": "망각"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "what절 주어/보어 + not A but B",
+    "sentence": "what makes us the same person is not the matter we are made of but the continuity of memories, habits, and commitments",
+    "explain": "what makes us the same person이 insist의 목적어인 명사절(that절 안의 what절)이고, 보어 자리에 not A but B가 옵니다. A(the matter ~)가 아니라 B(the continuity ~)라는 B 강조 구조입니다.",
+    "ex": "What makes a team strong is not talent but trust.",
+    "exKo": "팀을 강하게 만드는 것은 재능이 아니라 신뢰이다."
+   },
+   {
+    "point": "주어와 동사 사이 분사구 삽입",
+    "sentence": "Some philosophers, impressed by this ubiquitous turnover, have argued that identity is ultimately an illusion",
+    "explain": "콤마 사이 impressed by ~는 분사구문(이유)으로, 주어 Some philosophers와 동사 have argued 사이에 끼어 있습니다. 삽입 부분을 괄호로 묶고 읽으세요.",
+    "ex": "The students, tired from the trip, went to bed early.",
+    "exKo": "여행으로 피곤했던 학생들은 일찍 잠자리에 들었다."
+   },
+   {
+    "point": "계속적 용법 관계대명사 which (수동태)",
+    "sentence": "this view, which was famously developed by John Locke",
+    "explain": "콤마 뒤 which는 this view를 보충 설명하는 계속적 용법으로, 'which was p.p. by ~' 형태의 수동태가 이어집니다. 삽입절로 보고 괄호로 묶으세요.",
+    "ex": "The bridge, which was built in 1990, is closed.",
+    "exKo": "1990년에 지어진 그 다리는 폐쇄되었다."
+   },
+   {
+    "point": "소유격 관계대명사 whose",
+    "sentence": "a river, whose water is never the same twice but whose course remains recognizable",
+    "explain": "whose는 a river's의 의미로, 뒤에 명사(water, course)가 바로 옵니다. 두 개의 whose절이 but으로 병렬 연결됩니다.",
+    "ex": "I met a girl whose voice was very clear.",
+    "exKo": "나는 목소리가 매우 맑은 소녀를 만났다."
+   },
+   {
+    "point": "가정·양보 부사절 앞 주절 (Seen in this light)",
+    "sentence": "Seen in this light, to ask which plank or which cell makes us who we are is to misunderstand the question",
+    "explain": "Seen in this light는 '이렇게 보면'이라는 분사구문입니다. to ask ~(to부정사 주어) is to misunderstand ~(to부정사 보어) 구조로, 의문사절(which ~ makes us who we are)이 ask의 목적어입니다.",
+    "ex": "To learn a language is to learn a culture.",
+    "exKo": "언어를 배우는 것은 문화를 배우는 것이다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "Scientific methods for tracing how body cells are replaced",
+    "Pattern and continuity, not unchanging parts, as the basis of identity",
+    "Legal responsibility of people who have lost their memories",
+    "Identity as a convenient but meaningless label for events",
+    "Repairing old ships as a way of preserving cultural heritage"
+   ],
+   "answer": 1,
+   "explain": "마지막 문장에서 시간에 걸친 동일성은 변하지 않는 부분이 아니라 패턴과 연속성의 문제라고 결론짓고, 강의 비유(A more promising proposal)로 이를 뒷받침합니다. ①은 도입부 소재일 뿐이고, ③은 약속 예시의 일부, ④는 일부 철학자의 견해로 필자가 대안을 제시하며 넘어선 입장, ⑤는 배 비유의 소재를 잘못 일반화한 오답입니다."
+  },
+  "writing": [
+   {
+    "ko": "그 소식은 몇 년 동안 비밀로 남아 있었다.",
+    "hint": "remain + 보어",
+    "answer": "The news remained a secret for years.",
+    "long": false
+   },
+   {
+    "ko": "나를 행복하게 하는 것은 돈이 아니라 시간이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What makes me happy is not money but time.",
+    "long": false
+   },
+   {
+    "ko": "네가 최선을 다하는 한 나는 너를 도울 것이다.",
+    "hint": "so long as ~",
+    "answer": "I will help you so long as you do your best.",
+    "long": false
+   },
+   {
+    "ko": "그 교수는 학생들이 낸 의견에 깊은 인상을 받아, 연구에 질문을 더 많이 포함시켰고, 이는 결과를 크게 바꾸었다.",
+    "hint": "주어, 분사구문, 동사 / , which ~",
+    "answer": "The professor, impressed by the opinions the students offered, added more questions to the study, which changed the results greatly.",
+    "long": true
+   },
+   {
+    "ko": "그녀는 오랜 친구를 만나고 싶어 했는데, 그 친구의 목소리가 어린 시절 그녀를 위로해 주었다.",
+    "hint": "주어 / 동사 / whose절",
+    "answer": "She wanted to meet an old friend whose voice had comforted her when she was a child.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "The puzzle becomes sharper, and considerably more personal, when we recall that nearly every cell in a human body is eventually replaced, so that the person who walks into a classroom today shares almost no material with the child photographed twenty years ago.",
+    "chunks": [
+     {
+      "en": "The puzzle becomes sharper, and considerably more personal,",
+      "ko": "이 퍼즐은 더 날카로워지고 훨씬 더 개인적인 문제가 된다"
+     },
+     {
+      "en": "when we recall",
+      "ko": "우리가 떠올릴 때"
+     },
+     {
+      "en": "that nearly every cell in a human body is eventually replaced,",
+      "ko": "인간 몸의 거의 모든 세포가 결국 교체된다는 것을"
+     },
+     {
+      "en": "so that the person who walks into a classroom today",
+      "ko": "그래서 오늘 교실로 걸어 들어오는 사람은"
+     },
+     {
+      "en": "shares almost no material",
+      "ko": "물질을 거의 공유하지 않는다"
+     },
+     {
+      "en": "with the child photographed twenty years ago.",
+      "ko": "20년 전에 찍힌 아이와."
+     }
+    ],
+    "core": "주어 The puzzle / 동사 becomes / 보어 sharper ~ // when절: we recall that절 // so that절: the person shares ~",
+    "tip": "콤마 사이 삽입(and considerably more personal)은 괄호로 묶으세요. so that은 여기서 '그 결과'의 결과절입니다."
+   },
+   {
+    "en": "Others, however, insist that what makes us the same person is not the matter we are made of but the continuity of memories, habits, and commitments that link one moment of our lives to the next.",
+    "chunks": [
+     {
+      "en": "Others, however, insist",
+      "ko": "그러나 다른 이들은 주장한다"
+     },
+     {
+      "en": "that what makes us the same person",
+      "ko": "우리를 같은 사람으로 만드는 것은"
+     },
+     {
+      "en": "is not the matter we are made of",
+      "ko": "우리를 이루는 물질이 아니라"
+     },
+     {
+      "en": "but the continuity of memories, habits, and commitments",
+      "ko": "기억, 습관, 헌신의 연속성이라고"
+     },
+     {
+      "en": "that link one moment of our lives",
+      "ko": "우리 삶의 한순간을 이어 주는"
+     },
+     {
+      "en": "to the next.",
+      "ko": "다음 순간과."
+     }
+    ],
+    "core": "주어 Others / 동사 insist / 목적어 that절(주어 what절 / 동사 is / 보어 not A but B)",
+    "tip": "that절 안에 what절이 주어로 들어 있습니다. 마지막 that link ~는 the continuity를 꾸미는 관계절입니다."
+   },
+   {
+    "en": "Yet memory alone is a tenuous foundation, because forgetting is common, and a man who has lost all recollection of his youth does not thereby cease to be accountable for the promises he made then.",
+    "chunks": [
+     {
+      "en": "Yet memory alone is a tenuous foundation,",
+      "ko": "그러나 기억만으로는 빈약한 토대이다"
+     },
+     {
+      "en": "because forgetting is common,",
+      "ko": "망각은 흔하기 때문에"
+     },
+     {
+      "en": "and a man who has lost all recollection of his youth",
+      "ko": "그리고 젊은 시절의 기억을 모두 잃은 사람이"
+     },
+     {
+      "en": "does not thereby cease to be accountable",
+      "ko": "그렇다고 해서 책임이 없어지는 것은 아니다"
+     },
+     {
+      "en": "for the promises he made then.",
+      "ko": "그때 한 약속에 대해."
+     }
+    ],
+    "core": "주어 memory / 동사 is / 보어 foundation // because절: 주어 a man (who절 수식) / 동사 does not cease",
+    "tip": "a man who ~ youth를 한 덩어리 주어로 묶고 does not ~ cease를 찾으세요. he made then은 promises를 꾸미는 관계절(목적격 생략)입니다."
+   },
+   {
+    "en": "Seen in this light, to ask which plank or which cell makes us who we are is to misunderstand the question, since sameness over time is a matter of pattern and continuity rather than of unchanging parts.",
+    "chunks": [
+     {
+      "en": "Seen in this light,",
+      "ko": "이렇게 보면"
+     },
+     {
+      "en": "to ask which plank or which cell makes us who we are",
+      "ko": "어느 널빤지나 어느 세포가 우리를 우리이게 하는지 묻는 것은"
+     },
+     {
+      "en": "is to misunderstand the question,",
+      "ko": "질문을 오해하는 것이다"
+     },
+     {
+      "en": "since sameness over time",
+      "ko": "시간에 걸친 동일성은 ~이기 때문에"
+     },
+     {
+      "en": "is a matter of pattern and continuity",
+      "ko": "패턴과 연속성의 문제이다"
+     },
+     {
+      "en": "rather than of unchanging parts.",
+      "ko": "변하지 않는 부분의 문제가 아니라."
+     }
+    ],
+    "core": "주어 to ask ~ / 동사 is / 보어 to misunderstand the question // since절: 주어 sameness / 동사 is / 보어 a matter of ~",
+    "tip": "to부정사가 주어와 보어로 쓰인 구조입니다. rather than은 not A but B처럼 B를 강조하므로 앞쪽 내용이 주장입니다."
+   }
+  ],
+  "level": "고3",
+  "category": "철학·윤리",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-23"
  }
 ];
