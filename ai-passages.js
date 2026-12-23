@@ -25269,5 +25269,1597 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-23"
+ },
+ {
+  "title": "Why Children Say \"Goed\"",
+  "passage": [
+   "When young children first begin to put sentences together, they often say things like \"I goed to the park\" or \"two foots,\" errors that they have almost certainly never heard from the adults who surround them every day.",
+   "(A) What is striking is that many of these same children had earlier said \"went\" and \"feet\" correctly, because at that stage they had stored each form in memory as a separate item. Only after the pattern grew strong enough to override memory did the errors appear, which suggests that the mistakes signal progress rather than decline.",
+   "(B) As they continue to hear speech and to notice that adults consistently say \"went,\" children gradually learn which words are exceptions to the rule. By the time they enter school, the errors have almost disappeared, leaving behind a grammar that is far more flexible than anything they could have gained from imitation alone.",
+   "(C) These mistakes may look like a failure to learn, but they actually reveal that children are not simply copying what they hear. Instead, they are unconsciously extracting patterns, such as the rule that adding -ed to a verb marks the past, and applying them so confidently that the rule even covers words that do not obey it."
+  ],
+  "translation": [
+   "어린아이들이 처음 문장을 만들기 시작할 때, 그들은 \"I goed to the park\"나 \"two foots\" 같은 말을 자주 하는데, 이는 매일 자신을 둘러싼 어른들에게서 거의 틀림없이 들어 본 적이 없는 오류이다.",
+   "(A) 눈에 띄는 점은 이 아이들 중 상당수가 이전에는 \"went\"와 \"feet\"를 정확히 말했다는 것인데, 그 단계에서는 각 형태를 별개의 항목으로 기억 속에 저장해 두었기 때문이다. 그 패턴이 기억을 압도할 만큼 강해진 뒤에야 비로소 오류가 나타났으며, 이는 그 실수가 퇴보가 아니라 발전의 신호임을 시사한다.",
+   "(B) 계속해서 말을 듣고 어른들이 일관되게 \"went\"라고 말한다는 것을 알아차리면서, 아이들은 어떤 단어가 규칙의 예외인지 점차 배운다. 학교에 들어갈 무렵이면 그 오류는 거의 사라지고, 모방만으로는 얻을 수 없었던 것보다 훨씬 더 유연한 문법이 남게 된다.",
+   "(C) 이러한 실수는 배우는 데 실패한 것처럼 보일 수 있지만, 실제로는 아이들이 들은 것을 단순히 따라 하는 것이 아님을 보여 준다. 오히려 아이들은 동사에 -ed를 붙이면 과거를 나타낸다는 규칙 같은 패턴을 무의식적으로 추출하고, 그것을 매우 자신 있게 적용하여 그 규칙을 따르지 않는 단어에까지 적용한다."
+  ],
+  "vocab": [
+   {
+    "w": "extract",
+    "m": "추출하다, 뽑아내다",
+    "adv": true,
+    "form": "extracting",
+    "ex": "We extracted the main idea from the long article.",
+    "exKo": "우리는 그 긴 기사에서 요지를 뽑아냈다."
+   },
+   {
+    "w": "override",
+    "m": "무시하다, 우선하다, 압도하다",
+    "adv": true,
+    "form": "override",
+    "ex": "Sometimes fear can override what we know is right.",
+    "exKo": "때로는 두려움이 우리가 옳다고 아는 것을 압도할 수 있다."
+   },
+   {
+    "w": "consistently",
+    "m": "일관되게, 꾸준히",
+    "adv": true,
+    "form": "consistently",
+    "ex": "She consistently arrives at school before everyone else.",
+    "exKo": "그녀는 늘 다른 모두보다 먼저 학교에 도착한다."
+   },
+   {
+    "w": "put A together",
+    "m": "A를 조립하다, 구성하다",
+    "ex": "He put the model airplane together in one night.",
+    "exKo": "그는 하룻밤에 모형 비행기를 조립했다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I enjoy outdoor sports such as hiking and cycling.",
+    "exKo": "나는 하이킹과 자전거 타기 같은 야외 운동을 즐긴다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신에",
+    "ex": "I chose tea rather than coffee this morning.",
+    "exKo": "나는 오늘 아침 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "begin to V",
+    "m": "~하기 시작하다",
+    "ex": "The students began to clap when the music ended.",
+    "exKo": "음악이 끝나자 학생들이 박수를 치기 시작했다."
+   },
+   {
+    "w": "continue to V",
+    "m": "계속 ~하다",
+    "ex": "Please continue to practice even when you feel tired.",
+    "exKo": "피곤할 때에도 계속 연습해 주세요."
+   },
+   {
+    "w": "error",
+    "m": "오류, 실수",
+    "ex": "The teacher found one error in my homework.",
+    "exKo": "선생님은 내 숙제에서 오류 하나를 찾으셨다."
+   },
+   {
+    "w": "imitation",
+    "m": "모방",
+    "ex": "Children learn many habits through imitation.",
+    "exKo": "아이들은 모방을 통해 많은 습관을 배운다."
+   },
+   {
+    "w": "flexible",
+    "m": "유연한",
+    "ex": "A flexible schedule makes studying much easier.",
+    "exKo": "유연한 일정은 공부를 훨씬 쉽게 해 준다."
+   },
+   {
+    "w": "exception",
+    "m": "예외",
+    "ex": "Every rule has at least one exception.",
+    "exKo": "모든 규칙에는 적어도 하나의 예외가 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "young",
+    "m": "어린"
+   },
+   {
+    "w": "child",
+    "m": "아이"
+   },
+   {
+    "w": "sentence",
+    "m": "문장"
+   },
+   {
+    "w": "park",
+    "m": "공원"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "certainly",
+    "m": "확실히"
+   },
+   {
+    "w": "adult",
+    "m": "어른"
+   },
+   {
+    "w": "surround",
+    "m": "둘러싸다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "fail",
+    "m": "실패하다"
+   },
+   {
+    "w": "failure",
+    "m": "실패"
+   },
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "simply",
+    "m": "단순히"
+   },
+   {
+    "w": "copy",
+    "m": "따라 하다, 복사하다"
+   },
+   {
+    "w": "instead",
+    "m": "대신에"
+   },
+   {
+    "w": "unconsciously",
+    "m": "무의식적으로"
+   },
+   {
+    "w": "pattern",
+    "m": "패턴, 양식"
+   },
+   {
+    "w": "rule",
+    "m": "규칙"
+   },
+   {
+    "w": "add",
+    "m": "더하다"
+   },
+   {
+    "w": "verb",
+    "m": "동사"
+   },
+   {
+    "w": "mark",
+    "m": "나타내다, 표시하다"
+   },
+   {
+    "w": "past",
+    "m": "과거"
+   },
+   {
+    "w": "apply",
+    "m": "적용하다"
+   },
+   {
+    "w": "confidently",
+    "m": "자신 있게"
+   },
+   {
+    "w": "cover",
+    "m": "포함하다, 덮다"
+   },
+   {
+    "w": "obey",
+    "m": "따르다, 복종하다"
+   },
+   {
+    "w": "striking",
+    "m": "눈에 띄는, 놀라운"
+   },
+   {
+    "w": "earlier",
+    "m": "이전에"
+   },
+   {
+    "w": "correctly",
+    "m": "정확하게"
+   },
+   {
+    "w": "stage",
+    "m": "단계"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "separate",
+    "m": "별개의"
+   },
+   {
+    "w": "item",
+    "m": "항목"
+   },
+   {
+    "w": "strong",
+    "m": "강한"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "signal",
+    "m": "신호를 보내다, 신호"
+   },
+   {
+    "w": "progress",
+    "m": "발전, 진보"
+   },
+   {
+    "w": "decline",
+    "m": "감소, 퇴보"
+   },
+   {
+    "w": "speech",
+    "m": "말, 연설"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   },
+   {
+    "w": "enter",
+    "m": "들어가다"
+   },
+   {
+    "w": "disappear",
+    "m": "사라지다"
+   },
+   {
+    "w": "leave",
+    "m": "남기다, 떠나다"
+   },
+   {
+    "w": "grammar",
+    "m": "문법"
+   },
+   {
+    "w": "gain",
+    "m": "얻다"
+   },
+   {
+    "w": "alone",
+    "m": "혼자, ~만으로"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 that절이 앞 명사를 설명하는 동격·수식 구조",
+    "sentence": "errors that they have almost certainly never heard from the adults",
+    "explain": "errors 뒤의 that은 목적어 자리가 빠진 불완전한 절(they have never heard ◯)을 이끄는 목적격 관계대명사예요. 앞의 \"I goed ...\" 같은 말을 한 번 더 풀어 설명하는 역할을 합니다. 관계사 뒤 절에서 빠진 성분을 찾는 것이 핵심이에요.",
+    "ex": "These are the books that I borrowed from the library.",
+    "exKo": "이것들은 내가 도서관에서 빌린 책들이다."
+   },
+   {
+    "point": "동격의 that절 (the rule that ~)",
+    "sentence": "such as the rule that adding -ed to a verb marks the past",
+    "explain": "the rule 뒤의 that 이하는 rule의 내용을 설명하는 동격절이에요. that 뒤에 주어(adding -ed ...)와 동사(marks)가 완전하게 갖춰져 있으면 동격, 빠진 성분이 있으면 관계사입니다.",
+    "ex": "The idea that sleep helps memory is well known.",
+    "exKo": "잠이 기억에 도움이 된다는 생각은 잘 알려져 있다."
+   },
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "applying them so confidently that the rule even covers words that do not obey it",
+    "explain": "'so + 부사/형용사 + that절'은 '너무 ~해서 …하다'라는 결과를 나타내요. 여기서는 아이들이 규칙을 너무 자신 있게 적용해서 예외 단어까지 포함하게 된다는 뜻이에요.",
+    "ex": "He spoke so quietly that nobody could hear him.",
+    "exKo": "그는 너무 조용히 말해서 아무도 그의 말을 들을 수 없었다."
+   },
+   {
+    "point": "only + 부사절 뒤 도치 구문",
+    "sentence": "Only after the pattern grew strong enough to override memory did the errors appear",
+    "explain": "Only가 이끄는 부사(구/절)가 문장 앞에 오면 주절은 '조동사 + 주어 + 동사원형'으로 도치돼요. grew ... 절은 부사절이고, 주절은 did the errors appear로 도치되었습니다. 또 'strong enough to V'는 '~할 만큼 충분히 강한'이라는 뜻입니다.",
+    "ex": "Only after the bell rang did the students leave.",
+    "exKo": "종이 울리고 나서야 비로소 학생들은 떠났다."
+   },
+   {
+    "point": "분사구문 (연속동작·결과)과 비교급",
+    "sentence": "leaving behind a grammar that is far more flexible than anything they could have gained from imitation alone",
+    "explain": "leaving behind ...은 앞 절의 결과를 덧붙이는 분사구문으로 '(그 결과) ~을 남기며'로 해석해요. far는 비교급 more flexible을 강조하고, 'could have p.p.'는 실제로는 얻지 못한 가능성을 나타냅니다.",
+    "ex": "She closed the door, leaving the noisy room behind.",
+    "exKo": "그녀는 시끄러운 방을 뒤로하고 문을 닫았다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 3,
+   "explain": "주어진 글은 아이들이 들어 본 적 없는 오류(goed, foots)를 말한다는 내용이에요. (C)의 These mistakes가 이 오류를 가리키며, 오류가 패턴 추출의 증거라고 설명하므로 가장 먼저 와요. (A)는 (C)에서 언급한 규칙(the pattern)이 기억을 압도하면서 오류가 나타났다고 이어지므로 (C) 다음이고, (B)는 시간이 지나 예외를 배우고 오류가 사라진다는 마무리(By the time they enter school)이므로 마지막이에요. 따라서 (C)-(A)-(B). (B)가 먼저 오면 'the rule'과 'the errors disappeared'의 지시 대상이 없어 어색하고, (A)가 (C) 앞에 오면 'the pattern'이 아직 소개되지 않아 틀려요."
+  },
+  "writing": [
+   {
+    "ko": "아이들은 말하면서 규칙을 배운다.",
+    "hint": "learn + 목적어 + by -ing",
+    "answer": "Children learn rules by speaking.",
+    "long": false
+   },
+   {
+    "ko": "나는 그가 거짓말을 했다고 생각하지 않는다.",
+    "hint": "think (that) + 부정",
+    "answer": "I don't think that he told a lie.",
+    "long": false
+   },
+   {
+    "ko": "너무 피곤해서 나는 일찍 잠자리에 들었다.",
+    "hint": "so ~ that 구문",
+    "answer": "I was so tired that I went to bed early.",
+    "long": false
+   },
+   {
+    "ko": "학생들은 종이 울린 뒤에야 교실을 나갈 수 있었고, 그것은 규칙을 지키는 법을 가르쳐 주었다.",
+    "hint": "Only after ~ 도치 + 주어 + 동사 / , which ~",
+    "answer": "Only after the bell rang could the students leave the classroom, which taught them how to follow the rules.",
+    "long": true
+   },
+   {
+    "ko": "내가 어제 읽은 책은 우리가 습관을 바꿀 수 있다는 생각을 보여 주면서 많은 독자에게 용기를 주었다.",
+    "hint": "주어 + 관계절 / 동사 / 분사구문 + the idea that ~",
+    "answer": "The book that I read yesterday encouraged many readers, showing the idea that we can change our habits.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When young children first begin to put sentences together, they often say things like \"I goed to the park\" or \"two foots,\" errors that they have almost certainly never heard from the adults who surround them every day.",
+    "chunks": [
+     {
+      "en": "When young children first begin to put sentences together,",
+      "ko": "어린아이들이 처음 문장을 만들기 시작할 때,"
+     },
+     {
+      "en": "they often say things",
+      "ko": "그들은 자주 말을 한다"
+     },
+     {
+      "en": "like \"I goed to the park\" or \"two foots,\"",
+      "ko": "\"I goed to the park\"나 \"two foots\" 같은"
+     },
+     {
+      "en": "errors",
+      "ko": "오류인데,"
+     },
+     {
+      "en": "that they have almost certainly never heard",
+      "ko": "그들이 거의 틀림없이 들어 본 적이 없는"
+     },
+     {
+      "en": "from the adults who surround them every day.",
+      "ko": "매일 그들을 둘러싼 어른들에게서."
+     }
+    ],
+    "core": "주어 they / 동사 say / 목적어 things (errors는 things의 동격 설명, that절은 errors 수식)",
+    "tip": "문장 앞 When절을 먼저 묶고, 쉼표 뒤 주절(they say things)을 찾으세요. 마지막 errors 이하는 앞 내용을 다시 설명하는 덩어리이고, that과 who는 각각 앞 명사를 꾸미는 관계절이에요."
+   },
+   {
+    "en": "(C) These mistakes may look like a failure to learn, but they actually reveal that children are not simply copying what they hear.",
+    "chunks": [
+     {
+      "en": "(C) These mistakes may look like a failure to learn,",
+      "ko": "이러한 실수는 배우는 데 실패한 것처럼 보일 수 있지만,"
+     },
+     {
+      "en": "but they actually reveal",
+      "ko": "그러나 그것은 실제로 보여 준다"
+     },
+     {
+      "en": "that children are not simply copying",
+      "ko": "아이들이 단순히 따라 하고 있지 않다는 것을"
+     },
+     {
+      "en": "what they hear.",
+      "ko": "그들이 듣는 것을."
+     }
+    ],
+    "core": "주어1 mistakes / 동사 may look like / 보어 a failure ; 주어2 they / 동사 reveal / 목적어 that절(children are copying what they hear)",
+    "tip": "but 앞뒤로 두 절을 나누고, reveal 뒤 that절 안에 다시 what절이 들어 있는 구조예요. what they hear는 copying의 목적어 덩어리로 묶으세요."
+   },
+   {
+    "en": "Instead, they are unconsciously extracting patterns, such as the rule that adding -ed to a verb marks the past, and applying them so confidently that the rule even covers words that do not obey it.",
+    "chunks": [
+     {
+      "en": "Instead, they are unconsciously extracting patterns,",
+      "ko": "대신 그들은 무의식적으로 패턴을 추출하고 있는데,"
+     },
+     {
+      "en": "such as the rule",
+      "ko": "그 규칙 같은"
+     },
+     {
+      "en": "that adding -ed to a verb marks the past,",
+      "ko": "동사에 -ed를 더하면 과거를 나타낸다는"
+     },
+     {
+      "en": "and applying them so confidently",
+      "ko": "그리고 그것들을 아주 자신 있게 적용하여"
+     },
+     {
+      "en": "that the rule even covers words",
+      "ko": "그 규칙이 심지어 단어들까지 포함하게 된다"
+     },
+     {
+      "en": "that do not obey it.",
+      "ko": "그 규칙을 따르지 않는."
+     }
+    ],
+    "core": "주어 they / 동사 are extracting, (are) applying / 목적어 patterns, them ; 결과 so confidently that the rule covers words",
+    "tip": "and로 이어진 두 분사(extracting, applying)가 같은 주어 they의 동작이에요. the rule that ~은 동격절, so confidently that ~은 결과절로 읽으세요."
+   },
+   {
+    "en": "(A) What is striking is that many of these same children had earlier said \"went\" and \"feet\" correctly, because at that stage they had stored each form in memory as a separate item.",
+    "chunks": [
+     {
+      "en": "(A) What is striking",
+      "ko": "눈에 띄는 것은"
+     },
+     {
+      "en": "is that many of these same children",
+      "ko": "이 같은 아이들 중 다수가"
+     },
+     {
+      "en": "had earlier said \"went\" and \"feet\" correctly,",
+      "ko": "이전에는 \"went\"와 \"feet\"를 정확히 말했다는 것이다,"
+     },
+     {
+      "en": "because at that stage",
+      "ko": "왜냐하면 그 단계에서는"
+     },
+     {
+      "en": "they had stored each form in memory",
+      "ko": "그들이 각 형태를 기억 속에 저장해 두었기 때문이다"
+     },
+     {
+      "en": "as a separate item.",
+      "ko": "별개의 항목으로."
+     }
+    ],
+    "core": "주어 What is striking / 동사 is / 보어 that절(many children had said ...) ; 이유절 they had stored each form",
+    "tip": "What절 전체가 주어이고, is 뒤에 that절이 보어로 와요. because절은 그 that절의 이유를 덧붙이는 부분이므로 쉼표에서 끊어 읽으세요."
+   },
+   {
+    "en": "By the time they enter school, the errors have almost disappeared, leaving behind a grammar that is far more flexible than anything they could have gained from imitation alone.",
+    "chunks": [
+     {
+      "en": "By the time they enter school,",
+      "ko": "그들이 학교에 들어갈 무렵이면,"
+     },
+     {
+      "en": "the errors have almost disappeared,",
+      "ko": "그 오류는 거의 사라지고,"
+     },
+     {
+      "en": "leaving behind a grammar",
+      "ko": "문법을 남기게 된다"
+     },
+     {
+      "en": "that is far more flexible",
+      "ko": "훨씬 더 유연한"
+     },
+     {
+      "en": "than anything",
+      "ko": "어떤 것보다"
+     },
+     {
+      "en": "they could have gained from imitation alone.",
+      "ko": "그들이 모방만으로 얻을 수 있었던."
+     }
+    ],
+    "core": "주어 the errors / 동사 have disappeared ; 분사구문 leaving behind a grammar (that is more flexible than anything)",
+    "tip": "By the time절을 먼저 묶고, 쉼표 뒤 주절을 읽은 다음 leaving 이하를 결과로 덧붙이세요. than 뒤의 anything they could have gained는 관계절이 생략된 형태예요."
+   }
+  ],
+  "level": "고1",
+  "category": "언어·문학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-24"
+ },
+ {
+  "title": "The Forests That Stand in the Surf",
+  "passage": [
+   "Although coastal communities have long cleared mangrove forests to make room for farms, ports, and shrimp ponds, a growing body of research suggests that these tangled trees may be among the most valuable defenses that a shoreline can possess.",
+   "① Their intricate roots, which rise above the mud like a thicket of arches, slow incoming waves so effectively that the energy reaching the land behind them can be reduced by more than half during a storm.",
+   "② Because the roots trap sediment carried by the tide, the ground beneath a healthy forest gradually builds upward, allowing it to keep pace with rising seas in a way that a concrete wall never can.",
+   "③ Many fishing families, who once saw the forests as useless swamps, now recognize that the sheltered water among the roots serves as a nursery where young fish and crabs grow before they move out to open sea.",
+   "④ Several of the world's oldest salt-making traditions began on the same muddy shores, and visitors today can still watch workers collect crystals in shallow pans under the summer sun.",
+   "⑤ Moreover, the trees store carbon in their thick, waterlogged soil at a rate far higher than most upland forests, so protecting them helps reduce the greenhouse gases that make coastal storms more severe.",
+   "Seen in this light, a mangrove forest is not an obstacle to progress but an inexpensive form of defense that deserves protection, since losing it would jeopardize both the coast and the people who depend on it."
+  ],
+  "translation": [
+   "비록 해안 공동체들은 오랫동안 농지, 항구, 새우 양식장을 위한 공간을 마련하려고 맹그로브 숲을 베어 왔지만, 늘어나는 연구들은 이 뒤엉킨 나무들이 해안선이 지닐 수 있는 가장 귀중한 방어물 중 하나일지도 모른다고 시사한다.",
+   "① 진흙 위로 아치의 덤불처럼 솟아오른 그 정교한 뿌리는 밀려오는 파도를 매우 효과적으로 늦춰서, 폭풍이 오는 동안 그 뒤의 땅에 닿는 에너지를 절반 넘게 줄일 수 있다.",
+   "② 뿌리가 조수에 실려 오는 퇴적물을 붙잡아 주기 때문에, 건강한 숲 아래의 땅은 점차 위로 쌓여 올라가고, 이는 콘크리트 벽으로는 결코 할 수 없는 방식으로 해수면 상승에 보조를 맞출 수 있게 해 준다.",
+   "③ 한때 그 숲을 쓸모없는 늪으로 보았던 많은 어민 가족은 이제 뿌리 사이의 보호된 물이 어린 물고기와 게가 넓은 바다로 나가기 전에 자라는 보육원 역할을 한다는 것을 인식한다.",
+   "④ 세계에서 가장 오래된 소금 생산 전통 몇 가지는 같은 진흙투성이 해안에서 시작되었고, 오늘날 방문객들은 여름 햇볕 아래 얕은 웅덩이에서 일꾼들이 결정을 모으는 모습을 여전히 볼 수 있다.",
+   "⑤ 게다가 그 나무들은 대부분의 내륙 숲보다 훨씬 높은 비율로 두껍고 물에 잠긴 토양에 탄소를 저장하므로, 그것들을 보호하는 것은 해안 폭풍을 더 심하게 만드는 온실가스를 줄이는 데 도움이 된다.",
+   "이런 관점에서 보면, 맹그로브 숲은 진보의 걸림돌이 아니라 보호받을 가치가 있는 저렴한 방어 수단이며, 그것을 잃으면 해안과 그것에 의지하는 사람들 모두를 위태롭게 할 것이기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "intricate",
+    "m": "정교한, 복잡한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The spider built an intricate web by the window.",
+    "exKo": "거미는 창가에 정교한 거미줄을 쳤다."
+   },
+   {
+    "w": "jeopardize",
+    "m": "위태롭게 하다",
+    "adv": true,
+    "form": "jeopardize",
+    "ex": "Skipping meals may jeopardize your health before exams.",
+    "exKo": "끼니를 거르는 것은 시험 전에 건강을 위태롭게 할 수 있다."
+   },
+   {
+    "w": "sediment",
+    "m": "퇴적물",
+    "ex": "Sediment slowly gathers at the bottom of the lake.",
+    "exKo": "퇴적물은 호수 바닥에 천천히 쌓인다."
+   },
+   {
+    "w": "make room for ~",
+    "m": "~을 위한 공간을 마련하다",
+    "ex": "We moved the desk to make room for a sofa.",
+    "exKo": "우리는 소파를 놓을 공간을 마련하려고 책상을 옮겼다."
+   },
+   {
+    "w": "keep pace with ~",
+    "m": "~에 보조를 맞추다",
+    "ex": "It is hard to keep pace with changing trends.",
+    "exKo": "변화하는 유행에 보조를 맞추기는 어렵다."
+   },
+   {
+    "w": "serve as ~",
+    "m": "~의 역할을 하다",
+    "ex": "The old barn serves as a school library.",
+    "exKo": "그 오래된 헛간은 학교 도서관 역할을 한다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신에",
+    "ex": "She walked rather than took the bus.",
+    "exKo": "그녀는 버스를 타는 대신 걸었다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 의존하다",
+    "ex": "Many farmers depend on rain for their crops.",
+    "exKo": "많은 농부들은 작물을 위해 비에 의존한다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "Try fruits such as apples and grapes.",
+    "exKo": "사과나 포도 같은 과일을 먹어 보세요."
+   },
+   {
+    "w": "be among ~",
+    "m": "~ 중 하나이다",
+    "ex": "This song is among my favorites.",
+    "exKo": "이 노래는 내가 가장 좋아하는 노래 중 하나이다."
+   },
+   {
+    "w": "deserve",
+    "m": "~할 만하다, 받을 자격이 있다",
+    "ex": "Your hard work deserves a reward.",
+    "exKo": "너의 노력은 보상받을 만하다."
+   },
+   {
+    "w": "obstacle",
+    "m": "장애물",
+    "ex": "Fear is often the biggest obstacle to success.",
+    "exKo": "두려움은 흔히 성공의 가장 큰 장애물이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "coastal",
+    "m": "해안의"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "clear",
+    "m": "(숲을) 베다, 없애다"
+   },
+   {
+    "w": "mangrove",
+    "m": "맹그로브"
+   },
+   {
+    "w": "forest",
+    "m": "숲"
+   },
+   {
+    "w": "farm",
+    "m": "농장"
+   },
+   {
+    "w": "port",
+    "m": "항구"
+   },
+   {
+    "w": "shrimp",
+    "m": "새우"
+   },
+   {
+    "w": "pond",
+    "m": "연못, 양식장"
+   },
+   {
+    "w": "growing",
+    "m": "늘어나는"
+   },
+   {
+    "w": "research",
+    "m": "연구"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "tangled",
+    "m": "뒤엉킨"
+   },
+   {
+    "w": "valuable",
+    "m": "귀중한"
+   },
+   {
+    "w": "defense",
+    "m": "방어"
+   },
+   {
+    "w": "shoreline",
+    "m": "해안선"
+   },
+   {
+    "w": "possess",
+    "m": "지니다"
+   },
+   {
+    "w": "root",
+    "m": "뿌리"
+   },
+   {
+    "w": "rise",
+    "m": "솟다, 오르다"
+   },
+   {
+    "w": "mud",
+    "m": "진흙"
+   },
+   {
+    "w": "thicket",
+    "m": "덤불"
+   },
+   {
+    "w": "arch",
+    "m": "아치"
+   },
+   {
+    "w": "slow",
+    "m": "늦추다"
+   },
+   {
+    "w": "incoming",
+    "m": "밀려오는"
+   },
+   {
+    "w": "wave",
+    "m": "파도"
+   },
+   {
+    "w": "effectively",
+    "m": "효과적으로"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "storm",
+    "m": "폭풍"
+   },
+   {
+    "w": "trap",
+    "m": "가두다, 붙잡다"
+   },
+   {
+    "w": "tide",
+    "m": "조수"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   },
+   {
+    "w": "ground",
+    "m": "땅"
+   },
+   {
+    "w": "beneath",
+    "m": "~ 아래에"
+   },
+   {
+    "w": "healthy",
+    "m": "건강한"
+   },
+   {
+    "w": "concrete",
+    "m": "콘크리트"
+   },
+   {
+    "w": "wall",
+    "m": "벽"
+   },
+   {
+    "w": "fishing",
+    "m": "어업의"
+   },
+   {
+    "w": "swamp",
+    "m": "늪"
+   },
+   {
+    "w": "recognize",
+    "m": "인식하다"
+   },
+   {
+    "w": "sheltered",
+    "m": "보호받는"
+   },
+   {
+    "w": "nursery",
+    "m": "보육 시설, 치어 서식지"
+   },
+   {
+    "w": "crab",
+    "m": "게"
+   },
+   {
+    "w": "tradition",
+    "m": "전통"
+   },
+   {
+    "w": "muddy",
+    "m": "진흙투성이의"
+   },
+   {
+    "w": "visitor",
+    "m": "방문객"
+   },
+   {
+    "w": "crystal",
+    "m": "결정"
+   },
+   {
+    "w": "shallow",
+    "m": "얕은"
+   },
+   {
+    "w": "pan",
+    "m": "(납작한) 용기, 웅덩이"
+   },
+   {
+    "w": "moreover",
+    "m": "게다가"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "carbon",
+    "m": "탄소"
+   },
+   {
+    "w": "waterlogged",
+    "m": "물에 잠긴"
+   },
+   {
+    "w": "soil",
+    "m": "토양"
+   },
+   {
+    "w": "upland",
+    "m": "내륙 고지대의"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   },
+   {
+    "w": "greenhouse",
+    "m": "온실"
+   },
+   {
+    "w": "severe",
+    "m": "심한"
+   },
+   {
+    "w": "progress",
+    "m": "진보"
+   },
+   {
+    "w": "inexpensive",
+    "m": "저렴한"
+   },
+   {
+    "w": "removal",
+    "m": "제거"
+   },
+   {
+    "w": "depend",
+    "m": "의존하다"
+   },
+   {
+    "w": "rate",
+    "m": "비율"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "주어와 동사 사이에 낀 관계절 (계속적 용법)",
+    "sentence": "Their intricate roots, which rise above the mud like a thicket of arches, slow incoming waves",
+    "explain": "주어 roots와 동사 slow 사이에 ', which ~ ,'가 삽입되어 있어요. 삽입된 관계절을 괄호로 묶고 나면 '뿌리는 파도를 늦춘다'라는 뼈대가 보여요.",
+    "ex": "My brother, who lives in Busan, visits us every summer.",
+    "exKo": "부산에 사는 우리 형은 매년 여름 우리를 방문한다."
+   },
+   {
+    "point": "so ~ that 구문 (결과)",
+    "sentence": "slow incoming waves so effectively that the energy reaching the land behind them can be reduced by more than half",
+    "explain": "'so + 부사 + that절'은 '매우 ~해서 …하다'라는 결과를 나타내요. reaching the land behind them은 energy를 꾸미는 현재분사구입니다.",
+    "ex": "She studied so hard that she passed the test easily.",
+    "exKo": "그녀는 아주 열심히 공부해서 시험에 쉽게 통과했다."
+   },
+   {
+    "point": "분사구문 (allowing ~)과 전치사+관계대명사 성격의 in a way that",
+    "sentence": "allowing it to keep pace with rising seas in a way that a concrete wall never can",
+    "explain": "allowing ~은 앞 절의 결과를 덧붙이는 분사구문이에요. 'in a way that ~'은 '~하는 방식으로'이며, never can 뒤에는 keep pace가 생략되어 있어요.",
+    "ex": "He fixed the bike, saving us a lot of money.",
+    "exKo": "그는 자전거를 고쳐서 우리에게 많은 돈을 아껴 주었다."
+   },
+   {
+    "point": "명사절 that + 장소 관계부사 where",
+    "sentence": "now recognize that the sheltered water among the roots serves as a nursery where young fish and crabs grow",
+    "explain": "recognize 뒤의 that절은 목적어 역할의 명사절이고, 그 안의 where는 nursery를 수식하는 관계부사로 '그곳에서 ~'로 해석해요. 선행사가 장소이고 뒤 절이 완전하면 where를 씁니다.",
+    "ex": "This is the park where we played every weekend.",
+    "exKo": "여기가 우리가 주말마다 놀던 공원이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "a mangrove forest is not an obstacle to progress but an inexpensive form of defense",
+    "explain": "'not A but B'는 'A가 아니라 B'라는 뜻으로, A와 B는 같은 문법 형태가 병렬돼요. 여기서는 an obstacle ~ 과 an inexpensive form ~ 이 대비됩니다. 글의 주제를 정리하는 신호이기도 해요.",
+    "ex": "Success is not luck but steady effort.",
+    "exKo": "성공은 운이 아니라 꾸준한 노력이다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "글의 초점은 맹그로브 숲이 해안을 보호하고 생태·기후에 기여하므로 보존해야 한다는 것이에요. ①은 뿌리가 파도를 줄이고, ②는 퇴적물로 땅이 높아지며, ③은 어린 물고기의 서식지 역할을 하고, ⑤는 탄소를 저장한다는 내용으로 모두 숲의 가치를 뒷받침해요. 반면 ④는 같은 해안이 소금 생산 전통의 장소였다는 이야기로 숲의 보호 기능과 무관해요. 같은 해안 소재라는 점이 함정입니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 너무 서둘러서 열쇠를 잊어버렸다.",
+    "hint": "so ~ that 구문",
+    "answer": "He hurried so much that he forgot his key.",
+    "long": false
+   },
+   {
+    "ko": "성공은 재능이 아니라 노력에서 나온다.",
+    "hint": "not A but B",
+    "answer": "Success comes not from talent but from effort.",
+    "long": false
+   },
+   {
+    "ko": "그곳은 우리가 처음 만난 도서관이다.",
+    "hint": "장소 선행사 + where",
+    "answer": "That is the library where we first met.",
+    "long": false
+   },
+   {
+    "ko": "내 이웃인 김 선생님은 정원을 가꾸는 일이 마음을 편하게 해 준다는 것을 알게 되었다.",
+    "hint": "주어 + , who ~ , / 동사 / that절",
+    "answer": "My neighbor, Mr. Kim, who loves plants, found that taking care of the garden made his mind calm.",
+    "long": true
+   },
+   {
+    "ko": "학생들은 시험이 끝나자 안도하며 교실을 떠났고, 그것은 며칠간의 긴장을 풀어 주었다.",
+    "hint": "접속사절 + 분사구문 / , which ~",
+    "answer": "When the exam was over, the students left the classroom feeling relieved, which eased days of tension.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although coastal communities have long cleared mangrove forests to make room for farms, ports, and shrimp ponds, a growing body of research suggests that these tangled trees may be among the most valuable defenses that a shoreline can possess.",
+    "chunks": [
+     {
+      "en": "Although coastal communities have long cleared mangrove forests",
+      "ko": "비록 해안 공동체들은 오랫동안 맹그로브 숲을 베어 왔지만"
+     },
+     {
+      "en": "to make room for farms, ports, and shrimp ponds,",
+      "ko": "농장, 항구, 새우 양식장을 위한 공간을 마련하려고"
+     },
+     {
+      "en": "a growing body of research suggests",
+      "ko": "늘어나는 연구가 시사한다"
+     },
+     {
+      "en": "that these tangled trees may be among the most valuable defenses",
+      "ko": "이 뒤엉킨 나무들이 가장 귀중한 방어물 중 하나일지도 모른다고"
+     },
+     {
+      "en": "that a shoreline can possess.",
+      "ko": "해안선이 지닐 수 있는"
+     }
+    ],
+    "core": "주어 a growing body of research / 동사 suggests / 목적어 that절(these trees may be among defenses)",
+    "tip": "Although절을 먼저 묶고 주절 주어(a growing body of research)를 찾으세요. suggests 뒤 that절 안에 다시 defenses를 꾸미는 that관계절이 들어 있어요."
+   },
+   {
+    "en": "① Their intricate roots, which rise above the mud like a thicket of arches, slow incoming waves so effectively that the energy reaching the land behind them can be reduced by more than half during a storm.",
+    "chunks": [
+     {
+      "en": "Their intricate roots,",
+      "ko": "그들의 정교한 뿌리는,"
+     },
+     {
+      "en": "which rise above the mud like a thicket of arches,",
+      "ko": "진흙 위로 아치의 덤불처럼 솟아 있는데,"
+     },
+     {
+      "en": "slow incoming waves so effectively",
+      "ko": "밀려오는 파도를 매우 효과적으로 늦춰서"
+     },
+     {
+      "en": "that the energy reaching the land behind them",
+      "ko": "그 뒤의 땅에 닿는 에너지가"
+     },
+     {
+      "en": "can be reduced by more than half during a storm.",
+      "ko": "폭풍 동안 절반 넘게 줄어들 수 있다."
+     }
+    ],
+    "core": "주어 roots / 동사 slow / 목적어 waves ; 결과절 the energy can be reduced",
+    "tip": "쉼표 사이 which절을 괄호로 묶으면 roots slow waves가 드러나요. so effectively that ~은 결과절이고, reaching ~은 energy를 꾸며요."
+   },
+   {
+    "en": "② Because the roots trap sediment carried by the tide, the ground beneath a healthy forest gradually builds upward, allowing it to keep pace with rising seas in a way that a concrete wall never can.",
+    "chunks": [
+     {
+      "en": "Because the roots trap sediment carried by the tide,",
+      "ko": "뿌리가 조수에 실려 온 퇴적물을 붙잡기 때문에,"
+     },
+     {
+      "en": "the ground beneath a healthy forest gradually builds upward,",
+      "ko": "건강한 숲 아래의 땅은 점차 위로 쌓여,"
+     },
+     {
+      "en": "allowing it to keep pace with rising seas",
+      "ko": "그것이 상승하는 바다에 보조를 맞출 수 있게 한다"
+     },
+     {
+      "en": "in a way that a concrete wall never can.",
+      "ko": "콘크리트 벽은 결코 그럴 수 없는 방식으로."
+     }
+    ],
+    "core": "주어 the ground / 동사 builds ; 분사구문 allowing it to keep pace ; 종속 Because절",
+    "tip": "Because절을 앞에서 먼저 닫고 주절을 읽으세요. allowing ~은 결과를 덧붙이는 분사구문, in a way that ~은 방식을 설명하는 관계절이에요."
+   },
+   {
+    "en": "③ Many fishing families, who once saw the forests as useless swamps, now recognize that the sheltered water among the roots serves as a nursery where young fish and crabs grow before they move out to open sea.",
+    "chunks": [
+     {
+      "en": "Many fishing families,",
+      "ko": "많은 어민 가족은,"
+     },
+     {
+      "en": "who once saw the forests as useless swamps,",
+      "ko": "한때 그 숲을 쓸모없는 늪으로 보았지만,"
+     },
+     {
+      "en": "now recognize",
+      "ko": "이제 인식한다"
+     },
+     {
+      "en": "that the sheltered water among the roots serves as a nursery",
+      "ko": "뿌리 사이의 보호된 물이 보육 시설 역할을 한다는 것을"
+     },
+     {
+      "en": "where young fish and crabs grow",
+      "ko": "그곳에서 어린 물고기와 게가 자라는"
+     },
+     {
+      "en": "before they move out to open sea.",
+      "ko": "넓은 바다로 나가기 전에."
+     }
+    ],
+    "core": "주어 families / 동사 recognize / 목적어 that절(water serves as a nursery)",
+    "tip": "주어 families와 동사 recognize 사이의 who절을 먼저 괄호로 묶으세요. that절 안의 where는 nursery를 꾸미는 관계부사입니다."
+   }
+  ],
+  "level": "고2",
+  "category": "환경·생태",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-24"
+ },
+ {
+  "title": "What the Trash Heap Remembers",
+  "passage": [
+   "When we imagine the work of archaeologists, we often picture golden masks, grand temples, and royal tombs.",
+   "Yet many researchers argue that the most revealing places are far more mundane.",
+   "They are ancient garbage heaps, known as middens, where people once threw away shells, bones, broken pots, and ashes.",
+   "Monuments were built to impress, so they tell us mainly what rulers wanted future generations to believe.",
+   "Garbage, by contrast, was never meant to be seen, which makes it an unusually honest witness.",
+   "A layer of fish bones can show what a village ate, while a pile of worn tools can reveal how people spent their days.",
+   "Because trash accumulates gradually, each layer acts like a page in a diary written without any intention of being read.",
+   "Reading from bottom to top, researchers can follow changes in diet, trade, and technology across several centuries.",
+   "Such evidence often challenges the official stories carved into stone.",
+   "A king might boast of feeding his people well, whereas the bones in the heap suggest that ordinary families rarely ate meat.",
+   "This does not mean that monuments are worthless; it means that they must be read alongside what ordinary people left behind.",
+   "The past, after all, was lived mostly by common people whose names were never recorded.",
+   "To understand it fairly, we must pay attention to what they discarded, not only to what rulers chose to celebrate."
+  ],
+  "translation": [
+   "고고학자의 일을 상상할 때 우리는 흔히 황금 가면, 웅장한 신전, 왕의 무덤을 떠올린다.",
+   "그러나 많은 연구자들은 가장 많은 것을 드러내 주는 장소가 훨씬 더 평범하다고 주장한다.",
+   "그곳은 패총이라고 알려진 고대의 쓰레기 더미로, 사람들이 한때 조개껍데기, 뼈, 깨진 항아리, 재를 버렸던 곳이다.",
+   "기념물은 깊은 인상을 주려고 세워졌으므로, 그것은 주로 통치자들이 후세가 믿기를 바랐던 것을 우리에게 알려 준다.",
+   "반면에 쓰레기는 결코 남에게 보이려고 만든 것이 아니었으며, 이 때문에 쓰레기는 유난히 정직한 증인이 된다.",
+   "한 층의 생선 뼈는 마을 사람들이 무엇을 먹었는지 보여 줄 수 있고, 닳은 도구 더미는 사람들이 하루를 어떻게 보냈는지 드러낼 수 있다.",
+   "쓰레기는 서서히 쌓이기 때문에, 각 층은 읽히리라는 의도 없이 쓰인 일기의 한 페이지처럼 기능한다.",
+   "아래에서 위로 읽어 가면서 연구자들은 수 세기에 걸친 식단, 무역, 기술의 변화를 따라갈 수 있다.",
+   "이런 증거는 흔히 돌에 새겨진 공식적인 이야기에 의문을 제기한다.",
+   "왕은 백성을 잘 먹였다고 자랑할지 모르지만, 쓰레기 더미 속의 뼈는 평범한 가정이 고기를 거의 먹지 못했음을 시사한다.",
+   "이것은 기념물이 가치 없다는 뜻이 아니라, 기념물이 평범한 사람들이 남긴 것과 함께 읽혀야 한다는 뜻이다.",
+   "결국 과거는 대체로 이름이 기록되지 않은 평범한 사람들에 의해 살아진 것이다.",
+   "과거를 공정하게 이해하려면, 우리는 통치자들이 기념하려고 선택한 것뿐 아니라 평범한 사람들이 버린 것에도 주의를 기울여야 한다."
+  ],
+  "vocab": [
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach you patience.",
+    "exKo": "평범한 집안일도 인내심을 가르쳐 줄 수 있다."
+   },
+   {
+    "w": "accumulate",
+    "m": "쌓이다, 축적하다",
+    "adv": true,
+    "form": "accumulates",
+    "ex": "Dust accumulates quickly on the bookshelf in my room.",
+    "exKo": "내 방 책장에는 먼지가 빨리 쌓인다."
+   },
+   {
+    "w": "discard",
+    "m": "버리다",
+    "adv": true,
+    "form": "discarded",
+    "ex": "He discarded the old notes after the exam.",
+    "exKo": "그는 시험이 끝난 후 오래된 필기를 버렸다."
+   },
+   {
+    "w": "throw away ~",
+    "m": "~을 버리다",
+    "ex": "Please don't throw away those old magazines.",
+    "exKo": "그 오래된 잡지들을 버리지 말아 주세요."
+   },
+   {
+    "w": "known as ~",
+    "m": "~로 알려진",
+    "ex": "The tower is known as a symbol of the city.",
+    "exKo": "그 탑은 도시의 상징으로 알려져 있다."
+   },
+   {
+    "w": "by contrast",
+    "m": "그에 반해",
+    "ex": "By contrast, my sister loves getting up early.",
+    "exKo": "그에 반해 내 여동생은 일찍 일어나는 것을 좋아한다."
+   },
+   {
+    "w": "spend A -ing",
+    "m": "A를 ~하며 보내다",
+    "ex": "We spent the weekend cleaning the garage.",
+    "exKo": "우리는 주말을 차고를 청소하며 보냈다."
+   },
+   {
+    "w": "leave behind ~",
+    "m": "~을 남기다",
+    "ex": "The festival left behind a lot of happy memories.",
+    "exKo": "그 축제는 많은 행복한 추억을 남겼다."
+   },
+   {
+    "w": "pay attention to ~",
+    "m": "~에 주의를 기울이다",
+    "ex": "Pay attention to the teacher's instructions.",
+    "exKo": "선생님의 지시에 주의를 기울여라."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐 아니라 B도",
+    "ex": "He is not only kind but also honest.",
+    "exKo": "그는 친절할 뿐 아니라 정직하기도 하다."
+   },
+   {
+    "w": "revealing",
+    "m": "많은 것을 드러내는",
+    "ex": "The interview was surprisingly revealing about his past.",
+    "exKo": "그 인터뷰는 놀랍게도 그의 과거에 대해 많은 것을 드러냈다."
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한",
+    "ex": "It was an ordinary day until the phone rang.",
+    "exKo": "전화가 울리기 전까지는 평범한 하루였다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "archaeologist",
+    "m": "고고학자"
+   },
+   {
+    "w": "picture",
+    "m": "떠올리다"
+   },
+   {
+    "w": "golden",
+    "m": "황금의"
+   },
+   {
+    "w": "mask",
+    "m": "가면"
+   },
+   {
+    "w": "grand",
+    "m": "웅장한"
+   },
+   {
+    "w": "temple",
+    "m": "신전"
+   },
+   {
+    "w": "royal",
+    "m": "왕의"
+   },
+   {
+    "w": "tomb",
+    "m": "무덤"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "revealing",
+    "m": "많은 것을 드러내는"
+   },
+   {
+    "w": "ancient",
+    "m": "고대의"
+   },
+   {
+    "w": "garbage",
+    "m": "쓰레기"
+   },
+   {
+    "w": "heap",
+    "m": "더미"
+   },
+   {
+    "w": "midden",
+    "m": "패총"
+   },
+   {
+    "w": "shell",
+    "m": "조개껍데기"
+   },
+   {
+    "w": "bone",
+    "m": "뼈"
+   },
+   {
+    "w": "broken",
+    "m": "깨진"
+   },
+   {
+    "w": "pot",
+    "m": "항아리"
+   },
+   {
+    "w": "ash",
+    "m": "재"
+   },
+   {
+    "w": "monument",
+    "m": "기념물"
+   },
+   {
+    "w": "impress",
+    "m": "깊은 인상을 주다"
+   },
+   {
+    "w": "ruler",
+    "m": "통치자"
+   },
+   {
+    "w": "generation",
+    "m": "세대"
+   },
+   {
+    "w": "contrast",
+    "m": "대조"
+   },
+   {
+    "w": "honest",
+    "m": "정직한"
+   },
+   {
+    "w": "witness",
+    "m": "증인"
+   },
+   {
+    "w": "layer",
+    "m": "층"
+   },
+   {
+    "w": "village",
+    "m": "마을"
+   },
+   {
+    "w": "worn",
+    "m": "닳은"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "gradually",
+    "m": "서서히"
+   },
+   {
+    "w": "diary",
+    "m": "일기"
+   },
+   {
+    "w": "intention",
+    "m": "의도"
+   },
+   {
+    "w": "diet",
+    "m": "식단"
+   },
+   {
+    "w": "trade",
+    "m": "무역"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "evidence",
+    "m": "증거"
+   },
+   {
+    "w": "challenge",
+    "m": "이의를 제기하다"
+   },
+   {
+    "w": "official",
+    "m": "공식적인"
+   },
+   {
+    "w": "carve",
+    "m": "새기다"
+   },
+   {
+    "w": "boast",
+    "m": "자랑하다"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "worthless",
+    "m": "가치 없는"
+   },
+   {
+    "w": "alongside",
+    "m": "~와 함께"
+   },
+   {
+    "w": "common",
+    "m": "평범한, 흔한"
+   },
+   {
+    "w": "record",
+    "m": "기록하다"
+   },
+   {
+    "w": "fairly",
+    "m": "공정하게"
+   },
+   {
+    "w": "celebrate",
+    "m": "기념하다"
+   },
+   {
+    "w": "discard",
+    "m": "버리다"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "meat",
+    "m": "고기"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계부사 where (계속적 용법) + 과거분사 수식",
+    "sentence": "They are ancient garbage heaps, known as middens, where people once threw away shells, bones, broken pots, and ashes.",
+    "explain": "known as middens는 heaps를 꾸미는 과거분사구이고, where는 heaps(장소)를 선행사로 하는 관계부사예요. '그리고 그곳에서 ~'로 풀어서 읽습니다.",
+    "ex": "We visited a small town, known as a port, where ships arrive daily.",
+    "exKo": "우리는 항구로 알려진 작은 마을을 방문했는데, 그곳에는 매일 배가 들어온다."
+   },
+   {
+    "point": "계속적 용법의 which (앞 절 전체를 받음)",
+    "sentence": "Garbage, by contrast, was never meant to be seen, which makes it an unusually honest witness.",
+    "explain": "which는 앞 절 전체(쓰레기가 남에게 보이려고 만든 게 아니었다는 사실)를 받아 '그리고 그것이 ~하게 만든다'로 해석해요. makes it an honest witness는 5형식(make O C) 구조입니다.",
+    "ex": "He forgot my birthday, which made me quite upset.",
+    "exKo": "그는 내 생일을 잊었고, 그것이 나를 꽤 속상하게 했다."
+   },
+   {
+    "point": "의문사절(간접의문문)이 목적어",
+    "sentence": "A layer of fish bones can show what a village ate, while a pile of worn tools can reveal how people spent their days.",
+    "explain": "show 뒤의 what a village ate와 reveal 뒤의 how people spent their days는 간접의문문으로 '의문사 + 주어 + 동사' 어순이에요. 두 개가 while로 대조되어 병렬을 이룹니다.",
+    "ex": "Tell me where you bought that jacket.",
+    "exKo": "그 재킷을 어디서 샀는지 말해 줘."
+   },
+   {
+    "point": "분사구문과 so ~ that이 아닌 because 이유절",
+    "sentence": "Because trash accumulates gradually, each layer acts like a page in a diary written without any intention of being read.",
+    "explain": "Because절이 먼저 오고 쉼표 뒤에 주절이 나오는 구조예요. written ~은 diary를 꾸미는 과거분사구이고, without any intention of being read의 being read는 전치사 of 뒤 수동 동명사입니다.",
+    "ex": "Because the road was icy, she walked with great care.",
+    "exKo": "길이 얼어붙어 있었기 때문에 그녀는 아주 조심스럽게 걸었다."
+   },
+   {
+    "point": "not only A but (also) B와 what절",
+    "sentence": "we must pay attention to what they discarded, not only to what rulers chose to celebrate",
+    "explain": "'not only A but also B'에서 but also가 생략되고 순서가 바뀐 형태로, 'B뿐 아니라 A도'에 해당해요. to what they discarded와 to what rulers chose to celebrate가 병렬이고, what은 '~하는 것'을 뜻하는 명사절을 이끕니다.",
+    "ex": "Look at what you have, not only at what you lack.",
+    "exKo": "부족한 것뿐 아니라 가진 것도 보아라."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "The financial value of ancient royal treasures",
+    "The need to protect ancient monuments from damage",
+    "Everyday waste as an honest source of knowledge about the past",
+    "Scientific methods for dating shells and bones",
+    "Differences between rich and poor diets in ancient villages"
+   ],
+   "answer": 2,
+   "explain": "글은 기념물은 통치자가 보이고 싶은 이야기를 전하는 반면, 버려진 쓰레기 더미는 평범한 사람들의 실제 삶을 정직하게 보여 주므로 과거를 이해하려면 이를 함께 읽어야 한다고 주장해요. 따라서 정답은 ③(index 2). ①은 보물의 금전적 가치를 다루지 않으며, ②는 기념물을 보호해야 한다는 언급이 없고(오히려 기념물도 필요하다고 함), ④는 지문의 세부 사례일 뿐이고, ⑤는 부분적 예시일 뿐 글 전체의 요지가 아니에요."
+  },
+  "writing": [
+   {
+    "ko": "그녀는 내가 어디에 사는지 알고 싶어 했다.",
+    "hint": "간접의문문 (where + 주어 + 동사)",
+    "answer": "She wanted to know where I lived.",
+    "long": false
+   },
+   {
+    "ko": "그는 약속을 잊었고, 그것이 나를 화나게 했다.",
+    "hint": "계속적 용법 which",
+    "answer": "He forgot the promise, which made me angry.",
+    "long": false
+   },
+   {
+    "ko": "그 길은 눈이 와서 매우 미끄러웠다.",
+    "hint": "Because + 이유절",
+    "answer": "Because it snowed, the road was very slippery.",
+    "long": false
+   },
+   {
+    "ko": "학생들은 선생님이 설명한 것뿐 아니라 책에 쓰여 있는 것에도 주의를 기울여야 한다.",
+    "hint": "주어 + must pay attention to what ~ , not only to what ~",
+    "answer": "Students must pay attention to what is written in the book, not only to what the teacher explained.",
+    "long": true
+   },
+   {
+    "ko": "우리는 작은 마을에 도착했는데, 그곳은 오래된 시장으로 알려져 있었고, 그곳에서 사람들은 매주 신선한 과일을 샀다.",
+    "hint": "주어 + 동사 / , known as ~ , where ~",
+    "answer": "We arrived at a small town, known as an old market, where people bought fresh fruit every week.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "A layer of fish bones can show what a village ate, while a pile of worn tools can reveal how people spent their days.",
+    "chunks": [
+     {
+      "en": "A layer of fish bones can show",
+      "ko": "생선 뼈 한 층은 보여 줄 수 있고"
+     },
+     {
+      "en": "what a village ate,",
+      "ko": "마을 사람들이 무엇을 먹었는지,"
+     },
+     {
+      "en": "while a pile of worn tools",
+      "ko": "반면 닳은 도구 더미는"
+     },
+     {
+      "en": "can reveal",
+      "ko": "드러낼 수 있다"
+     },
+     {
+      "en": "how people spent their days.",
+      "ko": "사람들이 하루를 어떻게 보냈는지."
+     }
+    ],
+    "core": "주어1 A layer of fish bones / 동사 can show / 목적어 what절 ; 주어2 a pile of worn tools / 동사 can reveal / 목적어 how절",
+    "tip": "while을 기준으로 두 절이 대조돼요. show와 reveal 뒤의 의문사절(what ~, how ~)을 각각 하나의 목적어 덩어리로 묶으세요."
+   },
+   {
+    "en": "A king might boast of feeding his people well, whereas the bones in the heap suggest that ordinary families rarely ate meat.",
+    "chunks": [
+     {
+      "en": "A king might boast of feeding his people well,",
+      "ko": "왕은 백성을 잘 먹였다고 자랑할지 모르지만,"
+     },
+     {
+      "en": "whereas the bones in the heap suggest",
+      "ko": "쓰레기 더미 속 뼈는 시사한다"
+     },
+     {
+      "en": "that ordinary families rarely ate meat.",
+      "ko": "평범한 가정이 고기를 거의 먹지 못했음을."
+     }
+    ],
+    "core": "주어1 A king / 동사 might boast ; 주어2 the bones / 동사 suggest / 목적어 that절(families rarely ate meat)",
+    "tip": "whereas가 두 절을 대조하는 신호예요. 두 번째 절은 suggest 뒤 that절을 목적어로 묶어 읽으세요."
+   },
+   {
+    "en": "This does not mean that monuments are worthless; it means that they must be read alongside what ordinary people left behind.",
+    "chunks": [
+     {
+      "en": "This does not mean",
+      "ko": "이것은 의미하지 않는다"
+     },
+     {
+      "en": "that monuments are worthless;",
+      "ko": "기념물이 가치 없다는 것을;"
+     },
+     {
+      "en": "it means",
+      "ko": "그것은 의미한다"
+     },
+     {
+      "en": "that they must be read alongside",
+      "ko": "그것들이 함께 읽혀야 한다는 것을"
+     },
+     {
+      "en": "what ordinary people left behind.",
+      "ko": "평범한 사람들이 남긴 것과."
+     }
+    ],
+    "core": "주어 This / 동사 does not mean / 목적어 that절 ; 주어 it / 동사 means / 목적어 that절(they must be read alongside what절)",
+    "tip": "세미콜론(;)을 기준으로 'A가 아니라 B'의 대응 구조를 파악하세요. 마지막 what절은 alongside의 목적어예요."
+   }
+  ],
+  "level": "고3",
+  "category": "역사·인류학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-24"
  }
 ];
