@@ -26861,5 +26861,1488 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-24"
+ },
+ {
+  "title": "Why Free Samples Work",
+  "passage": [
+   "Walk through a supermarket on a weekend, and you will often find a small table offering tiny pieces of cheese or cookies.",
+   "( ① ) It seems strange that a store would give away its products for nothing.",
+   "( ② ) However, the practice rests on a simple and well-tested fact about human nature.",
+   "( ③ ) When people receive a favor, they tend to feel a quiet obligation to give something back.",
+   "( ④ ) As a result, a shopper who has just enjoyed a free bite of cheese may feel uncomfortable leaving empty-handed and buy a package.",
+   "( ⑤ ) In addition, the taste itself lowers the buyer's doubts, since people are often reluctant to pay for something they have never tried.",
+   "Economists would say that the sample reduces the risk of a purchase.",
+   "For the store, then, the small cost of free samples is an investment that often returns a substantial profit.",
+   "That is why free samples keep appearing in so many aisles."
+  ],
+  "translation": [
+   "주말에 슈퍼마켓을 걸어 다니다 보면, 작은 치즈 조각이나 쿠키 조각을 내놓은 작은 탁자를 흔히 보게 될 것이다.",
+   "상점이 자기 상품을 공짜로 나눠 준다는 것은 이상해 보인다.",
+   "그러나 이 관행은 인간 본성에 관한 단순하면서도 잘 검증된 사실에 기반을 두고 있다.",
+   "사람들은 호의를 받으면 무언가를 되갚아야 한다는 조용한 의무감을 느끼는 경향이 있다.",
+   "[이처럼 호의를 되갚으려는 충동은 그 호의가 작을 때조차 강력하다.] 그 결과, 공짜 치즈를 막 맛본 쇼핑객은 빈손으로 떠나기가 불편해서 한 팩을 살 수도 있다.",
+   "게다가 맛 자체가 구매자의 의심을 낮춰 주는데, 사람들은 한 번도 먹어 본 적 없는 것에 돈을 내기를 흔히 꺼리기 때문이다.",
+   "경제학자들은 시식이 구매의 위험을 줄여 준다고 말할 것이다.",
+   "그러므로 상점에게 공짜 시식의 적은 비용은 흔히 상당한 이익으로 돌아오는 투자이다.",
+   "그것이 바로 공짜 시식이 그렇게 많은 통로에 계속 나타나는 이유이다."
+  ],
+  "vocab": [
+   {
+    "w": "obligation",
+    "m": "의무(감)",
+    "adv": true,
+    "form": "obligation",
+    "ex": "Students have an obligation to follow the school rules.",
+    "exKo": "학생들은 학교 규칙을 따라야 할 의무가 있다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 많은",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial improvement in her math scores.",
+    "exKo": "그녀는 수학 점수가 상당히 향상되었다."
+   },
+   {
+    "w": "reluctant",
+    "m": "꺼리는, 마지못한",
+    "adv": true,
+    "form": "reluctant",
+    "ex": "He was reluctant to speak in front of the class.",
+    "exKo": "그는 반 앞에서 말하기를 꺼렸다."
+   },
+   {
+    "w": "give away A",
+    "m": "A를 공짜로 주다",
+    "ex": "The club will give away free tickets today.",
+    "exKo": "그 동아리는 오늘 무료 티켓을 나눠 줄 것이다."
+   },
+   {
+    "w": "rest on ~",
+    "m": "~에 기반을 두다",
+    "ex": "A good team rests on trust between members.",
+    "exKo": "좋은 팀은 구성원 간의 신뢰에 기반을 둔다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to feel sleepy after lunch.",
+    "exKo": "나는 점심 후에 졸린 경향이 있다."
+   },
+   {
+    "w": "give A back",
+    "m": "A를 돌려주다",
+    "ex": "Please give my pen back after class.",
+    "exKo": "수업 후에 내 펜을 돌려줘."
+   },
+   {
+    "w": "as a result",
+    "m": "그 결과",
+    "ex": "He studied hard, and as a result, he passed.",
+    "exKo": "그는 열심히 공부했고, 그 결과 합격했다."
+   },
+   {
+    "w": "in addition",
+    "m": "게다가",
+    "ex": "In addition, the room was very clean.",
+    "exKo": "게다가 그 방은 매우 깨끗했다."
+   },
+   {
+    "w": "pay for ~",
+    "m": "~의 값을 치르다",
+    "ex": "I will pay for the snacks today.",
+    "exKo": "오늘은 내가 간식값을 낼게."
+   },
+   {
+    "w": "favor",
+    "m": "호의, 부탁",
+    "ex": "Can you do me a favor?",
+    "exKo": "부탁 하나 들어줄래?"
+   },
+   {
+    "w": "investment",
+    "m": "투자",
+    "ex": "Time spent reading is a good investment.",
+    "exKo": "독서에 쓴 시간은 좋은 투자이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "walk",
+    "m": "걷다"
+   },
+   {
+    "w": "supermarket",
+    "m": "슈퍼마켓"
+   },
+   {
+    "w": "weekend",
+    "m": "주말"
+   },
+   {
+    "w": "often",
+    "m": "자주"
+   },
+   {
+    "w": "find",
+    "m": "발견하다"
+   },
+   {
+    "w": "table",
+    "m": "탁자"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "tiny",
+    "m": "아주 작은"
+   },
+   {
+    "w": "piece",
+    "m": "조각"
+   },
+   {
+    "w": "cheese",
+    "m": "치즈"
+   },
+   {
+    "w": "cookie",
+    "m": "쿠키"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "strange",
+    "m": "이상한"
+   },
+   {
+    "w": "store",
+    "m": "상점"
+   },
+   {
+    "w": "product",
+    "m": "상품"
+   },
+   {
+    "w": "nothing",
+    "m": "아무것도 아닌 것"
+   },
+   {
+    "w": "however",
+    "m": "그러나"
+   },
+   {
+    "w": "practice",
+    "m": "관행"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "well-tested",
+    "m": "잘 검증된"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "human",
+    "m": "인간의"
+   },
+   {
+    "w": "nature",
+    "m": "본성"
+   },
+   {
+    "w": "receive",
+    "m": "받다"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한, 은근한"
+   },
+   {
+    "w": "urge",
+    "m": "충동"
+   },
+   {
+    "w": "return",
+    "m": "되갚다, 돌려주다"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "shopper",
+    "m": "쇼핑객"
+   },
+   {
+    "w": "enjoy",
+    "m": "즐기다"
+   },
+   {
+    "w": "free",
+    "m": "공짜의"
+   },
+   {
+    "w": "bite",
+    "m": "한 입"
+   },
+   {
+    "w": "uncomfortable",
+    "m": "불편한"
+   },
+   {
+    "w": "leave",
+    "m": "떠나다"
+   },
+   {
+    "w": "empty-handed",
+    "m": "빈손으로"
+   },
+   {
+    "w": "buy",
+    "m": "사다"
+   },
+   {
+    "w": "package",
+    "m": "포장된 묶음"
+   },
+   {
+    "w": "taste",
+    "m": "맛"
+   },
+   {
+    "w": "itself",
+    "m": "그 자체"
+   },
+   {
+    "w": "lower",
+    "m": "낮추다"
+   },
+   {
+    "w": "buyer",
+    "m": "구매자"
+   },
+   {
+    "w": "doubt",
+    "m": "의심"
+   },
+   {
+    "w": "never",
+    "m": "결코 ~않다"
+   },
+   {
+    "w": "try",
+    "m": "시도해 보다, 먹어 보다"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "sample",
+    "m": "시식품, 견본"
+   },
+   {
+    "w": "reduce",
+    "m": "줄이다"
+   },
+   {
+    "w": "risk",
+    "m": "위험"
+   },
+   {
+    "w": "purchase",
+    "m": "구매"
+   },
+   {
+    "w": "cost",
+    "m": "비용"
+   },
+   {
+    "w": "often",
+    "m": "흔히"
+   },
+   {
+    "w": "profit",
+    "m": "이익"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "aisle",
+    "m": "(상점의) 통로"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "가주어 it ~ that절",
+    "sentence": "It seems strange that a store would give away its products for nothing.",
+    "explain": "it은 가주어이고 진짜 주어는 that 이하입니다. 'that 이하가 이상해 보인다'로 해석하면 됩니다. seem + 형용사 구조도 함께 기억하세요.",
+    "ex": "It is surprising that he forgot my birthday.",
+    "exKo": "그가 내 생일을 잊었다는 것은 놀랍다."
+   },
+   {
+    "point": "to부정사의 형용사적 용법",
+    "sentence": "they tend to feel a quiet obligation to give something back",
+    "explain": "obligation to give에서 to give는 obligation을 뒤에서 꾸며 '되갚을 의무감'이라는 뜻이 됩니다. 앞의 tend to feel의 to와 역할이 다름에 주의하세요.",
+    "ex": "She has a strong desire to learn music.",
+    "exKo": "그녀는 음악을 배우고 싶은 강한 욕구가 있다."
+   },
+   {
+    "point": "주격 관계대명사 who",
+    "sentence": "a shopper who has just enjoyed a free bite of cheese",
+    "explain": "who는 선행사 a shopper를 받는 주격 관계대명사로, 뒤에 동사(has enjoyed)가 바로 이어집니다. 현재완료 has just enjoyed는 '막 ~했다'는 완료의 뜻입니다.",
+    "ex": "The boy who sits next to me is my cousin.",
+    "exKo": "내 옆에 앉은 소년은 내 사촌이다."
+   },
+   {
+    "point": "목적격 관계대명사 생략",
+    "sentence": "something they have never tried",
+    "explain": "something 뒤에 목적격 관계대명사 that/which가 생략되어 있습니다. '그들이 한 번도 먹어 본 적 없는 것'으로 해석하며, tried의 목적어가 빠진 것을 확인하세요.",
+    "ex": "This is the book I borrowed from Jisu.",
+    "exKo": "이것은 내가 지수에게서 빌린 책이다."
+   },
+   {
+    "point": "연결어로 푸는 문장 삽입",
+    "sentence": "However, ... As a result, ... In addition, ...",
+    "explain": "문장 삽입 문제에서는 However(역접), As a result(결과), In addition(추가) 같은 연결어가 앞뒤 흐름의 단서입니다. 주어진 문장의 This urge 같은 지시어가 가리키는 대상이 바로 앞에 있어야 합니다.",
+    "ex": "He was tired. As a result, he went to bed early.",
+    "exKo": "그는 피곤했다. 그 결과 일찍 잠자리에 들었다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "This urge to return a favor is powerful, even when the favor is small.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "주어진 문장의 This urge는 바로 앞 문장의 '무언가를 되갚아야 한다는 의무감(obligation to give something back)'을 가리키고, 작은 호의(a favor is small)라는 말은 뒤의 '공짜 치즈 한 입'이라는 사례로 이어집니다. 그 사례는 As a result로 시작해 결과를 말하므로 ④에 들어가야 합니다. ③은 앞에 favor와 urge의 대상이 아직 나오지 않아 This urge가 가리킬 말이 없고, ⑤는 이미 구매라는 결과가 나온 뒤라 '충동'을 설명하기에 어색하며 In addition의 연결도 끊깁니다.",
+   "}": ""
+  },
+  "writing": [
+   {
+    "ko": "그가 제시간에 도착했다는 것은 놀랍다.",
+    "hint": "가주어 It ~ that절",
+    "answer": "It is surprising that he arrived on time.",
+    "long": false
+   },
+   {
+    "ko": "나는 내 옆에 앉아 있는 소녀를 안다.",
+    "hint": "주격 관계대명사 who",
+    "answer": "I know the girl who is sitting next to me.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 부모님께 보답해야 한다는 의무감을 느꼈다.",
+    "hint": "obligation to V",
+    "answer": "She felt an obligation to repay her parents.",
+    "long": false
+   },
+   {
+    "ko": "많은 학생들이 한 번도 해 본 적 없는 일에 도전하기를 꺼리기 때문에, 선생님들은 작은 시도부터 권한다.",
+    "hint": "주어 + 동사 / since절 + be reluctant to V + 목적격 관계대명사 생략",
+    "answer": "Teachers recommend small attempts first, since many students are reluctant to try something they have never done.",
+    "long": true
+   },
+   {
+    "ko": "방금 시험을 마친 학생은 피곤했지만, 친구들이 기다리고 있어서 기분이 좋았다.",
+    "hint": "주어 + 주격 관계대명사 who절 / 동사 / , but ~ because절",
+    "answer": "The student who had just finished the exam was tired, but felt happy because her friends were waiting.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "경제·경영",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-25"
+ },
+ {
+  "title": "Pain as a Messenger",
+  "passage": [
+   "Few people enjoy pain, and most of us would happily give it up if we could.",
+   "Yet a rare group of people born unable to feel pain shows how valuable it really is.",
+   "Without the sting of a burn or the ache of a broken bone, they often fail to notice injuries until the damage is serious.",
+   "Children with this condition may chew their tongues without realizing it or walk for days on a fractured leg.",
+   "Many of them suffer repeated injuries, and their life expectancy is often shortened.",
+   "Their parents must check them constantly for hidden cuts, bruises, and infections that other children would notice at once.",
+   "These cases suggest that pain is not a malfunction of the body but a vital warning system.",
+   "When we touch a hot stove, a reflex pulls the hand away before we even have time to think.",
+   "In this sense, the unpleasant feeling is the price we pay for staying safe.",
+   "Even a mild toothache urges us to see a dentist before a small problem grows into a serious one.",
+   "Pain is therefore less an enemy to be defeated than ____________."
+  ],
+  "translation": [
+   "통증을 즐기는 사람은 거의 없으며, 우리 대부분은 할 수만 있다면 기꺼이 통증을 포기하려 할 것이다.",
+   "그러나 통증을 느끼지 못하고 태어난 드문 사람들의 사례는 통증이 실제로 얼마나 가치 있는지를 보여 준다.",
+   "화상의 따가움이나 부러진 뼈의 아픔이 없으면, 그들은 손상이 심각해질 때까지 부상을 알아차리지 못하는 경우가 많다.",
+   "이런 상태의 아이들은 알아차리지 못한 채 혀를 깨물거나 골절된 다리로 며칠씩 걸어 다닐 수도 있다.",
+   "그들 중 많은 이들이 반복적으로 부상을 입으며, 기대 수명도 흔히 짧아진다.",
+   "그들의 부모는 다른 아이들이라면 즉시 알아챌 숨겨진 상처, 멍, 감염이 없는지 끊임없이 살펴야 한다.",
+   "이런 사례들은 통증이 몸의 고장이 아니라 필수적인 경고 체계임을 시사한다.",
+   "뜨거운 난로를 만지면, 생각할 겨를도 없이 반사 작용이 손을 떼게 한다.",
+   "이런 의미에서 불쾌한 느낌은 우리가 안전을 지키기 위해 치르는 대가이다.",
+   "가벼운 치통조차 작은 문제가 심각한 문제로 커지기 전에 치과에 가라고 재촉한다.",
+   "그러므로 통증은 물리쳐야 할 적이라기보다 [우리 몸을 보호하는 경고를 전하는 전령]에 가깝다."
+  ],
+  "vocab": [
+   {
+    "w": "vital",
+    "m": "필수적인, 중대한",
+    "adv": true,
+    "form": "vital",
+    "ex": "Sleep is vital for a healthy mind.",
+    "exKo": "잠은 건강한 정신에 필수적이다."
+   },
+   {
+    "w": "malfunction",
+    "m": "고장, 오작동",
+    "adv": true,
+    "form": "malfunction",
+    "ex": "A malfunction in the machine stopped the class.",
+    "exKo": "기계의 고장 때문에 수업이 멈췄다."
+   },
+   {
+    "w": "fracture",
+    "m": "골절시키다; 골절",
+    "adv": true,
+    "form": "fractured",
+    "ex": "He fractured his wrist during the game.",
+    "exKo": "그는 경기 중에 손목이 골절되었다."
+   },
+   {
+    "w": "give A up",
+    "m": "A를 포기하다",
+    "ex": "Don't give your dream up so easily.",
+    "exKo": "네 꿈을 그렇게 쉽게 포기하지 마."
+   },
+   {
+    "w": "fail to V",
+    "m": "~하지 못하다",
+    "ex": "I failed to catch the early bus.",
+    "exKo": "나는 이른 버스를 놓쳤다."
+   },
+   {
+    "w": "at once",
+    "m": "즉시",
+    "ex": "Please call me back at once.",
+    "exKo": "즉시 다시 전화해 줘."
+   },
+   {
+    "w": "less A than B",
+    "m": "A라기보다는 B인",
+    "ex": "She is less a singer than a poet.",
+    "exKo": "그녀는 가수라기보다 시인이다."
+   },
+   {
+    "w": "grow into ~",
+    "m": "~로 자라다, 발전하다",
+    "ex": "A small idea can grow into a big project.",
+    "exKo": "작은 아이디어가 큰 프로젝트로 발전할 수 있다."
+   },
+   {
+    "w": "life expectancy",
+    "m": "기대 수명",
+    "ex": "Life expectancy has risen over the last century.",
+    "exKo": "기대 수명은 지난 세기 동안 늘어났다."
+   },
+   {
+    "w": "warning",
+    "m": "경고",
+    "ex": "The sign gave a warning about the wet floor.",
+    "exKo": "표지판은 젖은 바닥에 대해 경고했다."
+   },
+   {
+    "w": "reflex",
+    "m": "반사 작용",
+    "ex": "Blinking is a natural reflex of the eyes.",
+    "exKo": "눈 깜빡임은 눈의 자연스러운 반사 작용이다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "few",
+    "m": "거의 없는"
+   },
+   {
+    "w": "enjoy",
+    "m": "즐기다"
+   },
+   {
+    "w": "pain",
+    "m": "통증"
+   },
+   {
+    "w": "happily",
+    "m": "기꺼이"
+   },
+   {
+    "w": "rare",
+    "m": "드문"
+   },
+   {
+    "w": "group",
+    "m": "집단"
+   },
+   {
+    "w": "born",
+    "m": "태어난"
+   },
+   {
+    "w": "unable",
+    "m": "~할 수 없는"
+   },
+   {
+    "w": "valuable",
+    "m": "가치 있는"
+   },
+   {
+    "w": "without",
+    "m": "~없이"
+   },
+   {
+    "w": "sting",
+    "m": "따가운 통증"
+   },
+   {
+    "w": "burn",
+    "m": "화상"
+   },
+   {
+    "w": "ache",
+    "m": "아픔"
+   },
+   {
+    "w": "broken",
+    "m": "부러진"
+   },
+   {
+    "w": "bone",
+    "m": "뼈"
+   },
+   {
+    "w": "often",
+    "m": "자주"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "injury",
+    "m": "부상"
+   },
+   {
+    "w": "damage",
+    "m": "손상"
+   },
+   {
+    "w": "serious",
+    "m": "심각한"
+   },
+   {
+    "w": "condition",
+    "m": "(건강) 상태"
+   },
+   {
+    "w": "chew",
+    "m": "씹다"
+   },
+   {
+    "w": "tongue",
+    "m": "혀"
+   },
+   {
+    "w": "realize",
+    "m": "깨닫다"
+   },
+   {
+    "w": "suffer",
+    "m": "겪다"
+   },
+   {
+    "w": "repeated",
+    "m": "반복된"
+   },
+   {
+    "w": "shorten",
+    "m": "짧아지게 하다"
+   },
+   {
+    "w": "parent",
+    "m": "부모"
+   },
+   {
+    "w": "constantly",
+    "m": "끊임없이"
+   },
+   {
+    "w": "hidden",
+    "m": "숨겨진"
+   },
+   {
+    "w": "cut",
+    "m": "베인 상처"
+   },
+   {
+    "w": "bruise",
+    "m": "멍"
+   },
+   {
+    "w": "infection",
+    "m": "감염"
+   },
+   {
+    "w": "case",
+    "m": "사례"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "body",
+    "m": "몸"
+   },
+   {
+    "w": "system",
+    "m": "체계"
+   },
+   {
+    "w": "touch",
+    "m": "만지다"
+   },
+   {
+    "w": "stove",
+    "m": "난로, 가스레인지"
+   },
+   {
+    "w": "even",
+    "m": "~조차"
+   },
+   {
+    "w": "unpleasant",
+    "m": "불쾌한"
+   },
+   {
+    "w": "feeling",
+    "m": "느낌"
+   },
+   {
+    "w": "price",
+    "m": "대가, 가격"
+   },
+   {
+    "w": "pay",
+    "m": "지불하다"
+   },
+   {
+    "w": "safe",
+    "m": "안전한"
+   },
+   {
+    "w": "mild",
+    "m": "가벼운"
+   },
+   {
+    "w": "toothache",
+    "m": "치통"
+   },
+   {
+    "w": "urge",
+    "m": "재촉하다"
+   },
+   {
+    "w": "dentist",
+    "m": "치과의사"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "therefore",
+    "m": "그러므로"
+   },
+   {
+    "w": "enemy",
+    "m": "적"
+   },
+   {
+    "w": "defeat",
+    "m": "물리치다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "형용사 + 분사 구문 'without -ing'",
+    "sentence": "Children with this condition may chew their tongues without realizing it",
+    "explain": "without 뒤에는 동명사가 와서 '~하지 않은 채, ~하지 못하고'라는 뜻을 만듭니다. without realizing it은 '그것을 깨닫지 못한 채'로 해석합니다.",
+    "ex": "He left the room without saying a word.",
+    "exKo": "그는 한마디도 하지 않고 방을 떠났다."
+   },
+   {
+    "point": "관계대명사 that (선행사 수식)",
+    "sentence": "hidden cuts, bruises, and infections that other children would notice at once",
+    "explain": "that은 선행사 cuts, bruises, and infections를 꾸미는 목적격 관계대명사입니다. 뒤 절의 notice에 목적어가 없다는 점을 확인하세요.",
+    "ex": "This is the song that my sister loves.",
+    "exKo": "이것은 내 여동생이 좋아하는 노래이다."
+   },
+   {
+    "point": "not A but B 구문",
+    "sentence": "pain is not a malfunction of the body but a vital warning system",
+    "explain": "not A but B는 'A가 아니라 B'라는 뜻으로 A와 B는 같은 형태(여기서는 명사구)로 병렬됩니다. 글쓴이의 주장은 B에 담깁니다.",
+    "ex": "He is not a teacher but a coach.",
+    "exKo": "그는 선생님이 아니라 코치이다."
+   },
+   {
+    "point": "before 시간 부사절",
+    "sentence": "a reflex pulls the hand away before we even have time to think",
+    "explain": "before절은 '~하기 전에'라는 시간의 부사절입니다. time to think에서 to think는 time을 꾸미는 형용사적 용법의 to부정사입니다.",
+    "ex": "Please wash your hands before we eat dinner.",
+    "exKo": "저녁을 먹기 전에 손을 씻으렴."
+   },
+   {
+    "point": "less A than B 비교",
+    "sentence": "Pain is therefore less an enemy to be defeated than ____________.",
+    "explain": "less A than B는 'A라기보다 B인'이라는 뜻으로 B가 글의 핵심 내용입니다. 빈칸 추론에서는 앞의 부정 대상(enemy)과 반대되는 긍정적 개념을, 앞 내용(warning system)에서 찾습니다.",
+    "ex": "The film is less funny than moving.",
+    "exKo": "그 영화는 웃기다기보다 감동적이다."
+   }
+  ],
+  "question": {
+   "type": "빈칸 추론",
+   "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+   "choices": [
+    "a punishment for ignoring our bodily limits",
+    "a signal that tells the body to ignore injuries",
+    "a messenger whose warnings protect our bodies",
+    "a weakness that damages our nerves over time",
+    "a reflex that we can easily learn to control"
+   ],
+   "answer": 2,
+   "explain": "글 전체의 주장은 통증이 고장(malfunction)이 아니라 필수적인 경고 체계(vital warning system)라는 것입니다. less an enemy than ~ 구조에서 빈칸에는 enemy와 반대되는 긍정적 개념, 곧 경고로 몸을 지키는 '전령'이 들어가야 합니다. ①은 통증을 처벌로 보아 글의 취지와 다르고, ②는 부상을 무시하게 한다는 정반대 내용이며, ④는 통증이 신경을 해친다는 근거가 없고, ⑤는 반사를 통제한다는 내용으로 글에 나오지 않습니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 아무 말도 하지 않고 교실을 떠났다.",
+    "hint": "without + 동명사",
+    "answer": "He left the classroom without saying anything.",
+    "long": false
+   },
+   {
+    "ko": "그것은 선생님이 아니라 학생이 낸 아이디어였다.",
+    "hint": "not A but B",
+    "answer": "It was an idea from a student, not a teacher.",
+    "long": false
+   },
+   {
+    "ko": "작은 걱정이 큰 문제로 자랄 수 있다.",
+    "hint": "grow into ~",
+    "answer": "A small worry can grow into a big problem.",
+    "long": false
+   },
+   {
+    "ko": "우리가 아침에 느끼는 피로는 몸의 고장이 아니라 더 쉬라는 신호이며, 그 신호를 무시하는 학생들은 쉽게 아프다.",
+    "hint": "주어 + 관계절 / not A but B / , and 주어 + 관계 대명사 + 동사",
+    "answer": "The tiredness we feel in the morning is not a failure of the body but a signal to rest more, and students who ignore it easily get sick.",
+    "long": true
+   },
+   {
+    "ko": "내 친구는 시험이 시작되기 전에 문제를 풀어 볼 시간이 없었기 때문에 긴장한 채로 교실에 들어갔다.",
+    "hint": "주어 + 동사 / before절 / because절 / 분사구문",
+    "answer": "My friend entered the room nervous because he had no time to practice problems before the exam started.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Without the sting of a burn or the ache of a broken bone, they often fail to notice injuries until the damage is serious.",
+    "chunks": [
+     {
+      "en": "Without the sting of a burn",
+      "ko": "화상의 따가움이 없으면"
+     },
+     {
+      "en": "or the ache of a broken bone,",
+      "ko": "또는 부러진 뼈의 아픔이 없으면"
+     },
+     {
+      "en": "they often fail to notice injuries",
+      "ko": "그들은 흔히 부상을 알아차리지 못한다"
+     },
+     {
+      "en": "until the damage is serious.",
+      "ko": "손상이 심각해질 때까지"
+     }
+    ],
+    "core": "주어 they / 동사 fail to notice / 목적어 injuries (until절은 시간 부사절)",
+    "tip": "문장 앞 without ~ bone을 하나의 조건 덩어리로 묶고, 주절 they ~ injuries를 찾은 뒤 until절을 마지막에 붙여 읽습니다."
+   },
+   {
+    "en": "Children with this condition may chew their tongues without realizing it or walk for days on a fractured leg.",
+    "chunks": [
+     {
+      "en": "Children with this condition",
+      "ko": "이런 상태의 아이들은"
+     },
+     {
+      "en": "may chew their tongues",
+      "ko": "혀를 깨물 수도 있다"
+     },
+     {
+      "en": "without realizing it",
+      "ko": "그것을 깨닫지 못한 채"
+     },
+     {
+      "en": "or walk for days",
+      "ko": "또는 며칠 동안 걸어 다닐 수도 있다"
+     },
+     {
+      "en": "on a fractured leg.",
+      "ko": "골절된 다리로"
+     }
+    ],
+    "core": "주어 Children / 동사 may chew, (may) walk / 목적어 their tongues",
+    "tip": "may 뒤의 동사 chew와 walk가 or로 병렬임을 먼저 잡고, without realizing it은 chew 쪽에 붙는 부사구로 괄호 처리하세요."
+   }
+  ],
+  "level": "고2",
+  "category": "생물·의학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-25"
+ },
+ {
+  "title": "The Value of Being Bored",
+  "passage": [
+   "Although modern life offers an endless supply of entertainment that can fill every spare minute, the discomfort we feel when nothing happens to occupy us is not a flaw to be eliminated but a signal worth listening to.",
+   "Boredom, which psychologists define as the unpleasant state of wanting to engage in a satisfying activity but being unable to do so, ostensibly resembles a mere waste of time.",
+   "Yet researchers have reported that people left alone with their thoughts tend to generate more original ideas afterward than those who were kept constantly busy, which suggests that an idle mind is far from an empty one.",
+   "When we reach for a phone the instant a moment of boredom arrives, we deprive the brain of the very conditions that allow it to wander, connect distant memories, and imagine what has not yet happened.",
+   "What makes this loss easy to overlook is that its effects appear slowly, whereas the pleasure of a quick distraction is immediate and vivid.",
+   "Many of the habits that seem mundane, such as staring out of a train window or walking without music, quietly give the mind the space in which new connections can form.",
+   "Nobody is suggesting that we abandon technology altogether, but we would be wise to regard a little boredom as a resource that deserves protection rather than a problem that demands an instant cure.",
+   "Learning to sit through the restless minutes without escaping them is therefore not a waste of time but an investment in creativity, one that pays off precisely when we allow our minds to be unoccupied."
+  ],
+  "translation": [
+   "현대 생활이 모든 여유 시간을 채울 수 있는 끝없는 오락거리를 공급하지만, 우리를 사로잡을 것이 아무것도 없을 때 느끼는 불편함은 제거해야 할 결함이 아니라 귀 기울일 만한 신호이다.",
+   "심리학자들이 만족스러운 활동에 참여하고 싶지만 그렇게 할 수 없는 불쾌한 상태라고 정의하는 지루함은 겉보기에는 단순한 시간 낭비처럼 보인다.",
+   "그러나 연구자들은 자기 생각과 함께 홀로 남겨진 사람들이 계속 바쁘게 지낸 사람들보다 나중에 더 독창적인 아이디어를 내는 경향이 있다고 보고했는데, 이는 한가한 마음이 결코 텅 빈 마음이 아님을 시사한다.",
+   "지루한 순간이 오자마자 휴대폰에 손을 뻗을 때, 우리는 뇌가 헤매고, 먼 기억들을 연결하고, 아직 일어나지 않은 일을 상상하게 해 주는 바로 그 조건을 뇌에서 빼앗는다.",
+   "이 손실을 간과하기 쉽게 만드는 것은 그 영향이 서서히 나타나는 반면 재빠른 기분 전환의 즐거움은 즉각적이고 생생하다는 점이다.",
+   "기차 창밖을 바라보거나 음악 없이 걷는 것처럼 평범해 보이는 많은 습관은 새로운 연결이 형성될 수 있는 공간을 마음에 조용히 마련해 준다.",
+   "아무도 우리가 기술을 완전히 버려야 한다고 주장하는 것은 아니지만, 약간의 지루함을 즉각적인 치료를 요구하는 문제가 아니라 보호받을 가치가 있는 자원으로 여기는 것이 현명할 것이다.",
+   "그러므로 불안한 시간을 벗어나려 하지 않고 견뎌 내는 법을 배우는 것은 시간 낭비가 아니라 창의성에 대한 투자이며, 그 투자는 우리가 마음을 비워 둘 때 바로 성과를 낸다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly studying, but he was gaming.",
+    "exKo": "그는 겉보기에는 공부하고 있었지만 게임을 하고 있었다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach you patience.",
+    "exKo": "평범한 집안일도 인내심을 가르쳐 줄 수 있다."
+   },
+   {
+    "w": "deprive A of B",
+    "m": "A에게서 B를 빼앗다",
+    "adv": true,
+    "form": "deprive",
+    "ex": "Late nights deprive students of the sleep they need.",
+    "exKo": "늦은 밤은 학생들에게서 필요한 잠을 빼앗는다."
+   },
+   {
+    "w": "engage in ~",
+    "m": "~에 참여하다",
+    "ex": "Many students engage in club activities after school.",
+    "exKo": "많은 학생이 방과 후 동아리 활동에 참여한다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to worry before every exam.",
+    "exKo": "나는 시험 전마다 걱정하는 경향이 있다."
+   },
+   {
+    "w": "reach for ~",
+    "m": "~을 잡으려고 손을 뻗다",
+    "ex": "She reached for the umbrella by the door.",
+    "exKo": "그녀는 문 옆의 우산으로 손을 뻗었다."
+   },
+   {
+    "w": "be far from ~",
+    "m": "결코 ~이 아니다",
+    "ex": "This task is far from easy.",
+    "exKo": "이 과제는 결코 쉽지 않다."
+   },
+   {
+    "w": "regard A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Many people regard failure as a lesson.",
+    "exKo": "많은 사람이 실패를 교훈으로 여긴다."
+   },
+   {
+    "w": "pay off",
+    "m": "성과를 내다",
+    "ex": "Your hard work will pay off someday.",
+    "exKo": "너의 노력은 언젠가 결실을 볼 것이다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신에",
+    "ex": "I chose tea rather than coffee.",
+    "exKo": "나는 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "worth -ing",
+    "m": "~할 가치가 있는",
+    "ex": "This movie is worth watching twice.",
+    "exKo": "이 영화는 두 번 볼 가치가 있다."
+   },
+   {
+    "w": "idle",
+    "m": "한가한, 놀고 있는",
+    "ex": "An idle afternoon can be refreshing.",
+    "exKo": "한가한 오후는 상쾌할 수 있다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "modern",
+    "m": "현대의"
+   },
+   {
+    "w": "offer",
+    "m": "제공하다"
+   },
+   {
+    "w": "endless",
+    "m": "끝없는"
+   },
+   {
+    "w": "supply",
+    "m": "공급"
+   },
+   {
+    "w": "entertainment",
+    "m": "오락"
+   },
+   {
+    "w": "spare",
+    "m": "여유의"
+   },
+   {
+    "w": "discomfort",
+    "m": "불편함"
+   },
+   {
+    "w": "occupy",
+    "m": "사로잡다, 차지하다"
+   },
+   {
+    "w": "flaw",
+    "m": "결함"
+   },
+   {
+    "w": "eliminate",
+    "m": "제거하다"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   },
+   {
+    "w": "boredom",
+    "m": "지루함"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "define",
+    "m": "정의하다"
+   },
+   {
+    "w": "unpleasant",
+    "m": "불쾌한"
+   },
+   {
+    "w": "state",
+    "m": "상태"
+   },
+   {
+    "w": "satisfying",
+    "m": "만족스러운"
+   },
+   {
+    "w": "activity",
+    "m": "활동"
+   },
+   {
+    "w": "unable",
+    "m": "~할 수 없는"
+   },
+   {
+    "w": "resemble",
+    "m": "닮다"
+   },
+   {
+    "w": "mere",
+    "m": "단순한"
+   },
+   {
+    "w": "waste",
+    "m": "낭비"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "repeatedly",
+    "m": "반복해서"
+   },
+   {
+    "w": "report",
+    "m": "보고하다"
+   },
+   {
+    "w": "generate",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "original",
+    "m": "독창적인"
+   },
+   {
+    "w": "afterward",
+    "m": "나중에"
+   },
+   {
+    "w": "constantly",
+    "m": "끊임없이"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "empty",
+    "m": "텅 빈"
+   },
+   {
+    "w": "instant",
+    "m": "순간"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다, 오다"
+   },
+   {
+    "w": "condition",
+    "m": "조건"
+   },
+   {
+    "w": "allow",
+    "m": "허락하다"
+   },
+   {
+    "w": "wander",
+    "m": "헤매다"
+   },
+   {
+    "w": "connect",
+    "m": "연결하다"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "loss",
+    "m": "손실"
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다"
+   },
+   {
+    "w": "effect",
+    "m": "영향"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "slowly",
+    "m": "천천히"
+   },
+   {
+    "w": "whereas",
+    "m": "~인 반면"
+   },
+   {
+    "w": "pleasure",
+    "m": "즐거움"
+   },
+   {
+    "w": "distraction",
+    "m": "기분 전환, 주의 분산"
+   },
+   {
+    "w": "immediate",
+    "m": "즉각적인"
+   },
+   {
+    "w": "vivid",
+    "m": "생생한"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "stare",
+    "m": "응시하다"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "space",
+    "m": "공간"
+   },
+   {
+    "w": "connection",
+    "m": "연결"
+   },
+   {
+    "w": "form",
+    "m": "형성되다"
+   },
+   {
+    "w": "abandon",
+    "m": "버리다"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "altogether",
+    "m": "완전히"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "resource",
+    "m": "자원"
+   },
+   {
+    "w": "deserve",
+    "m": "~할 만하다"
+   },
+   {
+    "w": "protection",
+    "m": "보호"
+   },
+   {
+    "w": "demand",
+    "m": "요구하다"
+   },
+   {
+    "w": "cure",
+    "m": "치료"
+   },
+   {
+    "w": "restless",
+    "m": "불안한, 가만있지 못하는"
+   },
+   {
+    "w": "escape",
+    "m": "벗어나다"
+   },
+   {
+    "w": "therefore",
+    "m": "그러므로"
+   },
+   {
+    "w": "investment",
+    "m": "투자"
+   },
+   {
+    "w": "creativity",
+    "m": "창의성"
+   },
+   {
+    "w": "precisely",
+    "m": "바로, 정확히"
+   },
+   {
+    "w": "unoccupied",
+    "m": "비어 있는"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 부사절 + not A but B",
+    "sentence": "Although modern life offers an endless supply of entertainment ..., the discomfort ... is not a flaw to be eliminated but a signal worth listening to.",
+    "explain": "Although절이 주절 앞에 와서 길어진 구조입니다. 주절의 핵심은 not A but B로, 'A가 아니라 B'이며 글쓴이의 생각은 B(a signal)에 담깁니다. to be eliminated는 flaw를 꾸미는 수동의 to부정사입니다.",
+    "ex": "Although the road was long, the trip was a joy, not a burden.",
+    "exKo": "길은 멀었지만 그 여행은 부담이 아니라 즐거움이었다."
+   },
+   {
+    "point": "계속적 용법의 관계대명사 which",
+    "sentence": "..., which suggests that an idle mind is far from an empty one.",
+    "explain": "콤마 뒤의 which는 앞 절 전체(연구 결과)를 선행사로 받아 '그리고 이것은 ~을 시사한다'로 해석합니다. be far from ~은 '결코 ~이 아닌'입니다.",
+    "ex": "He passed the test, which made his parents proud.",
+    "exKo": "그는 시험에 합격했고, 그것이 부모님을 자랑스럽게 했다."
+   },
+   {
+    "point": "관계대명사 that + allow O to V, 의문사 what절",
+    "sentence": "the very conditions that allow it to wander, connect distant memories, and imagine what has not yet happened",
+    "explain": "that은 conditions를 꾸미는 주격 관계대명사이고, allow it to wander ... 구조에서 to wander, (to) connect, (to) imagine이 병렬됩니다. imagine의 목적어 what has not yet happened은 '일어나지 않은 일'을 뜻하는 명사절입니다.",
+    "ex": "The rules that allow us to vote protect what we value.",
+    "exKo": "우리가 투표할 수 있게 하는 규칙이 우리가 소중히 여기는 것을 지켜 준다."
+   },
+   {
+    "point": "What절 주어와 that절 보어",
+    "sentence": "What makes this loss easy to overlook is that its effects appear slowly",
+    "explain": "What makes ~ overlook 전체가 문장의 주어이고 is 뒤의 that절이 보어입니다. make + O + C(easy to overlook) 구조이므로 '이 손실을 간과하기 쉽게 만드는 것'으로 해석합니다.",
+    "ex": "What makes the game fun is that anyone can join.",
+    "exKo": "그 게임을 재미있게 만드는 것은 누구나 참여할 수 있다는 점이다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "quietly give the mind the space in which new connections can form",
+    "explain": "in which는 'in the space'를 대신하며 뒤에는 완전한 절(new connections can form)이 옵니다. '새로운 연결이 형성될 수 있는 공간'으로 해석합니다.",
+    "ex": "This is the room in which we practice every day.",
+    "exKo": "여기가 우리가 매일 연습하는 방이다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "지루함은 해로운 감정이므로 즉각적인 오락으로 곧바로 해소하는 편이 낫다.",
+    "창의성을 기르려면 기술 사용을 완전히 중단해야 한다.",
+    "독창적인 아이디어는 쉬지 않고 바쁘게 활동할 때 가장 많이 나온다.",
+    "지루함을 견디며 마음을 비워 두는 시간을 지키는 것이 창의성에 도움이 된다.",
+    "일상적인 활동은 시간 낭비이므로 최대한 줄이고 효율을 높여야 한다."
+   ],
+   "answer": 3,
+   "explain": "마지막 문장에서 필자는 불안한 시간을 견디는 것이 시간 낭비가 아니라 창의성에 대한 투자(an investment in creativity)라고 결론짓고, 일곱 번째 문장에서 약간의 지루함을 보호할 가치가 있는 자원으로 여기라고 합니다. ①은 필자가 반대하는 태도이고, ②는 '기술을 완전히 버리자는 것은 아니다'라는 문장과 어긋나며, ③은 바쁘게 지낸 사람보다 홀로 남겨진 사람이 더 독창적이라는 연구와 반대이고, ⑤는 평범한 습관이 마음의 공간을 준다는 내용과 반대입니다."
+  },
+  "writing": [
+   {
+    "ko": "이 과제는 결코 쉽지 않았다.",
+    "hint": "be far from ~",
+    "answer": "This task was far from easy.",
+    "long": false
+   },
+   {
+    "ko": "그것은 실패가 아니라 배울 기회였다.",
+    "hint": "not A but B",
+    "answer": "It was not a failure but a chance to learn.",
+    "long": false
+   },
+   {
+    "ko": "여기가 우리가 매일 점심을 먹는 식당이다.",
+    "hint": "전치사 + 관계대명사",
+    "answer": "This is the restaurant in which we eat lunch every day.",
+    "long": false
+   },
+   {
+    "ko": "비록 시험이 어려웠지만, 우리가 그 과정에서 얻은 자신감은 점수가 아니라 더 큰 성장의 신호였다.",
+    "hint": "Although절 / 주어 + 관계절 / not A but B",
+    "answer": "Although the exam was difficult, the confidence we gained from the process was not a score but a sign of greater growth.",
+    "long": true
+   },
+   {
+    "ko": "학생들이 쉬는 시간에 스마트폰을 보는 것은 뇌가 쉬지 못하게 하는데, 이는 집중력에 해로울 수 있다.",
+    "hint": "동명사 주어 / 동사 + O + C(원형) / , which ~",
+    "answer": "Students looking at smartphones during breaks keeps the brain from resting, which can be harmful to concentration.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although modern life offers an endless supply of entertainment that can fill every spare minute, the discomfort we feel when nothing happens to occupy us is not a flaw to be eliminated but a signal worth listening to.",
+    "chunks": [
+     {
+      "en": "Although modern life offers an endless supply of entertainment",
+      "ko": "현대 생활이 끝없는 오락거리를 제공하지만"
+     },
+     {
+      "en": "that can fill every spare minute,",
+      "ko": "그것이 모든 여유 시간을 채울 수 있는"
+     },
+     {
+      "en": "the discomfort we feel",
+      "ko": "우리가 느끼는 불편함은"
+     },
+     {
+      "en": "when nothing happens to occupy us",
+      "ko": "우리를 사로잡을 것이 아무것도 없을 때"
+     },
+     {
+      "en": "is not a flaw to be eliminated",
+      "ko": "제거해야 할 결함이 아니라"
+     },
+     {
+      "en": "but a signal worth listening to.",
+      "ko": "귀 기울일 만한 신호이다"
+     }
+    ],
+    "core": "주어 the discomfort / 동사 is / 보어 not a flaw but a signal (Although절은 양보, we feel은 discomfort를 꾸미는 관계절)",
+    "tip": "Although절을 먼저 괄호로 묶고, the discomfort (we feel ...) is 까지가 주절의 주어와 동사임을 찾으세요. not A but B로 끝까지 읽습니다."
+   },
+   {
+    "en": "Yet researchers have reported that people left alone with their thoughts tend to generate more original ideas afterward than those who were kept constantly busy, which suggests that an idle mind is far from an empty one.",
+    "chunks": [
+     {
+      "en": "Yet researchers have reported",
+      "ko": "그러나 연구자들은 보고했다"
+     },
+     {
+      "en": "that people left alone with their thoughts",
+      "ko": "자기 생각과 함께 홀로 남겨진 사람들이"
+     },
+     {
+      "en": "tend to generate more original ideas afterward",
+      "ko": "나중에 더 독창적인 아이디어를 내는 경향이 있다고"
+     },
+     {
+      "en": "than those who were kept constantly busy,",
+      "ko": "계속 바쁘게 지낸 사람들보다"
+     },
+     {
+      "en": "which suggests",
+      "ko": "이것은 시사한다"
+     },
+     {
+      "en": "that an idle mind is far from an empty one.",
+      "ko": "한가한 마음이 결코 텅 빈 마음이 아니라는 것을"
+     }
+    ],
+    "core": "주어 researchers / 동사 have reported / 목적어 that절 (people tend to generate ...); which절: 주어 which / 동사 suggests / 목적어 that절",
+    "tip": "people left alone ...에서 left는 과거분사로 people을 꾸밉니다. 콤마 뒤 which는 앞 내용 전체를 받는다고 보고 따로 해석하세요."
+   },
+   {
+    "en": "When we reach for a phone the instant a moment of boredom arrives, we deprive the brain of the very conditions that allow it to wander, connect distant memories, and imagine what has not yet happened.",
+    "chunks": [
+     {
+      "en": "When we reach for a phone",
+      "ko": "우리가 휴대폰으로 손을 뻗을 때"
+     },
+     {
+      "en": "the instant a moment of boredom arrives,",
+      "ko": "지루한 순간이 오자마자"
+     },
+     {
+      "en": "we deprive the brain of the very conditions",
+      "ko": "우리는 뇌에서 바로 그 조건들을 빼앗는다"
+     },
+     {
+      "en": "that allow it to wander,",
+      "ko": "뇌가 헤매게 해 주는"
+     },
+     {
+      "en": "connect distant memories,",
+      "ko": "먼 기억들을 연결하게 하는"
+     },
+     {
+      "en": "and imagine what has not yet happened.",
+      "ko": "그리고 아직 일어나지 않은 일을 상상하게 하는"
+     }
+    ],
+    "core": "주어 we / 동사 deprive / 목적어 the brain (of the very conditions); that절: allow it to wander, (to) connect, (to) imagine",
+    "tip": "the instant는 '~하자마자'라는 접속사 역할을 합니다. deprive A of B 구조를 잡고, that 이하는 conditions를 꾸미며 to부정사 세 개가 병렬임을 확인하세요."
+   },
+   {
+    "en": "Learning to sit through the restless minutes without escaping them is therefore not a waste of time but an investment in creativity, one that pays off precisely when we allow our minds to be unoccupied.",
+    "chunks": [
+     {
+      "en": "Learning to sit through the restless minutes",
+      "ko": "불안한 시간을 견디며 앉아 있는 법을 배우는 것은"
+     },
+     {
+      "en": "without escaping them",
+      "ko": "그것을 벗어나려 하지 않고"
+     },
+     {
+      "en": "is therefore not a waste of time",
+      "ko": "그러므로 시간 낭비가 아니라"
+     },
+     {
+      "en": "but an investment in creativity,",
+      "ko": "창의성에 대한 투자이다"
+     },
+     {
+      "en": "one that pays off precisely",
+      "ko": "그 투자는 바로 성과를 낸다"
+     },
+     {
+      "en": "when we allow our minds to be unoccupied.",
+      "ko": "우리가 마음이 비어 있도록 허락할 때"
+     }
+    ],
+    "core": "주어 Learning to sit through ... / 동사 is / 보어 not a waste of time but an investment; one that pays off ...(동격)",
+    "tip": "동명사 Learning이 이끄는 긴 주어를 is 앞까지 묶으세요. 콤마 뒤 one that ~은 an investment를 보충 설명하는 동격 표현입니다."
+   }
+  ],
+  "level": "고3",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-25"
  }
 ];
