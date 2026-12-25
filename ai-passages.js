@@ -28344,5 +28344,1608 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-25"
+ },
+ {
+  "title": "The Curse of Knowledge",
+  "passage": [
+   "When we have learned something well, it becomes almost impossible for us to remember what it was like not to know it, and this explains ①[[why]] experts often make poor teachers.",
+   "In one well-known experiment, people ②[[who]] were asked to tap the rhythm of a famous song on a table predicted that listeners would identify the tune about half the time, yet fewer than three in a hundred actually did.",
+   "The tappers could not help ③[[hearing]] the melody in their heads, so the taps that seemed so obvious to them sounded to the listeners like nothing more than a series of meaningless knocks.",
+   "Psychologists call this gap the curse of knowledge, a bias in which what we already know quietly shapes our judgment about how much other people can understand.",
+   "Because the curse works without our noticing it, simply trying harder to be clear ④[[are]] rarely enough to solve the problem, which is why good teachers deliberately test their explanations on beginners.",
+   "Only by watching where those learners become confused can we discover ⑤[[which]] steps we have been skipping, and only then can we rebuild an explanation that is not merely correct but also truly useful."
+  ],
+  "translation": [
+   "우리는 무언가를 잘 배우고 나면 그것을 몰랐을 때가 어땠는지 기억해 내기가 거의 불가능해지는데, 이것이 전문가가 흔히 좋은 교사가 되지 못하는 이유를 설명해 준다.",
+   "한 유명한 실험에서, 탁자 위에서 유명한 노래의 리듬을 두드려 보라는 요청을 받은 사람들은 듣는 사람들이 그 곡을 절반 정도는 알아맞힐 것이라고 예측했지만, 실제로 맞힌 사람은 백 명 중 세 명도 채 되지 않았다.",
+   "두드리는 사람들은 머릿속에서 울리는 멜로디를 듣지 않을 수 없었고, 그래서 자신들에게는 아주 분명해 보이던 두드림이 듣는 사람들에게는 의미 없는 일련의 노크 소리에 지나지 않게 들렸다.",
+   "심리학자들은 이 간극을 '지식의 저주'라고 부르는데, 이는 우리가 이미 알고 있는 것이 다른 사람들이 얼마나 이해할 수 있는지에 대한 우리의 판단을 은연중에 형성하는 편향이다.",
+   "그 저주는 우리가 알아차리지 못하는 사이에 작동하기 때문에, 명확해지려고 단순히 더 열심히 노력하는 것만으로는 문제를 해결하기에 좀처럼 충분하지 않으며, 바로 이 때문에 좋은 교사는 자신의 설명을 초보자들에게 일부러 시험해 본다.",
+   "그 학습자들이 어디에서 혼란스러워하는지 지켜봄으로써만 우리는 자신이 어떤 단계를 건너뛰어 왔는지 알아낼 수 있으며, 오직 그때에야 비로소 단지 정확할 뿐 아니라 진정으로 유용한 설명을 다시 만들어 낼 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "deliberately",
+    "m": "의도적으로, 일부러",
+    "adv": true,
+    "form": "deliberately",
+    "ex": "She deliberately chose a seat near the door.",
+    "exKo": "그녀는 일부러 문 가까운 자리를 골랐다."
+   },
+   {
+    "w": "bias",
+    "m": "편향, 편견",
+    "adv": true,
+    "form": "bias",
+    "ex": "A judge must not show bias toward either side.",
+    "exKo": "판사는 어느 쪽에도 편향을 보여서는 안 된다."
+   },
+   {
+    "w": "predict",
+    "m": "예측하다",
+    "adv": true,
+    "form": "predicted",
+    "ex": "Nobody predicted that it would snow in April.",
+    "exKo": "4월에 눈이 오리라고 예측한 사람은 아무도 없었다."
+   },
+   {
+    "w": "cannot help -ing",
+    "m": "~하지 않을 수 없다",
+    "ex": "I cannot help laughing at his jokes.",
+    "exKo": "나는 그의 농담에 웃지 않을 수 없다."
+   },
+   {
+    "w": "be asked to V",
+    "m": "~하라는 요청을 받다",
+    "ex": "We were asked to wait outside the room.",
+    "exKo": "우리는 방 밖에서 기다리라는 요청을 받았다."
+   },
+   {
+    "w": "nothing more than ~",
+    "m": "~에 지나지 않는",
+    "ex": "The rumor was nothing more than a joke.",
+    "exKo": "그 소문은 농담에 지나지 않았다."
+   },
+   {
+    "w": "not merely A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "The trip was not merely fun but also useful.",
+    "exKo": "그 여행은 재미있을 뿐만 아니라 유익하기도 했다."
+   },
+   {
+    "w": "gap",
+    "m": "간극, 차이",
+    "ex": "There is a big gap between the two scores.",
+    "exKo": "두 점수 사이에는 큰 차이가 있다."
+   },
+   {
+    "w": "identify",
+    "m": "알아보다, 확인하다",
+    "ex": "Can you identify the singer from this photo?",
+    "exKo": "이 사진으로 그 가수를 알아볼 수 있니?"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다, 빚다",
+    "ex": "Our early habits shape who we become.",
+    "exKo": "어릴 적 습관이 우리가 어떤 사람이 되는지를 형성한다."
+   },
+   {
+    "w": "confused",
+    "m": "혼란스러운",
+    "ex": "I felt confused by the long instructions.",
+    "exKo": "나는 긴 설명서 때문에 혼란스러웠다."
+   },
+   {
+    "w": "expert",
+    "m": "전문가",
+    "ex": "An expert explained how the machine works.",
+    "exKo": "한 전문가가 그 기계가 어떻게 작동하는지 설명했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "impossible",
+    "m": "불가능한"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "tap",
+    "m": "가볍게 두드리다"
+   },
+   {
+    "w": "rhythm",
+    "m": "리듬"
+   },
+   {
+    "w": "famous",
+    "m": "유명한"
+   },
+   {
+    "w": "song",
+    "m": "노래"
+   },
+   {
+    "w": "listener",
+    "m": "듣는 사람"
+   },
+   {
+    "w": "tune",
+    "m": "곡조"
+   },
+   {
+    "w": "fewer",
+    "m": "더 적은"
+   },
+   {
+    "w": "actually",
+    "m": "실제로"
+   },
+   {
+    "w": "melody",
+    "m": "멜로디"
+   },
+   {
+    "w": "obvious",
+    "m": "분명한"
+   },
+   {
+    "w": "sound",
+    "m": "~하게 들리다"
+   },
+   {
+    "w": "series",
+    "m": "연속, 일련"
+   },
+   {
+    "w": "meaningless",
+    "m": "의미 없는"
+   },
+   {
+    "w": "knock",
+    "m": "두드리는 소리"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "curse",
+    "m": "저주"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "judgment",
+    "m": "판단"
+   },
+   {
+    "w": "quietly",
+    "m": "은연중에, 조용히"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "simply",
+    "m": "단순히"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "enough",
+    "m": "충분한"
+   },
+   {
+    "w": "solve",
+    "m": "해결하다"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "explanation",
+    "m": "설명"
+   },
+   {
+    "w": "beginner",
+    "m": "초보자"
+   },
+   {
+    "w": "learner",
+    "m": "학습자"
+   },
+   {
+    "w": "discover",
+    "m": "알아내다, 발견하다"
+   },
+   {
+    "w": "step",
+    "m": "단계"
+   },
+   {
+    "w": "skip",
+    "m": "건너뛰다"
+   },
+   {
+    "w": "rebuild",
+    "m": "다시 만들다"
+   },
+   {
+    "w": "correct",
+    "m": "정확한"
+   },
+   {
+    "w": "truly",
+    "m": "진정으로"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "poor",
+    "m": "서투른, 형편없는"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "already",
+    "m": "이미"
+   },
+   {
+    "w": "test",
+    "m": "시험해 보다"
+   },
+   {
+    "w": "head",
+    "m": "머리"
+   },
+   {
+    "w": "clear",
+    "m": "명확한"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "의문사/관계부사 why와 선행사 생략",
+    "sentence": "this explains why experts often make poor teachers",
+    "explain": "explains의 목적어 자리에 'why + 주어 + 동사' 절이 왔다. why 뒤에는 완전한 절(experts often make poor teachers)이 오므로 what이 아니라 why가 맞다.",
+    "ex": "This explains why she is always late.",
+    "exKo": "이것이 그녀가 항상 늦는 이유를 설명해 준다."
+   },
+   {
+    "point": "주격 관계대명사 who",
+    "sentence": "people who were asked to tap the rhythm of a famous song",
+    "explain": "선행사 people 뒤의 who는 주어 역할을 하는 주격 관계대명사로, 뒤에 동사 were asked가 바로 이어진다.",
+    "ex": "Students who read daily improve their writing quickly.",
+    "exKo": "매일 책을 읽는 학생들은 글쓰기가 빨리 는다."
+   },
+   {
+    "point": "cannot help -ing",
+    "sentence": "could not help hearing the melody",
+    "explain": "'cannot help + 동명사'는 '~하지 않을 수 없다'라는 뜻이다. help 뒤에는 to부정사가 아니라 동명사 hearing이 온다.",
+    "ex": "They could not help smiling at the baby.",
+    "exKo": "그들은 아기를 보고 미소 짓지 않을 수 없었다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "a bias in which what we already know quietly shapes our judgment",
+    "explain": "in which는 '전치사 + 관계대명사'로 뒤에 완전한 절이 온다. 그 절의 주어는 명사절 what we already know이다.",
+    "ex": "This is a game in which luck matters most.",
+    "exKo": "이것은 운이 가장 중요한 게임이다."
+   },
+   {
+    "point": "동명사 주어의 수일치",
+    "sentence": "simply trying harder to be clear is rarely enough to solve the problem",
+    "explain": "주어는 동명사구 trying harder to be clear로 단수 취급하므로 동사는 is이다. 가까운 명사 clear나 수식어구에 끌려 are를 쓰지 않도록 주의한다.",
+    "ex": "Reading aloud every day is a good habit.",
+    "exKo": "매일 소리 내어 읽는 것은 좋은 습관이다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "④ 문장의 주어는 동명사구 'simply trying harder to be clear'로 단수이므로 동사는 are가 아니라 is가 되어야 한다. ① explains의 목적어절이 완전한 절(experts often make poor teachers)이므로 의문사 why가 알맞다. ② people을 수식하며 뒤에 동사 were asked가 오므로 주격 관계대명사 who가 알맞다. ③ cannot help 뒤에는 동명사가 오므로 hearing이 알맞다. ⑤ 뒤에 명사 steps가 이어지므로 '어떤 ~'를 뜻하는 의문형용사 which가 알맞다."
+  },
+  "writing": [
+   {
+    "ko": "이것이 그가 일찍 떠난 이유를 설명해 준다.",
+    "hint": "This explains + why + 주어 + 동사",
+    "answer": "This explains why he left early.",
+    "long": false
+   },
+   {
+    "ko": "우리는 그 이야기를 듣고 웃지 않을 수 없었다.",
+    "hint": "cannot help -ing (과거형)",
+    "answer": "We could not help laughing at the story.",
+    "long": false
+   },
+   {
+    "ko": "독서는 단지 재미있을 뿐 아니라 매우 유익하다.",
+    "hint": "not merely A but also B",
+    "answer": "Reading is not merely fun but also very useful.",
+    "long": false
+   },
+   {
+    "ko": "새로 온 학생들에게 도움을 주는 것은 쉽지 않지만, 그것이 우리 반이 서로를 믿게 되는 이유이다.",
+    "hint": "동명사 주어 + is / , but that is why + 주어 + 동사",
+    "answer": "Helping new students is not easy, but that is why our class has come to trust one another.",
+    "long": true
+   },
+   {
+    "ko": "내가 어제 만난 선생님은 내가 이해하지 못했던 단계를 하나씩 천천히 다시 설명해 주셨다.",
+    "hint": "주어 + 관계절 / 동사 / which 또는 that 관계절",
+    "answer": "The teacher whom I met yesterday slowly explained again, one by one, the steps that I had not understood.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "In one well-known experiment, people ②[[who]] were asked to tap the rhythm of a famous song on a table predicted that listeners would identify the tune about half the time, yet fewer than three in a hundred actually did.",
+    "chunks": [
+     {
+      "en": "In one well-known experiment,",
+      "ko": "한 유명한 실험에서,"
+     },
+     {
+      "en": "people who were asked to tap the rhythm of a famous song on a table",
+      "ko": "탁자 위에서 유명한 노래의 리듬을 두드리라는 요청을 받은 사람들은"
+     },
+     {
+      "en": "predicted",
+      "ko": "예측했다"
+     },
+     {
+      "en": "that listeners would identify the tune about half the time,",
+      "ko": "듣는 사람들이 그 곡을 절반쯤 알아맞힐 것이라고,"
+     },
+     {
+      "en": "yet fewer than three in a hundred actually did.",
+      "ko": "그러나 실제로 맞힌 사람은 백 명 중 세 명도 안 되었다."
+     }
+    ],
+    "core": "주어 people (who were asked ~) / 동사 predicted / 목적어 that listeners would identify the tune ~ ; 주어 fewer than three in a hundred / 동사 did(= identified it)",
+    "tip": "주어 people과 동사 predicted 사이에 who절이 끼어 있으니 who절 전체를 괄호로 묶고 predicted까지 건너뛰어 읽는다. yet 뒤의 did는 앞의 identify the tune을 대신한다."
+   },
+   {
+    "en": "Psychologists call this gap the curse of knowledge, a bias in which what we already know quietly shapes our judgment about how much other people can understand.",
+    "chunks": [
+     {
+      "en": "Psychologists call this gap the curse of knowledge,",
+      "ko": "심리학자들은 이 간극을 지식의 저주라고 부른다,"
+     },
+     {
+      "en": "a bias",
+      "ko": "이는 편향인데"
+     },
+     {
+      "en": "in which",
+      "ko": "그 안에서"
+     },
+     {
+      "en": "what we already know",
+      "ko": "우리가 이미 아는 것이"
+     },
+     {
+      "en": "quietly shapes our judgment",
+      "ko": "은연중에 우리의 판단을 형성한다"
+     },
+     {
+      "en": "about how much other people can understand.",
+      "ko": "다른 사람들이 얼마나 많이 이해할 수 있는지에 대한."
+     }
+    ],
+    "core": "주어 Psychologists / 동사 call / 목적어 this gap, 보어 the curse of knowledge ; (관계절) 주어 what we already know / 동사 shapes / 목적어 our judgment",
+    "tip": "a bias는 the curse of knowledge와 동격이다. in which 뒤 절의 주어는 what절이므로 what we already know를 하나의 덩어리로 묶고 shapes로 이어 읽는다."
+   },
+   {
+    "en": "Because the curse works without our noticing it, simply trying harder to be clear ④[[are]] rarely enough to solve the problem, which is why good teachers deliberately test their explanations on beginners.",
+    "chunks": [
+     {
+      "en": "Because the curse works without our noticing it,",
+      "ko": "그 저주는 우리가 알아차리지 못하는 사이에 작동하기 때문에,"
+     },
+     {
+      "en": "simply trying harder to be clear",
+      "ko": "단순히 명확해지려고 더 열심히 노력하는 것은"
+     },
+     {
+      "en": "is rarely enough",
+      "ko": "좀처럼 충분하지 않다"
+     },
+     {
+      "en": "to solve the problem,",
+      "ko": "문제를 해결하기에,"
+     },
+     {
+      "en": "which is why",
+      "ko": "그리고 바로 그 때문에"
+     },
+     {
+      "en": "good teachers deliberately test their explanations on beginners.",
+      "ko": "좋은 교사는 자신의 설명을 초보자에게 일부러 시험해 본다."
+     }
+    ],
+    "core": "종속절 the curse works / 주절 주어 trying harder to be clear (동명사구) / 동사 is / 보어 rarely enough ; which is why + good teachers (주어) test (동사) their explanations (목적어)",
+    "tip": "Because절을 먼저 괄호로 묶고, 동명사구 주어 trying ~ clear가 어디서 끝나는지 찾아 동사 is와 연결한다. which is why는 앞 내용 전체를 받아 '그것이 ~하는 이유이다'로 읽는다."
+   },
+   {
+    "en": "Only by watching where those learners become confused can we discover ⑤[[which]] steps we have been skipping, and only then can we rebuild an explanation that is not merely correct but also truly useful.",
+    "chunks": [
+     {
+      "en": "Only by watching",
+      "ko": "오직 지켜봄으로써만"
+     },
+     {
+      "en": "where those learners become confused",
+      "ko": "그 학습자들이 어디에서 혼란스러워하는지"
+     },
+     {
+      "en": "can we discover",
+      "ko": "우리는 알아낼 수 있다"
+     },
+     {
+      "en": "which steps we have been skipping,",
+      "ko": "어떤 단계를 우리가 건너뛰어 왔는지,"
+     },
+     {
+      "en": "and only then can we rebuild an explanation",
+      "ko": "그리고 오직 그때에야 우리는 설명을 다시 만들 수 있다"
+     },
+     {
+      "en": "that is not merely correct but also truly useful.",
+      "ko": "단지 정확할 뿐 아니라 진정으로 유용한."
+     }
+    ],
+    "core": "(도치) only by watching ~ / 동사 can / 주어 we / 동사원형 discover / 목적어 which steps ~ ; only then / can / we / rebuild / an explanation (that is not merely A but also B)",
+    "tip": "Only로 시작하는 부사구가 문장 앞에 오면 'can + 주어 + 동사원형'으로 도치된다. 도치된 순서를 원래대로 되돌려 we can discover로 이해하고, that절은 explanation을 꾸민다고 본다."
+   }
+  ],
+  "level": "고1",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-26"
+ },
+ {
+  "title": "How Perspective Tricked the Eye",
+  "passage": [
+   "Before the fifteenth century, painters in Europe rarely tried to make a flat surface look like a deep space, and the figures in their works often seemed to float above the ground rather than stand on it.",
+   "(A) Later artists, however, grew uneasy about this very success, since a painting that pretends to be a window can also hide the fact that it is a painting. Some of them began to flatten their scenes on purpose, reminding viewers that what they were looking at was not a place but a surface covered with colors.",
+   "(B) This changed when Italian artists, inspired by the study of geometry, discovered that all parallel lines receding from the viewer appear to meet at a single point on the horizon. By arranging every building, road, and tree according to this vanishing point, they could persuade the eye that a wall of paint was in fact a window opening onto a real place.",
+   "(C) The effect was so convincing that audiences are said to have stepped back from the paintings, afraid that the spaces in front of them might swallow them whole. Yet what impressed viewers most was not the cleverness of the technique but the sense that the painted world, which they had always viewed from outside, was continuous with their own."
+  ],
+  "translation": [
+   "15세기 이전에 유럽의 화가들은 평평한 표면이 깊은 공간처럼 보이게 만들려는 시도를 좀처럼 하지 않았고, 그들의 작품 속 인물들은 땅 위에 서 있기보다는 흔히 땅 위에 떠 있는 것처럼 보였다.",
+   "(A) 그러나 후대의 화가들은 바로 이 성공에 대해 불안해졌는데, 창문인 척하는 그림은 그것이 그림이라는 사실을 숨길 수도 있기 때문이었다. 그들 중 일부는 일부러 자신들의 장면을 평평하게 만들기 시작하여, 보고 있는 것이 장소가 아니라 색으로 덮인 표면이라는 점을 관람객에게 상기시켰다.",
+   "(B) 이는 기하학 연구에서 영감을 받은 이탈리아 화가들이, 관찰자에게서 멀어지는 모든 평행선이 수평선 위의 한 점에서 만나는 것처럼 보인다는 것을 발견하면서 바뀌었다. 그들은 모든 건물과 길과 나무를 이 소실점에 따라 배치함으로써, 물감을 칠한 벽이 사실은 실제 장소로 열려 있는 창문이라고 눈을 설득할 수 있었다.",
+   "(C) 그 효과가 너무나 설득력 있어서, 관객들은 눈앞의 공간이 자신들을 통째로 삼켜 버릴까 봐 두려워하며 그림에서 뒤로 물러섰다고 전해진다. 그러나 관람객에게 가장 깊은 인상을 준 것은 기법의 기발함이 아니라, 자신들이 늘 바깥에서 바라보던 그림 속 세계가 자신들의 세계와 이어져 있다는 느낌이었다."
+  ],
+  "vocab": [
+   {
+    "w": "persuade",
+    "m": "설득하다",
+    "adv": true,
+    "form": "persuade",
+    "ex": "He tried to persuade me to join the club.",
+    "exKo": "그는 내가 동아리에 가입하도록 설득하려 했다."
+   },
+   {
+    "w": "continuous",
+    "m": "이어지는, 연속적인",
+    "adv": true,
+    "form": "continuous",
+    "ex": "A continuous line of people waited outside.",
+    "exKo": "끊이지 않는 사람들의 줄이 밖에서 기다렸다."
+   },
+   {
+    "w": "uneasy",
+    "m": "불안한, 편치 않은",
+    "adv": true,
+    "form": "uneasy",
+    "ex": "I felt uneasy about speaking in front of everyone.",
+    "exKo": "나는 모두 앞에서 말하는 것이 불안했다."
+   },
+   {
+    "w": "according to ~",
+    "m": "~에 따라, ~에 따르면",
+    "ex": "According to the map, the park is nearby.",
+    "exKo": "지도에 따르면 공원은 가까이에 있다."
+   },
+   {
+    "w": "on purpose",
+    "m": "일부러, 고의로",
+    "ex": "I didn't break the cup on purpose.",
+    "exKo": "나는 일부러 컵을 깬 것이 아니다."
+   },
+   {
+    "w": "in fact",
+    "m": "사실은, 실제로",
+    "ex": "In fact, I have never seen snow.",
+    "exKo": "사실 나는 눈을 본 적이 없다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다는, ~ 대신",
+    "ex": "She chose tea rather than coffee.",
+    "exKo": "그녀는 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "step back",
+    "m": "뒤로 물러서다",
+    "ex": "Please step back from the edge of the platform.",
+    "exKo": "승강장 가장자리에서 뒤로 물러나 주세요."
+   },
+   {
+    "w": "in front of ~",
+    "m": "~ 앞에",
+    "ex": "A bus stopped in front of our school.",
+    "exKo": "버스 한 대가 우리 학교 앞에 멈췄다."
+   },
+   {
+    "w": "remind A that ~",
+    "m": "A에게 ~를 상기시키다",
+    "ex": "The sign reminds drivers that children are nearby.",
+    "exKo": "그 표지판은 운전자에게 근처에 아이들이 있음을 상기시킨다."
+   },
+   {
+    "w": "surface",
+    "m": "표면",
+    "ex": "The surface of the lake was calm.",
+    "exKo": "호수의 표면은 잔잔했다."
+   },
+   {
+    "w": "horizon",
+    "m": "수평선, 지평선",
+    "ex": "The sun slowly sank below the horizon.",
+    "exKo": "해가 천천히 수평선 아래로 가라앉았다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "painter",
+    "m": "화가"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "flat",
+    "m": "평평한"
+   },
+   {
+    "w": "deep",
+    "m": "깊은"
+   },
+   {
+    "w": "space",
+    "m": "공간"
+   },
+   {
+    "w": "figure",
+    "m": "인물, 형상"
+   },
+   {
+    "w": "float",
+    "m": "떠 있다"
+   },
+   {
+    "w": "ground",
+    "m": "땅"
+   },
+   {
+    "w": "later",
+    "m": "나중의"
+   },
+   {
+    "w": "artist",
+    "m": "예술가"
+   },
+   {
+    "w": "success",
+    "m": "성공"
+   },
+   {
+    "w": "pretend",
+    "m": "~인 척하다"
+   },
+   {
+    "w": "window",
+    "m": "창문"
+   },
+   {
+    "w": "hide",
+    "m": "숨기다"
+   },
+   {
+    "w": "fact",
+    "m": "사실"
+   },
+   {
+    "w": "flatten",
+    "m": "평평하게 만들다"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "viewer",
+    "m": "보는 사람"
+   },
+   {
+    "w": "place",
+    "m": "장소"
+   },
+   {
+    "w": "cover",
+    "m": "덮다"
+   },
+   {
+    "w": "color",
+    "m": "색"
+   },
+   {
+    "w": "change",
+    "m": "바뀌다"
+   },
+   {
+    "w": "Italian",
+    "m": "이탈리아의"
+   },
+   {
+    "w": "inspire",
+    "m": "영감을 주다"
+   },
+   {
+    "w": "geometry",
+    "m": "기하학"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "parallel",
+    "m": "평행한"
+   },
+   {
+    "w": "recede",
+    "m": "멀어지다"
+   },
+   {
+    "w": "appear",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "meet",
+    "m": "만나다"
+   },
+   {
+    "w": "single",
+    "m": "하나의"
+   },
+   {
+    "w": "point",
+    "m": "점"
+   },
+   {
+    "w": "arrange",
+    "m": "배치하다"
+   },
+   {
+    "w": "building",
+    "m": "건물"
+   },
+   {
+    "w": "vanishing",
+    "m": "사라지는"
+   },
+   {
+    "w": "wall",
+    "m": "벽"
+   },
+   {
+    "w": "paint",
+    "m": "물감, 그림물감"
+   },
+   {
+    "w": "open",
+    "m": "열리다"
+   },
+   {
+    "w": "real",
+    "m": "실제의"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "convincing",
+    "m": "설득력 있는"
+   },
+   {
+    "w": "audience",
+    "m": "관객"
+   },
+   {
+    "w": "afraid",
+    "m": "두려운"
+   },
+   {
+    "w": "swallow",
+    "m": "삼키다"
+   },
+   {
+    "w": "whole",
+    "m": "통째로, 전체의"
+   },
+   {
+    "w": "impress",
+    "m": "깊은 인상을 주다"
+   },
+   {
+    "w": "cleverness",
+    "m": "영리함, 기발함"
+   },
+   {
+    "w": "technique",
+    "m": "기법"
+   },
+   {
+    "w": "sense",
+    "m": "느낌"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "과거분사구의 수식(삽입)",
+    "sentence": "Italian artists, inspired by the study of geometry, discovered that all parallel lines",
+    "explain": "inspired by the study of geometry는 Italian artists를 뒤에서 꾸미는 과거분사구(= who were inspired by ~)이다. 주어와 동사 discovered 사이에 삽입된 부분이니 괄호로 묶고 읽는다.",
+    "ex": "Students taught by Ms. Kim improved their scores.",
+    "exKo": "김 선생님께 배운 학생들은 점수가 올랐다."
+   },
+   {
+    "point": "동격의 that절",
+    "sentence": "can also hide the fact that it is a painting",
+    "explain": "the fact 뒤의 that절은 fact의 내용을 설명하는 동격절이다. that 뒤에 완전한 절(it is a painting)이 온다.",
+    "ex": "I ignored the fact that he was tired.",
+    "exKo": "나는 그가 피곤하다는 사실을 무시했다."
+   },
+   {
+    "point": "so ~ that 구문과 be said to have p.p.",
+    "sentence": "The effect was so convincing that audiences are said to have stepped back",
+    "explain": "so + 형용사 + that ~은 '너무 ~해서 …하다'라는 결과를 나타낸다. are said to have stepped은 '~했다고 전해진다'로, 말하는 시점보다 앞선 일을 나타낸다.",
+    "ex": "The movie was so long that people left early.",
+    "exKo": "그 영화는 너무 길어서 사람들이 일찍 떠났다."
+   },
+   {
+    "point": "What절 주어와 not A but B",
+    "sentence": "what impressed viewers most was not the cleverness of the technique but the sense",
+    "explain": "What이 이끄는 명사절이 주어이고 단수 취급해 was가 온다. 보어는 not A but B(A가 아니라 B) 구조로 두 명사구가 병렬된다.",
+    "ex": "What I need is not money but time.",
+    "exKo": "내게 필요한 것은 돈이 아니라 시간이다."
+   },
+   {
+    "point": "분사구문",
+    "sentence": "reminding viewers that what they were looking at was not a place but a surface",
+    "explain": "reminding은 '~하면서, 그리고 ~했다'의 의미를 가진 분사구문으로 앞 절의 주어(Some of them)가 한 동작이다. that절 안에서 what절이 주어로 쓰였다.",
+    "ex": "She left the room, closing the door quietly.",
+    "exKo": "그녀는 문을 조용히 닫으며 방을 나갔다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 2,
+   "explain": "주어진 글은 원근법 이전의 그림이 평면적이었다고 설명한다. (B)의 'This changed'는 이 상황이 바뀌었다는 뜻이므로 가장 먼저 와야 하고, 소실점으로 그림이 창문처럼 보이게 되었다고 한다. (C)의 'The effect'는 (B)에서 설명한 환영 효과를 가리키며 관객의 반응을 보여 준다. (A)의 'however'와 'this very success'는 앞서 말한 (C)의 성공에 대한 반론이므로 마지막이다. 따라서 (B)-(C)-(A)가 정답이다. (C)를 먼저 두면 'The effect'가 가리키는 대상이 없고, (A)를 먼저 두면 'this very success'가 가리키는 성공이 아직 나오지 않는다."
+  },
+  "writing": [
+   {
+    "ko": "그것은 그가 일찍 떠난 이유를 설명해 준다.",
+    "hint": "관계부사 why 사용",
+    "answer": "That explains why he left early.",
+    "long": false
+   },
+   {
+    "ko": "나는 네가 피곤하다는 사실을 몰랐다.",
+    "hint": "the fact that + 절 (동격)",
+    "answer": "I did not know the fact that you were tired.",
+    "long": false
+   },
+   {
+    "ko": "그 시험은 너무 어려워서 아무도 끝내지 못했다.",
+    "hint": "so ~ that 구문",
+    "answer": "The test was so difficult that nobody could finish it.",
+    "long": false
+   },
+   {
+    "ko": "내가 가장 걱정했던 것은 비용이 아니라 시간이었는데, 그것이 우리가 서둘렀던 이유이다.",
+    "hint": "What절 주어 / not A but B / , which is why ~",
+    "answer": "What worried me most was not the cost but the time, which is why we hurried.",
+    "long": true
+   },
+   {
+    "ko": "지도에 따르면, 우리가 어제 찾던 도서관은 역 앞에 있었고, 그곳에서 우리는 책을 빌릴 수 있었다.",
+    "hint": "According to ~, 주어 + 관계절 / 동사 / , where ~",
+    "answer": "According to the map, the library we were looking for yesterday was in front of the station, where we could borrow books.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Before the fifteenth century, painters in Europe rarely tried to make a flat surface look like a deep space, and the figures in their works often seemed to float above the ground rather than stand on it.",
+    "chunks": [
+     {
+      "en": "Before the fifteenth century,",
+      "ko": "15세기 이전에"
+     },
+     {
+      "en": "painters in Europe rarely tried",
+      "ko": "유럽의 화가들은 좀처럼 시도하지 않았다"
+     },
+     {
+      "en": "to make a flat surface look like a deep space,",
+      "ko": "평평한 표면이 깊은 공간처럼 보이게 만들려고,"
+     },
+     {
+      "en": "and the figures in their works",
+      "ko": "그리고 그들의 작품 속 인물들은"
+     },
+     {
+      "en": "often seemed to float above the ground",
+      "ko": "종종 땅 위에 떠 있는 것처럼 보였다"
+     },
+     {
+      "en": "rather than stand on it.",
+      "ko": "그 위에 서 있기보다는."
+     }
+    ],
+    "core": "주어 painters / 동사 tried / 목적어 to make a flat surface look ~ ; 주어 the figures / 동사 seemed to float",
+    "tip": "and를 기준으로 두 절로 나눈다. make A look like B(A가 B처럼 보이게 하다)는 사역 구문이고, rather than 뒤는 to 없이 동사원형 stand가 병렬된다."
+   },
+   {
+    "en": "By arranging every building, road, and tree according to this vanishing point, they could persuade the eye that a wall of paint was in fact a window opening onto a real place.",
+    "chunks": [
+     {
+      "en": "By arranging every building, road, and tree",
+      "ko": "모든 건물과 길과 나무를 배치함으로써"
+     },
+     {
+      "en": "according to this vanishing point,",
+      "ko": "이 소실점에 따라"
+     },
+     {
+      "en": "they could persuade the eye",
+      "ko": "그들은 눈을 설득할 수 있었다"
+     },
+     {
+      "en": "that a wall of paint was",
+      "ko": "물감을 칠한 벽이 ~라고"
+     },
+     {
+      "en": "in fact a window",
+      "ko": "사실은 창문이라고"
+     },
+     {
+      "en": "opening onto a real place.",
+      "ko": "실제 장소로 열려 있는."
+     }
+    ],
+    "core": "주어 they / 동사 could persuade / 목적어 the eye / that절 a wall of paint was a window",
+    "tip": "By -ing 부사구를 먼저 괄호로 묶는다. persuade A that ~(A에게 ~라고 설득하다)의 that절 안에서 opening ~은 window를 꾸미는 현재분사구이다."
+   },
+   {
+    "en": "Yet what impressed viewers most was not the cleverness of the technique but the sense that the painted world, which they had always viewed from outside, was continuous with their own.",
+    "chunks": [
+     {
+      "en": "Yet what impressed viewers most",
+      "ko": "그러나 관람객에게 가장 깊은 인상을 준 것은"
+     },
+     {
+      "en": "was not the cleverness of the technique",
+      "ko": "기법의 기발함이 아니라"
+     },
+     {
+      "en": "but the sense",
+      "ko": "그 느낌이었다"
+     },
+     {
+      "en": "that the painted world,",
+      "ko": "그려진 세계가 ~라는"
+     },
+     {
+      "en": "which they had always viewed from outside,",
+      "ko": "그들이 늘 바깥에서 바라보던"
+     },
+     {
+      "en": "was continuous with their own.",
+      "ko": "자신들의 세계와 이어져 있다는."
+     }
+    ],
+    "core": "주어 what impressed viewers most / 동사 was / 보어 not A but B ; the sense that + 주어 the painted world / 동사 was continuous",
+    "tip": "What절을 하나의 주어 덩어리로 묶고 was까지 건너뛴다. the sense는 that절과 동격이며, 그 안에서 which절이 the painted world를 보충 설명한다."
+   },
+   {
+    "en": "Some of them began to flatten their scenes on purpose, reminding viewers that what they were looking at was not a place but a surface covered with colors.",
+    "chunks": [
+     {
+      "en": "Some of them began to flatten their scenes",
+      "ko": "그들 중 일부는 장면을 평평하게 만들기 시작했다"
+     },
+     {
+      "en": "on purpose,",
+      "ko": "일부러,"
+     },
+     {
+      "en": "reminding viewers",
+      "ko": "관람객에게 상기시키면서"
+     },
+     {
+      "en": "that what they were looking at",
+      "ko": "그들이 보고 있는 것이"
+     },
+     {
+      "en": "was not a place",
+      "ko": "장소가 아니라"
+     },
+     {
+      "en": "but a surface covered with colors.",
+      "ko": "색으로 덮인 표면이라는 점을."
+     }
+    ],
+    "core": "주어 Some of them / 동사 began / 목적어 to flatten their scenes ; 분사구문 reminding viewers that ~ (that절의 주어 what they were looking at / 동사 was)",
+    "tip": "콤마 뒤 reminding은 분사구문이다. that절 안의 주어가 what they were looking at이므로 이를 한 덩어리로 묶고 was not A but B를 찾는다."
+   }
+  ],
+  "level": "고2",
+  "category": "예술(음악·미술·영화)",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-26"
+ },
+ {
+  "title": "Earthquakes as Flashlights",
+  "passage": [
+   "No drill has ever reached the center of the Earth, which lies more than six thousand kilometers beneath our feet, yet geologists can describe what is down there with surprising confidence.",
+   "Their secret is that earthquakes, although destructive at the surface, send waves through the whole planet, and these waves behave differently depending on the material they pass through.",
+   "Two kinds of waves are especially useful: primary waves, which compress the rock like a spring and can travel through solids and liquids alike, and secondary waves, which shake the rock sideways and are stopped completely by liquid.",
+   "When scientists a century ago noticed that secondary waves never appeared on the far side of the planet, they concluded that a vast layer of liquid must lie deep inside, blocking what would otherwise have been a direct path.",
+   "Decades later, a Danish seismologist, studying the faint signals of primary waves, argued that the liquid layer surrounds a smaller solid center, since some waves bent sharply and reappeared in places where none had been expected.",
+   "What makes this method so powerful is not the strength of any single earthquake but the sheer number of recordings, collected by thousands of instruments around the world, that scientists can compare.",
+   "Each recording is a small clue, yet when millions of them are combined, they allow researchers to build detailed three-dimensional images of regions that no human being will ever visit.",
+   "In this sense, the planet's most destructive events have become scientists' most reliable instruments, revealing the structure of a world that would otherwise remain entirely hidden from us."
+  ],
+  "translation": [
+   "어떤 시추기도 지구의 중심에 도달한 적이 없으며, 그 중심은 우리 발아래 6천 킬로미터가 넘는 곳에 있지만, 지질학자들은 그곳에 무엇이 있는지를 놀라울 만큼 확신을 가지고 설명할 수 있다.",
+   "그 비결은 지진이 지표에서는 파괴적이지만 지구 전체를 통과하는 파동을 보내고, 이 파동들이 통과하는 물질에 따라 다르게 행동한다는 것이다.",
+   "두 종류의 파동이 특히 유용한데, 하나는 암석을 용수철처럼 압축하며 고체와 액체를 모두 통과할 수 있는 P파이고, 다른 하나는 암석을 옆으로 흔들며 액체에 완전히 가로막히는 S파이다.",
+   "한 세기 전 과학자들은 S파가 지구 반대편에 결코 나타나지 않는다는 것을 알아차리고, 그렇지 않았다면 직선 경로였을 길을 가로막는 거대한 액체층이 깊은 내부에 있음이 틀림없다고 결론지었다.",
+   "수십 년 뒤, 한 덴마크 지진학자는 P파의 희미한 신호를 연구하면서, 일부 파동이 급하게 꺾여 예상치 못한 곳에서 다시 나타났으므로 액체층이 더 작은 고체 중심부를 둘러싸고 있다고 주장했다.",
+   "이 방법을 그토록 강력하게 만드는 것은 어느 하나의 지진의 세기가 아니라, 전 세계 수천 대의 장비가 수집해 과학자들이 비교할 수 있는 기록의 엄청난 수이다.",
+   "각각의 기록은 작은 단서이지만, 수백만 개가 합쳐지면 연구자들은 어떤 인간도 결코 방문하지 못할 지역의 상세한 3차원 영상을 만들어 낼 수 있다.",
+   "이런 의미에서, 지구에서 가장 파괴적인 사건이 과학자들의 가장 믿을 만한 도구가 되어, 그렇지 않았다면 우리에게 완전히 감춰져 있었을 세계의 구조를 드러내 주고 있다."
+  ],
+  "vocab": [
+   {
+    "w": "vast",
+    "m": "거대한, 방대한",
+    "adv": true,
+    "form": "vast",
+    "ex": "A vast desert stretched in every direction.",
+    "exKo": "거대한 사막이 사방으로 펼쳐져 있었다."
+   },
+   {
+    "w": "compress",
+    "m": "압축하다",
+    "adv": true,
+    "form": "compress",
+    "ex": "You can compress the files to save space.",
+    "exKo": "공간을 아끼려고 파일을 압축할 수 있다."
+   },
+   {
+    "w": "sheer",
+    "m": "순전한, 엄청난",
+    "adv": true,
+    "form": "sheer",
+    "ex": "The sheer size of the stadium surprised me.",
+    "exKo": "경기장의 엄청난 크기에 나는 놀랐다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 따라 다르다, ~에 달려 있다",
+    "ex": "The price depends on the size of the box.",
+    "exKo": "가격은 상자 크기에 따라 다르다."
+   },
+   {
+    "w": "pass through ~",
+    "m": "~을 통과하다",
+    "ex": "Light can pass through a clean window.",
+    "exKo": "빛은 깨끗한 유리창을 통과할 수 있다."
+   },
+   {
+    "w": "in this sense",
+    "m": "이런 의미에서",
+    "ex": "In this sense, failure is part of learning.",
+    "exKo": "이런 의미에서 실패는 배움의 일부이다."
+   },
+   {
+    "w": "allow A to V",
+    "m": "A가 ~하도록 허락하다, 가능하게 하다",
+    "ex": "The app allows users to share photos easily.",
+    "exKo": "그 앱은 사용자가 사진을 쉽게 공유하게 해 준다."
+   },
+   {
+    "w": "conclude that ~",
+    "m": "~라고 결론짓다",
+    "ex": "We concluded that the test was too long.",
+    "exKo": "우리는 그 시험이 너무 길다고 결론지었다."
+   },
+   {
+    "w": "reliable",
+    "m": "믿을 만한",
+    "ex": "A reliable friend always keeps promises.",
+    "exKo": "믿을 만한 친구는 항상 약속을 지킨다."
+   },
+   {
+    "w": "faint",
+    "m": "희미한",
+    "ex": "We heard a faint sound from the attic.",
+    "exKo": "우리는 다락방에서 희미한 소리를 들었다."
+   },
+   {
+    "w": "otherwise",
+    "m": "그렇지 않으면, 그 외에는",
+    "ex": "Hurry up, otherwise we will miss the bus.",
+    "exKo": "서둘러, 그렇지 않으면 버스를 놓칠 거야."
+   },
+   {
+    "w": "region",
+    "m": "지역",
+    "ex": "This region is famous for its apples.",
+    "exKo": "이 지역은 사과로 유명하다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "drill",
+    "m": "시추기, 드릴"
+   },
+   {
+    "w": "reach",
+    "m": "도달하다"
+   },
+   {
+    "w": "center",
+    "m": "중심"
+   },
+   {
+    "w": "kilometer",
+    "m": "킬로미터"
+   },
+   {
+    "w": "beneath",
+    "m": "~ 아래에"
+   },
+   {
+    "w": "geologist",
+    "m": "지질학자"
+   },
+   {
+    "w": "describe",
+    "m": "설명하다"
+   },
+   {
+    "w": "surprising",
+    "m": "놀라운"
+   },
+   {
+    "w": "confidence",
+    "m": "확신"
+   },
+   {
+    "w": "secret",
+    "m": "비결, 비밀"
+   },
+   {
+    "w": "earthquake",
+    "m": "지진"
+   },
+   {
+    "w": "destructive",
+    "m": "파괴적인"
+   },
+   {
+    "w": "surface",
+    "m": "지표, 표면"
+   },
+   {
+    "w": "wave",
+    "m": "파동"
+   },
+   {
+    "w": "planet",
+    "m": "행성"
+   },
+   {
+    "w": "behave",
+    "m": "행동하다"
+   },
+   {
+    "w": "differently",
+    "m": "다르게"
+   },
+   {
+    "w": "material",
+    "m": "물질"
+   },
+   {
+    "w": "kind",
+    "m": "종류"
+   },
+   {
+    "w": "especially",
+    "m": "특히"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "primary",
+    "m": "1차의, 첫째의"
+   },
+   {
+    "w": "rock",
+    "m": "암석"
+   },
+   {
+    "w": "spring",
+    "m": "용수철"
+   },
+   {
+    "w": "travel",
+    "m": "이동하다"
+   },
+   {
+    "w": "solid",
+    "m": "고체"
+   },
+   {
+    "w": "liquid",
+    "m": "액체"
+   },
+   {
+    "w": "alike",
+    "m": "똑같이"
+   },
+   {
+    "w": "secondary",
+    "m": "2차의, 둘째의"
+   },
+   {
+    "w": "shake",
+    "m": "흔들다"
+   },
+   {
+    "w": "sideways",
+    "m": "옆으로"
+   },
+   {
+    "w": "completely",
+    "m": "완전히"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "layer",
+    "m": "층"
+   },
+   {
+    "w": "block",
+    "m": "막다"
+   },
+   {
+    "w": "direct",
+    "m": "직접적인, 곧은"
+   },
+   {
+    "w": "path",
+    "m": "경로"
+   },
+   {
+    "w": "decade",
+    "m": "십 년"
+   },
+   {
+    "w": "Danish",
+    "m": "덴마크의"
+   },
+   {
+    "w": "seismologist",
+    "m": "지진학자"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "surround",
+    "m": "둘러싸다"
+   },
+   {
+    "w": "bend",
+    "m": "휘다, 꺾이다"
+   },
+   {
+    "w": "sharply",
+    "m": "급격히"
+   },
+   {
+    "w": "reappear",
+    "m": "다시 나타나다"
+   },
+   {
+    "w": "expect",
+    "m": "예상하다"
+   },
+   {
+    "w": "method",
+    "m": "방법"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "strength",
+    "m": "세기, 힘"
+   },
+   {
+    "w": "recording",
+    "m": "기록"
+   },
+   {
+    "w": "collect",
+    "m": "수집하다"
+   },
+   {
+    "w": "instrument",
+    "m": "기구, 도구"
+   },
+   {
+    "w": "compare",
+    "m": "비교하다"
+   },
+   {
+    "w": "clue",
+    "m": "단서"
+   },
+   {
+    "w": "combine",
+    "m": "결합하다"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "detailed",
+    "m": "상세한"
+   },
+   {
+    "w": "image",
+    "m": "영상, 이미지"
+   },
+   {
+    "w": "visit",
+    "m": "방문하다"
+   },
+   {
+    "w": "event",
+    "m": "사건"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "structure",
+    "m": "구조"
+   },
+   {
+    "w": "entirely",
+    "m": "완전히"
+   },
+   {
+    "w": "hidden",
+    "m": "숨겨진"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사의 계속적 용법",
+    "sentence": "the center of the Earth, which lies more than six thousand kilometers beneath our feet",
+    "explain": "콤마 뒤 which는 앞의 the center of the Earth에 대한 추가 설명을 이끈다. 'and it'으로 바꿔 읽으면 이해하기 쉽다.",
+    "ex": "I called my uncle, who lives in Busan.",
+    "exKo": "나는 삼촌에게 전화했는데, 그분은 부산에 사신다."
+   },
+   {
+    "point": "접속사 + 형용사(주어·be동사 생략)",
+    "sentence": "earthquakes, although destructive at the surface, send waves",
+    "explain": "although 뒤에 '주어 + be동사(they are)'가 생략되어 형용사 destructive가 바로 왔다. 삽입된 부사절을 괄호로 묶고 earthquakes와 send를 연결한다.",
+    "ex": "The test, though difficult, was fair.",
+    "exKo": "그 시험은 어렵기는 했지만 공정했다."
+   },
+   {
+    "point": "must + 동사원형, 분사구문, would have p.p.",
+    "sentence": "a vast layer of liquid must lie deep inside, blocking what would otherwise have been a direct path",
+    "explain": "must lie는 '~임이 틀림없다'는 강한 추측이다. blocking은 결과를 나타내는 분사구문이고, what would otherwise have been ~은 '그렇지 않았다면 ~였을 것'이라는 과거 사실의 반대를 나타낸다.",
+    "ex": "He must be tired, having worked all night.",
+    "exKo": "그는 밤새 일했으니 피곤한 것이 틀림없다."
+   },
+   {
+    "point": "What절 주어와 not A but B",
+    "sentence": "What makes this method so powerful is not the strength of any single earthquake but the sheer number of recordings",
+    "explain": "What이 이끄는 명사절 전체가 주어이고 단수 동사 is가 온다. 보어에서 not A but B로 두 명사구가 대비된다. 핵심은 'A가 아니라 B'이다.",
+    "ex": "What matters is not speed but accuracy.",
+    "exKo": "중요한 것은 속도가 아니라 정확성이다."
+   },
+   {
+    "point": "관계부사 where와 과거완료 수동",
+    "sentence": "in places where none had been expected",
+    "explain": "where는 선행사 places를 수식하는 관계부사로 뒤에 완전한 절이 온다. had been expected는 과거 어느 시점보다 앞선 일을 나타내는 과거완료 수동태이다.",
+    "ex": "We found a shop where nothing had been sold.",
+    "exKo": "우리는 아무것도 팔린 적 없는 가게를 발견했다."
+   }
+  ],
+  "question": {
+   "type": "요약문 완성",
+   "prompt": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "given": "Although no one can reach Earth's center, scientists can (A)______ its hidden structure by (B)______ how earthquake waves change as they travel through the planet.",
+   "choices": [
+    "dig - comparing",
+    "infer - analyzing",
+    "protect - producing",
+    "infer - ignoring",
+    "hide - recording"
+   ],
+   "answer": 1,
+   "explain": "글은 직접 도달할 수 없는 지구 내부를 지진파가 통과하며 달라지는 양상으로 알아낸다는 내용이다. (A)에는 '추론하다'를 뜻하는 infer가, (B)에는 파동의 변화를 '분석하는' analyzing이 알맞다. dig는 아무도 중심에 닿지 못했다는 첫 문장과 모순되고, protect와 hide는 글의 논지와 무관하다. ignoring은 파동을 이용한다는 내용과 반대이고, producing은 지진을 인위적으로 만든다는 뜻이 되어 틀리다. 따라서 infer - analyzing이 정답이다."
+  },
+  "writing": [
+   {
+    "ko": "그는 도시에 살고 있는 삼촌에게 전화했다.",
+    "hint": "계속적 용법 관계대명사 who",
+    "answer": "He called his uncle, who lives in the city.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 이기는 것이 아니라 참여하는 것이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What matters is not winning but taking part.",
+    "long": false
+   },
+   {
+    "ko": "그 시험은 어렵기는 했지만 모두에게 공정했다.",
+    "hint": "though + 형용사(주어·be 생략)",
+    "answer": "The test, though difficult, was fair to everyone.",
+    "long": false
+   },
+   {
+    "ko": "그가 밤새 일했으니 피곤한 것이 틀림없고, 그래서 우리는 그를 쉬게 해 주었다.",
+    "hint": "must + 동사원형 / 분사구문 / so ~",
+    "answer": "He must be tired, having worked all night, so we let him rest.",
+    "long": true
+   },
+   {
+    "ko": "우리가 찾던 그 가게는 이전에는 아무것도 팔린 적이 없던 거리에 있었다.",
+    "hint": "주어 + 관계절 / 동사 / 관계부사 where + 과거완료 수동",
+    "answer": "The shop we were looking for was on a street where nothing had been sold before.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Two kinds of waves are especially useful: primary waves, which compress the rock like a spring and can travel through solids and liquids alike, and secondary waves, which shake the rock sideways and are stopped completely by liquid.",
+    "chunks": [
+     {
+      "en": "Two kinds of waves are especially useful:",
+      "ko": "두 종류의 파동이 특히 유용하다."
+     },
+     {
+      "en": "primary waves,",
+      "ko": "P파는"
+     },
+     {
+      "en": "which compress the rock like a spring",
+      "ko": "암석을 용수철처럼 압축하고"
+     },
+     {
+      "en": "and can travel through solids and liquids alike,",
+      "ko": "고체와 액체를 똑같이 통과할 수 있으며"
+     },
+     {
+      "en": "and secondary waves,",
+      "ko": "S파는"
+     },
+     {
+      "en": "which shake the rock sideways",
+      "ko": "암석을 옆으로 흔들고"
+     },
+     {
+      "en": "and are stopped completely by liquid.",
+      "ko": "액체에 완전히 가로막힌다."
+     }
+    ],
+    "core": "주어 Two kinds of waves / 동사 are / 보어 useful ; primary waves (which compress ~ and can travel ~) and secondary waves (which shake ~ and are stopped ~)",
+    "tip": "콜론 뒤는 두 종류를 하나씩 설명한다. 각 파동 뒤의 which절은 두 개의 동사가 and로 이어지므로 which의 동사를 하나씩 짝지어 읽는다."
+   },
+   {
+    "en": "When scientists a century ago noticed that secondary waves never appeared on the far side of the planet, they concluded that a vast layer of liquid must lie deep inside, blocking what would otherwise have been a direct path.",
+    "chunks": [
+     {
+      "en": "When scientists a century ago noticed",
+      "ko": "한 세기 전 과학자들이 알아차렸을 때"
+     },
+     {
+      "en": "that secondary waves never appeared on the far side of the planet,",
+      "ko": "S파가 지구 반대편에 결코 나타나지 않는다는 것을"
+     },
+     {
+      "en": "they concluded",
+      "ko": "그들은 결론지었다"
+     },
+     {
+      "en": "that a vast layer of liquid must lie deep inside,",
+      "ko": "거대한 액체층이 깊은 내부에 있음이 틀림없다고"
+     },
+     {
+      "en": "blocking",
+      "ko": "가로막으면서"
+     },
+     {
+      "en": "what would otherwise have been a direct path.",
+      "ko": "그렇지 않았다면 직선 경로였을 것을."
+     }
+    ],
+    "core": "종속절 scientists noticed that ~ / 주절 주어 they / 동사 concluded / 목적어 that a vast layer ~ must lie ; 분사구문 blocking what ~",
+    "tip": "When절 안의 noticed that ~ 끝에서 콤마를 찾아 주절 they concluded를 연결한다. blocking의 목적어 what절은 '~했을 것'으로 풀어 읽는다."
+   },
+   {
+    "en": "Decades later, a Danish seismologist, studying the faint signals of primary waves, argued that the liquid layer surrounds a smaller solid center, since some waves bent sharply and reappeared in places where none had been expected.",
+    "chunks": [
+     {
+      "en": "Decades later,",
+      "ko": "수십 년 뒤,"
+     },
+     {
+      "en": "a Danish seismologist,",
+      "ko": "한 덴마크 지진학자가"
+     },
+     {
+      "en": "studying the faint signals of primary waves,",
+      "ko": "P파의 희미한 신호를 연구하면서"
+     },
+     {
+      "en": "argued that the liquid layer surrounds a smaller solid center,",
+      "ko": "액체층이 더 작은 고체 중심부를 둘러싸고 있다고 주장했다"
+     },
+     {
+      "en": "since some waves bent sharply",
+      "ko": "일부 파동이 급하게 꺾였기 때문에"
+     },
+     {
+      "en": "and reappeared in places",
+      "ko": "그리고 장소에서 다시 나타났기 때문에"
+     },
+     {
+      "en": "where none had been expected.",
+      "ko": "아무것도 예상되지 않았던."
+     }
+    ],
+    "core": "주어 a Danish seismologist / 동사 argued / 목적어 that the liquid layer surrounds ~ ; 이유 since some waves bent ~ and reappeared ~",
+    "tip": "주어와 동사 사이의 분사구문 studying ~은 괄호로 묶는다. since는 '~이므로'라는 이유절이며, bent와 reappeared가 and로 병렬된다."
+   },
+   {
+    "en": "What makes this method so powerful is not the strength of any single earthquake but the sheer number of recordings, collected by thousands of instruments around the world, that scientists can compare.",
+    "chunks": [
+     {
+      "en": "What makes this method so powerful",
+      "ko": "이 방법을 그토록 강력하게 만드는 것은"
+     },
+     {
+      "en": "is not the strength of any single earthquake",
+      "ko": "어느 하나의 지진의 세기가 아니라"
+     },
+     {
+      "en": "but the sheer number of recordings,",
+      "ko": "기록의 엄청난 수이다,"
+     },
+     {
+      "en": "collected by thousands of instruments",
+      "ko": "수천 대의 장비가 수집한"
+     },
+     {
+      "en": "around the world,",
+      "ko": "전 세계의"
+     },
+     {
+      "en": "that scientists can compare.",
+      "ko": "과학자들이 비교할 수 있는."
+     }
+    ],
+    "core": "주어 What makes this method so powerful / 동사 is / 보어 not A (the strength ~) but B (the sheer number of recordings) ; that scientists can compare는 recordings 수식",
+    "tip": "What절을 하나의 주어로 묶고 is not A but B를 찾는다. collected ~ 는 recordings를 꾸미는 과거분사구, that절은 recordings를 꾸미는 관계절이다."
+   }
+  ],
+  "level": "고3",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-26"
  }
 ];
