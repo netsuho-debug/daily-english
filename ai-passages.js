@@ -29947,5 +29947,1489 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-26"
+ },
+ {
+  "title": "Why We Trade Even When We Are Better",
+  "passage": [
+   "When people think about how a society becomes wealthy, they often imagine that every individual must become skilled at as many tasks as possible, yet economists have long argued that prosperity grows from the opposite habit.",
+   "A baker who also grinds her own flour and repairs her own oven may feel admirably independent, but the hours spent on those side jobs are hours taken away from the one thing she does better than almost anyone else.",
+   "What makes trade so powerful is not that one side always cheats the other but that each side can give up the tasks at which it is relatively weak and concentrate on those in which its advantage is greatest.",
+   "Even a person who is better than her neighbor at every single job still gains by trading, because the time she saves by leaving the less valuable work to someone else can be used to produce something far more substantial.",
+   "Critics may complain that depending on others makes us vulnerable, and there is some truth in that concern, since any exchange requires trust that the other party will deliver what was promised.",
+   "Nevertheless, we should stop treating self-sufficiency as a virtue in itself and learn to specialize in what we do best, because a community that trusts and trades freely will accomplish more than a crowd of lonely experts."
+  ],
+  "translation": [
+   "사람들은 사회가 어떻게 부유해지는지를 생각할 때, 흔히 모든 개인이 가능한 한 많은 일에 능숙해져야 한다고 상상하지만, 경제학자들은 번영이 정반대의 습관에서 비롯된다고 오랫동안 주장해 왔다.",
+   "자신의 밀가루를 직접 빻고 자신의 오븐도 직접 수리하는 제빵사는 감탄할 만큼 독립적이라고 느낄 수 있겠지만, 그런 부수적인 일에 쓰인 시간은 그녀가 거의 누구보다도 잘하는 한 가지 일에서 빼앗긴 시간이다.",
+   "교역을 그토록 강력하게 만드는 것은 한쪽이 언제나 상대를 속이기 때문이 아니라, 각 쪽이 상대적으로 약한 일을 포기하고 자신의 강점이 가장 큰 일에 집중할 수 있기 때문이다.",
+   "모든 일에서 이웃보다 더 뛰어난 사람조차 교역을 통해 여전히 이익을 얻는데, 덜 가치 있는 일을 다른 사람에게 맡김으로써 아낀 시간을 훨씬 더 큰 가치가 있는 무언가를 생산하는 데 쓸 수 있기 때문이다.",
+   "비판하는 사람들은 다른 사람들에게 의존하는 것이 우리를 취약하게 만든다고 불평할 수 있고, 어떤 교환이든 상대방이 약속한 것을 이행할 것이라는 신뢰를 필요로 하기 때문에 그 우려에도 어느 정도 일리가 있다.",
+   "그럼에도 우리는 자급자족을 그 자체로 미덕으로 여기는 것을 멈추고 가장 잘하는 일에 전문화하는 법을 배워야 하는데, 서로 신뢰하고 자유롭게 거래하는 공동체가 외로운 전문가들의 무리보다 더 많은 것을 이루어 낼 것이기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "substantial",
+    "m": "상당한, 실질적인",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial improvement in her math score.",
+    "exKo": "그녀는 수학 점수가 상당히 향상되었다."
+   },
+   {
+    "w": "vulnerable",
+    "m": "취약한, 상처받기 쉬운",
+    "adv": true,
+    "form": "vulnerable",
+    "ex": "Young plants are vulnerable to cold weather.",
+    "exKo": "어린 식물은 추운 날씨에 취약하다."
+   },
+   {
+    "w": "prosperity",
+    "m": "번영, 번창",
+    "adv": true,
+    "form": "prosperity",
+    "ex": "The new road brought prosperity to our small town.",
+    "exKo": "새 도로는 우리 작은 마을에 번영을 가져왔다."
+   },
+   {
+    "w": "specialize",
+    "m": "전문화하다, 전공하다",
+    "ex": "My uncle specializes in repairing old bicycles.",
+    "exKo": "우리 삼촌은 오래된 자전거 수리를 전문으로 한다."
+   },
+   {
+    "w": "advantage",
+    "m": "장점, 이점",
+    "ex": "Being tall is an advantage in basketball.",
+    "exKo": "키가 큰 것은 농구에서 장점이다."
+   },
+   {
+    "w": "self-sufficiency",
+    "m": "자급자족",
+    "ex": "The village aims for self-sufficiency in food.",
+    "exKo": "그 마을은 식량 자급자족을 목표로 한다."
+   },
+   {
+    "w": "exchange",
+    "m": "교환, 교환하다",
+    "ex": "We had an exchange of ideas after class.",
+    "exKo": "우리는 수업 후에 의견을 교환했다."
+   },
+   {
+    "w": "virtue",
+    "m": "미덕, 장점",
+    "ex": "Patience is a virtue when you wait in line.",
+    "exKo": "줄을 서서 기다릴 때 인내는 미덕이다."
+   },
+   {
+    "w": "give up ~",
+    "m": "~을 포기하다",
+    "ex": "Don't give up your dream so easily.",
+    "exKo": "그렇게 쉽게 꿈을 포기하지 마라."
+   },
+   {
+    "w": "concentrate on ~",
+    "m": "~에 집중하다",
+    "ex": "I can't concentrate on homework with the TV on.",
+    "exKo": "TV가 켜져 있으면 숙제에 집중할 수 없다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 의존하다, ~에 달려 있다",
+    "ex": "Our picnic depends on tomorrow's weather.",
+    "exKo": "우리 소풍은 내일 날씨에 달려 있다."
+   },
+   {
+    "w": "treat A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Teachers should not treat mistakes as failures.",
+    "exKo": "선생님들은 실수를 실패로 여기지 말아야 한다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "society",
+    "m": "사회"
+   },
+   {
+    "w": "wealthy",
+    "m": "부유한"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "individual",
+    "m": "개인"
+   },
+   {
+    "w": "skilled",
+    "m": "숙련된, 능숙한"
+   },
+   {
+    "w": "task",
+    "m": "일, 과업"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "economist",
+    "m": "경제학자"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "opposite",
+    "m": "정반대의"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "baker",
+    "m": "제빵사"
+   },
+   {
+    "w": "grind",
+    "m": "(가루로) 빻다"
+   },
+   {
+    "w": "flour",
+    "m": "밀가루"
+   },
+   {
+    "w": "repair",
+    "m": "수리하다"
+   },
+   {
+    "w": "oven",
+    "m": "오븐"
+   },
+   {
+    "w": "admirably",
+    "m": "감탄스러울 만큼"
+   },
+   {
+    "w": "independent",
+    "m": "독립적인"
+   },
+   {
+    "w": "side job",
+    "m": "부업, 부수적인 일"
+   },
+   {
+    "w": "trade",
+    "m": "교역, 거래하다"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "cheat",
+    "m": "속이다"
+   },
+   {
+    "w": "relatively",
+    "m": "상대적으로"
+   },
+   {
+    "w": "weak",
+    "m": "약한"
+   },
+   {
+    "w": "neighbor",
+    "m": "이웃"
+   },
+   {
+    "w": "gain",
+    "m": "이익을 얻다"
+   },
+   {
+    "w": "valuable",
+    "m": "가치 있는"
+   },
+   {
+    "w": "produce",
+    "m": "생산하다"
+   },
+   {
+    "w": "critic",
+    "m": "비판하는 사람"
+   },
+   {
+    "w": "complain",
+    "m": "불평하다"
+   },
+   {
+    "w": "truth",
+    "m": "진실, 일리"
+   },
+   {
+    "w": "concern",
+    "m": "우려, 걱정"
+   },
+   {
+    "w": "require",
+    "m": "필요로 하다"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰"
+   },
+   {
+    "w": "party",
+    "m": "(거래의) 당사자"
+   },
+   {
+    "w": "deliver",
+    "m": "이행하다, 전달하다"
+   },
+   {
+    "w": "promise",
+    "m": "약속하다"
+   },
+   {
+    "w": "nevertheless",
+    "m": "그럼에도 불구하고"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "freely",
+    "m": "자유롭게"
+   },
+   {
+    "w": "accomplish",
+    "m": "이루다, 성취하다"
+   },
+   {
+    "w": "crowd",
+    "m": "무리, 군중"
+   },
+   {
+    "w": "lonely",
+    "m": "외로운"
+   },
+   {
+    "w": "expert",
+    "m": "전문가"
+   },
+   {
+    "w": "apart",
+    "m": "따로, 떨어져"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "What절 주어 + not A but B",
+    "sentence": "What makes trade so powerful is not that one side always cheats the other but that each side can give up the tasks",
+    "explain": "What makes trade so powerful 전체가 '~하는 것'이라는 명사절 주어이고, 동사는 is입니다. 보어 자리에 not that A but that B(A가 아니라 B이다)가 병렬로 쓰였습니다. 'A가 아니라 B'를 중심으로 필자의 핵심 생각을 B에서 찾으세요.",
+    "ex": "What matters most is not talent but steady effort.",
+    "exKo": "가장 중요한 것은 재능이 아니라 꾸준한 노력이다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "the tasks at which it is relatively weak and concentrate on those in which its advantage is greatest",
+    "explain": "at which, in which는 '전치사 + 관계대명사'로, 뒤에 완전한 문장이 옵니다. be weak at the tasks, its advantage is greatest in those처럼 전치사를 원래 자리로 돌려 놓고 해석하면 쉽습니다.",
+    "ex": "This is the room in which we study every night.",
+    "exKo": "이곳이 우리가 매일 밤 공부하는 방이다."
+   },
+   {
+    "point": "even + 주어 + 관계절 (주어와 동사 사이 수식)",
+    "sentence": "Even a person who is better than her neighbor at every single job still gains by trading",
+    "explain": "주어 a person 뒤에 관계절 who ~ job이 끼어 주어가 길어진 구조입니다. 관계절을 괄호로 묶으면 a person이 주어, gains가 동사임이 보입니다.",
+    "ex": "A boy who sits next to me always shares his snacks.",
+    "exKo": "내 옆에 앉는 남자아이는 항상 자기 간식을 나눠 준다."
+   },
+   {
+    "point": "접속사 because + 동명사 by -ing",
+    "sentence": "because the time she saves by leaving the less valuable work to someone else can be used to produce something far more substantial",
+    "explain": "the time (that) she saves ~는 목적격 관계대명사가 생략된 구조이고, by leaving은 '~함으로써'라는 수단을 나타냅니다. to produce는 '생산하기 위해'(목적)로 쓰인 to부정사입니다.",
+    "ex": "The time he saves by cooking at home can be spent studying.",
+    "exKo": "그가 집에서 요리해서 아낀 시간은 공부하는 데 쓰일 수 있다."
+   },
+   {
+    "point": "동격의 that절",
+    "sentence": "any exchange requires trust that the other party will deliver what was promised",
+    "explain": "trust 뒤의 that절은 trust의 내용을 설명하는 동격절입니다. 그 안의 what was promised는 deliver의 목적어 역할을 하는 명사절입니다.",
+    "ex": "We have hope that our team will win what it deserves.",
+    "exKo": "우리는 우리 팀이 마땅히 받을 것을 얻으리라는 희망을 갖고 있다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "모든 일을 스스로 해낼 수 있도록 다양한 기술을 두루 익혀야 한다.",
+    "다른 사람에게 의존하는 것은 위험하므로 교환은 최소한으로 줄여야 한다.",
+    "모든 면에서 뛰어난 사람은 거래할 필요 없이 혼자 일하는 것이 가장 이득이다.",
+    "각자 가장 잘하는 일에 전념하고 서로 교환할 때 공동체 전체가 더 많은 것을 이룬다.",
+    "거래에서는 상대보다 더 많은 이익을 얻는 쪽이 항상 승자가 된다."
+   ],
+   "answer": 3,
+   "explain": "마지막 문장에서 자급자족을 미덕으로 여기지 말고 가장 잘하는 일에 전문화하며, 신뢰하고 거래하는 공동체가 더 많은 것을 이룬다고 주장합니다. ①은 첫 문장이 비판하는 통념, ②는 비판자들의 우려일 뿐 필자가 받아들이지 않은 입장, ③은 네 번째 문장(모든 일에 뛰어난 사람도 거래로 이득)과 반대, ⑤는 세 번째 문장의 '한쪽이 상대를 속이는 것이 아니다'와 어긋납니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 영어에 집중하기 위해 게임을 포기했다.",
+    "hint": "give up ~ / concentrate on ~ (to부정사 목적)",
+    "answer": "He gave up playing games to concentrate on English.",
+    "long": false
+   },
+   {
+    "ko": "우리가 가장 중요하게 여기는 것은 점수가 아니라 노력이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What we value most is not the score but the effort.",
+    "long": false
+   },
+   {
+    "ko": "내 친구는 우리를 위해 쿠키를 구워 주는 것을 좋아하는 사람이다.",
+    "hint": "주격 관계대명사 who",
+    "answer": "My friend is a person who loves baking cookies for us.",
+    "long": false
+   },
+   {
+    "ko": "시험 직전에 잠을 줄여서 얻은 시간은 보통 별로 도움이 되지 않는다.",
+    "hint": "주어 + 관계절(생략) / by -ing / 동사",
+    "answer": "The time you gain by sleeping less just before a test is usually not very helpful.",
+    "long": true
+   },
+   {
+    "ko": "우리가 공부하는 도서관은 책이 많을 뿐 아니라 조용해서 많은 학생이 즐겨 찾는다.",
+    "hint": "관계부사 where / not only A but also B",
+    "answer": "The library where we study is popular with many students because it is not only full of books but also quiet.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When people think about how a society becomes wealthy, they often imagine that every individual must become skilled at as many tasks as possible, yet economists have long argued that prosperity grows from the opposite habit.",
+    "chunks": [
+     {
+      "en": "When people think about how a society becomes wealthy,",
+      "ko": "사람들이 사회가 어떻게 부유해지는지 생각할 때"
+     },
+     {
+      "en": "they often imagine",
+      "ko": "그들은 흔히 상상한다"
+     },
+     {
+      "en": "that every individual must become skilled",
+      "ko": "모든 개인이 능숙해져야 한다고"
+     },
+     {
+      "en": "at as many tasks as possible,",
+      "ko": "가능한 한 많은 일에서"
+     },
+     {
+      "en": "yet economists have long argued",
+      "ko": "하지만 경제학자들은 오랫동안 주장해 왔다"
+     },
+     {
+      "en": "that prosperity grows from the opposite habit.",
+      "ko": "번영이 정반대의 습관에서 자란다고"
+     }
+    ],
+    "core": "주어 they / 동사 imagine / 목적어 that절 (every individual must become skilled) // 주어 economists / 동사 have argued / 목적어 that절 (prosperity grows)",
+    "tip": "yet 앞뒤로 두 문장이 대조됩니다. 앞의 When절은 부사절이므로 괄호로 묶고, imagine that ~ / argued that ~ 두 that절을 각각 찾으세요."
+   },
+   {
+    "en": "What makes trade so powerful is not that one side always cheats the other but that each side can give up the tasks at which it is relatively weak and concentrate on those in which its advantage is greatest.",
+    "chunks": [
+     {
+      "en": "What makes trade so powerful",
+      "ko": "교역을 그토록 강력하게 만드는 것은"
+     },
+     {
+      "en": "is not that one side always cheats the other",
+      "ko": "한쪽이 언제나 상대를 속인다는 것이 아니라"
+     },
+     {
+      "en": "but that each side can give up the tasks",
+      "ko": "각 쪽이 그 일들을 포기할 수 있다는 것이다"
+     },
+     {
+      "en": "at which it is relatively weak",
+      "ko": "그것이 상대적으로 약한"
+     },
+     {
+      "en": "and concentrate on those",
+      "ko": "그리고 그런 일들에 집중할 수 있다는 것이다"
+     },
+     {
+      "en": "in which its advantage is greatest.",
+      "ko": "그것의 강점이 가장 큰"
+     }
+    ],
+    "core": "주어 What makes trade so powerful / 동사 is / 보어 not that ~ but that ~ // each side can give up ~ and concentrate on ~",
+    "tip": "What절 전체가 주어이고 is가 동사입니다. not that A but that B에서 B가 핵심이며, at which / in which 뒤는 완전한 문장입니다."
+   },
+   {
+    "en": "Even a person who is better than her neighbor at every single job still gains by trading, because the time she saves by leaving the less valuable work to someone else can be used to produce something far more substantial.",
+    "chunks": [
+     {
+      "en": "Even a person who is better than her neighbor",
+      "ko": "이웃보다 더 뛰어난 사람조차"
+     },
+     {
+      "en": "at every single job",
+      "ko": "모든 일에서"
+     },
+     {
+      "en": "still gains by trading,",
+      "ko": "교역으로 여전히 이익을 얻는다"
+     },
+     {
+      "en": "because the time she saves",
+      "ko": "왜냐하면 그녀가 아끼는 시간이"
+     },
+     {
+      "en": "by leaving the less valuable work to someone else",
+      "ko": "덜 가치 있는 일을 다른 사람에게 맡김으로써"
+     },
+     {
+      "en": "can be used to produce something far more substantial.",
+      "ko": "훨씬 더 큰 가치가 있는 것을 생산하는 데 쓰일 수 있기 때문이다"
+     }
+    ],
+    "core": "주어 a person (who ~ job) / 동사 gains // 주어 the time (she saves ~) / 동사 can be used",
+    "tip": "주어 a person 뒤의 who절과, the time 뒤의 she saves(관계대명사 생략)를 괄호로 묶으면 두 문장의 뼈대가 바로 보입니다."
+   },
+   {
+    "en": "Nevertheless, we should stop treating self-sufficiency as a virtue in itself and learn to specialize in what we do best, because a community that trusts and trades freely will accomplish more than a crowd of lonely experts.",
+    "chunks": [
+     {
+      "en": "Nevertheless, we should stop treating self-sufficiency",
+      "ko": "그럼에도 우리는 자급자족을 여기는 것을 멈춰야 한다"
+     },
+     {
+      "en": "as a virtue in itself",
+      "ko": "그 자체로 미덕이라고"
+     },
+     {
+      "en": "and learn to specialize",
+      "ko": "그리고 전문화하는 법을 배워야 한다"
+     },
+     {
+      "en": "in what we do best,",
+      "ko": "우리가 가장 잘하는 것에"
+     },
+     {
+      "en": "because a community that trusts and trades freely",
+      "ko": "신뢰하고 자유롭게 거래하는 공동체가"
+     },
+     {
+      "en": "will accomplish more than a crowd of lonely experts.",
+      "ko": "외로운 전문가들의 무리보다 더 많은 것을 이룰 것이기 때문이다"
+     }
+    ],
+    "core": "주어 we / 동사 should stop, (should) learn / 목적어 treating ~, to specialize ~ // 주어 a community / 동사 will accomplish",
+    "tip": "stop -ing(~하는 것을 멈추다)와 learn to V(~하는 법을 배우다)를 구분하세요. because절의 that trusts and trades freely는 community를 꾸미는 관계절입니다."
+   }
+  ],
+  "level": "고1",
+  "category": "경제·경영",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-27"
+ },
+ {
+  "title": "The Rules No One Wrote Down",
+  "passage": [
+   "Although no law requires people to line up at a bus stop, most of us would feel uneasy about stepping in front of someone who arrived earlier, and that small discomfort reveals how powerful unwritten rules can be.",
+   "Social norms, the shared expectations that tell us how to behave in a given situation, are rarely enforced by police or courts; instead, they are maintained by glances, whispers, and the fear of being judged.",
+   "Because such pressure works quietly and constantly, it can guide the behavior of millions of strangers at a far lower cost than any system of formal punishment could ever achieve.",
+   "However, norms are neither permanent nor always fair, since a rule that once seemed natural, such as the expectation that certain jobs belonged only to men, may later be recognized as a form of prejudice that limited people's freedom.",
+   "What changes them is seldom a single new law but the slow accumulation of individual choices, as more people refuse to follow a custom and make others realize that it was never necessary.",
+   "This means that each of us, whether we notice it or not, takes part in writing the rules by which our society lives, every time we either obey a habit without thinking or question it with courage.",
+   "Rather than regarding unwritten rules as invisible forces beyond our control, we should learn to examine them, keeping the useful ones and replacing the ones that no longer serve the people they were meant to protect."
+  ],
+  "translation": [
+   "버스 정류장에서 줄을 서라고 요구하는 법은 없지만, 우리 대부분은 먼저 도착한 사람 앞으로 끼어드는 것을 불편하게 느낄 것이며, 그 작은 불편함은 불문율이 얼마나 강력할 수 있는지를 보여 준다.",
+   "주어진 상황에서 어떻게 행동해야 하는지를 알려 주는 공유된 기대인 사회 규범은 경찰이나 법원에 의해 강제되는 일이 드물고, 대신 시선과 속삭임, 그리고 남에게 평가받는다는 두려움에 의해 유지된다.",
+   "그러한 압력은 조용하고 끊임없이 작용하기 때문에, 어떤 공식적인 처벌 제도가 이룰 수 있는 것보다 훨씬 낮은 비용으로 수백만 명의 낯선 사람들의 행동을 이끌 수 있다.",
+   "그러나 규범은 영구적이지도 항상 공정하지도 않은데, 한때 자연스러워 보였던 규칙, 예컨대 어떤 직업은 남성의 것이라는 기대가 나중에는 사람들의 자유를 제한한 편견의 한 형태로 인식될 수 있기 때문이다.",
+   "규범을 바꾸는 것은 하나의 새로운 법이 아니라 개인적 선택이 서서히 쌓이는 것인 경우가 대부분인데, 더 많은 사람이 관습을 따르기를 거부하고 다른 사람들이 그것이 결코 필요하지 않았음을 깨닫게 하기 때문이다.",
+   "이것은 우리 각자가, 알아차리든 못 하든, 습관을 생각 없이 따르거나 용기를 내어 의문을 제기할 때마다 우리 사회가 따라 사는 규칙을 쓰는 데 참여하고 있다는 뜻이다.",
+   "불문율을 우리가 통제할 수 없는 보이지 않는 힘으로 여기기보다, 우리는 그것을 살펴보는 법을 배워서 유용한 것은 지키고, 더는 그것이 보호하려던 사람들에게 도움이 되지 않는 것은 바꿔야 한다."
+  ],
+  "vocab": [
+   {
+    "w": "enforce",
+    "m": "(법·규칙을) 시행하다, 강제하다",
+    "adv": true,
+    "form": "enforced",
+    "ex": "The school strictly enforces its rule about phones.",
+    "exKo": "학교는 휴대전화 규칙을 엄격하게 시행한다."
+   },
+   {
+    "w": "prejudice",
+    "m": "편견",
+    "adv": true,
+    "form": "prejudice",
+    "ex": "Prejudice can stop people from judging others fairly.",
+    "exKo": "편견은 사람들이 타인을 공정하게 판단하지 못하게 할 수 있다."
+   },
+   {
+    "w": "accumulation",
+    "m": "축적, 누적",
+    "adv": true,
+    "form": "accumulation",
+    "ex": "The accumulation of snow closed the mountain road.",
+    "exKo": "눈이 쌓여서 산길이 폐쇄되었다."
+   },
+   {
+    "w": "norm",
+    "m": "규범, 표준",
+    "ex": "Bowing is a social norm in many Asian countries.",
+    "exKo": "절을 하는 것은 많은 아시아 국가의 사회 규범이다."
+   },
+   {
+    "w": "formal",
+    "m": "공식적인, 격식 있는",
+    "ex": "You must wear formal clothes to the ceremony.",
+    "exKo": "그 행사에는 격식 있는 옷을 입어야 한다."
+   },
+   {
+    "w": "custom",
+    "m": "관습, 풍습",
+    "ex": "Eating rice cake soup on New Year's Day is a custom.",
+    "exKo": "설날에 떡국을 먹는 것은 관습이다."
+   },
+   {
+    "w": "line up",
+    "m": "줄을 서다",
+    "ex": "Students line up outside the cafeteria every noon.",
+    "exKo": "학생들은 매일 정오에 식당 밖에 줄을 선다."
+   },
+   {
+    "w": "take part in ~",
+    "m": "~에 참여하다",
+    "ex": "I want to take part in the school festival.",
+    "exKo": "나는 학교 축제에 참여하고 싶다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은, 예컨대",
+    "ex": "I enjoy outdoor sports such as hiking and cycling.",
+    "exKo": "나는 하이킹과 자전거 타기 같은 야외 운동을 즐긴다."
+   },
+   {
+    "w": "refuse to V",
+    "m": "~하기를 거부하다",
+    "ex": "My brother refuses to eat vegetables.",
+    "exKo": "내 남동생은 채소 먹기를 거부한다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~하기보다는, ~가 아니라",
+    "ex": "I walked rather than took the crowded bus.",
+    "exKo": "나는 붐비는 버스를 타기보다 걸어갔다."
+   },
+   {
+    "w": "no longer",
+    "m": "더 이상 ~않다",
+    "ex": "This phone is old and no longer works well.",
+    "exKo": "이 전화기는 낡아서 더 이상 잘 작동하지 않는다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "law",
+    "m": "법"
+   },
+   {
+    "w": "require",
+    "m": "요구하다"
+   },
+   {
+    "w": "uneasy",
+    "m": "불편한, 불안한"
+   },
+   {
+    "w": "step",
+    "m": "발을 내딛다"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다"
+   },
+   {
+    "w": "discomfort",
+    "m": "불편함"
+   },
+   {
+    "w": "reveal",
+    "m": "보여 주다, 드러내다"
+   },
+   {
+    "w": "powerful",
+    "m": "강력한"
+   },
+   {
+    "w": "unwritten",
+    "m": "성문화되지 않은"
+   },
+   {
+    "w": "social",
+    "m": "사회적인"
+   },
+   {
+    "w": "shared",
+    "m": "공유된"
+   },
+   {
+    "w": "expectation",
+    "m": "기대"
+   },
+   {
+    "w": "behave",
+    "m": "행동하다"
+   },
+   {
+    "w": "situation",
+    "m": "상황"
+   },
+   {
+    "w": "rarely",
+    "m": "드물게"
+   },
+   {
+    "w": "court",
+    "m": "법원"
+   },
+   {
+    "w": "instead",
+    "m": "대신에"
+   },
+   {
+    "w": "maintain",
+    "m": "유지하다"
+   },
+   {
+    "w": "glance",
+    "m": "흘긋 봄, 시선"
+   },
+   {
+    "w": "whisper",
+    "m": "속삭임"
+   },
+   {
+    "w": "fear",
+    "m": "두려움"
+   },
+   {
+    "w": "judge",
+    "m": "판단하다, 평가하다"
+   },
+   {
+    "w": "pressure",
+    "m": "압력"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "constantly",
+    "m": "끊임없이"
+   },
+   {
+    "w": "guide",
+    "m": "이끌다"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "stranger",
+    "m": "낯선 사람"
+   },
+   {
+    "w": "cost",
+    "m": "비용"
+   },
+   {
+    "w": "system",
+    "m": "제도, 체계"
+   },
+   {
+    "w": "punishment",
+    "m": "처벌"
+   },
+   {
+    "w": "achieve",
+    "m": "이루다"
+   },
+   {
+    "w": "permanent",
+    "m": "영구적인"
+   },
+   {
+    "w": "fair",
+    "m": "공정한"
+   },
+   {
+    "w": "natural",
+    "m": "자연스러운"
+   },
+   {
+    "w": "recognize",
+    "m": "인식하다"
+   },
+   {
+    "w": "limit",
+    "m": "제한하다"
+   },
+   {
+    "w": "freedom",
+    "m": "자유"
+   },
+   {
+    "w": "seldom",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "individual",
+    "m": "개인의"
+   },
+   {
+    "w": "realize",
+    "m": "깨닫다"
+   },
+   {
+    "w": "necessary",
+    "m": "필요한"
+   },
+   {
+    "w": "obey",
+    "m": "따르다, 복종하다"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "courage",
+    "m": "용기"
+   },
+   {
+    "w": "regard",
+    "m": "여기다"
+   },
+   {
+    "w": "invisible",
+    "m": "보이지 않는"
+   },
+   {
+    "w": "force",
+    "m": "힘"
+   },
+   {
+    "w": "control",
+    "m": "통제"
+   },
+   {
+    "w": "examine",
+    "m": "살펴보다, 검토하다"
+   },
+   {
+    "w": "replace",
+    "m": "대체하다, 바꾸다"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "serve",
+    "m": "도움이 되다, 기여하다"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "동격 (명사, 명사구)",
+    "sentence": "Social norms, the shared expectations that tell us how to behave in a given situation, are rarely enforced",
+    "explain": "Social norms 바로 뒤의 콤마 사이 어구는 앞 명사를 설명하는 동격(삽입)입니다. 이 삽입구 때문에 주어와 동사 are가 떨어져 있으니 삽입구를 괄호로 묶고 읽으세요. how to behave는 '의문사 + to부정사'입니다.",
+    "ex": "Jina, my best friend since third grade, lives next door.",
+    "exKo": "3학년 때부터 내 가장 친한 친구인 지나는 옆집에 산다."
+   },
+   {
+    "point": "neither A nor B",
+    "sentence": "norms are neither permanent nor always fair",
+    "explain": "neither A nor B는 'A도 B도 아니다'라는 뜻으로, A와 B는 같은 형태(여기서는 형용사 구)로 맞춥니다.",
+    "ex": "The test was neither easy nor too difficult.",
+    "exKo": "그 시험은 쉽지도 지나치게 어렵지도 않았다."
+   },
+   {
+    "point": "주격 관계대명사 + 삽입 (such as)",
+    "sentence": "a rule that once seemed natural, such as the expectation that certain jobs belonged only to men, may later be recognized",
+    "explain": "a rule이 주어, that once seemed natural은 관계절, such as ~ men은 예시를 드는 삽입구이며 동사는 may be recognized입니다. the expectation that ~은 동격 that절입니다.",
+    "ex": "A habit that seems small, such as sleeping late, can matter.",
+    "exKo": "늦게 자는 것 같은 작아 보이는 습관도 중요할 수 있다."
+   },
+   {
+    "point": "What절 주어 + not A but B",
+    "sentence": "What changes them is seldom a single new law but the slow accumulation of individual choices",
+    "explain": "What changes them 전체가 주어이고 is가 동사입니다. seldom A but B(A보다는 B)로 필자가 강조하는 것은 B(개인 선택의 누적)입니다.",
+    "ex": "What changed my mind was not money but a kind word.",
+    "exKo": "내 마음을 바꾼 것은 돈이 아니라 따뜻한 말 한마디였다."
+   },
+   {
+    "point": "전치사 + 관계대명사 / 복합관계 (whether ~ or not)",
+    "sentence": "each of us, whether we notice it or not, takes part in writing the rules by which our society lives",
+    "explain": "whether we notice it or not은 '알아차리든 아니든'이라는 양보 삽입절이고, 주어 each of us와 동사 takes part가 이로 인해 떨어져 있습니다. by which는 '전치사 + 관계대명사'로 뒤가 완전한 문장입니다.",
+    "ex": "This is the way by which we solved the puzzle.",
+    "exKo": "이것이 우리가 그 퍼즐을 푼 방법이다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "사회 규범은 사람들의 자유를 제한하므로 모두 법으로 대체되어야 한다.",
+    "불문율은 조용히 사회를 움직이지만 고정된 것이 아니므로 우리가 비판적으로 살펴보고 바꿔 갈 수 있다.",
+    "법과 처벌이 강력할수록 사회 규범의 영향력도 함께 커진다.",
+    "사회 규범은 오랜 시간에 걸쳐 형성된 것이므로 개인은 그대로 따르는 것이 바람직하다.",
+    "새로운 규범은 오직 정부가 새 법을 만들 때에만 생겨난다."
+   ],
+   "answer": 1,
+   "explain": "글은 불문율이 낮은 비용으로 사회를 이끈다고 하면서도(2~3문장), 영구적이거나 항상 공정하지 않고(4문장) 개인의 선택으로 바뀌므로(5~6문장) 비판적으로 살펴 유지하거나 바꾸어야 한다(7문장)고 정리합니다. ①은 규범을 법으로 대체한다는 말이 없고, ③은 법과 규범의 관계에 대한 언급이 없으며, ④는 마지막 문장의 '비판적 검토'와 반대이고, ⑤는 5문장의 'seldom a single new law'와 어긋납니다."
+  },
+  "writing": [
+   {
+    "ko": "그녀는 새 학교 동아리에 참여하기로 결심했다.",
+    "hint": "take part in ~ / decide to V",
+    "answer": "She decided to take part in a new school club.",
+    "long": false
+   },
+   {
+    "ko": "그 방은 넓지도 밝지도 않았다.",
+    "hint": "neither A nor B",
+    "answer": "The room was neither wide nor bright.",
+    "long": false
+   },
+   {
+    "ko": "나를 웃게 만든 것은 그의 농담이 아니라 그의 표정이었다.",
+    "hint": "What절 주어 / not A but B / make A V",
+    "answer": "What made me laugh was not his joke but his expression.",
+    "long": false
+   },
+   {
+    "ko": "그 학생은 자신이 속한 동아리, 즉 환경을 보호하려는 모임에서 활발히 활동하며 친구들에게 좋은 본보기가 되고 있다.",
+    "hint": "주어 + 동격 삽입 / 동사 / 분사구문",
+    "answer": "The student, a member of a group that tries to protect the environment, works actively, setting a good example for friends.",
+    "long": true
+   },
+   {
+    "ko": "우리가 좋은 습관이라고 믿는 것은 오직 우리가 그것을 매일 반복할 때에만 우리 삶을 실제로 바꿔 놓는다.",
+    "hint": "What절 주어 / only when ~ / 관계절",
+    "answer": "What we believe to be a good habit changes our lives only when we repeat it every day.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although no law requires people to line up at a bus stop, most of us would feel uneasy about stepping in front of someone who arrived earlier, and that small discomfort reveals how powerful unwritten rules can be.",
+    "chunks": [
+     {
+      "en": "Although no law requires people to line up at a bus stop,",
+      "ko": "어떤 법도 사람들에게 버스 정류장에서 줄 서라고 요구하지 않지만"
+     },
+     {
+      "en": "most of us would feel uneasy",
+      "ko": "우리 대부분은 불편하게 느낄 것이다"
+     },
+     {
+      "en": "about stepping in front of someone",
+      "ko": "누군가의 앞으로 끼어드는 것에 대해"
+     },
+     {
+      "en": "who arrived earlier,",
+      "ko": "더 일찍 도착한"
+     },
+     {
+      "en": "and that small discomfort reveals",
+      "ko": "그리고 그 작은 불편함은 보여 준다"
+     },
+     {
+      "en": "how powerful unwritten rules can be.",
+      "ko": "불문율이 얼마나 강력할 수 있는지를"
+     }
+    ],
+    "core": "주어 most of us / 동사 would feel / 보어 uneasy // 주어 that small discomfort / 동사 reveals / 목적어 how powerful unwritten rules can be",
+    "tip": "Although절은 부사절이므로 괄호로 묶고, and 뒤의 두 번째 절 reveals의 목적어가 how powerful ~ can be(간접의문절)임을 확인하세요."
+   },
+   {
+    "en": "However, norms are neither permanent nor always fair, since a rule that once seemed natural, such as the expectation that certain jobs belonged only to men, may later be recognized as a form of prejudice that limited people's freedom.",
+    "chunks": [
+     {
+      "en": "However, norms are neither permanent nor always fair,",
+      "ko": "그러나 규범은 영구적이지도 항상 공정하지도 않다"
+     },
+     {
+      "en": "since a rule that once seemed natural,",
+      "ko": "왜냐하면 한때 자연스러워 보였던 규칙이"
+     },
+     {
+      "en": "such as the expectation",
+      "ko": "예컨대 기대와 같은 것이"
+     },
+     {
+      "en": "that certain jobs belonged only to men,",
+      "ko": "어떤 직업은 남성에게만 속한다는"
+     },
+     {
+      "en": "may later be recognized",
+      "ko": "나중에는 인식될 수 있기 때문이다"
+     },
+     {
+      "en": "as a form of prejudice that limited people's freedom.",
+      "ko": "사람들의 자유를 제한한 편견의 한 형태로"
+     }
+    ],
+    "core": "주어 norms / 동사 are / 보어 neither permanent nor always fair // 주어 a rule / 동사 may be recognized",
+    "tip": "since절에서 a rule(주어)과 may be recognized(동사) 사이에 that절과 such as 삽입구가 끼어 있습니다. 둘을 괄호로 묶고 읽으세요."
+   },
+   {
+    "en": "This means that each of us, whether we notice it or not, takes part in writing the rules by which our society lives, every time we either obey a habit without thinking or question it with courage.",
+    "chunks": [
+     {
+      "en": "This means that each of us,",
+      "ko": "이것은 우리 각자가 ~라는 뜻이다"
+     },
+     {
+      "en": "whether we notice it or not,",
+      "ko": "알아차리든 못 하든"
+     },
+     {
+      "en": "takes part in writing the rules",
+      "ko": "규칙을 쓰는 데 참여한다"
+     },
+     {
+      "en": "by which our society lives,",
+      "ko": "우리 사회가 그에 따라 살아가는"
+     },
+     {
+      "en": "every time we either obey a habit without thinking",
+      "ko": "우리가 생각 없이 습관을 따르거나"
+     },
+     {
+      "en": "or question it with courage.",
+      "ko": "용기를 내어 그것에 의문을 제기할 때마다"
+     }
+    ],
+    "core": "주어 This / 동사 means / 목적어 that절 (each of us takes part in writing ~)",
+    "tip": "that절 안에서 주어 each of us와 동사 takes가 whether절 삽입 때문에 떨어져 있습니다. every time은 접속사처럼 '~할 때마다'로 읽고, either A or B는 두 동사를 연결합니다."
+   },
+   {
+    "en": "Rather than regarding unwritten rules as invisible forces beyond our control, we should learn to examine them, keeping the useful ones and replacing the ones that no longer serve the people they were meant to protect.",
+    "chunks": [
+     {
+      "en": "Rather than regarding unwritten rules",
+      "ko": "불문율을 여기기보다는"
+     },
+     {
+      "en": "as invisible forces beyond our control,",
+      "ko": "우리 통제 너머의 보이지 않는 힘으로"
+     },
+     {
+      "en": "we should learn to examine them,",
+      "ko": "우리는 그것들을 살펴보는 법을 배워야 한다"
+     },
+     {
+      "en": "keeping the useful ones",
+      "ko": "유용한 것들은 지키면서"
+     },
+     {
+      "en": "and replacing the ones",
+      "ko": "그리고 그런 것들을 바꾸면서"
+     },
+     {
+      "en": "that no longer serve the people they were meant to protect.",
+      "ko": "더는 그것이 보호하려던 사람들에게 도움이 되지 않는"
+     }
+    ],
+    "core": "주어 we / 동사 should learn / 목적어 to examine them // 분사구문 keeping ~ and replacing ~",
+    "tip": "Rather than -ing는 '~하기보다는'으로 앞에서 부사구처럼 묶습니다. keeping과 replacing은 동시동작을 나타내는 분사구문입니다."
+   }
+  ],
+  "level": "고2",
+  "category": "사회·법·미디어",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-27"
+ },
+ {
+  "title": "Reading Other Minds Through Fiction",
+  "passage": [
+   "Fiction has long been dismissed as a pleasant escape from real life.",
+   "However, a growing body of research suggests that reading novels may train a skill we use every day: understanding other people.",
+   "When we follow a character through a story, we must infer what that person wants, fears, and hides.",
+   "Unlike a news report, a novel rarely explains feelings directly.",
+   "Readers have to notice small clues, such as a pause in a conversation or an idiosyncratic habit, and build a picture of the character's mind.",
+   "In a typical experiment, researchers asked volunteers to read either a short literary story or a plain nonfiction article.",
+   "Afterward, in some studies, those who had read the story performed better on a test that asked them to read emotions from photographs of eyes.",
+   "The effect was modest, and scientists still debate how long it lasts.",
+   "Even so, the finding fits a simple idea.",
+   "Every story is a small laboratory for practicing empathy without the risks of real conflict.",
+   "In a world where screens are ubiquitous and messages are short, such slow attention is increasingly rare.",
+   "Reading may be ostensibly unproductive, since nothing is produced or sold, but the mind is quietly at work.",
+   "Therefore, the next time someone calls a novel a waste of time, you can answer that it is practice for living with others."
+  ],
+  "translation": [
+   "소설은 오랫동안 현실에서 벗어나는 즐거운 도피처로 치부되어 왔다.",
+   "그러나 점점 늘어나는 연구들은 소설 읽기가 우리가 매일 쓰는 기술, 즉 다른 사람을 이해하는 기술을 훈련시킬 수 있음을 시사한다.",
+   "우리가 이야기 속에서 한 인물을 따라갈 때, 우리는 그 사람이 무엇을 원하고, 두려워하고, 숨기는지를 추론해야 한다.",
+   "뉴스 보도와 달리 소설은 감정을 직접 설명하는 일이 드물다.",
+   "독자는 대화 중의 잠깐의 침묵이나 독특한 습관 같은 작은 단서들을 알아차리고, 인물의 마음에 대한 그림을 그려 내야 한다.",
+   "한 전형적인 실험에서, 연구자들은 자원자들에게 짧은 문학 소설이나 평범한 비소설 글 중 하나를 읽게 했다.",
+   "이후 일부 연구에서는 소설을 읽은 사람들이 눈 사진에서 감정을 읽어 내는 검사에서 더 좋은 결과를 보였다.",
+   "그 효과는 크지 않았고, 과학자들은 그것이 얼마나 오래 지속되는지를 여전히 논쟁한다.",
+   "그럼에도 그 발견은 하나의 단순한 생각과 맞아떨어진다.",
+   "모든 이야기는 실제 갈등의 위험 없이 공감을 연습하는 작은 실험실이다.",
+   "화면이 어디에나 있고 메시지가 짧은 세상에서, 이처럼 느린 집중은 점점 더 드물어지고 있다.",
+   "독서는 아무것도 생산되거나 팔리지 않으므로 겉보기에는 비생산적일 수 있지만, 마음은 조용히 작동하고 있다.",
+   "그러므로 다음에 누군가 소설을 시간 낭비라고 부르면, 그것은 다른 사람들과 살아가기 위한 연습이라고 답할 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "ubiquitous",
+    "m": "어디에나 있는, 편재하는",
+    "adv": true,
+    "form": "ubiquitous",
+    "ex": "Smartphones have become ubiquitous in student life.",
+    "exKo": "스마트폰은 학생 생활에서 어디에나 있는 것이 되었다."
+   },
+   {
+    "w": "idiosyncratic",
+    "m": "독특한, 개인 특유의",
+    "adv": true,
+    "form": "idiosyncratic",
+    "ex": "His idiosyncratic way of walking made him easy to spot.",
+    "exKo": "그의 독특한 걸음걸이 때문에 그를 쉽게 알아볼 수 있었다."
+   },
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He left early, ostensibly to help his mother.",
+    "exKo": "그는 표면상 어머니를 돕기 위해 일찍 떠났다."
+   },
+   {
+    "w": "infer",
+    "m": "추론하다",
+    "ex": "We can infer the weather from the dark clouds.",
+    "exKo": "우리는 먹구름으로 날씨를 추론할 수 있다."
+   },
+   {
+    "w": "clue",
+    "m": "단서, 실마리",
+    "ex": "The muddy shoes were a clue to where he had been.",
+    "exKo": "진흙 묻은 신발은 그가 어디에 갔는지에 대한 단서였다."
+   },
+   {
+    "w": "empathy",
+    "m": "공감",
+    "ex": "Good friends show empathy when you feel sad.",
+    "exKo": "좋은 친구는 네가 슬플 때 공감을 보여 준다."
+   },
+   {
+    "w": "conflict",
+    "m": "갈등, 충돌",
+    "ex": "They solved their conflict by talking calmly.",
+    "exKo": "그들은 차분하게 대화하여 갈등을 해결했다."
+   },
+   {
+    "w": "modest",
+    "m": "크지 않은, 적당한",
+    "ex": "She made a modest improvement in her grades.",
+    "exKo": "그녀는 성적이 조금 향상되었다."
+   },
+   {
+    "w": "dismiss A as B",
+    "m": "A를 B로 치부하다",
+    "ex": "Don't dismiss his idea as silly before listening.",
+    "exKo": "듣기도 전에 그의 생각을 어리석다고 치부하지 마라."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은, 예컨대",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "even so",
+    "m": "그렇기는 하지만, 그럼에도",
+    "ex": "It was raining; even so, we went out.",
+    "exKo": "비가 왔지만 그럼에도 우리는 밖에 나갔다."
+   },
+   {
+    "w": "a waste of ~",
+    "m": "~의 낭비",
+    "ex": "Waiting in a long line is a waste of time.",
+    "exKo": "긴 줄에서 기다리는 것은 시간 낭비다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "fiction",
+    "m": "소설, 허구"
+   },
+   {
+    "w": "pleasant",
+    "m": "즐거운"
+   },
+   {
+    "w": "escape",
+    "m": "도피"
+   },
+   {
+    "w": "growing",
+    "m": "늘어나는"
+   },
+   {
+    "w": "research",
+    "m": "연구"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "novel",
+    "m": "소설"
+   },
+   {
+    "w": "train",
+    "m": "훈련시키다"
+   },
+   {
+    "w": "skill",
+    "m": "기술"
+   },
+   {
+    "w": "character",
+    "m": "등장인물"
+   },
+   {
+    "w": "hide",
+    "m": "숨기다"
+   },
+   {
+    "w": "unlike",
+    "m": "~와 달리"
+   },
+   {
+    "w": "report",
+    "m": "보도"
+   },
+   {
+    "w": "rarely",
+    "m": "드물게"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "directly",
+    "m": "직접적으로"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "pause",
+    "m": "잠깐의 멈춤"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "picture",
+    "m": "그림, 상"
+   },
+   {
+    "w": "typical",
+    "m": "전형적인"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "volunteer",
+    "m": "자원자"
+   },
+   {
+    "w": "literary",
+    "m": "문학의"
+   },
+   {
+    "w": "plain",
+    "m": "평범한"
+   },
+   {
+    "w": "nonfiction",
+    "m": "비소설"
+   },
+   {
+    "w": "article",
+    "m": "기사, 글"
+   },
+   {
+    "w": "afterward",
+    "m": "그 후에"
+   },
+   {
+    "w": "perform",
+    "m": "수행하다, 해내다"
+   },
+   {
+    "w": "emotion",
+    "m": "감정"
+   },
+   {
+    "w": "photograph",
+    "m": "사진"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "debate",
+    "m": "논쟁하다"
+   },
+   {
+    "w": "last",
+    "m": "지속되다"
+   },
+   {
+    "w": "finding",
+    "m": "발견"
+   },
+   {
+    "w": "idea",
+    "m": "생각"
+   },
+   {
+    "w": "laboratory",
+    "m": "실험실"
+   },
+   {
+    "w": "practice",
+    "m": "연습하다"
+   },
+   {
+    "w": "risk",
+    "m": "위험"
+   },
+   {
+    "w": "screen",
+    "m": "화면"
+   },
+   {
+    "w": "attention",
+    "m": "주의, 집중"
+   },
+   {
+    "w": "increasingly",
+    "m": "점점 더"
+   },
+   {
+    "w": "rare",
+    "m": "드문"
+   },
+   {
+    "w": "unproductive",
+    "m": "비생산적인"
+   },
+   {
+    "w": "produce",
+    "m": "생산하다"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "answer",
+    "m": "답하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "현재완료 수동태",
+    "sentence": "Fiction has long been dismissed as a pleasant escape from real life.",
+    "explain": "has been dismissed는 현재완료(has p.p.)와 수동태(be p.p.)가 결합한 형태로, '오랫동안 ~로 여겨져 왔다'는 뜻입니다. long은 '오랫동안'이라는 부사입니다.",
+    "ex": "This old bridge has been repaired many times.",
+    "exKo": "이 오래된 다리는 여러 번 수리되어 왔다."
+   },
+   {
+    "point": "의문사절 (간접의문문) 목적어",
+    "sentence": "we must infer what that person wants, fears, and hides",
+    "explain": "what that person wants, fears, and hides는 infer의 목적어 역할을 하는 명사절입니다. what 뒤에 세 동사 wants, fears, hides가 병렬로 이어지며, 이 중 목적어가 빠진 불완전한 문장이므로 what을 씁니다.",
+    "ex": "I can guess what my mom wants for her birthday.",
+    "exKo": "나는 엄마가 생신에 무엇을 원하시는지 짐작할 수 있다."
+   },
+   {
+    "point": "such as 삽입 + 병렬",
+    "sentence": "small clues, such as a pause in a conversation or an idiosyncratic habit",
+    "explain": "such as ~는 앞 명사 clues의 예시를 드는 삽입구입니다. a pause ... or an idiosyncratic habit이 or로 병렬됩니다.",
+    "ex": "Healthy foods, such as nuts or fruit, help me focus.",
+    "exKo": "견과류나 과일 같은 건강한 음식은 내가 집중하는 데 도움이 된다."
+   },
+   {
+    "point": "관계대명사 who + 과거완료",
+    "sentence": "those who had read the story performed better on a test that asked them to read emotions",
+    "explain": "those who ~는 '~한 사람들'이며 had read는 실험 이전에 읽은 일을 나타내는 과거완료입니다. a test that asked ~의 that은 a test를 꾸미는 주격 관계대명사입니다.",
+    "ex": "Those who had slept well did better on the quiz.",
+    "exKo": "잘 잔 사람들이 퀴즈를 더 잘 봤다."
+   },
+   {
+    "point": "where 관계부사절",
+    "sentence": "In a world where screens are ubiquitous and messages are short",
+    "explain": "where는 선행사 a world를 꾸미는 관계부사로, 뒤에 완전한 문장(screens are ubiquitous and messages are short)이 옵니다.",
+    "ex": "I want to live in a town where people know each other.",
+    "exKo": "나는 사람들이 서로 아는 마을에서 살고 싶다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "소설은 오랫동안 현실에서 벗어나는 즐거운 도피처로 여겨져 왔다.",
+    "독자는 이야기 속 인물이 원하고 두려워하고 숨기는 것을 추론해야 한다.",
+    "소설은 뉴스 보도와 달리 감정을 직접 설명하는 일이 드물다.",
+    "일부 연구에서 소설을 읽은 사람들은 눈 사진으로 감정을 읽는 검사에서 더 좋은 결과를 보였다.",
+    "과학자들은 소설 읽기의 효과가 오래 지속된다는 데 의견이 일치한다."
+   ],
+   "answer": 4,
+   "explain": "8번째 문장 'scientists still debate how long it lasts'에서 과학자들은 효과가 얼마나 오래 지속되는지를 여전히 논쟁 중이라고 했으므로 ⑤는 일치하지 않습니다. ①은 1문장, ②는 3문장, ③은 4문장, ④는 7문장과 일치합니다."
+  },
+  "writing": [
+   {
+    "ko": "이 다리는 수년간 많은 사람들에 의해 사용되어 왔다.",
+    "hint": "현재완료 수동태",
+    "answer": "This bridge has been used by many people for years.",
+    "long": false
+   },
+   {
+    "ko": "나는 그녀가 무엇을 좋아하는지 알고 싶다.",
+    "hint": "의문사절 (what절)",
+    "answer": "I want to know what she likes.",
+    "long": false
+   },
+   {
+    "ko": "나는 사과 같은 과일을 매일 먹으려고 노력한다.",
+    "hint": "such as ~ / try to V",
+    "answer": "I try to eat fruits such as apples every day.",
+    "long": false
+   },
+   {
+    "ko": "우리가 여름마다 가던 해변은 사람들이 조용히 쉴 수 있는 곳이었다.",
+    "hint": "주어 + 관계절 / 동사 / where ~",
+    "answer": "The beach we visited every summer was a place where people could rest quietly.",
+    "long": true
+   },
+   {
+    "ko": "그 모임에 일찍 도착한 사람들은 우리가 무엇을 준비했는지 보고 놀랐다.",
+    "hint": "those who ~ / 의문사절 / 과거완료",
+    "answer": "Those who had arrived early at the meeting were surprised to see what we had prepared.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Readers have to notice small clues, such as a pause in a conversation or an idiosyncratic habit, and build a picture of the character's mind.",
+    "chunks": [
+     {
+      "en": "Readers have to notice small clues,",
+      "ko": "독자는 작은 단서들을 알아차려야 한다"
+     },
+     {
+      "en": "such as a pause in a conversation",
+      "ko": "대화 중의 잠깐의 멈춤 같은"
+     },
+     {
+      "en": "or an idiosyncratic habit,",
+      "ko": "또는 독특한 습관 같은"
+     },
+     {
+      "en": "and build a picture",
+      "ko": "그리고 그림을 만들어 내야 한다"
+     },
+     {
+      "en": "of the character's mind.",
+      "ko": "인물의 마음에 대한"
+     }
+    ],
+    "core": "주어 Readers / 동사 have to notice, (have to) build / 목적어 small clues, a picture",
+    "tip": "such as ~ 이하는 clues의 예시 삽입구이므로 괄호로 묶고, and 뒤의 build가 notice와 같이 have to에 이어지는 병렬 동사임을 확인하세요."
+   },
+   {
+    "en": "Afterward, in some studies, those who had read the story performed better on a test that asked them to read emotions from photographs of eyes.",
+    "chunks": [
+     {
+      "en": "Afterward, in some studies,",
+      "ko": "그 후 일부 연구에서"
+     },
+     {
+      "en": "those who had read the story",
+      "ko": "그 이야기를 읽었던 사람들이"
+     },
+     {
+      "en": "performed better on a test",
+      "ko": "검사에서 더 좋은 결과를 보였다"
+     },
+     {
+      "en": "that asked them to read emotions",
+      "ko": "그들에게 감정을 읽도록 요구한"
+     },
+     {
+      "en": "from photographs of eyes.",
+      "ko": "눈 사진으로부터"
+     }
+    ],
+    "core": "주어 those (who had read the story) / 동사 performed / 부사 better on a test",
+    "tip": "주어 those 뒤에 who절이 붙어 길어졌지만 동사는 performed 하나입니다. a test that asked A to V는 'A에게 ~하도록 요구한 검사'로 읽습니다."
+   }
+  ],
+  "level": "고3",
+  "category": "언어·문학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-27"
  }
 ];
