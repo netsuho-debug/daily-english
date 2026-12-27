@@ -31431,5 +31431,1331 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-27"
+ },
+ {
+  "title": "Why the Tides Rise Twice",
+  "passage": [
+   "Anyone who has spent a day at the beach knows that the sea does not stay at the same level for long.",
+   "① The main cause of this change is the Moon, whose gravity exerts a pull on the oceans as it travels around the Earth.",
+   "② The water facing the Moon is pulled toward it, forming a bulge that we observe as high tide.",
+   "③ Surprisingly, a second bulge appears on the opposite side, because the Earth itself is pulled more strongly than the distant water.",
+   "④ Many coastal animals, such as crabs, hide under rocks to protect themselves from hungry birds.",
+   "⑤ As a result, most coasts experience two high tides and two low tides in a little more than a day.",
+   "The Sun also pulls on the oceans, but it is so far away that its effect is only about half as strong.",
+   "When the Sun, Moon, and Earth line up, however, their combined pull produces a substantial rise in the water.",
+   "Sailors learn to anticipate these strong tides, since a ship can run aground if the water is shallower than expected."
+  ],
+  "translation": [
+   "바닷가에서 하루를 보내 본 사람이라면 누구나 바다가 오랫동안 같은 높이에 머물지 않는다는 것을 안다.",
+   "이러한 변화의 주된 원인은 달인데, 달의 중력은 달이 지구 주위를 도는 동안 바다를 끌어당긴다.",
+   "달을 마주 보는 쪽의 바닷물은 달 쪽으로 끌려가 불룩한 부분을 이루는데, 우리는 이것을 밀물(만조)로 관찰한다.",
+   "놀랍게도 반대편에도 두 번째 불룩한 부분이 나타나는데, 지구 자체가 멀리 있는 바닷물보다 더 강하게 끌어당겨지기 때문이다.",
+   "게나 같은 많은 해안 동물은 배고픈 새로부터 자신을 보호하려고 바위 밑에 숨는다.",
+   "그 결과 대부분의 해안은 하루보다 조금 더 긴 시간 동안 두 번의 만조와 두 번의 간조를 겪는다.",
+   "태양도 바다를 끌어당기지만 너무 멀리 있어서 그 영향은 달의 약 절반 정도에 불과하다.",
+   "그러나 태양, 달, 지구가 일직선이 되면 그들의 결합된 힘이 바닷물의 상당한 상승을 만들어 낸다.",
+   "선원들은 이런 강한 조수를 예상하도록 배우는데, 물이 예상보다 얕으면 배가 좌초할 수 있기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "exert",
+    "m": "(힘·영향을) 가하다",
+    "adv": true,
+    "form": "exerts",
+    "ex": "Strong winds exert pressure on the tall windows.",
+    "exKo": "강한 바람이 높은 창문에 압력을 가한다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 많은",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial improvement in math this year.",
+    "exKo": "그녀는 올해 수학에서 상당한 향상을 이루었다."
+   },
+   {
+    "w": "anticipate",
+    "m": "예상하다, 기대하다",
+    "adv": true,
+    "form": "anticipate",
+    "ex": "We anticipate heavy traffic on the holiday weekend.",
+    "exKo": "우리는 연휴 주말에 교통 체증이 심할 것으로 예상한다."
+   },
+   {
+    "w": "cause",
+    "m": "원인",
+    "ex": "Lack of sleep is a common cause of headaches.",
+    "exKo": "수면 부족은 두통의 흔한 원인이다."
+   },
+   {
+    "w": "bulge",
+    "m": "불룩한 부분",
+    "ex": "The old backpack had a bulge on one side.",
+    "exKo": "그 낡은 배낭은 한쪽이 불룩했다."
+   },
+   {
+    "w": "observe",
+    "m": "관찰하다",
+    "ex": "Students observe the plant every morning.",
+    "exKo": "학생들은 매일 아침 그 식물을 관찰한다."
+   },
+   {
+    "w": "opposite",
+    "m": "반대편의",
+    "ex": "He sat on the opposite side of the table.",
+    "exKo": "그는 탁자의 반대편에 앉았다."
+   },
+   {
+    "w": "as a result",
+    "m": "그 결과",
+    "ex": "It rained all day; as a result, we stayed home.",
+    "exKo": "하루 종일 비가 와서 우리는 집에 머물렀다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "protect A from B",
+    "m": "A를 B로부터 보호하다",
+    "ex": "Sunscreen protects your skin from harmful rays.",
+    "exKo": "자외선 차단제는 피부를 해로운 광선으로부터 보호한다."
+   },
+   {
+    "w": "line up",
+    "m": "일직선으로 늘어서다",
+    "ex": "Students line up in front of the cafeteria.",
+    "exKo": "학생들은 구내식당 앞에 줄을 선다."
+   },
+   {
+    "w": "run aground",
+    "m": "좌초하다",
+    "ex": "The small boat ran aground near the shore.",
+    "exKo": "그 작은 배는 해안 근처에서 좌초했다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "anyone",
+    "m": "누구나"
+   },
+   {
+    "w": "spend",
+    "m": "(시간을) 보내다"
+   },
+   {
+    "w": "beach",
+    "m": "해변"
+   },
+   {
+    "w": "sea",
+    "m": "바다"
+   },
+   {
+    "w": "level",
+    "m": "높이, 수준"
+   },
+   {
+    "w": "main",
+    "m": "주된"
+   },
+   {
+    "w": "change",
+    "m": "변화"
+   },
+   {
+    "w": "moon",
+    "m": "달"
+   },
+   {
+    "w": "gravity",
+    "m": "중력"
+   },
+   {
+    "w": "pull",
+    "m": "끌어당김; 끌어당기다"
+   },
+   {
+    "w": "ocean",
+    "m": "대양, 바다"
+   },
+   {
+    "w": "travel",
+    "m": "이동하다"
+   },
+   {
+    "w": "earth",
+    "m": "지구"
+   },
+   {
+    "w": "water",
+    "m": "물"
+   },
+   {
+    "w": "face",
+    "m": "마주 보다"
+   },
+   {
+    "w": "toward",
+    "m": "~쪽으로"
+   },
+   {
+    "w": "form",
+    "m": "형성하다"
+   },
+   {
+    "w": "high tide",
+    "m": "만조, 밀물"
+   },
+   {
+    "w": "low tide",
+    "m": "간조, 썰물"
+   },
+   {
+    "w": "surprisingly",
+    "m": "놀랍게도"
+   },
+   {
+    "w": "second",
+    "m": "두 번째의"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "side",
+    "m": "쪽, 면"
+   },
+   {
+    "w": "itself",
+    "m": "그 자체"
+   },
+   {
+    "w": "strongly",
+    "m": "강하게"
+   },
+   {
+    "w": "distant",
+    "m": "먼"
+   },
+   {
+    "w": "coast",
+    "m": "해안"
+   },
+   {
+    "w": "coastal",
+    "m": "해안의"
+   },
+   {
+    "w": "animal",
+    "m": "동물"
+   },
+   {
+    "w": "crab",
+    "m": "게"
+   },
+   {
+    "w": "hide",
+    "m": "숨다"
+   },
+   {
+    "w": "rock",
+    "m": "바위"
+   },
+   {
+    "w": "hungry",
+    "m": "배고픈"
+   },
+   {
+    "w": "bird",
+    "m": "새"
+   },
+   {
+    "w": "experience",
+    "m": "겪다"
+   },
+   {
+    "w": "sun",
+    "m": "태양"
+   },
+   {
+    "w": "effect",
+    "m": "영향, 효과"
+   },
+   {
+    "w": "half",
+    "m": "절반"
+   },
+   {
+    "w": "far",
+    "m": "멀리"
+   },
+   {
+    "w": "combined",
+    "m": "결합된"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "rise",
+    "m": "상승; 오르다"
+   },
+   {
+    "w": "sailor",
+    "m": "선원"
+   },
+   {
+    "w": "learn",
+    "m": "배우다"
+   },
+   {
+    "w": "strong",
+    "m": "강한"
+   },
+   {
+    "w": "ship",
+    "m": "배"
+   },
+   {
+    "w": "shallow",
+    "m": "얕은"
+   },
+   {
+    "w": "expect",
+    "m": "예상하다"
+   },
+   {
+    "w": "tide",
+    "m": "조수"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 whose",
+    "sentence": "the Moon, whose gravity exerts a pull on the oceans",
+    "explain": "whose는 소유격 관계대명사로 the Moon's gravity의 뜻이에요. 'whose + 명사' 뒤에 동사가 이어지며, 앞의 선행사(the Moon)를 부연 설명합니다.",
+    "ex": "I have a friend whose father is a pilot.",
+    "exKo": "나에게는 아버지가 조종사인 친구가 있다."
+   },
+   {
+    "point": "현재분사구문 (결과·부대상황)",
+    "sentence": "The water facing the Moon is pulled toward it, forming a bulge",
+    "explain": "forming a bulge는 분사구문으로 '그래서 ~을 이룬다'는 결과를 나타내요. 콤마 앞 절 전체의 결과를 설명하고, 주어(The water)와 forming이 능동 관계입니다.",
+    "ex": "The bus left early, causing many people to be late.",
+    "exKo": "버스가 일찍 떠나서 많은 사람이 지각하게 되었다."
+   },
+   {
+    "point": "비교급 + than (the distant water)",
+    "sentence": "the Earth itself is pulled more strongly than the distant water",
+    "explain": "more strongly than ~은 '~보다 더 강하게'로 비교 대상이 than 뒤에 와요. 비교 대상인 the Earth와 the distant water가 같은 성격이어야 합니다.",
+    "ex": "This road is more crowded than the main street.",
+    "exKo": "이 길은 큰길보다 더 붐빈다."
+   },
+   {
+    "point": "so ~ that 구문",
+    "sentence": "it is so far away that its effect is only about half as strong",
+    "explain": "so + 형용사/부사 + that + 절은 '너무 ~해서 …하다'라는 결과를 나타내요. that절은 so far away의 결과이고, 배수·분수 표현 half as ~ as는 '절반만큼 ~한'입니다.",
+    "ex": "The soup was so hot that I could not eat it.",
+    "exKo": "그 수프는 너무 뜨거워서 나는 먹을 수 없었다."
+   },
+   {
+    "point": "since 이유절 + if 조건절",
+    "sentence": "since a ship can run aground if the water is shallower than expected",
+    "explain": "since는 '~이므로'라는 이유의 접속사, if는 '만약 ~라면'의 조건 접속사예요. if절 안의 than expected는 than it is expected의 축약입니다.",
+    "ex": "I will stay home since it will rain if the wind changes.",
+    "exKo": "바람이 바뀌면 비가 올 것이므로 나는 집에 있을 것이다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "글의 초점은 달의 중력이 어떻게 하루 두 번의 밀물과 썰물을 만드는지 설명하는 것이에요. ①은 달의 중력이 원인이라는 내용, ②는 달을 향한 쪽의 불룩한 부분, ③은 반대편의 두 번째 불룩한 부분, ⑤는 그 결과 하루 두 번의 만조와 간조가 생긴다는 내용으로 모두 조석의 원리를 설명해요. 반면 ④는 해안 동물이 새를 피해 바위 밑에 숨는다는 내용으로 조석의 원인과 무관해요. 같은 해안 소재라는 점이 함정입니다."
+  },
+  "writing": [
+   {
+    "ko": "그 소년은 키가 너무 커서 천장에 머리가 닿았다.",
+    "hint": "so ~ that 구문",
+    "answer": "The boy was so tall that his head touched the ceiling.",
+    "long": false
+   },
+   {
+    "ko": "나는 어머니가 선물로 주신 시계를 잃어버렸다.",
+    "hint": "목적어 + 관계절",
+    "answer": "I lost the watch that my mother gave me as a gift.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 문을 열고 들어오면서 모두에게 인사했다.",
+    "hint": "현재분사구문",
+    "answer": "She opened the door, greeting everyone as she walked in.",
+    "long": false
+   },
+   {
+    "ko": "지붕이 빨간 저 집은 우리 할아버지가 40년 전에 지으셨는데, 지금은 박물관으로 쓰인다.",
+    "hint": "주어 + whose 관계절 / 동사 / , which ~",
+    "answer": "The house whose roof is red was built by my grandfather forty years ago, and it is now used as a museum.",
+    "long": true
+   },
+   {
+    "ko": "비가 많이 오면 강이 너무 빨리 불어나서 마을 사람들은 대피를 준비해야 하는 경우가 많다.",
+    "hint": "if절 + so ~ that + to부정사",
+    "answer": "If it rains heavily, the river rises so quickly that villagers often have to prepare to evacuate.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "물리·화학·지구과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-28"
+ },
+ {
+  "title": "When Rooms Composed the Music",
+  "passage": [
+   "Music is often imagined as the pure creation of a composer, but the rooms in which it was first performed have quietly shaped its sound.",
+   "Consider the great stone churches of medieval Europe, where a single note could linger for several seconds after the singer had stopped.",
+   "This long reverberation blurred any quick changes of pitch, so composers wrote slow, smooth melodies that blended into the echo instead of fighting against it.",
+   "Gregorian chant, with its gentle flow, is a perfect example.",
+   "Centuries later, music moved into smaller halls with softer walls and curtains, which absorbed sound and left the air much clearer.",
+   "In such spaces, rapid notes could be heard one by one, which encouraged composers to write more lively and elaborate passages.",
+   "The same pattern can be seen today.",
+   "Pop producers, who record in nearly silent studios, often add artificial echo to give a voice more warmth.",
+   "Likewise, concert halls are now designed with the help of computers, and engineers adjust the shape of the ceiling to accommodate the kind of music that will be played there.",
+   "In short, a musical style is not born from the composer's imagination alone but is also molded by the space that carries it to the listener."
+  ],
+  "translation": [
+   "음악은 흔히 작곡가의 순수한 창작물로 여겨지지만, 그것이 처음 연주된 공간이 그 소리를 조용히 형성해 왔다.",
+   "가수가 노래를 멈춘 뒤에도 하나의 음이 몇 초 동안 남아 있을 수 있었던 중세 유럽의 웅장한 석조 교회를 생각해 보라.",
+   "이 긴 울림은 빠른 음높이 변화를 흐릿하게 만들었고, 그래서 작곡가들은 울림에 맞서 싸우는 대신 그 속에 녹아드는 느리고 부드러운 선율을 썼다.",
+   "부드러운 흐름을 지닌 그레고리오 성가가 완벽한 예이다.",
+   "몇 세기 뒤 음악은 더 부드러운 벽과 커튼이 있는 작은 홀로 옮겨 갔는데, 이것들이 소리를 흡수해 공기를 훨씬 맑게 남겼다.",
+   "그런 공간에서는 빠른 음들이 하나씩 또렷이 들릴 수 있었고, 이는 작곡가들이 더 활기차고 정교한 악절을 쓰도록 부추겼다.",
+   "같은 양상이 오늘날에도 보인다.",
+   "거의 소리가 없는 스튜디오에서 녹음하는 팝 프로듀서들은 목소리에 더 따뜻함을 주기 위해 종종 인공적인 울림을 더한다.",
+   "마찬가지로 콘서트홀은 이제 컴퓨터의 도움으로 설계되며, 기술자들은 그곳에서 연주될 음악의 종류에 맞추기 위해 천장의 모양을 조정한다.",
+   "요컨대 음악 양식은 작곡가의 상상력만으로 태어나는 것이 아니라, 음악을 청중에게 전하는 공간에 의해서도 빚어진다."
+  ],
+  "vocab": [
+   {
+    "w": "reverberation",
+    "m": "울림, 잔향",
+    "adv": true,
+    "form": "reverberation",
+    "ex": "The reverberation in the tunnel made her voice sound huge.",
+    "exKo": "터널의 울림 때문에 그녀의 목소리가 크게 들렸다."
+   },
+   {
+    "w": "elaborate",
+    "m": "정교한, 공들인",
+    "adv": true,
+    "form": "elaborate",
+    "ex": "She drew an elaborate map of the school festival.",
+    "exKo": "그녀는 학교 축제의 정교한 지도를 그렸다."
+   },
+   {
+    "w": "accommodate",
+    "m": "~에 맞추다, 수용하다",
+    "adv": true,
+    "form": "accommodate",
+    "ex": "The new bus can accommodate fifty students.",
+    "exKo": "그 새 버스는 학생 오십 명을 수용할 수 있다."
+   },
+   {
+    "w": "linger",
+    "m": "오래 남다",
+    "ex": "The smell of fresh bread lingered in the kitchen.",
+    "exKo": "갓 구운 빵 냄새가 부엌에 오래 남았다."
+   },
+   {
+    "w": "blur",
+    "m": "흐릿하게 만들다",
+    "ex": "Tears blurred my eyes during the sad movie.",
+    "exKo": "슬픈 영화를 보는 동안 눈물이 내 눈을 흐리게 했다."
+   },
+   {
+    "w": "absorb",
+    "m": "흡수하다",
+    "ex": "A sponge can absorb a lot of water.",
+    "exKo": "스펀지는 많은 물을 흡수할 수 있다."
+   },
+   {
+    "w": "artificial",
+    "m": "인공적인",
+    "ex": "The cake had no artificial colors or flavors.",
+    "exKo": "그 케이크에는 인공 색소나 향료가 없었다."
+   },
+   {
+    "w": "mold",
+    "m": "(모양·성격을) 빚다, 형성하다",
+    "ex": "Good teachers help mold students' habits and attitudes.",
+    "exKo": "좋은 선생님은 학생의 습관과 태도를 형성하도록 돕는다."
+   },
+   {
+    "w": "blend into ~",
+    "m": "~에 섞여 들다",
+    "ex": "The green frog blended into the leaves.",
+    "exKo": "초록 개구리는 나뭇잎 속에 섞여 보이지 않았다."
+   },
+   {
+    "w": "one by one",
+    "m": "하나씩",
+    "ex": "The students walked into the room one by one.",
+    "exKo": "학생들은 한 명씩 방으로 걸어 들어갔다."
+   },
+   {
+    "w": "with the help of ~",
+    "m": "~의 도움으로",
+    "ex": "I solved the puzzle with the help of my brother.",
+    "exKo": "나는 형의 도움으로 퍼즐을 풀었다."
+   },
+   {
+    "w": "in short",
+    "m": "요컨대",
+    "ex": "In short, we need more time to finish.",
+    "exKo": "요컨대 우리는 끝내려면 시간이 더 필요하다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "imagine",
+    "m": "상상하다, 여기다"
+   },
+   {
+    "w": "pure",
+    "m": "순수한"
+   },
+   {
+    "w": "creation",
+    "m": "창작물"
+   },
+   {
+    "w": "composer",
+    "m": "작곡가"
+   },
+   {
+    "w": "room",
+    "m": "공간, 방"
+   },
+   {
+    "w": "perform",
+    "m": "연주하다"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "shape",
+    "m": "형성하다"
+   },
+   {
+    "w": "consider",
+    "m": "생각해 보다"
+   },
+   {
+    "w": "stone",
+    "m": "돌"
+   },
+   {
+    "w": "church",
+    "m": "교회"
+   },
+   {
+    "w": "medieval",
+    "m": "중세의"
+   },
+   {
+    "w": "single",
+    "m": "하나의"
+   },
+   {
+    "w": "note",
+    "m": "음, 음표"
+   },
+   {
+    "w": "several",
+    "m": "몇몇의"
+   },
+   {
+    "w": "second",
+    "m": "초"
+   },
+   {
+    "w": "singer",
+    "m": "가수"
+   },
+   {
+    "w": "pitch",
+    "m": "음높이"
+   },
+   {
+    "w": "melody",
+    "m": "선율"
+   },
+   {
+    "w": "smooth",
+    "m": "부드러운"
+   },
+   {
+    "w": "echo",
+    "m": "울림, 메아리"
+   },
+   {
+    "w": "fight",
+    "m": "맞서 싸우다"
+   },
+   {
+    "w": "chant",
+    "m": "성가"
+   },
+   {
+    "w": "gentle",
+    "m": "부드러운"
+   },
+   {
+    "w": "flow",
+    "m": "흐름"
+   },
+   {
+    "w": "perfect",
+    "m": "완벽한"
+   },
+   {
+    "w": "century",
+    "m": "세기"
+   },
+   {
+    "w": "hall",
+    "m": "홀, 강당"
+   },
+   {
+    "w": "soft",
+    "m": "부드러운"
+   },
+   {
+    "w": "wall",
+    "m": "벽"
+   },
+   {
+    "w": "curtain",
+    "m": "커튼"
+   },
+   {
+    "w": "rapid",
+    "m": "빠른"
+   },
+   {
+    "w": "encourage",
+    "m": "격려하다, 부추기다"
+   },
+   {
+    "w": "lively",
+    "m": "활기찬"
+   },
+   {
+    "w": "passage",
+    "m": "악절"
+   },
+   {
+    "w": "pattern",
+    "m": "양상, 패턴"
+   },
+   {
+    "w": "producer",
+    "m": "프로듀서"
+   },
+   {
+    "w": "record",
+    "m": "녹음하다"
+   },
+   {
+    "w": "nearly",
+    "m": "거의"
+   },
+   {
+    "w": "silent",
+    "m": "조용한"
+   },
+   {
+    "w": "warmth",
+    "m": "따뜻함"
+   },
+   {
+    "w": "likewise",
+    "m": "마찬가지로"
+   },
+   {
+    "w": "concert",
+    "m": "콘서트"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "engineer",
+    "m": "기술자"
+   },
+   {
+    "w": "adjust",
+    "m": "조정하다"
+   },
+   {
+    "w": "shape",
+    "m": "모양"
+   },
+   {
+    "w": "ceiling",
+    "m": "천장"
+   },
+   {
+    "w": "style",
+    "m": "양식"
+   },
+   {
+    "w": "imagination",
+    "m": "상상력"
+   },
+   {
+    "w": "carry",
+    "m": "전달하다"
+   },
+   {
+    "w": "listener",
+    "m": "청중"
+   },
+   {
+    "w": "clear",
+    "m": "맑은"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계부사 where",
+    "sentence": "the great stone churches of medieval Europe, where a single note could linger",
+    "explain": "where는 장소 선행사(churches)를 부연 설명하는 계속적 용법의 관계부사로 'in which'와 같아요. 뒤에는 주어·동사가 갖춰진 완전한 절이 옵니다.",
+    "ex": "We visited a small town, where my uncle works.",
+    "exKo": "우리는 작은 마을을 방문했는데, 그곳에서 삼촌이 일하신다."
+   },
+   {
+    "point": "instead of + -ing",
+    "sentence": "blended into the echo instead of fighting against it",
+    "explain": "instead of는 전치사구라서 뒤에 동명사(-ing)가 와요. '~하는 대신에'의 뜻입니다.",
+    "ex": "He walked to school instead of taking the bus.",
+    "exKo": "그는 버스를 타는 대신 학교까지 걸어갔다."
+   },
+   {
+    "point": "계속적 which + 비교급 강조 much",
+    "sentence": "which absorbed sound and left the air much clearer",
+    "explain": "which는 앞 절 또는 앞 명사를 받아 부연 설명해요. much는 비교급 clearer를 강조하며 '훨씬'의 뜻입니다. very는 비교급을 강조할 수 없어요.",
+    "ex": "The test was much easier than I expected.",
+    "exKo": "그 시험은 내가 예상한 것보다 훨씬 쉬웠다."
+   },
+   {
+    "point": "encourage A to V",
+    "sentence": "which encouraged composers to write more lively and elaborate passages",
+    "explain": "encourage A to V는 'A가 V하도록 부추기다'이며 목적격 보어로 to부정사를 씁니다. 앞 절 전체를 which가 받고 있어요.",
+    "ex": "My teacher encouraged me to join the debate club.",
+    "exKo": "선생님은 내가 토론 동아리에 가입하도록 격려하셨다."
+   },
+   {
+    "point": "not A alone but (also) B + 수동태",
+    "sentence": "a musical style is not born from the composer's imagination alone but is also molded by the space",
+    "explain": "not A alone but also B는 'A뿐 아니라 B도'의 뜻이에요. born과 molded는 모두 수동태로 병렬이므로 동사 형태를 맞춰야 합니다.",
+    "ex": "Success comes not from luck alone but also from effort.",
+    "exKo": "성공은 운뿐만 아니라 노력에서도 나온다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "The popularity of Gregorian chant across medieval Europe",
+    "The role of computers in recording modern pop music",
+    "The influence of performance spaces on the development of musical styles",
+    "Methods for removing echo from old stone churches",
+    "The ways composers train young singers for large halls"
+   ],
+   "answer": 2,
+   "explain": "글은 교회의 긴 울림이 느린 선율을, 소리를 흡수하는 작은 홀이 빠르고 정교한 악절을 낳았다는 예를 들어, 음악 양식이 공연 공간의 영향을 받는다는 점을 결론(In short)에서 정리해요. 따라서 ③이 정답입니다. ①은 그레고리오 성가를 예로만 든 것이고 인기는 다루지 않아요. ②는 현대 녹음 사례 일부에 그치는 부분적 내용이에요. ④는 울림을 없애는 방법은 언급되지 않았고, ⑤는 가수 훈련에 대한 내용이 전혀 없어요."
+  },
+  "writing": [
+   {
+    "ko": "그 아이는 칭찬받는 대신 혼자 방에서 숙제를 했다.",
+    "hint": "instead of + -ing",
+    "answer": "The child did homework alone in the room instead of being praised.",
+    "long": false
+   },
+   {
+    "ko": "나는 어머니의 도움으로 새 학교에 적응할 수 있었다.",
+    "hint": "with the help of ~",
+    "answer": "I could adjust to the new school with the help of my mother.",
+    "long": false
+   },
+   {
+    "ko": "이 음악은 나를 훨씬 편안하게 만들어 준다.",
+    "hint": "비교급 강조 much",
+    "answer": "This music makes me feel much more relaxed.",
+    "long": false
+   },
+   {
+    "ko": "우리가 처음 만난 도서관에서는 책 냄새가 오래 남아 있었고, 그것이 나를 책 읽기 좋아하게 만들었다.",
+    "hint": "where 관계절 / , which ~",
+    "answer": "In the library where we first met, the smell of books lingered, which made me love reading.",
+    "long": true
+   },
+   {
+    "ko": "좋은 습관은 의지뿐 아니라 환경에 의해서도 만들어지므로, 선생님들은 학생들이 좋은 환경을 만들도록 격려한다.",
+    "hint": "not A alone but also B / encourage A to V",
+    "answer": "Good habits are formed not by willpower alone but also by the environment, so teachers encourage students to build a good one.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고2",
+  "category": "예술(음악·미술·영화)",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-28"
+ },
+ {
+  "title": "The Memory That Writing Replaced",
+  "passage": [
+   "In cultures that had no writing, the entire history of a people had to live inside human memory, so a long story's survival was precarious and anyone hoping to preserve it was obliged to make it unforgettable.",
+   "(A) Singers of ancient epics met this challenge not by memorizing every word but by relying on rhythm, repeated phrases, and standard scenes, patterns conducive to memory that allowed them to rebuild a poem each time they performed it. Listeners therefore heard phrases such as \"rosy-fingered dawn\" again and again, and the repetition that seems tedious to modern readers was precisely what kept the tradition alive across generations of people who never saw a written page.",
+   "(B) Yet this gain was not without cost, since Socrates is said to have warned that writing, though ostensibly a gift to memory, would make people forgetful, because those who trust external marks cease to exercise their own minds. Whether or not he was right, every technology that stores knowledge for us quietly changes which abilities we choose to develop, and what we gain in convenience may be paid for in skills we no longer practice.",
+   "(C) The arrival of writing, however, altered this arrangement so profoundly that the same repetition began to look like a flaw rather than a tool. Once words could be stored on a page, it was no longer necessary for a poet to carry thousands of lines in the mind, and the energy that had been spent on remembering could be redirected toward inventing something new."
+  ],
+  "translation": [
+   "글이 없는 문화에서는 한 민족의 전체 역사가 인간의 기억 속에 살아 있어야 했고, 그래서 긴 이야기의 생존은 위태로웠으며 그것을 보존하려는 사람은 이야기를 잊을 수 없게 만들어야 했다.",
+   "(A) 고대 서사시의 가수들은 모든 단어를 외우는 것이 아니라 리듬, 반복되는 구절, 정형화된 장면에 의존함으로써 이 과제를 해결했는데, 이것들은 기억에 도움이 되는 패턴이어서 그들이 공연할 때마다 시를 다시 구성할 수 있게 해 주었다. 그래서 청중은 '장밋빛 손가락의 새벽' 같은 구절을 거듭 들었고, 현대 독자에게는 지루해 보이는 그 반복이야말로 글로 쓰인 페이지를 본 적 없는 여러 세대에 걸쳐 전통을 살아 있게 한 바로 그것이었다.",
+   "(B) 그러나 이 이득에는 대가가 따랐는데, 소크라테스는 글이 겉으로는 기억에 대한 선물처럼 보이지만 사람들을 건망증에 걸리게 할 것이라고 경고했다고 전해지며, 외부의 표시를 믿는 사람은 자신의 정신을 쓰지 않게 되기 때문이다. 그가 옳았든 아니든, 우리를 위해 지식을 저장하는 모든 기술은 우리가 어떤 능력을 발달시키기로 선택하는지를 조용히 바꾸며, 우리가 편리함 속에서 얻는 것은 더 이상 연습하지 않는 기술로 대가를 치르게 될 수 있다.",
+   "(C) 그러나 글의 등장은 이 질서를 너무나 깊이 바꾸어서 같은 반복이 도구가 아니라 결함처럼 보이기 시작했다. 단어를 페이지에 저장할 수 있게 되자 시인이 수천 행을 머릿속에 담고 다닐 필요가 더 이상 없어졌고, 기억하는 데 쓰이던 에너지는 새로운 것을 만들어 내는 쪽으로 돌려질 수 있었다."
+  ],
+  "vocab": [
+   {
+    "w": "precarious",
+    "m": "불안정한, 위태로운",
+    "adv": true,
+    "form": "precarious",
+    "ex": "The climber found a precarious spot on the ledge.",
+    "exKo": "등반가는 바위 턱에서 위태로운 자리를 찾았다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to deep study.",
+    "exKo": "조용한 방은 깊이 있는 공부에 도움이 된다."
+   },
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly sick, but he went to the party.",
+    "exKo": "그는 겉보기에는 아팠지만 파티에 갔다."
+   },
+   {
+    "w": "preserve",
+    "m": "보존하다",
+    "ex": "The museum works hard to preserve old letters.",
+    "exKo": "그 박물관은 오래된 편지를 보존하려고 애쓴다."
+   },
+   {
+    "w": "tedious",
+    "m": "지루한",
+    "ex": "Copying the same list again felt tedious.",
+    "exKo": "같은 목록을 다시 베끼는 일은 지루했다."
+   },
+   {
+    "w": "flaw",
+    "m": "결함",
+    "ex": "The small flaw in the glass was hard to see.",
+    "exKo": "유리의 작은 결함은 눈에 잘 띄지 않았다."
+   },
+   {
+    "w": "redirect",
+    "m": "돌리다, 방향을 바꾸다",
+    "ex": "She redirected her anger into a good speech.",
+    "exKo": "그녀는 분노를 좋은 연설로 돌렸다."
+   },
+   {
+    "w": "be obliged to V",
+    "m": "~해야 하다",
+    "ex": "Drivers are obliged to stop at red lights.",
+    "exKo": "운전자는 빨간불에서 멈춰야 한다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "Many students rely on apps to manage time.",
+    "exKo": "많은 학생이 시간 관리를 앱에 의존한다."
+   },
+   {
+    "w": "be said to V",
+    "m": "~라고 전해지다",
+    "ex": "The old tree is said to be four hundred years old.",
+    "exKo": "그 오래된 나무는 수령이 사백 년이라고 한다."
+   },
+   {
+    "w": "again and again",
+    "m": "거듭해서",
+    "ex": "I read the message again and again.",
+    "exKo": "나는 그 메시지를 거듭해서 읽었다."
+   },
+   {
+    "w": "no longer",
+    "m": "더 이상 ~않다",
+    "ex": "She no longer lives near the school.",
+    "exKo": "그녀는 더 이상 학교 근처에 살지 않는다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "culture",
+    "m": "문화"
+   },
+   {
+    "w": "writing",
+    "m": "글쓰기, 문자"
+   },
+   {
+    "w": "entire",
+    "m": "전체의"
+   },
+   {
+    "w": "history",
+    "m": "역사"
+   },
+   {
+    "w": "human",
+    "m": "인간의"
+   },
+   {
+    "w": "memory",
+    "m": "기억"
+   },
+   {
+    "w": "survival",
+    "m": "생존"
+   },
+   {
+    "w": "unforgettable",
+    "m": "잊을 수 없는"
+   },
+   {
+    "w": "singer",
+    "m": "가수"
+   },
+   {
+    "w": "ancient",
+    "m": "고대의"
+   },
+   {
+    "w": "epic",
+    "m": "서사시"
+   },
+   {
+    "w": "challenge",
+    "m": "과제, 도전"
+   },
+   {
+    "w": "memorize",
+    "m": "외우다"
+   },
+   {
+    "w": "rhythm",
+    "m": "리듬"
+   },
+   {
+    "w": "repeated",
+    "m": "반복되는"
+   },
+   {
+    "w": "phrase",
+    "m": "구절"
+   },
+   {
+    "w": "standard",
+    "m": "정형화된, 표준의"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "pattern",
+    "m": "패턴"
+   },
+   {
+    "w": "rebuild",
+    "m": "다시 구성하다"
+   },
+   {
+    "w": "perform",
+    "m": "공연하다"
+   },
+   {
+    "w": "listener",
+    "m": "청중"
+   },
+   {
+    "w": "therefore",
+    "m": "그러므로"
+   },
+   {
+    "w": "dawn",
+    "m": "새벽"
+   },
+   {
+    "w": "repetition",
+    "m": "반복"
+   },
+   {
+    "w": "modern",
+    "m": "현대의"
+   },
+   {
+    "w": "tradition",
+    "m": "전통"
+   },
+   {
+    "w": "generation",
+    "m": "세대"
+   },
+   {
+    "w": "arrival",
+    "m": "도착, 등장"
+   },
+   {
+    "w": "alter",
+    "m": "바꾸다"
+   },
+   {
+    "w": "arrangement",
+    "m": "질서, 배열"
+   },
+   {
+    "w": "profoundly",
+    "m": "깊이"
+   },
+   {
+    "w": "store",
+    "m": "저장하다"
+   },
+   {
+    "w": "necessary",
+    "m": "필요한"
+   },
+   {
+    "w": "poet",
+    "m": "시인"
+   },
+   {
+    "w": "thousand",
+    "m": "천"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "invent",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "gain",
+    "m": "이득; 얻다"
+   },
+   {
+    "w": "cost",
+    "m": "대가, 비용"
+   },
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "warn",
+    "m": "경고하다"
+   },
+   {
+    "w": "forgetful",
+    "m": "건망증이 있는"
+   },
+   {
+    "w": "external",
+    "m": "외부의"
+   },
+   {
+    "w": "mark",
+    "m": "표시"
+   },
+   {
+    "w": "exercise",
+    "m": "(능력을) 쓰다, 단련하다"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "develop",
+    "m": "발달시키다"
+   },
+   {
+    "w": "convenience",
+    "m": "편리함"
+   },
+   {
+    "w": "skill",
+    "m": "기술, 능력"
+   },
+   {
+    "w": "practice",
+    "m": "연습하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not A but B 병렬 (by -ing)",
+    "sentence": "not by memorizing every word but by relying on rhythm",
+    "explain": "not by A but by B는 'A가 아니라 B에 의해'의 뜻으로 두 전치사구가 병렬이에요. by 뒤에는 동명사 memorizing, relying이 와서 형태가 같아야 합니다.",
+    "ex": "He improved not by resting but by training daily.",
+    "exKo": "그는 쉬어서가 아니라 매일 훈련해서 향상되었다."
+   },
+   {
+    "point": "so ~ that 구문",
+    "sentence": "altered this arrangement so profoundly that the same repetition began to look like a flaw",
+    "explain": "so + 부사 + that절은 '너무 ~해서 …하다'로 결과를 나타내요. look like a flaw rather than a tool에서 rather than은 'A보다는 B'의 병렬 표현입니다.",
+    "ex": "The rule changed so quickly that nobody understood it.",
+    "exKo": "그 규칙은 너무 빨리 바뀌어서 아무도 이해하지 못했다."
+   },
+   {
+    "point": "관계대명사 what (선행사 포함)",
+    "sentence": "the repetition ... was precisely what kept the tradition alive",
+    "explain": "what은 the thing that의 뜻으로 선행사를 포함하는 관계대명사예요. what kept the tradition alive가 보어 역할을 하며 '전통을 살아 있게 한 바로 그것'이라는 뜻입니다.",
+    "ex": "Kindness is what keeps a team together.",
+    "exKo": "친절은 팀을 하나로 유지시켜 주는 것이다."
+   },
+   {
+    "point": "동격 + 분사구문 같은 후치 수식",
+    "sentence": "patterns conducive to memory that allowed them to rebuild a poem",
+    "explain": "patterns 뒤의 conducive to memory는 형용사구 후치 수식이고, that allowed them to ~는 allow A to V 구문의 관계절이에요. 긴 명사구는 수식어를 뒤에서 앞으로 해석합니다.",
+    "ex": "She read books suitable for young readers that teachers recommended.",
+    "exKo": "그녀는 선생님들이 추천한 어린 독자에게 알맞은 책들을 읽었다."
+   },
+   {
+    "point": "Whether or not 양보절 + 관계절이 낀 긴 주어",
+    "sentence": "Whether or not he was right, every technology that stores knowledge for us quietly changes",
+    "explain": "Whether or not ~은 '~이든 아니든'의 양보 부사절이에요. 주절의 주어 every technology 뒤에 that stores ~ 관계절이 끼어 있어 주어와 동사(changes)가 멀어지므로 동사를 찾을 때 관계절을 괄호로 묶으세요.",
+    "ex": "Whether or not it rains, the game that we planned will start.",
+    "exKo": "비가 오든 안 오든, 우리가 계획한 경기는 시작될 것이다."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 0,
+   "explain": "주어진 글은 문자가 없던 사회에서 긴 이야기를 보존해야 하는 과제를 제시해요. (A)의 this challenge가 이를 받아 서사시 가수들이 리듬과 반복으로 해결했다고 설명하므로 (A)가 먼저 와요. 이어 (C)의 'however ... this arrangement'는 (A)에서 설명한 구전 방식이 문자의 등장으로 바뀌었다는 내용이며, 마지막으로 (B)의 'Yet this gain'은 (C)에서 말한 '기억에 쓰이던 에너지를 새 창작으로 돌리는 이득'을 가리켜 그 대가를 말해요. 따라서 (A)-(C)-(B)가 정답이며, (B)를 (C)보다 앞에 두면 'this gain'이 가리킬 대상이 없어요."
+  },
+  "writing": [
+   {
+    "ko": "그 선수는 말로가 아니라 행동으로 팀을 이끌었다.",
+    "hint": "not A but B / by -ing",
+    "answer": "The player led the team not by talking but by acting.",
+    "long": false
+   },
+   {
+    "ko": "나는 너무 피곤해서 더 이상 한 걸음도 걸을 수 없었다.",
+    "hint": "so ~ that / no longer",
+    "answer": "I was so tired that I could no longer walk another step.",
+    "long": false
+   },
+   {
+    "ko": "이것이 내가 어제 네게 말하려고 했던 바로 그것이다.",
+    "hint": "관계대명사 what",
+    "answer": "This is exactly what I was trying to tell you yesterday.",
+    "long": false
+   },
+   {
+    "ko": "그가 정직했든 아니든, 모든 사람을 설득한 그의 연설은 도시의 미래를 바꾸었고, 사람들은 그것을 오랫동안 기억할 것이다.",
+    "hint": "Whether or not ~ / 관계절 / 동사 / , and ~",
+    "answer": "Whether or not he was honest, his speech that persuaded everyone changed the city's future, and people will remember it for a long time.",
+    "long": true
+   },
+   {
+    "ko": "우리가 얻는 편리함은 종종 우리가 더 이상 연습하지 않는 능력으로 대가를 치르게 되어, 결국 기술은 우리의 선택을 조용히 바꾼다.",
+    "hint": "what절 주어 / 수동태 / 분사구문",
+    "answer": "What we gain in convenience is often paid for in abilities we no longer practice, quietly changing our choices in the end.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "In cultures that had no writing, the entire history of a people had to live inside human memory, so a long story's survival was precarious and anyone hoping to preserve it was obliged to make it unforgettable.",
+    "chunks": [
+     {
+      "en": "In cultures that had no writing,",
+      "ko": "글이 없는 문화에서는"
+     },
+     {
+      "en": "the entire history of a people had to live",
+      "ko": "한 민족의 전체 역사가 살아 있어야 했고"
+     },
+     {
+      "en": "inside human memory,",
+      "ko": "인간의 기억 속에서"
+     },
+     {
+      "en": "so a long story's survival was precarious",
+      "ko": "그래서 긴 이야기의 생존은 위태로웠고"
+     },
+     {
+      "en": "and anyone hoping to preserve it",
+      "ko": "그것을 보존하기를 바라는 사람은 누구나"
+     },
+     {
+      "en": "was obliged to make it unforgettable.",
+      "ko": "그것을 잊을 수 없게 만들어야 했다."
+     }
+    ],
+    "core": "주어 the entire history / 동사 had to live ; 주어 survival / 동사 was / 보어 precarious ; 주어 anyone / 동사 was obliged to make / 목적어 it / 보어 unforgettable",
+    "tip": "쉼표 앞 부사구 뒤에 주절이 나오고, so 이후에 결과절이 and로 이어진다. anyone hoping to preserve it은 '~하려는 사람'으로 hoping이 anyone을 뒤에서 수식한다."
+   },
+   {
+    "en": "(B) Singers of ancient epics met this challenge not by memorizing every word but by relying on rhythm, repeated phrases, and standard scenes, patterns conducive to memory that allowed them to rebuild a poem each time they performed it.",
+    "chunks": [
+     {
+      "en": "Singers of ancient epics met this challenge",
+      "ko": "고대 서사시의 가수들은 이 과제를 해결했다"
+     },
+     {
+      "en": "not by memorizing every word",
+      "ko": "모든 단어를 외움으로써가 아니라"
+     },
+     {
+      "en": "but by relying on rhythm, repeated phrases, and standard scenes,",
+      "ko": "리듬, 반복되는 구절, 정형화된 장면에 의존함으로써"
+     },
+     {
+      "en": "patterns conducive to memory",
+      "ko": "기억에 도움이 되는 패턴들인"
+     },
+     {
+      "en": "that allowed them to rebuild a poem",
+      "ko": "그것들은 그들이 시를 다시 구성할 수 있게 해 주었다"
+     },
+     {
+      "en": "each time they performed it.",
+      "ko": "공연할 때마다."
+     }
+    ],
+    "core": "주어 Singers / 동사 met / 목적어 this challenge ; 관계절 주어 that / 동사 allowed / 목적어 them / to rebuild a poem",
+    "tip": "not by A but by B를 먼저 묶는다. patterns ~ 는 앞 명사들의 동격 설명이고, that이 이끄는 관계절의 선행사는 patterns이다."
+   },
+   {
+    "en": "Once words could be stored on a page, it was no longer necessary for a poet to carry thousands of lines in the mind, and the energy that had been spent on remembering could be redirected toward inventing something new.",
+    "chunks": [
+     {
+      "en": "Once words could be stored on a page,",
+      "ko": "단어를 페이지에 저장할 수 있게 되자"
+     },
+     {
+      "en": "it was no longer necessary",
+      "ko": "더 이상 필요하지 않았다"
+     },
+     {
+      "en": "for a poet to carry thousands of lines",
+      "ko": "시인이 수천 행을 지니고 다니는 것이"
+     },
+     {
+      "en": "in the mind,",
+      "ko": "머릿속에"
+     },
+     {
+      "en": "and the energy that had been spent on remembering",
+      "ko": "그리고 기억하는 데 쓰였던 에너지는"
+     },
+     {
+      "en": "could be redirected toward inventing something new.",
+      "ko": "새로운 것을 만들어 내는 쪽으로 돌려질 수 있었다."
+     }
+    ],
+    "core": "가주어 it / 동사 was / 보어 necessary / 의미상 주어 for a poet / 진주어 to carry ~ ; 주어 the energy / 동사 could be redirected",
+    "tip": "it은 가주어, for a poet to carry ~가 진주어다. and 뒤의 주어 the energy는 that 관계절(수동 완료)이 길게 수식하므로 동사 could be redirected를 찾을 때까지 괄호로 묶는다."
+   },
+   {
+    "en": "Whether or not he was right, every technology that stores knowledge for us quietly changes which abilities we choose to develop, and what we gain in convenience may be paid for in skills we no longer practice.",
+    "chunks": [
+     {
+      "en": "Whether or not he was right,",
+      "ko": "그가 옳았든 아니든"
+     },
+     {
+      "en": "every technology that stores knowledge for us",
+      "ko": "우리를 위해 지식을 저장하는 모든 기술은"
+     },
+     {
+      "en": "quietly changes",
+      "ko": "조용히 바꾼다"
+     },
+     {
+      "en": "which abilities we choose to develop,",
+      "ko": "우리가 어떤 능력을 발달시키기로 선택하는지를"
+     },
+     {
+      "en": "and what we gain in convenience",
+      "ko": "그리고 우리가 편리함 속에서 얻는 것은"
+     },
+     {
+      "en": "may be paid for in skills we no longer practice.",
+      "ko": "더 이상 연습하지 않는 기술로 대가를 치르게 될 수 있다."
+     }
+    ],
+    "core": "주어 every technology / 동사 changes / 목적어 which abilities ~ ; 주어 what we gain in convenience / 동사 may be paid for",
+    "tip": "양보절 뒤 주절의 주어 every technology를 that 관계절이 꾸미니 changes까지 한 번에 읽는다. and 뒤 What절이 주어이고 skills we no longer practice는 목적격 관계대명사가 생략된 구조다."
+   }
+  ],
+  "level": "고3",
+  "category": "언어·문학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-28"
  }
 ];
