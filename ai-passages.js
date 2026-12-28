@@ -32757,5 +32757,1504 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-28"
+ },
+ {
+  "title": "Study Groups That Work",
+  "passage": [
+   "Many students believe that studying with friends is a waste of time, but a well-run study group can be a potent tool for learning.",
+   "① When members explain a difficult idea to one another, they discover gaps in their own understanding that silent reading would never reveal.",
+   "② Some students prefer a quiet library, where comfortable chairs and large windows make the space pleasant to sit in for hours.",
+   "③ Hearing how a classmate solves the same problem in a different way also gives you new strategies that you might not have considered alone.",
+   "④ In addition, a group creates a gentle pressure to prepare, because nobody wants to arrive at the meeting without having done the work.",
+   "⑤ However, these benefits appear only when the group has a clear goal and every member takes a turn leading the discussion.",
+   "Otherwise, the meeting easily turns into casual conversation, and the time that should have been used to learn is quickly wasted.",
+   "So before you invite your friends, decide what to cover, and agree that each person will teach one part to the others."
+  ],
+  "translation": [
+   "많은 학생이 친구들과 함께 공부하는 것은 시간 낭비라고 믿지만, 잘 운영되는 스터디 그룹은 학습에 강력한 도구가 될 수 있다.",
+   "구성원들이 어려운 개념을 서로에게 설명할 때, 그들은 조용히 읽기만 해서는 결코 드러나지 않을 자신의 이해의 빈틈을 발견한다.",
+   "어떤 학생들은 편안한 의자와 큰 창문 덕분에 몇 시간이고 앉아 있기 좋은 조용한 도서관을 선호한다.",
+   "같은 문제를 반 친구가 다른 방식으로 푸는 것을 들으면 혼자서는 생각해 보지 못했을 새로운 전략도 얻게 된다.",
+   "게다가 모임은 준비하도록 부드러운 압박을 만드는데, 아무도 해야 할 일을 하지 않은 채 모임에 나타나고 싶어 하지 않기 때문이다.",
+   "그러나 이러한 이점은 그룹에 분명한 목표가 있고 모든 구성원이 차례로 토론을 이끌 때에만 나타난다.",
+   "그렇지 않으면 모임은 쉽게 가벼운 잡담으로 변하고, 배우는 데 쓰였어야 할 시간은 금세 낭비된다.",
+   "그러니 친구들을 초대하기 전에 무엇을 다룰지 정하고, 각자가 한 부분을 다른 사람들에게 가르치기로 합의하라."
+  ],
+  "vocab": [
+   {
+    "w": "potent",
+    "m": "강력한, 효과가 큰",
+    "adv": true,
+    "form": "potent",
+    "ex": "A kind word can be a potent medicine.",
+    "exKo": "친절한 말 한마디는 강력한 약이 될 수 있다."
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다, 밝히다",
+    "adv": true,
+    "form": "reveal",
+    "ex": "The test results will reveal where you need help.",
+    "exKo": "시험 결과는 네가 어디에서 도움이 필요한지 드러낼 것이다."
+   },
+   {
+    "w": "strategy",
+    "m": "전략",
+    "adv": true,
+    "form": "strategies",
+    "ex": "She tried a new strategy for memorizing words.",
+    "exKo": "그녀는 단어를 외우는 새 전략을 시도했다."
+   },
+   {
+    "w": "waste of time",
+    "m": "시간 낭비",
+    "ex": "Watching the same video again is a waste of time.",
+    "exKo": "같은 영상을 또 보는 것은 시간 낭비다."
+   },
+   {
+    "w": "gap",
+    "m": "빈틈, 차이",
+    "ex": "There is a gap between what I know and what I need.",
+    "exKo": "내가 아는 것과 필요한 것 사이에는 차이가 있다."
+   },
+   {
+    "w": "take a turn V-ing",
+    "m": "차례로 ~하다",
+    "ex": "We took a turn reading the story aloud.",
+    "exKo": "우리는 차례로 이야기를 소리 내어 읽었다."
+   },
+   {
+    "w": "turn into ~",
+    "m": "~로 변하다",
+    "ex": "Their quiet talk turned into a loud debate.",
+    "exKo": "그들의 조용한 대화는 시끄러운 토론으로 변했다."
+   },
+   {
+    "w": "prepare for ~",
+    "m": "~을 준비하다",
+    "ex": "I need to prepare for tomorrow's math quiz.",
+    "exKo": "나는 내일 수학 퀴즈를 준비해야 한다."
+   },
+   {
+    "w": "agree that ~",
+    "m": "~라는 데 동의하다",
+    "ex": "We agreed that everyone would bring a snack.",
+    "exKo": "우리는 모두가 간식을 가져오기로 동의했다."
+   },
+   {
+    "w": "pressure",
+    "m": "압박, 부담",
+    "ex": "A little pressure can help you finish on time.",
+    "exKo": "약간의 압박은 제시간에 끝내도록 도울 수 있다."
+   },
+   {
+    "w": "casual",
+    "m": "가벼운, 격식 없는",
+    "ex": "They had a casual chat before class began.",
+    "exKo": "그들은 수업이 시작되기 전에 가벼운 대화를 나눴다."
+   },
+   {
+    "w": "discussion",
+    "m": "토론, 논의",
+    "ex": "Our discussion about the project lasted an hour.",
+    "exKo": "프로젝트에 대한 우리의 논의는 한 시간 동안 이어졌다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "student",
+    "m": "학생"
+   },
+   {
+    "w": "study",
+    "m": "공부하다"
+   },
+   {
+    "w": "friend",
+    "m": "친구"
+   },
+   {
+    "w": "waste",
+    "m": "낭비"
+   },
+   {
+    "w": "group",
+    "m": "모임, 집단"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "learning",
+    "m": "학습"
+   },
+   {
+    "w": "member",
+    "m": "구성원"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "difficult",
+    "m": "어려운"
+   },
+   {
+    "w": "idea",
+    "m": "생각, 개념"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "own",
+    "m": "자신의"
+   },
+   {
+    "w": "understanding",
+    "m": "이해"
+   },
+   {
+    "w": "silent",
+    "m": "조용한, 소리 없는"
+   },
+   {
+    "w": "prefer",
+    "m": "선호하다"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "library",
+    "m": "도서관"
+   },
+   {
+    "w": "comfortable",
+    "m": "편안한"
+   },
+   {
+    "w": "chair",
+    "m": "의자"
+   },
+   {
+    "w": "window",
+    "m": "창문"
+   },
+   {
+    "w": "space",
+    "m": "공간"
+   },
+   {
+    "w": "pleasant",
+    "m": "쾌적한"
+   },
+   {
+    "w": "sit",
+    "m": "앉다"
+   },
+   {
+    "w": "classmate",
+    "m": "반 친구"
+   },
+   {
+    "w": "solve",
+    "m": "풀다, 해결하다"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "different",
+    "m": "다른"
+   },
+   {
+    "w": "consider",
+    "m": "고려하다"
+   },
+   {
+    "w": "alone",
+    "m": "혼자"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "gentle",
+    "m": "부드러운"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다"
+   },
+   {
+    "w": "meeting",
+    "m": "모임"
+   },
+   {
+    "w": "benefit",
+    "m": "이점"
+   },
+   {
+    "w": "appear",
+    "m": "나타나다"
+   },
+   {
+    "w": "clear",
+    "m": "분명한"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "lead",
+    "m": "이끌다"
+   },
+   {
+    "w": "easily",
+    "m": "쉽게"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "quickly",
+    "m": "빨리"
+   },
+   {
+    "w": "invite",
+    "m": "초대하다"
+   },
+   {
+    "w": "decide",
+    "m": "결정하다"
+   },
+   {
+    "w": "cover",
+    "m": "다루다"
+   },
+   {
+    "w": "teach",
+    "m": "가르치다"
+   },
+   {
+    "w": "otherwise",
+    "m": "그렇지 않으면"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계부사 where (계속적 용법)",
+    "sentence": "a quiet library, where comfortable chairs and large windows make the space pleasant",
+    "explain": "where는 장소 선행사(a quiet library)를 보충 설명하는 관계부사예요. 쉼표 뒤에서 '그런데 그곳에서는'처럼 이어서 해석해요.",
+    "ex": "We went to the park, where we played soccer.",
+    "exKo": "우리는 공원에 갔고, 그곳에서 축구를 했다."
+   },
+   {
+    "point": "목적격 관계대명사 생략",
+    "sentence": "strategies that you might not have considered alone",
+    "explain": "that은 considered의 목적어 역할을 하는 목적격 관계대명사로 strategies를 꾸며요. 'might not have p.p.'는 과거에 ~하지 못했을 수도 있다는 추측이에요.",
+    "ex": "This is a tip that I might have missed.",
+    "exKo": "이것은 내가 놓쳤을지도 모르는 요령이다."
+   },
+   {
+    "point": "동명사 전치사 목적어 / without + V-ing",
+    "sentence": "without having done the work",
+    "explain": "전치사 without 뒤에는 동명사가 와요. having done은 도착하는 시점보다 앞서 했어야 할 일을 나타내는 완료형 동명사예요.",
+    "ex": "He left without saying goodbye.",
+    "exKo": "그는 작별 인사도 없이 떠났다."
+   },
+   {
+    "point": "only when 부사절 강조",
+    "sentence": "these benefits appear only when the group has a clear goal",
+    "explain": "only when ~은 '~할 때에만'이라는 조건을 강조해요. 이 글에서 However 뒤에 나와 앞의 장점에 단서를 다는 흐름 단서예요.",
+    "ex": "Plants grow well only when they get enough light.",
+    "exKo": "식물은 빛을 충분히 받을 때에만 잘 자란다."
+   },
+   {
+    "point": "관계대명사 that + 수동태 (should have been used)",
+    "sentence": "the time that should have been used to learn is quickly wasted",
+    "explain": "주격 관계대명사 that절이 the time을 꾸미고, 'should have been p.p.'는 '~되었어야 했는데 안 됐다'는 뜻이에요. 문장의 본동사는 is wasted예요.",
+    "ex": "The money that should have been saved was spent.",
+    "exKo": "저축되었어야 할 돈이 써 버려졌다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 1,
+   "explain": "글의 핵심은 스터디 그룹이 학습에 도움이 되는 이유와 그 조건이다. ①은 서로 설명하며 이해의 빈틈을 발견하는 점, ③은 다른 풀이 방식에서 얻는 전략, ④는 준비하게 만드는 압박, ⑤는 목표와 역할이 있어야 한다는 조건으로 모두 흐름에 맞다. ②는 조용한 도서관과 의자·창문을 말해 같은 공부 장소라는 소재는 다루지만 그룹 학습의 장점과는 무관하다."
+  },
+  "writing": [
+   {
+    "ko": "그는 인사도 없이 방을 나갔다.",
+    "hint": "without + V-ing",
+    "answer": "He left the room without saying hello.",
+    "long": false
+   },
+   {
+    "ko": "우리는 도서관에 갔고, 그곳에서 두 시간 동안 공부했다.",
+    "hint": "장소 + , where ~",
+    "answer": "We went to the library, where we studied for two hours.",
+    "long": false
+   },
+   {
+    "ko": "그 문제는 오직 네가 도움을 청할 때에만 풀릴 것이다.",
+    "hint": "only when ~",
+    "answer": "The problem will be solved only when you ask for help.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 만난 친구는 우리가 혼자서는 풀 수 없는 문제를 설명해 주었고, 그 덕분에 시험을 더 잘 준비할 수 있었다.",
+    "hint": "주어 + 관계절 / 동사 / 목적어 + 관계절 / , so ~",
+    "answer": "The friend whom I met yesterday explained a problem that we could not solve alone, so I was able to prepare better for the test.",
+    "long": true
+   },
+   {
+    "ko": "모든 구성원이 차례로 이끌 때에만 모임이 지루한 잡담으로 변하지 않고 모두에게 도움이 된다.",
+    "hint": "only when ~ / 주어 + 동사 / without turning ~",
+    "answer": "Only when every member takes a turn leading does the meeting help everyone without turning into boring chatter.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "교육·학습",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-29"
+ },
+ {
+  "title": "Sound Needs a Road",
+  "passage": [
+   "In science fiction films, a starship explodes in the silence of space, and the audience hears a tremendous roar.",
+   "Although dramatic, this scene breaks a basic rule of physics, because sound cannot travel without a medium.",
+   "Sound is a vibration that moves from one particle to the next, like a message passed along a line of students.",
+   "In air, a speaker's voice pushes nearby molecules, and those molecules push their neighbors, creating an intricate chain of tiny collisions.",
+   "Where there is no matter, as in the vacuum of space, no such chain can form, so no sound reaches your ears.",
+   "The speed of sound also depends on the medium it passes through.",
+   "In air at room temperature, it travels about 343 meters per second.",
+   "In water, the molecules are packed more closely, so the vibration moves more than four times faster, a substantial difference.",
+   "In steel, the speed is higher still, which is why you can hear an approaching train through the rail before the sound arrives through the air.",
+   "Engineers cannot disregard these differences when they design concert halls, submarines, or medical ultrasound devices.",
+   "Each device must be matched to the material that carries its signal.",
+   "Thus, understanding sound means asking not only how it is made but also what it travels through."
+  ],
+  "translation": [
+   "공상 과학 영화에서는 우주선이 고요한 우주 공간에서 폭발하고, 관객은 엄청난 굉음을 듣는다.",
+   "극적이기는 하지만, 이 장면은 소리가 매질 없이는 전달될 수 없기 때문에 물리학의 기본 법칙을 어긴다.",
+   "소리는 한 입자에서 다음 입자로 이동하는 진동으로, 학생들의 줄을 따라 전달되는 메시지와 같다.",
+   "공기 중에서는 말하는 사람의 목소리가 근처 분자를 밀고, 그 분자들이 이웃 분자를 밀어, 작은 충돌의 복잡한 연쇄를 만들어 낸다.",
+   "우주의 진공처럼 물질이 없는 곳에서는 그런 연쇄가 형성될 수 없으므로 어떤 소리도 귀에 닿지 않는다.",
+   "소리의 속도는 또한 소리가 지나가는 매질에 따라 달라진다.",
+   "실온의 공기 중에서 소리는 초당 약 343미터를 간다.",
+   "물속에서는 분자들이 더 촘촘히 모여 있어서 진동이 네 배가 넘게 더 빠르게 이동하는데, 이는 상당한 차이이다.",
+   "강철에서는 속도가 훨씬 더 높은데, 그래서 다가오는 기차 소리를 공기를 통해 소리가 도착하기 전에 레일을 통해 들을 수 있다.",
+   "기술자들은 콘서트홀, 잠수함, 의료용 초음파 장치를 설계할 때 이러한 차이를 무시할 수 없다.",
+   "각 장치는 그 신호를 전달하는 물질에 맞춰져야 한다.",
+   "따라서 소리를 이해한다는 것은 소리가 어떻게 만들어지는지뿐만 아니라 무엇을 통해 이동하는지도 묻는 것을 의미한다."
+  ],
+  "vocab": [
+   {
+    "w": "intricate",
+    "m": "복잡한, 정교한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The clock has an intricate system of gears.",
+    "exKo": "그 시계에는 복잡한 톱니바퀴 체계가 있다."
+   },
+   {
+    "w": "disregard",
+    "m": "무시하다",
+    "adv": true,
+    "form": "disregard",
+    "ex": "Drivers should never disregard traffic signs.",
+    "exKo": "운전자는 교통 표지를 절대 무시해서는 안 된다."
+   },
+   {
+    "w": "substantial",
+    "m": "상당한, 큰",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial improvement in math.",
+    "exKo": "그녀는 수학에서 상당한 향상을 이뤘다."
+   },
+   {
+    "w": "medium",
+    "m": "매질, 매체",
+    "ex": "Light can pass through a clear medium like glass.",
+    "exKo": "빛은 유리 같은 투명한 매질을 통과할 수 있다."
+   },
+   {
+    "w": "vibration",
+    "m": "진동",
+    "ex": "I felt a vibration in my phone.",
+    "exKo": "나는 전화기의 진동을 느꼈다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Your grade depends on how much you practice.",
+    "exKo": "네 성적은 얼마나 연습하느냐에 달려 있다."
+   },
+   {
+    "w": "pass through ~",
+    "m": "~을 통과하다",
+    "ex": "The train will pass through a long tunnel.",
+    "exKo": "기차는 긴 터널을 통과할 것이다."
+   },
+   {
+    "w": "be packed",
+    "m": "빽빽이 채워지다",
+    "ex": "The bus was packed with students.",
+    "exKo": "버스는 학생들로 빽빽했다."
+   },
+   {
+    "w": "be matched to ~",
+    "m": "~에 맞춰지다",
+    "ex": "The tools must be matched to the task.",
+    "exKo": "도구는 작업에 맞춰져야 한다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "He is not only kind but also funny.",
+    "exKo": "그는 친절할 뿐만 아니라 재미있기도 하다."
+   },
+   {
+    "w": "collision",
+    "m": "충돌",
+    "ex": "The collision of two balls made a loud sound.",
+    "exKo": "두 공의 충돌은 큰 소리를 냈다."
+   },
+   {
+    "w": "signal",
+    "m": "신호",
+    "ex": "My phone lost the signal in the basement.",
+    "exKo": "내 전화기는 지하에서 신호를 잃었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "science",
+    "m": "과학"
+   },
+   {
+    "w": "fiction",
+    "m": "소설, 허구"
+   },
+   {
+    "w": "film",
+    "m": "영화"
+   },
+   {
+    "w": "starship",
+    "m": "우주선"
+   },
+   {
+    "w": "explode",
+    "m": "폭발하다"
+   },
+   {
+    "w": "silence",
+    "m": "고요, 침묵"
+   },
+   {
+    "w": "space",
+    "m": "우주"
+   },
+   {
+    "w": "audience",
+    "m": "관객"
+   },
+   {
+    "w": "hear",
+    "m": "듣다"
+   },
+   {
+    "w": "tremendous",
+    "m": "엄청난"
+   },
+   {
+    "w": "roar",
+    "m": "굉음"
+   },
+   {
+    "w": "dramatic",
+    "m": "극적인"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "break",
+    "m": "어기다, 깨다"
+   },
+   {
+    "w": "basic",
+    "m": "기본적인"
+   },
+   {
+    "w": "rule",
+    "m": "법칙"
+   },
+   {
+    "w": "physics",
+    "m": "물리학"
+   },
+   {
+    "w": "travel",
+    "m": "이동하다"
+   },
+   {
+    "w": "particle",
+    "m": "입자"
+   },
+   {
+    "w": "message",
+    "m": "메시지"
+   },
+   {
+    "w": "pass",
+    "m": "전달하다"
+   },
+   {
+    "w": "line",
+    "m": "줄"
+   },
+   {
+    "w": "speaker",
+    "m": "말하는 사람"
+   },
+   {
+    "w": "voice",
+    "m": "목소리"
+   },
+   {
+    "w": "push",
+    "m": "밀다"
+   },
+   {
+    "w": "nearby",
+    "m": "근처의"
+   },
+   {
+    "w": "molecule",
+    "m": "분자"
+   },
+   {
+    "w": "neighbor",
+    "m": "이웃"
+   },
+   {
+    "w": "create",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "chain",
+    "m": "연쇄"
+   },
+   {
+    "w": "tiny",
+    "m": "아주 작은"
+   },
+   {
+    "w": "matter",
+    "m": "물질"
+   },
+   {
+    "w": "vacuum",
+    "m": "진공"
+   },
+   {
+    "w": "form",
+    "m": "형성하다"
+   },
+   {
+    "w": "reach",
+    "m": "닿다"
+   },
+   {
+    "w": "speed",
+    "m": "속도"
+   },
+   {
+    "w": "room",
+    "m": "실내"
+   },
+   {
+    "w": "temperature",
+    "m": "온도"
+   },
+   {
+    "w": "meter",
+    "m": "미터"
+   },
+   {
+    "w": "second",
+    "m": "초"
+   },
+   {
+    "w": "water",
+    "m": "물"
+   },
+   {
+    "w": "close",
+    "m": "가까운"
+   },
+   {
+    "w": "steel",
+    "m": "강철"
+   },
+   {
+    "w": "still",
+    "m": "훨씬"
+   },
+   {
+    "w": "approaching",
+    "m": "다가오는"
+   },
+   {
+    "w": "train",
+    "m": "기차"
+   },
+   {
+    "w": "rail",
+    "m": "레일"
+   },
+   {
+    "w": "arrive",
+    "m": "도착하다"
+   },
+   {
+    "w": "engineer",
+    "m": "기술자"
+   },
+   {
+    "w": "difference",
+    "m": "차이"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "submarine",
+    "m": "잠수함"
+   },
+   {
+    "w": "medical",
+    "m": "의료의"
+   },
+   {
+    "w": "ultrasound",
+    "m": "초음파"
+   },
+   {
+    "w": "device",
+    "m": "장치"
+   },
+   {
+    "w": "material",
+    "m": "물질, 재료"
+   },
+   {
+    "w": "carry",
+    "m": "전달하다, 나르다"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "thus",
+    "m": "따라서"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 부사절의 축약 (Although + 형용사)",
+    "sentence": "Although dramatic, this scene breaks a basic rule of physics",
+    "explain": "Although 뒤에 '주어 + be동사(it is)'가 생략되었어요. 주절 주어(this scene)와 같을 때 생략할 수 있어요. 해석은 '극적이기는 하지만'.",
+    "ex": "Though tired, she finished her homework.",
+    "exKo": "피곤했지만, 그녀는 숙제를 끝냈다."
+   },
+   {
+    "point": "분사구문 (결과·동시 동작)",
+    "sentence": "those molecules push their neighbors, creating an intricate chain of tiny collisions",
+    "explain": "쉼표 뒤 creating은 앞 절의 결과를 나타내는 현재분사구문이에요. 의미상 주어는 앞 절 전체(분자가 이웃을 미는 일)이고 '~하여 …을 만들어 낸다'로 해석해요.",
+    "ex": "He dropped the cup, making a loud noise.",
+    "exKo": "그는 컵을 떨어뜨려 큰 소리를 냈다."
+   },
+   {
+    "point": "관계부사 where (조건·장소의 선행사 포함)",
+    "sentence": "Where there is no matter, as in the vacuum of space, no such chain can form",
+    "explain": "Where가 '~하는 곳에서는'이라는 부사절을 이끌어요. 중간의 as in ~은 삽입된 예시이므로 괄호로 묶고 읽으면 구조가 보여요.",
+    "ex": "Where there is smoke, there is fire.",
+    "exKo": "연기가 나는 곳에는 불이 있다."
+   },
+   {
+    "point": "계속적 용법의 which is why",
+    "sentence": "the speed is higher still, which is why you can hear an approaching train through the rail",
+    "explain": "which는 앞 절 전체를 받고, why 이하가 결과예요. 'which is why ~'는 '그래서 ~하다'로 해석해요.",
+    "ex": "It was raining, which is why we stayed home.",
+    "exKo": "비가 오고 있었고, 그래서 우리는 집에 머물렀다."
+   },
+   {
+    "point": "not only A but also B와 의문사절",
+    "sentence": "asking not only how it is made but also what it travels through",
+    "explain": "not only A but also B에서 A와 B는 같은 형태여야 해요. 여기서는 둘 다 '의문사 + 주어 + 동사' 간접의문문이고, what절 끝의 전치사 through가 남아 있는 점에 주의해요.",
+    "ex": "I wonder not only where he went but also why.",
+    "exKo": "나는 그가 어디에 갔는지뿐만 아니라 왜 갔는지도 궁금하다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "The reasons why space movies are popular",
+    "The danger of loud noise in city life",
+    "How a medium makes sound travel and affects its speed",
+    "The history of ultrasound technology in medicine",
+    "Ways to block sound with thick materials"
+   ],
+   "answer": 2,
+   "explain": "글은 소리가 진동을 전달하는 매질 없이는 이동할 수 없고, 매질(공기·물·강철)에 따라 속도가 달라진다고 설명한다. 따라서 ③이 정답이다. ①은 도입부 영화 사례만, ④는 초음파 장치 언급만 다룬 부분적 내용이고, ②·⑤는 소음이나 차단에 대한 내용이 글에 없다."
+  },
+  "writing": [
+   {
+    "ko": "피곤했지만, 그는 계속 걸었다.",
+    "hint": "Though + 형용사, 주어 + 동사",
+    "answer": "Though tired, he kept walking.",
+    "long": false
+   },
+   {
+    "ko": "연기가 나는 곳에는 불이 있다.",
+    "hint": "Where ~, ...",
+    "answer": "Where there is smoke, there is fire.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 영어뿐만 아니라 수학도 잘한다.",
+    "hint": "not only A but also B",
+    "answer": "She is good at not only English but also math.",
+    "long": false
+   },
+   {
+    "ko": "비가 많이 내리고 있었고, 그래서 우리는 소풍을 다음 주로 미루었다.",
+    "hint": "주어 + 동사 / , which is why ~",
+    "answer": "It was raining heavily, which is why we put off the picnic until next week.",
+    "long": true
+   },
+   {
+    "ko": "그 학생은 친구들에게 문제를 설명하면서, 자신이 무엇을 이해하지 못하는지 알게 되었다.",
+    "hint": "분사구문 / 주어 + 동사 + what절",
+    "answer": "Explaining the problem to his friends, the student found out what he did not understand.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고2",
+  "category": "물리·화학·지구과학",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-29"
+ },
+ {
+  "title": "Naming the Feeling",
+  "passage": [
+   "Although most of us assume that the words we use merely label feelings that already exist inside us in finished form, researchers who study emotion have increasingly argued that having a name for an experience can change the experience itself.",
+   "Consider two students who feel the same tight knot in the stomach before an exam: one concludes only that she feels \"bad,\" whereas the other, having learned to tell dread from excitement, realizes that the sensation signals readiness rather than danger.",
+   "What distinguishes the second student is not a calmer body but a richer vocabulary, which allows her to interpret the signal with precision and to choose a response that fits it.",
+   "Psychologists call this ability emotional granularity, and studies suggest that people who possess it are less likely to react impulsively when distressed, ostensibly because a precise label narrows the range of possible meanings that the brain must consider.",
+   "Literature, in this sense, functions as a training ground, for a novel that distinguishes among nostalgia, regret, and homesickness offers readers a map of inner territory that ordinary conversation, which tends to favor mundane shortcuts, rarely draws.",
+   "This does not mean that a new word magically removes pain, nor that feelings without names are less real; rather, it means that what we can articulate is easier to examine, discuss, and eventually manage.",
+   "Whenever we lack the words, we are left with a diffuse discomfort that tends to expand until it fills every corner of our attention, exacerbating the very distress from which we hoped to escape.",
+   "Expanding one's vocabulary of emotion is thus not an ornamental pursuit but a practical way of making the invisible parts of our lives visible enough to handle."
+  ],
+  "translation": [
+   "우리 대부분은 우리가 쓰는 단어가 이미 우리 안에 완성된 형태로 존재하는 감정에 단순히 이름표를 붙인다고 생각하지만, 감정을 연구하는 연구자들은 어떤 경험에 이름을 갖는 것이 그 경험 자체를 바꿀 수 있다고 점점 더 주장해 왔다.",
+   "시험 전에 똑같이 배 속이 꽉 조이는 느낌을 겪는 두 학생을 생각해 보자. 한 명은 그저 기분이 '나쁘다'고 결론짓는 반면, 다른 한 명은 두려움과 설렘을 구별하는 법을 배운 터라 그 감각이 위험이 아니라 준비가 되었음을 알린다는 것을 깨닫는다.",
+   "두 번째 학생을 구별 짓는 것은 더 차분한 몸이 아니라 더 풍부한 어휘이며, 그 어휘 덕분에 그녀는 신호를 정확하게 해석하고 그에 맞는 반응을 선택할 수 있다.",
+   "심리학자들은 이 능력을 정서적 세밀성이라고 부르며, 연구에 따르면 이 능력을 가진 사람들은 괴로울 때 충동적으로 반응할 가능성이 낮은데, 겉보기에는 정확한 이름표가 뇌가 고려해야 할 가능한 의미의 범위를 좁혀 주기 때문이다.",
+   "이런 의미에서 문학은 훈련장으로 기능하는데, 향수, 후회, 향수병을 구별하는 소설은 평범한 일상 대화가, 흔한 지름길을 선호하는 경향 때문에, 좀처럼 그리지 못하는 내면 영역의 지도를 독자에게 제공하기 때문이다.",
+   "이것은 새로운 단어가 마법처럼 고통을 없애 준다는 뜻도, 이름 없는 감정이 덜 실재한다는 뜻도 아니다. 오히려 우리가 말로 표현할 수 있는 것은 살펴보고 논의하고 결국 다스리기가 더 쉽다는 뜻이다.",
+   "말이 부족할 때마다 우리에게는 막연한 불편감이 남는데, 이것은 우리의 주의력의 구석구석을 채울 때까지 커지는 경향이 있어서, 우리가 벗어나고자 했던 바로 그 괴로움을 악화시킨다.",
+   "따라서 감정 어휘를 넓히는 것은 장식적인 추구가 아니라, 우리 삶의 보이지 않는 부분을 다룰 수 있을 만큼 눈에 보이게 만드는 실용적인 방법이다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "겉보기에는, 표면상",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly sick, but he wanted to rest.",
+    "exKo": "그는 겉보기에는 아팠지만 사실 쉬고 싶었다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach patience.",
+    "exKo": "평범한 집안일도 인내심을 가르칠 수 있다."
+   },
+   {
+    "w": "exacerbate",
+    "m": "악화시키다",
+    "adv": true,
+    "form": "exacerbating",
+    "ex": "Skipping sleep will only exacerbate your stress.",
+    "exKo": "잠을 거르는 것은 스트레스를 악화시킬 뿐이다."
+   },
+   {
+    "w": "granularity",
+    "m": "세밀함, 정교한 정도",
+    "ex": "The map shows a high granularity of detail.",
+    "exKo": "그 지도는 세밀한 정도의 상세함을 보여 준다."
+   },
+   {
+    "w": "distinguish A from B",
+    "m": "A와 B를 구별하다",
+    "ex": "It is hard to distinguish twins from each other.",
+    "exKo": "쌍둥이를 서로 구별하기는 어렵다."
+   },
+   {
+    "w": "tell A from B",
+    "m": "A와 B를 구별하다",
+    "ex": "Can you tell a frog from a toad?",
+    "exKo": "너는 개구리와 두꺼비를 구별할 수 있니?"
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 있다",
+    "ex": "She is likely to win the speech contest.",
+    "exKo": "그녀는 말하기 대회에서 우승할 것 같다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~보다는, ~가 아니라",
+    "ex": "I chose to walk rather than take the bus.",
+    "exKo": "나는 버스를 타기보다 걷기로 했다."
+   },
+   {
+    "w": "be left with ~",
+    "m": "~이 남겨지다",
+    "ex": "After the party, we were left with a mess.",
+    "exKo": "파티 후 우리에게는 엉망인 상태만 남았다."
+   },
+   {
+    "w": "articulate",
+    "m": "명확히 표현하다",
+    "ex": "It is hard to articulate how I feel.",
+    "exKo": "내 기분을 명확히 표현하기는 어렵다."
+   },
+   {
+    "w": "impulsively",
+    "m": "충동적으로",
+    "ex": "He bought the shoes impulsively.",
+    "exKo": "그는 충동적으로 그 신발을 샀다."
+   },
+   {
+    "w": "diffuse",
+    "m": "막연한, 퍼진",
+    "ex": "A diffuse light filled the room.",
+    "exKo": "퍼진 빛이 방을 채웠다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "assume",
+    "m": "가정하다"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "label",
+    "m": "이름표를 붙이다"
+   },
+   {
+    "w": "exist",
+    "m": "존재하다"
+   },
+   {
+    "w": "finished",
+    "m": "완성된"
+   },
+   {
+    "w": "form",
+    "m": "형태"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "emotion",
+    "m": "감정"
+   },
+   {
+    "w": "increasingly",
+    "m": "점점 더"
+   },
+   {
+    "w": "argue",
+    "m": "주장하다"
+   },
+   {
+    "w": "experience",
+    "m": "경험"
+   },
+   {
+    "w": "consider",
+    "m": "생각해 보다"
+   },
+   {
+    "w": "tight",
+    "m": "꽉 조이는"
+   },
+   {
+    "w": "knot",
+    "m": "매듭"
+   },
+   {
+    "w": "stomach",
+    "m": "배"
+   },
+   {
+    "w": "exam",
+    "m": "시험"
+   },
+   {
+    "w": "conclude",
+    "m": "결론짓다"
+   },
+   {
+    "w": "whereas",
+    "m": "반면에"
+   },
+   {
+    "w": "dread",
+    "m": "두려움"
+   },
+   {
+    "w": "excitement",
+    "m": "설렘"
+   },
+   {
+    "w": "realize",
+    "m": "깨닫다"
+   },
+   {
+    "w": "sensation",
+    "m": "감각"
+   },
+   {
+    "w": "signal",
+    "m": "신호, 알리다"
+   },
+   {
+    "w": "readiness",
+    "m": "준비됨"
+   },
+   {
+    "w": "danger",
+    "m": "위험"
+   },
+   {
+    "w": "calm",
+    "m": "차분한"
+   },
+   {
+    "w": "richer",
+    "m": "더 풍부한"
+   },
+   {
+    "w": "vocabulary",
+    "m": "어휘"
+   },
+   {
+    "w": "allow",
+    "m": "가능하게 하다"
+   },
+   {
+    "w": "interpret",
+    "m": "해석하다"
+   },
+   {
+    "w": "precision",
+    "m": "정확성"
+   },
+   {
+    "w": "response",
+    "m": "반응"
+   },
+   {
+    "w": "fit",
+    "m": "들어맞다"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "possess",
+    "m": "가지고 있다"
+   },
+   {
+    "w": "react",
+    "m": "반응하다"
+   },
+   {
+    "w": "distressed",
+    "m": "괴로운"
+   },
+   {
+    "w": "precise",
+    "m": "정확한"
+   },
+   {
+    "w": "narrow",
+    "m": "좁히다"
+   },
+   {
+    "w": "range",
+    "m": "범위"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "meaning",
+    "m": "의미"
+   },
+   {
+    "w": "brain",
+    "m": "뇌"
+   },
+   {
+    "w": "literature",
+    "m": "문학"
+   },
+   {
+    "w": "function",
+    "m": "기능하다"
+   },
+   {
+    "w": "training",
+    "m": "훈련"
+   },
+   {
+    "w": "novel",
+    "m": "소설"
+   },
+   {
+    "w": "nostalgia",
+    "m": "향수"
+   },
+   {
+    "w": "regret",
+    "m": "후회"
+   },
+   {
+    "w": "homesickness",
+    "m": "향수병"
+   },
+   {
+    "w": "territory",
+    "m": "영역"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "favor",
+    "m": "선호하다"
+   },
+   {
+    "w": "shortcut",
+    "m": "지름길"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "draw",
+    "m": "그리다"
+   },
+   {
+    "w": "magically",
+    "m": "마법처럼"
+   },
+   {
+    "w": "remove",
+    "m": "없애다"
+   },
+   {
+    "w": "pain",
+    "m": "고통"
+   },
+   {
+    "w": "examine",
+    "m": "살펴보다"
+   },
+   {
+    "w": "discuss",
+    "m": "논의하다"
+   },
+   {
+    "w": "eventually",
+    "m": "결국"
+   },
+   {
+    "w": "manage",
+    "m": "다스리다"
+   },
+   {
+    "w": "lack",
+    "m": "부족하다"
+   },
+   {
+    "w": "discomfort",
+    "m": "불편감"
+   },
+   {
+    "w": "expand",
+    "m": "커지다"
+   },
+   {
+    "w": "attention",
+    "m": "주의"
+   },
+   {
+    "w": "corner",
+    "m": "구석"
+   },
+   {
+    "w": "distress",
+    "m": "괴로움"
+   },
+   {
+    "w": "escape",
+    "m": "벗어나다"
+   },
+   {
+    "w": "ornamental",
+    "m": "장식적인"
+   },
+   {
+    "w": "pursuit",
+    "m": "추구"
+   },
+   {
+    "w": "practical",
+    "m": "실용적인"
+   },
+   {
+    "w": "invisible",
+    "m": "보이지 않는"
+   },
+   {
+    "w": "visible",
+    "m": "눈에 보이는"
+   },
+   {
+    "w": "handle",
+    "m": "다루다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 부사절이 주절 앞에 오는 구조",
+    "sentence": "Although most of us assume that the words we use merely label feelings, researchers ... have increasingly argued that ...",
+    "explain": "긴 Although절이 먼저 나오면 주절의 주어(researchers)가 한참 뒤에 나와요. 접속사절을 먼저 묶고 주절의 주어·동사를 찾는 연습이 필요해요.",
+    "ex": "Although many people believe that money brings joy, studies show that time matters more.",
+    "exKo": "많은 사람이 돈이 기쁨을 가져온다고 믿지만, 연구는 시간이 더 중요하다고 보여 준다."
+   },
+   {
+    "point": "분사구문 (이유·삽입)",
+    "sentence": "the other, having learned to tell dread from excitement, realizes that the sensation signals readiness",
+    "explain": "having learned는 완료 분사구문으로 '배운 터라'(이유)를 뜻해요. 주어(the other)와 동사(realizes) 사이에 삽입되어 있어요.",
+    "ex": "The coach, having watched the game twice, knew the weak points.",
+    "exKo": "그 코치는 경기를 두 번 보았기에 약점을 알았다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "What distinguishes the second student is not a calmer body but a richer vocabulary",
+    "explain": "What절이 주어이고 보어가 not A but B로 병렬돼요. 'A가 아니라 B'로 해석하며 A와 B의 형태가 같아요.",
+    "ex": "What matters is not speed but accuracy.",
+    "exKo": "중요한 것은 속도가 아니라 정확성이다."
+   },
+   {
+    "point": "가능성 표현 be less likely to V와 전치사 + 관계대명사",
+    "sentence": "people who possess it are less likely to react impulsively / the very distress from which we hoped to escape",
+    "explain": "be less likely to V는 '~할 가능성이 더 낮다'예요. from which는 '전치사 + 관계대명사'로 escape from the distress를 하나로 합친 구조예요.",
+    "ex": "This is the town in which my mother grew up.",
+    "exKo": "이곳은 우리 어머니가 자란 마을이다."
+   },
+   {
+    "point": "nor 도치 없는 병렬과 명사절 what",
+    "sentence": "it means that what we can articulate is easier to examine, discuss, and eventually manage",
+    "explain": "that절 안의 what절(what we can articulate)이 주어이며 단수 취급해 is가 와요. easier to examine ~은 to부정사의 병렬(examine, discuss, manage)이에요.",
+    "ex": "What she said was easy to understand and remember.",
+    "exKo": "그녀가 말한 것은 이해하고 기억하기 쉬웠다."
+   }
+  ],
+  "question": {
+   "type": "글의 제목",
+   "prompt": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Feelings Come First, Words Follow Later",
+    "Why Writers Are Calmer Than Athletes",
+    "Vocabulary Tests as a Cure for Exam Anxiety",
+    "Precise Words Make Feelings Easier to Handle",
+    "The Hidden Danger of Expressing Emotion"
+   ],
+   "answer": 3,
+   "explain": "글은 감정에 정확한 이름을 붙이는 능력(정서적 세밀성)이 감정을 해석·관리하기 쉽게 만든다고 주장한다(마지막 문장: 보이지 않는 삶의 부분을 다룰 만큼 보이게 함). 따라서 ④가 정답이다. ①은 첫 문장에서 반박하는 통념이고, ②는 작가와 운동선수를 비교한 글이 아니며, ③은 시험은 예시일 뿐 어휘 시험이 주제가 아니고, ⑤는 감정 표현의 위험이 아니라 이점을 말한다."
+  },
+  "writing": [
+   {
+    "ko": "중요한 것은 속도가 아니라 정확성이다.",
+    "hint": "What + 동사 + is not A but B",
+    "answer": "What matters is not speed but accuracy.",
+    "long": false
+   },
+   {
+    "ko": "그는 쌍둥이를 서로 구별하기가 어렵다고 느꼈다.",
+    "hint": "가목적어 it / tell A from B",
+    "answer": "He found it hard to tell the twins from each other.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 충동적으로 반응할 가능성이 낮다.",
+    "hint": "be less likely to V",
+    "answer": "She is less likely to react impulsively.",
+    "long": false
+   },
+   {
+    "ko": "시험을 두 번 치러 본 터라, 그 학생은 자신이 어디에서 실수하는지 정확히 알고 있었고, 그래서 더 차분하게 준비할 수 있었다.",
+    "hint": "분사구문 / 주어 + 동사 + 의문사절 / , so ~",
+    "answer": "Having taken the test twice, the student knew exactly where he made mistakes, so he could prepare more calmly.",
+    "long": true
+   },
+   {
+    "ko": "우리가 말로 표현할 수 있는 것이 우리가 벗어나고자 했던 바로 그 두려움을 줄여 줄 수 있다고 연구자들은 주장한다.",
+    "hint": "주어 + 동사 + that절(What절 주어) / 전치사 + 관계대명사",
+    "answer": "Researchers argue that what we can put into words can reduce the very fear from which we hoped to escape.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although most of us assume that the words we use merely label feelings that already exist inside us in finished form, researchers who study emotion have increasingly argued that having a name for an experience can change the experience itself.",
+    "chunks": [
+     {
+      "en": "Although most of us assume",
+      "ko": "우리 대부분은 가정하지만"
+     },
+     {
+      "en": "that the words we use",
+      "ko": "우리가 쓰는 단어가"
+     },
+     {
+      "en": "merely label feelings",
+      "ko": "단지 감정에 이름표를 붙인다고"
+     },
+     {
+      "en": "that already exist inside us in finished form,",
+      "ko": "이미 우리 안에 완성된 형태로 존재하는"
+     },
+     {
+      "en": "researchers who study emotion",
+      "ko": "감정을 연구하는 연구자들은"
+     },
+     {
+      "en": "have increasingly argued",
+      "ko": "점점 더 주장해 왔다"
+     },
+     {
+      "en": "that having a name for an experience can change the experience itself.",
+      "ko": "어떤 경험에 이름을 갖는 것이 그 경험 자체를 바꿀 수 있다고"
+     }
+    ],
+    "core": "주어 researchers / 동사 have argued / 목적어 that절(having a name ~ can change ~). 양보절: Although most of us assume (that the words ~ label feelings ~).",
+    "tip": "Although절이 길어 주절 주어(researchers)가 늦게 나와요. 먼저 Although절을 하나의 덩어리로 묶고, that the words we use ~ 안의 관계절은 괄호로 처리한 뒤 주절을 찾으세요."
+   },
+   {
+    "en": "Consider two students who feel the same tight knot in the stomach before an exam: one concludes only that she feels \"bad,\" whereas the other, having learned to tell dread from excitement, realizes that the sensation signals readiness rather than danger.",
+    "chunks": [
+     {
+      "en": "Consider two students",
+      "ko": "두 학생을 생각해 보자"
+     },
+     {
+      "en": "who feel the same tight knot in the stomach before an exam:",
+      "ko": "시험 전에 똑같이 배 속이 꽉 조이는 느낌을 겪는"
+     },
+     {
+      "en": "one concludes only that she feels \"bad,\"",
+      "ko": "한 명은 그저 자신이 '나쁘다'고 결론짓는 반면"
+     },
+     {
+      "en": "whereas the other,",
+      "ko": "다른 한 명은"
+     },
+     {
+      "en": "having learned to tell dread from excitement,",
+      "ko": "두려움과 설렘을 구별하는 법을 배운 터라"
+     },
+     {
+      "en": "realizes that the sensation signals readiness rather than danger.",
+      "ko": "그 감각이 위험이 아니라 준비를 알린다는 것을 깨닫는다"
+     }
+    ],
+    "core": "명령 Consider / 목적어 two students(who feel ~). one concludes that ~ / the other realizes that the sensation signals readiness.",
+    "tip": "콜론(:) 뒤는 설명이에요. whereas가 대조의 신호이고, 두 번째 주어 the other 뒤의 분사구문(having learned ~)은 쉼표 사이 삽입으로 보고 건너뛰면 동사 realizes가 보여요."
+   },
+   {
+    "en": "Psychologists call this ability emotional granularity, and studies suggest that people who possess it are less likely to react impulsively when distressed, ostensibly because a precise label narrows the range of possible meanings that the brain must consider.",
+    "chunks": [
+     {
+      "en": "Psychologists call this ability emotional granularity,",
+      "ko": "심리학자들은 이 능력을 정서적 세밀성이라 부르며"
+     },
+     {
+      "en": "and studies suggest",
+      "ko": "연구는 시사한다"
+     },
+     {
+      "en": "that people who possess it",
+      "ko": "그것을 가진 사람들이"
+     },
+     {
+      "en": "are less likely to react impulsively when distressed,",
+      "ko": "괴로울 때 충동적으로 반응할 가능성이 더 낮다고"
+     },
+     {
+      "en": "ostensibly because a precise label narrows",
+      "ko": "겉보기에는 정확한 이름표가 좁혀 주기 때문에"
+     },
+     {
+      "en": "the range of possible meanings",
+      "ko": "가능한 의미의 범위를"
+     },
+     {
+      "en": "that the brain must consider.",
+      "ko": "뇌가 고려해야 하는"
+     }
+    ],
+    "core": "주어 Psychologists / 동사 call / 목적어·보어 this ability, emotional granularity. 주어 studies / 동사 suggest / 목적어 that절(people ~ are less likely to ~).",
+    "tip": "and 앞뒤 두 절을 먼저 나누세요. suggest 뒤 that절에서 people who possess it이 주어, are less likely to ~가 서술부이고 because절은 이유를 덧붙이는 부분이에요."
+   },
+   {
+    "en": "Literature, in this sense, functions as a training ground, for a novel that distinguishes among nostalgia, regret, and homesickness offers readers a map of inner territory that ordinary conversation, which tends to favor mundane shortcuts, rarely draws.",
+    "chunks": [
+     {
+      "en": "Literature, in this sense, functions as a training ground,",
+      "ko": "이런 의미에서 문학은 훈련장으로 기능한다"
+     },
+     {
+      "en": "for a novel",
+      "ko": "왜냐하면 소설은"
+     },
+     {
+      "en": "that distinguishes among nostalgia, regret, and homesickness",
+      "ko": "향수, 후회, 향수병을 구별하는"
+     },
+     {
+      "en": "offers readers a map of inner territory",
+      "ko": "독자에게 내면 영역의 지도를 제공하기 때문이다"
+     },
+     {
+      "en": "that ordinary conversation,",
+      "ko": "평범한 일상 대화가"
+     },
+     {
+      "en": "which tends to favor mundane shortcuts,",
+      "ko": "흔한 지름길을 선호하는 경향이 있는"
+     },
+     {
+      "en": "rarely draws.",
+      "ko": "좀처럼 그리지 않는"
+     }
+    ],
+    "core": "주어 Literature / 동사 functions as / 보어 a training ground. for절: 주어 a novel(that distinguishes ~) / 동사 offers / 목적어 readers, a map.",
+    "tip": "for는 접속사(왜냐하면)로 쓰였어요. a novel과 offers 사이의 that절을 괄호로 묶고, 끝의 that ordinary conversation ~ rarely draws는 a map을 꾸미는 관계절이며 목적어(map)가 선행사예요."
+   },
+   {
+    "en": "Whenever we lack the words, we are left with a diffuse discomfort that tends to expand until it fills every corner of our attention, exacerbating the very distress from which we hoped to escape.",
+    "chunks": [
+     {
+      "en": "Whenever we lack the words,",
+      "ko": "우리가 말이 부족할 때마다"
+     },
+     {
+      "en": "we are left with a diffuse discomfort",
+      "ko": "우리에게는 막연한 불편감이 남는다"
+     },
+     {
+      "en": "that tends to expand",
+      "ko": "그것은 커지는 경향이 있고"
+     },
+     {
+      "en": "until it fills every corner of our attention,",
+      "ko": "우리 주의력의 구석구석을 채울 때까지"
+     },
+     {
+      "en": "exacerbating the very distress",
+      "ko": "바로 그 괴로움을 악화시킨다"
+     },
+     {
+      "en": "from which we hoped to escape.",
+      "ko": "우리가 벗어나고자 했던"
+     }
+    ],
+    "core": "주어 we / 동사 are left with / 목적어 a diffuse discomfort(that tends to expand ~). 분사구문 exacerbating ~.",
+    "tip": "Whenever절 뒤 주절을 잡고, exacerbating은 앞 절의 결과를 나타내는 분사구문이에요. from which는 '전치사 + 관계대명사'로, escape from the distress를 뜻해요."
+   }
+  ],
+  "level": "고3",
+  "category": "언어·문학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-29"
  }
 ];
