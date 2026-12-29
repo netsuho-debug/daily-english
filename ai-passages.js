@@ -34256,5 +34256,1498 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-29"
+ },
+ {
+  "title": "The White Lie Question",
+  "passage": [
+   "Is it ever right to tell a lie?",
+   "Most of us would say yes when a lie seems harmless, such as praising a friend's ordinary haircut.",
+   "Yet the philosopher Immanuel Kant argued that lying ①[[is]] always wrong, even if the lie is trivial.",
+   "In his view, a moral rule must be something ②[[that]] everyone could follow at all times.",
+   "If everyone ③[[lied]] whenever it was convenient, words would lose their meaning, and no one would believe anyone.",
+   "Other thinkers disagree and focus on the results of an action instead.",
+   "They ask whether a lie causes more good than harm, so a kind lie ④[[telling]] to comfort a grieving person may be acceptable.",
+   "However, this view also has a weakness.",
+   "People who hear that we sometimes lie for good reasons may begin to doubt everything we say, and trust, once ⑤[[damaged]], is hard to rebuild.",
+   "This suggests that even a small lie can undermine the relationships that make honest communication possible.",
+   "Perhaps the wisest approach is to ask not only what a lie achieves but also what kind of person we become by telling it."
+  ],
+  "translation": [
+   "거짓말을 하는 것이 옳은 경우가 과연 있을까?",
+   "우리 대부분은 거짓말이 해롭지 않아 보일 때, 예를 들어 친구의 평범한 머리 모양을 칭찬할 때는 그렇다고 말할 것이다.",
+   "그러나 철학자 임마누엘 칸트는 거짓말이 사소하더라도 언제나 잘못이라고 주장했다.",
+   "그의 관점에서 도덕 규칙은 모든 사람이 언제 어디서나 따를 수 있는 것이어야 한다.",
+   "모든 사람이 편리할 때마다 거짓말을 한다면 말은 의미를 잃고 아무도 누구를 믿지 않을 것이다.",
+   "다른 사상가들은 이에 동의하지 않고 대신 행동의 결과에 초점을 맞춘다.",
+   "그들은 거짓말이 해로움보다 더 많은 이로움을 낳는지 묻기 때문에, 슬퍼하는 사람을 위로하기 위해 하는 친절한 거짓말은 받아들여질 수 있다.",
+   "그러나 이 관점에도 약점이 있다.",
+   "우리가 때때로 좋은 이유로 거짓말을 한다는 말을 들은 사람들은 우리가 하는 모든 말을 의심하기 시작할 수 있고, 신뢰는 한번 손상되면 다시 쌓기 어렵다.",
+   "이는 작은 거짓말조차도 정직한 의사소통을 가능하게 하는 관계를 약화시킬 수 있음을 시사한다.",
+   "어쩌면 가장 현명한 접근법은 거짓말이 무엇을 이루는지뿐 아니라 그것을 함으로써 우리가 어떤 사람이 되는지도 묻는 것일 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "trivial",
+    "m": "사소한",
+    "adv": true,
+    "form": "trivial",
+    "ex": "Don't worry about such a trivial mistake.",
+    "exKo": "그렇게 사소한 실수는 걱정하지 마."
+   },
+   {
+    "w": "undermine",
+    "m": "약화시키다",
+    "adv": true,
+    "form": "undermine",
+    "ex": "Missing sleep can undermine your health.",
+    "exKo": "잠을 못 자면 건강이 약해질 수 있다."
+   },
+   {
+    "w": "grieving",
+    "m": "슬퍼하는",
+    "adv": true,
+    "form": "grieving",
+    "ex": "She sat beside her grieving grandmother.",
+    "exKo": "그녀는 슬퍼하는 할머니 곁에 앉았다."
+   },
+   {
+    "w": "argue",
+    "m": "주장하다",
+    "ex": "He argued that homework should be shorter.",
+    "exKo": "그는 숙제가 더 짧아야 한다고 주장했다."
+   },
+   {
+    "w": "moral",
+    "m": "도덕적인",
+    "ex": "Helping others is a moral duty.",
+    "exKo": "남을 돕는 것은 도덕적 의무이다."
+   },
+   {
+    "w": "convenient",
+    "m": "편리한",
+    "ex": "The bus stop is convenient for students.",
+    "exKo": "그 버스 정류장은 학생들에게 편리하다."
+   },
+   {
+    "w": "focus on ~",
+    "m": "~에 초점을 맞추다",
+    "ex": "Let's focus on the next question.",
+    "exKo": "다음 문제에 집중하자."
+   },
+   {
+    "w": "begin to V",
+    "m": "~하기 시작하다",
+    "ex": "It began to rain after lunch.",
+    "exKo": "점심 후에 비가 오기 시작했다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "She is not only smart but also kind.",
+    "exKo": "그녀는 똑똑할 뿐만 아니라 친절하다."
+   },
+   {
+    "w": "cause A",
+    "m": "A를 초래하다",
+    "ex": "Too much sugar can cause health problems.",
+    "exKo": "설탕을 너무 많이 먹으면 건강 문제를 일으킬 수 있다."
+   },
+   {
+    "w": "comfort",
+    "m": "위로하다",
+    "ex": "A warm hug can comfort a sad child.",
+    "exKo": "따뜻한 포옹은 슬픈 아이를 위로할 수 있다."
+   },
+   {
+    "w": "acceptable",
+    "m": "받아들일 수 있는",
+    "ex": "Loud talking is not acceptable in the library.",
+    "exKo": "도서관에서 큰 소리로 말하는 것은 용납되지 않는다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "harmless",
+    "m": "해롭지 않은"
+   },
+   {
+    "w": "praise",
+    "m": "칭찬하다"
+   },
+   {
+    "w": "ordinary",
+    "m": "평범한"
+   },
+   {
+    "w": "haircut",
+    "m": "머리 모양"
+   },
+   {
+    "w": "rule",
+    "m": "규칙"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "whenever",
+    "m": "~할 때마다"
+   },
+   {
+    "w": "meaning",
+    "m": "의미"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "thinker",
+    "m": "사상가"
+   },
+   {
+    "w": "disagree",
+    "m": "동의하지 않다"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "action",
+    "m": "행동"
+   },
+   {
+    "w": "instead",
+    "m": "대신에"
+   },
+   {
+    "w": "good",
+    "m": "이로움"
+   },
+   {
+    "w": "harm",
+    "m": "해로움"
+   },
+   {
+    "w": "kind",
+    "m": "친절한"
+   },
+   {
+    "w": "weakness",
+    "m": "약점"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "doubt",
+    "m": "의심하다"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰"
+   },
+   {
+    "w": "damage",
+    "m": "손상시키다"
+   },
+   {
+    "w": "rebuild",
+    "m": "다시 쌓다"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "relationship",
+    "m": "관계"
+   },
+   {
+    "w": "honest",
+    "m": "정직한"
+   },
+   {
+    "w": "communication",
+    "m": "의사소통"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "perhaps",
+    "m": "어쩌면"
+   },
+   {
+    "w": "wise",
+    "m": "현명한"
+   },
+   {
+    "w": "approach",
+    "m": "접근법"
+   },
+   {
+    "w": "achieve",
+    "m": "이루다"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "lie",
+    "m": "거짓말"
+   },
+   {
+    "w": "wrong",
+    "m": "잘못된"
+   },
+   {
+    "w": "view",
+    "m": "관점"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "that 명사절 (목적어)",
+    "sentence": "Kant argued that lying ①[[is]] always wrong",
+    "explain": "argue 뒤의 that절은 목적어 역할을 하는 명사절이다. that절 안의 주어는 동명사 lying이므로 단수 동사 is를 쓴다.",
+    "ex": "She said that sleeping early helps her focus.",
+    "exKo": "그녀는 일찍 자는 것이 집중에 도움이 된다고 말했다."
+   },
+   {
+    "point": "주격 관계대명사 that",
+    "sentence": "a moral rule must be something ②[[that]] everyone could follow",
+    "explain": "something을 수식하는 관계절에서 that은 follow의 목적어 역할을 하는 관계대명사이다. 뒤에 완전한 절이 아니라 목적어가 빠진 절이 온다.",
+    "ex": "This is the song that my brother likes.",
+    "exKo": "이것은 내 남동생이 좋아하는 노래이다."
+   },
+   {
+    "point": "가정법 과거",
+    "sentence": "If everyone ③[[lied]] whenever it was convenient, words would lose their meaning",
+    "explain": "If + 과거 동사, 주어 + would + 동사원형은 현재 사실과 반대되는 상황을 가정하는 가정법 과거이다.",
+    "ex": "If I had more time, I would read more.",
+    "exKo": "시간이 더 있다면 책을 더 읽을 텐데."
+   },
+   {
+    "point": "과거분사의 후치 수식",
+    "sentence": "a kind lie ④[[telling]] to comfort a grieving person",
+    "explain": "거짓말은 '말해지는' 대상이므로 수동 의미의 과거분사 told가 lie를 뒤에서 수식해야 한다. telling은 틀린 표현이다.",
+    "ex": "The letter written by Mina made him smile.",
+    "exKo": "미나가 쓴 편지는 그를 미소 짓게 했다."
+   },
+   {
+    "point": "분사구문형 삽입 (once p.p.)",
+    "sentence": "trust, once ⑤[[damaged]], is hard to rebuild",
+    "explain": "once damaged는 once it is damaged에서 '주어 + be'가 생략된 형태로, 한번 손상되면이라는 뜻이다.",
+    "ex": "Habits, once formed, are hard to change.",
+    "exKo": "습관은 한번 형성되면 바꾸기 어렵다."
+   }
+  ],
+  "question": {
+   "type": "어법",
+   "prompt": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "④ 거짓말은 '말해지는' 대상이므로 수동의 과거분사 told가 lie를 뒤에서 수식해야 한다(telling → told). ① argued의 that절에서 주어 lying은 동명사로 단수이므로 is가 맞다. ② something을 선행사로 하고 follow의 목적어가 빠진 관계절을 이끄는 that이 맞다. ③ 가정법 과거 If + 과거형 lied가 would lose와 호응한다. ⑤ once damaged는 once it is damaged의 축약으로 수동 의미가 맞다."
+  },
+  "writing": [
+   {
+    "ko": "그는 정직이 가장 중요하다고 주장했다.",
+    "hint": "argue that + 주어 + 동사",
+    "answer": "He argued that honesty is the most important.",
+    "long": false
+   },
+   {
+    "ko": "이것은 내가 어제 읽은 책이다.",
+    "hint": "선행사 + that + 주어 + 동사 (목적격 관계대명사)",
+    "answer": "This is the book that I read yesterday.",
+    "long": false
+   },
+   {
+    "ko": "내가 더 키가 크다면 농구 선수가 될 텐데.",
+    "hint": "If + 과거, 주어 + would + 동사원형",
+    "answer": "If I were taller, I would become a basketball player.",
+    "long": false
+   },
+   {
+    "ko": "학생들은 한번 규칙을 이해하면 그것을 따르기 훨씬 쉽다고 생각한다.",
+    "hint": "주어 + 동사 + that + 주어 + be + easy / once p.p.",
+    "answer": "Students find that rules, once understood, are much easier to follow.",
+    "long": true
+   },
+   {
+    "ko": "만약 모두가 쓰레기를 아무 데나 버린다면, 우리가 사랑하는 공원은 곧 사람들이 오지 않는 곳이 될 것이다.",
+    "hint": "If + 과거 , 주어 + would + 동사원형 / 관계절(that)",
+    "answer": "If everyone threw trash anywhere, the park that we love would soon become a place people avoid.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "People who hear that we sometimes lie for good reasons may begin to doubt everything we say, and trust, once ⑤[[damaged]], is hard to rebuild.",
+    "chunks": [
+     {
+      "en": "People who hear",
+      "ko": "듣는 사람들은"
+     },
+     {
+      "en": "that we sometimes lie for good reasons",
+      "ko": "우리가 때때로 좋은 이유로 거짓말을 한다는 것을"
+     },
+     {
+      "en": "may begin to doubt everything",
+      "ko": "모든 것을 의심하기 시작할 수 있고"
+     },
+     {
+      "en": "we say,",
+      "ko": "우리가 말하는"
+     },
+     {
+      "en": "and trust, once ⑤[[damaged]],",
+      "ko": "신뢰는 한번 손상되면"
+     },
+     {
+      "en": "is hard to rebuild.",
+      "ko": "다시 쌓기 어렵다."
+     }
+    ],
+    "core": "주어 People(who hear ~) / 동사 may begin to doubt / 목적어 everything(we say). 주어 trust / 동사 is / 보어 hard to rebuild",
+    "tip": "who hear that ~ 는 People을 꾸미는 관계절이고, everything we say에는 목적격 관계대명사가 생략되어 있다. and 뒤에서 새 절이 시작됨을 파악하자."
+   },
+   {
+    "en": "They ask whether a lie causes more good than harm, so a kind lie ④[[telling]] to comfort a grieving person may be acceptable.",
+    "chunks": [
+     {
+      "en": "They ask",
+      "ko": "그들은 묻는다"
+     },
+     {
+      "en": "whether a lie causes more good than harm,",
+      "ko": "거짓말이 해로움보다 이로움을 더 낳는지"
+     },
+     {
+      "en": "so a kind lie ④[[telling]]",
+      "ko": "그래서 친절한 거짓말은"
+     },
+     {
+      "en": "to comfort a grieving person",
+      "ko": "슬퍼하는 사람을 위로하기 위해 말해진"
+     },
+     {
+      "en": "may be acceptable.",
+      "ko": "받아들여질 수 있다."
+     }
+    ],
+    "core": "주어 They / 동사 ask / 목적어 whether절. 주어 a kind lie / 동사 may be / 보어 acceptable",
+    "tip": "whether절은 ask의 목적어이고, so부터는 결과를 나타내는 새 절이다. 분사구(told to comfort ~)는 lie를 뒤에서 꾸민다."
+   }
+  ],
+  "level": "고1",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-30"
+ },
+ {
+  "title": "Laws People Choose to Follow",
+  "passage": [
+   "Although it is tempting to believe that people obey laws mainly because they fear being punished, research on everyday behavior suggests that the sense of fairness surrounding a rule matters far more than the penalty attached to it.",
+   "Citizens who feel that a law was made through an open and respectful process, even when they personally disagree with its content, are much more likely to follow it voluntarily.",
+   "What makes a rule effective, therefore, is not the strength of the punishment but the degree to which ordinary people regard the authority behind it as legitimate.",
+   "A town council that closes a busy street to cars without consulting the shop owners, whose livelihoods depend on easy access, may face quiet resistance, forcing officials to spend more energy on enforcement than on solving the original problem.",
+   "If the same council invites residents to share their concerns and explains why the change is necessary, however, people tend to find it easier to accept inconvenience for the sake of a goal they understand.",
+   "This does not mean that punishment is useless; it means that a law imposed without legitimacy is likely to erode the very trust on which its enforcement ultimately depends.",
+   "Lawmakers should therefore treat explanation and participation not as optional courtesies but as essential tools, because a rule that people respect will protect a community far more reliably than one that they merely fear."
+  ],
+  "translation": [
+   "사람들이 주로 처벌받는 것을 두려워하기 때문에 법을 지킨다고 믿고 싶어지지만, 일상 행동에 대한 연구는 규칙을 둘러싼 공정하다는 느낌이 그것에 붙은 처벌보다 훨씬 더 중요하다는 것을 시사한다.",
+   "법이 열려 있고 존중하는 과정을 거쳐 만들어졌다고 느끼는 시민들은, 개인적으로 그 내용에 동의하지 않더라도, 그 법을 자발적으로 따를 가능성이 훨씬 더 높다.",
+   "따라서 규칙을 효과적으로 만드는 것은 처벌의 강도가 아니라 일반 사람들이 그 배후의 권위를 정당하다고 여기는 정도이다.",
+   "생계가 쉬운 접근에 달려 있는 상점 주인들과 상의하지 않고 번잡한 거리의 차량 통행을 막는 시의회는 조용한 저항에 직면할 수 있으며, 그 결과 공무원들은 원래의 문제를 해결하는 것보다 단속에 더 많은 에너지를 쓰게 된다.",
+   "그러나 같은 시의회가 주민들을 초청해 우려를 나누게 하고 변화가 왜 필요한지 설명한다면, 사람들은 자신이 이해하는 목표를 위해 불편을 받아들이는 것이 더 쉽다고 느끼는 경향이 있다.",
+   "이것은 처벌이 쓸모없다는 뜻이 아니라, 정당성 없이 부과된 법이 그 집행이 궁극적으로 의존하는 바로 그 신뢰를 약화시키기 쉽다는 뜻이다.",
+   "따라서 입법자들은 설명과 참여를 선택적인 예의가 아니라 필수적인 도구로 다루어야 하는데, 사람들이 존중하는 규칙이 단지 두려워하는 규칙보다 공동체를 훨씬 더 확실하게 보호하기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "legitimate",
+    "m": "정당한",
+    "adv": true,
+    "form": "legitimate",
+    "ex": "Everyone wanted a legitimate way to settle the dispute.",
+    "exKo": "모두가 분쟁을 해결할 정당한 방법을 원했다."
+   },
+   {
+    "w": "erode",
+    "m": "약화시키다, 침식하다",
+    "adv": true,
+    "form": "erode",
+    "ex": "Constant lies can erode a friendship.",
+    "exKo": "계속되는 거짓말은 우정을 약화시킬 수 있다."
+   },
+   {
+    "w": "voluntarily",
+    "m": "자발적으로",
+    "adv": true,
+    "form": "voluntarily",
+    "ex": "He voluntarily cleaned the classroom after school.",
+    "exKo": "그는 방과 후에 자발적으로 교실을 청소했다."
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 높다",
+    "ex": "She is likely to win the speech contest.",
+    "exKo": "그녀는 말하기 대회에서 우승할 가능성이 높다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Our picnic depends on the weather.",
+    "exKo": "우리의 소풍은 날씨에 달려 있다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "Teenagers tend to stay up late.",
+    "exKo": "십대들은 늦게까지 깨어 있는 경향이 있다."
+   },
+   {
+    "w": "for the sake of ~",
+    "m": "~을 위해",
+    "ex": "He moved for the sake of his family.",
+    "exKo": "그는 가족을 위해 이사했다."
+   },
+   {
+    "w": "spend A on ~",
+    "m": "A를 ~에 쓰다",
+    "ex": "I spend less money on snacks now.",
+    "exKo": "나는 이제 간식에 돈을 덜 쓴다."
+   },
+   {
+    "w": "regard A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Many people regard sleep as a waste of time.",
+    "exKo": "많은 사람들이 수면을 시간 낭비로 여긴다."
+   },
+   {
+    "w": "disagree with ~",
+    "m": "~에 동의하지 않다",
+    "ex": "I disagree with his opinion about homework.",
+    "exKo": "나는 숙제에 대한 그의 의견에 동의하지 않는다."
+   },
+   {
+    "w": "enforcement",
+    "m": "집행, 단속",
+    "ex": "Strict enforcement keeps the school zone safe.",
+    "exKo": "엄격한 단속이 스쿨존을 안전하게 지킨다."
+   },
+   {
+    "w": "resistance",
+    "m": "저항",
+    "ex": "The new rule met strong resistance from students.",
+    "exKo": "새 규칙은 학생들의 강한 저항에 부딪혔다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "tempting",
+    "m": "솔깃한"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "obey",
+    "m": "따르다"
+   },
+   {
+    "w": "mainly",
+    "m": "주로"
+   },
+   {
+    "w": "fear",
+    "m": "두려워하다"
+   },
+   {
+    "w": "punish",
+    "m": "처벌하다"
+   },
+   {
+    "w": "research",
+    "m": "연구"
+   },
+   {
+    "w": "everyday",
+    "m": "일상의"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "sense",
+    "m": "느낌"
+   },
+   {
+    "w": "fairness",
+    "m": "공정함"
+   },
+   {
+    "w": "surround",
+    "m": "둘러싸다"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "penalty",
+    "m": "처벌"
+   },
+   {
+    "w": "attach",
+    "m": "붙이다"
+   },
+   {
+    "w": "citizen",
+    "m": "시민"
+   },
+   {
+    "w": "feel",
+    "m": "느끼다"
+   },
+   {
+    "w": "process",
+    "m": "과정"
+   },
+   {
+    "w": "respectful",
+    "m": "존중하는"
+   },
+   {
+    "w": "personally",
+    "m": "개인적으로"
+   },
+   {
+    "w": "disagree",
+    "m": "동의하지 않다"
+   },
+   {
+    "w": "content",
+    "m": "내용"
+   },
+   {
+    "w": "likely",
+    "m": "~할 가능성이 있는"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "effective",
+    "m": "효과적인"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "strength",
+    "m": "강도"
+   },
+   {
+    "w": "degree",
+    "m": "정도"
+   },
+   {
+    "w": "ordinary",
+    "m": "일반적인"
+   },
+   {
+    "w": "regard",
+    "m": "여기다"
+   },
+   {
+    "w": "authority",
+    "m": "권위"
+   },
+   {
+    "w": "council",
+    "m": "의회"
+   },
+   {
+    "w": "close",
+    "m": "막다"
+   },
+   {
+    "w": "busy",
+    "m": "번잡한"
+   },
+   {
+    "w": "consult",
+    "m": "상의하다"
+   },
+   {
+    "w": "owner",
+    "m": "주인"
+   },
+   {
+    "w": "livelihood",
+    "m": "생계"
+   },
+   {
+    "w": "depend",
+    "m": "의존하다"
+   },
+   {
+    "w": "access",
+    "m": "접근"
+   },
+   {
+    "w": "face",
+    "m": "직면하다"
+   },
+   {
+    "w": "quiet",
+    "m": "조용한"
+   },
+   {
+    "w": "resistance",
+    "m": "저항"
+   },
+   {
+    "w": "force",
+    "m": "강요하다"
+   },
+   {
+    "w": "official",
+    "m": "공무원"
+   },
+   {
+    "w": "energy",
+    "m": "에너지"
+   },
+   {
+    "w": "enforcement",
+    "m": "단속"
+   },
+   {
+    "w": "solve",
+    "m": "해결하다"
+   },
+   {
+    "w": "original",
+    "m": "원래의"
+   },
+   {
+    "w": "invite",
+    "m": "초청하다"
+   },
+   {
+    "w": "resident",
+    "m": "주민"
+   },
+   {
+    "w": "share",
+    "m": "나누다"
+   },
+   {
+    "w": "concern",
+    "m": "우려"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "necessary",
+    "m": "필요한"
+   },
+   {
+    "w": "inconvenience",
+    "m": "불편"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "useless",
+    "m": "쓸모없는"
+   },
+   {
+    "w": "law",
+    "m": "법"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰"
+   },
+   {
+    "w": "ultimately",
+    "m": "궁극적으로"
+   },
+   {
+    "w": "lawmaker",
+    "m": "입법자"
+   },
+   {
+    "w": "explanation",
+    "m": "설명"
+   },
+   {
+    "w": "participation",
+    "m": "참여"
+   },
+   {
+    "w": "optional",
+    "m": "선택적인"
+   },
+   {
+    "w": "courtesy",
+    "m": "예의"
+   },
+   {
+    "w": "essential",
+    "m": "필수적인"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "respect",
+    "m": "존중하다"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "reliably",
+    "m": "확실하게"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "impose",
+    "m": "부과하다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "가주어 it ~ that절",
+    "sentence": "Although it is tempting to believe that people obey laws mainly because they fear being punished",
+    "explain": "it은 가주어, to believe ~가 진주어이고 believe의 목적어인 that절이 이어진다. because절 안의 fear being punished는 동명사 수동형이다.",
+    "ex": "It is easy to forget that others are watching.",
+    "exKo": "다른 사람들이 보고 있다는 것을 잊기 쉽다."
+   },
+   {
+    "point": "주어와 동사 사이의 관계절·삽입",
+    "sentence": "Citizens who feel that a law was made through an open and respectful process, even when they personally disagree with its content, are much more likely to follow it voluntarily.",
+    "explain": "주어 Citizens 뒤에 who 관계절이 길게 이어지고 even when절이 삽입되어, 실제 동사 are는 한참 뒤에 나온다. 주어-동사를 먼저 찾아야 한다.",
+    "ex": "Students who read daily, even when they are busy, improve fast.",
+    "exKo": "바쁠 때에도 매일 읽는 학생들은 빠르게 향상된다."
+   },
+   {
+    "point": "What절 주어 + not A but B",
+    "sentence": "What makes a rule effective, therefore, is not the strength of the punishment but the degree to which ordinary people regard the authority behind it as legitimate.",
+    "explain": "What절 전체가 주어이고 단수 취급하여 is가 온다. not A but B는 'A가 아니라 B'이며, the degree to which는 전치사+관계대명사 구조이다.",
+    "ex": "What matters is not speed but accuracy.",
+    "exKo": "중요한 것은 속도가 아니라 정확성이다."
+   },
+   {
+    "point": "계속적 용법 관계절과 분사구문",
+    "sentence": "the shop owners, whose livelihoods depend on easy access, may face quiet resistance, forcing officials to spend more energy on enforcement",
+    "explain": "whose는 소유격 관계대명사로 shop owners를 보충 설명한다. forcing ~은 결과를 나타내는 분사구문으로 '그 결과 ~하게 한다'로 해석한다.",
+    "ex": "The rain kept falling, forcing us to stay home.",
+    "exKo": "비가 계속 내려서 우리는 집에 머물 수밖에 없었다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "the very trust on which its enforcement ultimately depends",
+    "explain": "depend on의 on이 관계대명사 which 앞으로 이동한 형태로, 뒤에는 완전한 절이 온다. 'its enforcement depends on the trust'로 되돌려 해석한다.",
+    "ex": "This is the team on which she plays.",
+    "exKo": "이것은 그녀가 속해 뛰는 팀이다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "법의 효과를 높이려면 처벌의 강도를 더 높여야 한다.",
+    "법을 만들 때는 지역 상점 주인들의 의견을 가장 우선해야 한다.",
+    "법이 실효성을 가지려면 공정한 과정과 설명, 참여를 통해 정당성을 확보해야 한다.",
+    "사람들은 자신이 동의하는 법만 따르므로 반대 의견은 무시해도 된다.",
+    "도시의 혼잡 문제는 차량 통행을 제한하는 것으로 해결해야 한다."
+   ],
+   "answer": 2,
+   "explain": "마지막 문장에서 입법자들은 설명과 참여를 필수적인 도구로 다루어야 한다고 했고, 글 전체가 규칙의 효과는 처벌이 아니라 정당성에 달려 있다고 말한다. ①은 첫 문장과 반대이다. ②는 예시의 일부일 뿐 주장이 아니다. ④는 글의 내용과 반대로, 동의하지 않아도 공정한 과정이면 따른다고 했다. ⑤는 예시 속 상황을 일반화한 것이다."
+  },
+  "writing": [
+   {
+    "ko": "그 결과는 우리의 노력에 달려 있다.",
+    "hint": "depend on ~",
+    "answer": "The result depends on our effort.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 이기는 것이 아니라 배우는 것이다.",
+    "hint": "What절 주어 + not A but B",
+    "answer": "What matters is not winning but learning.",
+    "long": false
+   },
+   {
+    "ko": "그는 그 일이 어려울 수 있다는 것을 알기 쉽다고 생각했다.",
+    "hint": "it is easy to V (가주어)",
+    "answer": "It is easy to understand that the task can be difficult.",
+    "long": false
+   },
+   {
+    "ko": "친구들과 상의하지 않고 계획을 바꾼 학생은 불만에 직면할 수 있고, 그 결과 모두가 시간을 낭비하게 된다.",
+    "hint": "주어 + 관계절 / 동사 / , forcing ~ (분사구문)",
+    "answer": "A student who changes the plan without consulting friends may face complaints, causing everyone to waste time.",
+    "long": true
+   },
+   {
+    "ko": "내가 의존하는 사람들은 내가 어려울 때 항상 도와준 가족이다.",
+    "hint": "주어 + 관계절(on whom) / 동사 / 보어 + 관계절",
+    "answer": "The people on whom I depend are my family, who always helped me when things were hard.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although it is tempting to believe that people obey laws mainly because they fear being punished, research on everyday behavior suggests that the sense of fairness surrounding a rule matters far more than the penalty attached to it.",
+    "chunks": [
+     {
+      "en": "Although it is tempting",
+      "ko": "~하기 쉽지만 (솔깃하지만)"
+     },
+     {
+      "en": "to believe that people obey laws",
+      "ko": "사람들이 법을 따른다고 믿는 것은"
+     },
+     {
+      "en": "mainly because they fear being punished,",
+      "ko": "주로 처벌받는 것을 두려워해서라고"
+     },
+     {
+      "en": "research on everyday behavior suggests",
+      "ko": "일상 행동에 대한 연구는 시사한다"
+     },
+     {
+      "en": "that the sense of fairness surrounding a rule",
+      "ko": "규칙을 둘러싼 공정하다는 느낌이"
+     },
+     {
+      "en": "matters far more than the penalty attached to it.",
+      "ko": "그것에 붙은 처벌보다 훨씬 더 중요하다는 것을"
+     }
+    ],
+    "core": "(양보절) it(가주어) is tempting to believe ~ / 주어 research / 동사 suggests / 목적어 that절(주어 the sense / 동사 matters)",
+    "tip": "Although절을 먼저 묶고, 쉼표 뒤 주절 research suggests를 찾는다. suggests 뒤 that절의 주어 the sense는 surrounding ~이 꾸민다."
+   },
+   {
+    "en": "Citizens who feel that a law was made through an open and respectful process, even when they personally disagree with its content, are much more likely to follow it voluntarily.",
+    "chunks": [
+     {
+      "en": "Citizens who feel",
+      "ko": "시민들은 느끼는"
+     },
+     {
+      "en": "that a law was made through an open and respectful process,",
+      "ko": "법이 열려 있고 존중하는 과정을 통해 만들어졌다고"
+     },
+     {
+      "en": "even when they personally disagree with its content,",
+      "ko": "비록 개인적으로 그 내용에 동의하지 않더라도"
+     },
+     {
+      "en": "are much more likely",
+      "ko": "훨씬 더 ~할 가능성이 높다"
+     },
+     {
+      "en": "to follow it voluntarily.",
+      "ko": "그것을 자발적으로 따를"
+     }
+    ],
+    "core": "주어 Citizens(who feel ~) / 동사 are / 보어 much more likely to follow it voluntarily",
+    "tip": "who feel ~ 과 even when절(삽입)을 괄호로 묶으면 주어 Citizens와 동사 are가 바로 연결된다."
+   },
+   {
+    "en": "A town council that closes a busy street to cars without consulting the shop owners, whose livelihoods depend on easy access, may face quiet resistance, forcing officials to spend more energy on enforcement than on solving the original problem.",
+    "chunks": [
+     {
+      "en": "A town council",
+      "ko": "시의회는"
+     },
+     {
+      "en": "that closes a busy street to cars",
+      "ko": "번잡한 거리의 차량 통행을 막는"
+     },
+     {
+      "en": "without consulting the shop owners,",
+      "ko": "상점 주인들과 상의하지 않고"
+     },
+     {
+      "en": "whose livelihoods depend on easy access,",
+      "ko": "그들의 생계는 쉬운 접근에 달려 있는데"
+     },
+     {
+      "en": "may face quiet resistance,",
+      "ko": "조용한 저항에 직면할 수 있고"
+     },
+     {
+      "en": "forcing officials to spend more energy on enforcement",
+      "ko": "공무원들이 단속에 더 많은 에너지를 쓰게 만든다"
+     },
+     {
+      "en": "than on solving the original problem.",
+      "ko": "원래의 문제를 해결하는 것보다"
+     }
+    ],
+    "core": "주어 A town council(that closes ~) / 동사 may face / 목적어 quiet resistance / (분사구문) forcing officials to spend ~",
+    "tip": "that closes ~는 주어를, whose ~는 shop owners를 꾸민다. 쉼표 뒤 forcing은 결과를 나타내는 분사구문이다."
+   },
+   {
+    "en": "This does not mean that punishment is useless; it means that a law imposed without legitimacy is likely to erode the very trust on which its enforcement ultimately depends.",
+    "chunks": [
+     {
+      "en": "This does not mean",
+      "ko": "이것은 의미하지 않는다"
+     },
+     {
+      "en": "that punishment is useless;",
+      "ko": "처벌이 쓸모없다는 것을"
+     },
+     {
+      "en": "it means that a law imposed without legitimacy",
+      "ko": "그것은 정당성 없이 부과된 법이"
+     },
+     {
+      "en": "is likely to erode the very trust",
+      "ko": "바로 그 신뢰를 약화시키기 쉽다는 것을 의미한다"
+     },
+     {
+      "en": "on which its enforcement ultimately depends.",
+      "ko": "그것의 집행이 궁극적으로 의존하는"
+     }
+    ],
+    "core": "This / does not mean / that절. it / means / that절(주어 a law imposed ~ / 동사 is likely to erode / 목적어 the very trust)",
+    "tip": "세미콜론을 기준으로 둘로 나눈다. imposed는 law를 뒤에서 꾸미는 과거분사이고, on which는 trust를 설명하는 관계절이다."
+   }
+  ],
+  "level": "고2",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-30"
+ },
+ {
+  "title": "When the Body Knows Best",
+  "passage": [
+   "Every sports fan has seen a skilled athlete fail at the worst possible moment.",
+   "A golfer misses a short putt that she has made thousands of times in practice.",
+   "Such failures are often called \"choking,\" and they are far from rare.",
+   "Psychologists explain that the cause lies not in a lack of talent but in the way attention is directed.",
+   "Through years of training, a skill like putting becomes automatic, so the body can perform it without conscious control.",
+   "Under pressure, however, athletes tend to monitor each movement and ask themselves how their wrists or elbows should move.",
+   "This effort to control a mundane, well-learned action actually disrupts the smooth pattern that practice has built.",
+   "Anxiety can exacerbate the problem, because a worried mind pays even closer attention to every small detail.",
+   "Fortunately, researchers have found several ways to protect performance.",
+   "One approach is to practice under pressure, with noisy crowds or small bets on the result, so that stress feels familiar rather than strange.",
+   "Another is to focus on a simple outside target, such as the back of the rim, instead of on body parts.",
+   "A calm routine before each attempt is also conducive to a clear mind, since it gives attention a steady place to rest.",
+   "In the end, the best performances often come not from thinking harder but from trusting what the body already knows."
+  ],
+  "translation": [
+   "모든 스포츠 팬은 숙련된 선수가 최악의 순간에 실패하는 것을 본 적이 있다.",
+   "한 골퍼는 연습에서 수천 번 성공시켰던 짧은 퍼트를 놓친다.",
+   "이러한 실패는 흔히 '초킹'이라고 불리며, 결코 드물지 않다.",
+   "심리학자들은 그 원인이 재능의 부족이 아니라 주의가 향하는 방식에 있다고 설명한다.",
+   "수년간의 훈련을 통해 퍼팅 같은 기술은 자동화되어, 몸은 의식적인 통제 없이도 그것을 해낼 수 있다.",
+   "그러나 압박감 속에서 선수들은 각 동작을 점검하며 손목이나 팔꿈치를 어떻게 움직여야 하는지 스스로에게 묻는 경향이 있다.",
+   "잘 익힌 평범한 동작을 통제하려는 이러한 노력은 사실 연습이 만들어 놓은 매끄러운 흐름을 방해한다.",
+   "불안은 문제를 악화시킬 수 있는데, 걱정하는 마음은 모든 사소한 세부 사항에 더욱 가까이 주의를 기울이기 때문이다.",
+   "다행히도 연구자들은 수행을 보호할 여러 방법을 찾아냈다.",
+   "한 가지 접근법은 시끄러운 관중이나 결과에 건 작은 내기와 함께 압박 속에서 연습하여, 스트레스가 낯설지 않고 익숙하게 느껴지도록 하는 것이다.",
+   "또 다른 방법은 신체 부위 대신 골대 림의 뒤쪽 같은 단순한 외부 목표에 집중하는 것이다.",
+   "각 시도 전의 차분한 루틴도 맑은 정신에 도움이 되는데, 그것이 주의에 쉴 안정된 자리를 주기 때문이다.",
+   "결국 최고의 수행은 더 열심히 생각하는 것이 아니라 몸이 이미 아는 것을 믿는 데서 나오는 경우가 많다."
+  ],
+  "vocab": [
+   {
+    "w": "exacerbate",
+    "m": "악화시키다",
+    "adv": true,
+    "form": "exacerbate",
+    "ex": "Skipping breakfast can exacerbate a headache.",
+    "exKo": "아침을 거르면 두통이 악화될 수 있다."
+   },
+   {
+    "w": "conducive",
+    "m": "도움이 되는",
+    "adv": true,
+    "form": "conducive",
+    "ex": "Quiet music is conducive to studying.",
+    "exKo": "조용한 음악은 공부에 도움이 된다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 일상적인",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Even mundane chores can teach patience.",
+    "exKo": "평범한 집안일도 인내심을 가르쳐 줄 수 있다."
+   },
+   {
+    "w": "disrupt",
+    "m": "방해하다",
+    "ex": "Loud noise can disrupt the whole class.",
+    "exKo": "큰 소음은 반 전체를 방해할 수 있다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to forget names quickly.",
+    "exKo": "나는 이름을 금방 잊는 경향이 있다."
+   },
+   {
+    "w": "under pressure",
+    "m": "압박 속에서",
+    "ex": "Some students think better under pressure.",
+    "exKo": "어떤 학생들은 압박 속에서 더 잘 생각한다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "The key is not luck but effort.",
+    "exKo": "핵심은 운이 아니라 노력이다."
+   },
+   {
+    "w": "focus on ~",
+    "m": "~에 집중하다",
+    "ex": "Please focus on your own paper.",
+    "exKo": "자기 시험지에만 집중해 주세요."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "Fruits such as apples are cheap now.",
+    "exKo": "사과 같은 과일은 지금 저렴하다."
+   },
+   {
+    "w": "instead of ~",
+    "m": "~ 대신에",
+    "ex": "Let's walk instead of taking the bus.",
+    "exKo": "버스를 타는 대신 걷자."
+   },
+   {
+    "w": "be conducive to ~",
+    "m": "~에 도움이 되다",
+    "ex": "A tidy desk is conducive to focus.",
+    "exKo": "정돈된 책상은 집중에 도움이 된다."
+   },
+   {
+    "w": "pay attention to ~",
+    "m": "~에 주의를 기울이다",
+    "ex": "Pay attention to the teacher's instructions.",
+    "exKo": "선생님의 지시에 주의를 기울여라."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "fan",
+    "m": "팬"
+   },
+   {
+    "w": "skilled",
+    "m": "숙련된"
+   },
+   {
+    "w": "athlete",
+    "m": "선수"
+   },
+   {
+    "w": "fail",
+    "m": "실패하다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "golfer",
+    "m": "골퍼"
+   },
+   {
+    "w": "miss",
+    "m": "놓치다"
+   },
+   {
+    "w": "putt",
+    "m": "퍼트"
+   },
+   {
+    "w": "thousand",
+    "m": "천"
+   },
+   {
+    "w": "practice",
+    "m": "연습"
+   },
+   {
+    "w": "failure",
+    "m": "실패"
+   },
+   {
+    "w": "choke",
+    "m": "초킹하다"
+   },
+   {
+    "w": "rare",
+    "m": "드문"
+   },
+   {
+    "w": "psychologist",
+    "m": "심리학자"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "cause",
+    "m": "원인"
+   },
+   {
+    "w": "lie",
+    "m": "있다"
+   },
+   {
+    "w": "lack",
+    "m": "부족"
+   },
+   {
+    "w": "talent",
+    "m": "재능"
+   },
+   {
+    "w": "attention",
+    "m": "주의"
+   },
+   {
+    "w": "direct",
+    "m": "향하게 하다"
+   },
+   {
+    "w": "training",
+    "m": "훈련"
+   },
+   {
+    "w": "skill",
+    "m": "기술"
+   },
+   {
+    "w": "putting",
+    "m": "퍼팅"
+   },
+   {
+    "w": "automatic",
+    "m": "자동적인"
+   },
+   {
+    "w": "perform",
+    "m": "수행하다"
+   },
+   {
+    "w": "conscious",
+    "m": "의식적인"
+   },
+   {
+    "w": "control",
+    "m": "통제"
+   },
+   {
+    "w": "pressure",
+    "m": "압박"
+   },
+   {
+    "w": "monitor",
+    "m": "점검하다"
+   },
+   {
+    "w": "movement",
+    "m": "동작"
+   },
+   {
+    "w": "wrist",
+    "m": "손목"
+   },
+   {
+    "w": "elbow",
+    "m": "팔꿈치"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "disrupt",
+    "m": "방해하다"
+   },
+   {
+    "w": "smooth",
+    "m": "매끄러운"
+   },
+   {
+    "w": "pattern",
+    "m": "흐름"
+   },
+   {
+    "w": "anxiety",
+    "m": "불안"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "worried",
+    "m": "걱정하는"
+   },
+   {
+    "w": "mind",
+    "m": "마음"
+   },
+   {
+    "w": "detail",
+    "m": "세부 사항"
+   },
+   {
+    "w": "fortunately",
+    "m": "다행히"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "several",
+    "m": "여러"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   },
+   {
+    "w": "performance",
+    "m": "수행"
+   },
+   {
+    "w": "approach",
+    "m": "접근법"
+   },
+   {
+    "w": "noisy",
+    "m": "시끄러운"
+   },
+   {
+    "w": "crowd",
+    "m": "관중"
+   },
+   {
+    "w": "bet",
+    "m": "내기"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "stress",
+    "m": "스트레스"
+   },
+   {
+    "w": "familiar",
+    "m": "익숙한"
+   },
+   {
+    "w": "strange",
+    "m": "낯선"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "outside",
+    "m": "외부의"
+   },
+   {
+    "w": "target",
+    "m": "목표"
+   },
+   {
+    "w": "rim",
+    "m": "림"
+   },
+   {
+    "w": "calm",
+    "m": "차분한"
+   },
+   {
+    "w": "routine",
+    "m": "루틴"
+   },
+   {
+    "w": "attempt",
+    "m": "시도"
+   },
+   {
+    "w": "clear",
+    "m": "맑은"
+   },
+   {
+    "w": "steady",
+    "m": "안정된"
+   },
+   {
+    "w": "rest",
+    "m": "쉬다"
+   },
+   {
+    "w": "trust",
+    "m": "믿다"
+   },
+   {
+    "w": "body",
+    "m": "몸"
+   },
+   {
+    "w": "already",
+    "m": "이미"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 that (목적격)",
+    "sentence": "a short putt that she has made thousands of times in practice",
+    "explain": "that은 선행사 putt를 꾸미며 made의 목적어 역할을 한다. 현재완료 has made는 과거부터 지금까지의 반복된 경험을 나타낸다.",
+    "ex": "This is the song that I have heard many times.",
+    "exKo": "이것은 내가 여러 번 들어 온 노래이다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "the cause lies not in a lack of talent but in the way attention is directed",
+    "explain": "not A but B는 'A가 아니라 B'이며 A와 B는 같은 형태(in ~)로 맞춘다. the way 뒤에는 how 없이 완전한 절이 온다.",
+    "ex": "Success comes not from luck but from habit.",
+    "exKo": "성공은 운이 아니라 습관에서 온다."
+   },
+   {
+    "point": "분사 후치 수식·동명사 목적어",
+    "sentence": "a mundane, well-learned action actually disrupts the smooth pattern that practice has built",
+    "explain": "This effort to control ~는 to부정사가 effort를 수식하며, that practice has built는 pattern을 꾸미는 관계절이다.",
+    "ex": "His effort to finish early surprised the team.",
+    "exKo": "일찍 끝내려는 그의 노력은 팀을 놀라게 했다."
+   },
+   {
+    "point": "so that 목적 부사절",
+    "sentence": "so that stress feels familiar rather than strange",
+    "explain": "so that + 절은 '~하도록'이라는 목적을 나타낸다. feel + 형용사(familiar)이며 rather than은 비교 대상을 연결한다.",
+    "ex": "Speak slowly so that everyone can follow you.",
+    "exKo": "모두가 이해할 수 있도록 천천히 말하라."
+   },
+   {
+    "point": "관계대명사 what",
+    "sentence": "trusting what the body already knows",
+    "explain": "what은 선행사를 포함한 관계대명사로 '~하는 것'이라는 뜻이며, trusting의 목적어가 되는 명사절을 이끈다.",
+    "ex": "Listen carefully to what your coach says.",
+    "exKo": "코치가 하는 말을 잘 들어라."
+   }
+  ],
+  "question": {
+   "type": "글의 제목",
+   "prompt": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Practice Makes Perfect Every Time",
+    "When Thinking Too Hard Ruins a Skill",
+    "The Secret Talent of Great Golfers",
+    "How Noisy Crowds Cheer Athletes On",
+    "Anxiety: The Fuel of Champions"
+   ],
+   "answer": 1,
+   "explain": "글 전체는 자동화된 기술을 압박 속에서 의식적으로 통제하려 하면 오히려 수행이 무너진다는 내용이므로 ②가 적절하다. ①은 연습이 늘 완벽을 만든다는 것으로 글의 요지와 반대된다. ③은 골퍼는 예시일 뿐이고 재능이 원인이 아니라고 했다. ④는 관중이 훈련용 장치로 언급된 일부 내용이다. ⑤는 불안이 문제를 악화시킨다고 했으므로 틀리다."
+  },
+  "writing": [
+   {
+    "ko": "이것은 내가 매일 사용하는 가방이다.",
+    "hint": "선행사 + that + 주어 + 동사",
+    "answer": "This is the bag that I use every day.",
+    "long": false
+   },
+   {
+    "ko": "문제는 시간이 아니라 집중력이다.",
+    "hint": "not A but B",
+    "answer": "The problem is not time but focus.",
+    "long": false
+   },
+   {
+    "ko": "그는 아이들이 안전하도록 천천히 운전했다.",
+    "hint": "so that + 주어 + can",
+    "answer": "He drove slowly so that the children could be safe.",
+    "long": false
+   },
+   {
+    "ko": "결과를 걱정하는 선수는 몸이 이미 아는 것을 믿는 대신 모든 동작을 통제하려는 경향이 있다.",
+    "hint": "주어 + 분사구 / tend to V / instead of -ing + what절",
+    "answer": "An athlete worried about the result tends to control every movement instead of trusting what the body already knows.",
+    "long": true
+   },
+   {
+    "ko": "우리가 연습하는 방식은 훈련이 얼마나 오래 걸리는지가 아니라 우리가 무엇에 집중하는지에 달려 있다.",
+    "hint": "the way 주어 / depend on not A but B (의문사절)",
+    "answer": "The way we practice depends not on how long the training takes but on what we focus on.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고3",
+  "category": "스포츠·건강",
+  "length": "short",
+  "auto": true,
+  "made": "2026-12-30"
  }
 ];
