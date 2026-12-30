@@ -35749,5 +35749,1617 @@ window.AUTO_BANK = [
   "length": "short",
   "auto": true,
   "made": "2026-12-30"
+ },
+ {
+  "title": "The Tools That Shape Their Users",
+  "passage": [
+   "When engineers design a new tool, they usually imagine a single purpose, and they measure their success by how well the tool helps people achieve what they already wanted to do.",
+   "However, a tool that becomes part of daily life rarely stays inside the limits of its original purpose, because people who carry it begin to see the world as a place full of problems it can solve.",
+   "A person who owns a camera phone, for example, starts to notice scenes worth recording, and walks that once offered only quiet may now feel incomplete unless something is photographed.",
+   "In this sense, what a technology gives us is not only a new ability but also a new habit of attention, which quietly reinforces the very behavior that made the tool seem useful in the first place.",
+   "Because this change happens slowly, we seldom notice it, and we tend to credit ourselves for the choices that were in fact encouraged by the devices we hold.",
+   "That is why thoughtful users judge a new device not only by what it can do for them but also by how it may change them, for every tool we adopt ends up ____________."
+  ],
+  "translation": [
+   "엔지니어가 새로운 도구를 설계할 때, 그들은 보통 하나의 목적을 상상하며, 그 도구가 사람들이 이미 하고 싶었던 일을 얼마나 잘 이루도록 돕는지로 자신의 성공을 평가한다.",
+   "그러나 일상의 일부가 된 도구는 원래 목적의 한계 안에 머무르는 경우가 드문데, 그것을 지니고 다니는 사람들이 세상을 그 도구가 해결할 수 있는 문제로 가득한 곳으로 보기 시작하기 때문이다.",
+   "예를 들어 카메라 폰을 가진 사람은 기록할 만한 장면을 알아차리기 시작하고, 한때는 고요함만 주던 산책이 이제는 무언가를 사진으로 찍지 않으면 불완전하게 느껴질 수도 있다.",
+   "이런 의미에서 기술이 우리에게 주는 것은 새로운 능력일 뿐 아니라 새로운 주의의 습관이기도 하며, 이 습관은 애초에 그 도구를 유용해 보이게 만든 바로 그 행동을 조용히 강화한다.",
+   "이러한 변화는 서서히 일어나기 때문에 우리는 그것을 좀처럼 알아차리지 못하고, 사실은 우리가 손에 든 기기가 부추긴 선택에 대해 스스로의 공으로 돌리는 경향이 있다.",
+   "그래서 사려 깊은 사용자는 새 기기를 그것이 자신을 위해 무엇을 할 수 있는지뿐 아니라 그것이 자신을 어떻게 변화시킬지로도 판단하는데, 우리가 받아들이는 모든 도구는 결국 [사용자가 도구를 만드는 만큼 사용자를 만들게] 되기 때문이다."
+  ],
+  "vocab": [
+   {
+    "w": "reinforce",
+    "m": "강화하다, 보강하다",
+    "adv": true,
+    "form": "reinforces",
+    "ex": "Daily practice reinforces what you learned in class.",
+    "exKo": "매일의 연습은 수업에서 배운 것을 강화해 준다."
+   },
+   {
+    "w": "adopt",
+    "m": "받아들이다, 채택하다",
+    "adv": true,
+    "form": "adopt",
+    "ex": "Our school decided to adopt a new schedule.",
+    "exKo": "우리 학교는 새로운 시간표를 채택하기로 했다."
+   },
+   {
+    "w": "credit",
+    "m": "~의 공으로 돌리다",
+    "adv": true,
+    "form": "credit",
+    "ex": "She likes to credit her team for the win.",
+    "exKo": "그녀는 승리를 팀의 공으로 돌리기를 좋아한다."
+   },
+   {
+    "w": "achieve",
+    "m": "이루다, 달성하다",
+    "ex": "He worked hard to achieve his goal.",
+    "exKo": "그는 목표를 이루기 위해 열심히 노력했다."
+   },
+   {
+    "w": "purpose",
+    "m": "목적",
+    "ex": "What is the purpose of this meeting?",
+    "exKo": "이 회의의 목적은 무엇인가?"
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to forget my umbrella on sunny days.",
+    "exKo": "나는 맑은 날에는 우산을 잊어버리는 경향이 있다."
+   },
+   {
+    "w": "be full of ~",
+    "m": "~로 가득하다",
+    "ex": "The school library is full of quiet students.",
+    "exKo": "학교 도서관은 조용한 학생들로 가득하다."
+   },
+   {
+    "w": "worth -ing",
+    "m": "~할 가치가 있는",
+    "ex": "This movie is worth watching with friends.",
+    "exKo": "이 영화는 친구들과 볼 만한 가치가 있다."
+   },
+   {
+    "w": "end up -ing",
+    "m": "결국 ~하게 되다",
+    "ex": "We ended up staying home because of the rain.",
+    "exKo": "우리는 비 때문에 결국 집에 머물게 되었다."
+   },
+   {
+    "w": "not only A but also B",
+    "m": "A뿐만 아니라 B도",
+    "ex": "She is not only smart but also very kind.",
+    "exKo": "그녀는 똑똑할 뿐만 아니라 매우 친절하다."
+   },
+   {
+    "w": "in fact",
+    "m": "사실은",
+    "ex": "In fact, I never liked this song.",
+    "exKo": "사실 나는 이 노래를 좋아한 적이 없다."
+   },
+   {
+    "w": "in the first place",
+    "m": "애초에, 우선",
+    "ex": "Why did you join the club in the first place?",
+    "exKo": "애초에 너는 왜 그 동아리에 들어갔니?"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "engineer",
+    "m": "엔지니어, 기술자"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "usually",
+    "m": "보통"
+   },
+   {
+    "w": "imagine",
+    "m": "상상하다"
+   },
+   {
+    "w": "single",
+    "m": "하나의"
+   },
+   {
+    "w": "measure",
+    "m": "측정하다, 평가하다"
+   },
+   {
+    "w": "success",
+    "m": "성공"
+   },
+   {
+    "w": "already",
+    "m": "이미"
+   },
+   {
+    "w": "daily",
+    "m": "일상의"
+   },
+   {
+    "w": "rarely",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "limit",
+    "m": "한계, 제한"
+   },
+   {
+    "w": "original",
+    "m": "원래의"
+   },
+   {
+    "w": "carry",
+    "m": "지니고 다니다"
+   },
+   {
+    "w": "begin",
+    "m": "시작하다"
+   },
+   {
+    "w": "problem",
+    "m": "문제"
+   },
+   {
+    "w": "solve",
+    "m": "해결하다"
+   },
+   {
+    "w": "own",
+    "m": "소유하다"
+   },
+   {
+    "w": "camera",
+    "m": "카메라"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "record",
+    "m": "기록하다"
+   },
+   {
+    "w": "offer",
+    "m": "주다, 제공하다"
+   },
+   {
+    "w": "quiet",
+    "m": "고요함"
+   },
+   {
+    "w": "incomplete",
+    "m": "불완전한"
+   },
+   {
+    "w": "photograph",
+    "m": "사진을 찍다"
+   },
+   {
+    "w": "technology",
+    "m": "기술"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "attention",
+    "m": "주의, 관심"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "behavior",
+    "m": "행동"
+   },
+   {
+    "w": "useful",
+    "m": "유용한"
+   },
+   {
+    "w": "change",
+    "m": "변화; 변화시키다"
+   },
+   {
+    "w": "slowly",
+    "m": "천천히"
+   },
+   {
+    "w": "seldom",
+    "m": "좀처럼 ~않는"
+   },
+   {
+    "w": "choice",
+    "m": "선택"
+   },
+   {
+    "w": "encourage",
+    "m": "부추기다, 장려하다"
+   },
+   {
+    "w": "device",
+    "m": "기기"
+   },
+   {
+    "w": "hold",
+    "m": "손에 들다"
+   },
+   {
+    "w": "thoughtful",
+    "m": "사려 깊은"
+   },
+   {
+    "w": "judge",
+    "m": "판단하다"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not only A but also B",
+    "sentence": "what a technology gives us is not only a new ability but also a new habit of attention",
+    "explain": "A뿐만 아니라 B도 라는 뜻의 상관접속사예요. A와 B는 문법적으로 같은 형태(여기서는 둘 다 명사구)로 맞춰요. 강조는 B에 있어서 '새로운 주의의 습관'이 핵심이에요.",
+    "ex": "The app is not only free but also easy to use.",
+    "exKo": "그 앱은 무료일 뿐만 아니라 사용하기도 쉽다."
+   },
+   {
+    "point": "관계대명사 what (명사절 주어)",
+    "sentence": "what a technology gives us is not only a new ability",
+    "explain": "what은 the thing which의 뜻으로 선행사를 포함해요. what절 전체가 '~하는 것'이라는 명사절로 문장의 주어가 되고, 동사는 is예요. what a technology gives us까지가 주어 덩어리예요.",
+    "ex": "What you say matters more than how you say it.",
+    "exKo": "네가 말하는 내용이 말하는 방식보다 더 중요하다."
+   },
+   {
+    "point": "주격 관계대명사 who (선행사 people)",
+    "sentence": "people who carry it begin to see the world as a place full of problems it can solve",
+    "explain": "who carry it은 people을 꾸미는 관계절이고, 진짜 동사는 begin이에요. 또 a place full of problems 뒤에는 목적격 관계대명사가 생략된 'problems (that) it can solve'가 이어져요.",
+    "ex": "Students who read daily often write better essays.",
+    "exKo": "매일 읽는 학생들은 종종 더 좋은 글을 쓴다."
+   },
+   {
+    "point": "worth + -ing",
+    "sentence": "starts to notice scenes worth recording",
+    "explain": "worth는 뒤에 동명사(-ing)를 써서 '~할 가치가 있는'이라는 뜻이 돼요. 이때 worth recording은 scenes를 뒤에서 꾸며요. 동명사가 의미상 목적어를 가지므로 recording it처럼 목적어를 또 쓰지 않아요.",
+    "ex": "This is a book worth reading twice.",
+    "exKo": "이것은 두 번 읽을 가치가 있는 책이다."
+   },
+   {
+    "point": "계속적 용법의 which",
+    "sentence": "a new habit of attention, which quietly reinforces the very behavior",
+    "explain": "콤마 뒤의 which는 앞의 a new habit of attention을 보충 설명해요. '그리고 그것은'으로 풀면 이해하기 쉬워요. 뒤의 the very behavior에서 very는 '바로 그'라는 강조의 형용사예요.",
+    "ex": "He joined a club, which helped him make friends.",
+    "exKo": "그는 동아리에 가입했고, 그것이 그가 친구를 사귀는 데 도움이 되었다."
+   }
+  ],
+  "question": {
+   "type": "빈칸 추론",
+   "prompt": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+   "choices": [
+    "serving its user without changing anything",
+    "solving problems that no one has noticed",
+    "shaping its user as much as the user shapes it",
+    "measuring success by its original purpose",
+    "making the world a simpler place to live"
+   ],
+   "answer": 2,
+   "explain": "글 전체는 도구가 목적을 이루게 해 줄 뿐 아니라 사용자의 시선과 습관까지 바꾼다는 내용이에요. 마지막 문장은 도구를 받아들일 때 그것이 우리를 어떻게 변화시키는지도 따져야 한다는 결론이므로 '도구가 사용자를 형성하는 만큼 사용자도 도구를 형성한다'는 ③이 정답이에요. ①은 '아무것도 바꾸지 않는다'로 글의 주장과 정반대예요. ②는 문제 해결이라는 지문 단어를 섞은 함정이고, ④는 첫 문장의 success·purpose를 가져온 함정이에요. ⑤는 세상을 더 단순하게 만든다는 내용이 지문에 전혀 없어요."
+  },
+  "writing": [
+   {
+    "ko": "그 소년은 영리할 뿐만 아니라 매우 친절하다.",
+    "hint": "not only A but also B",
+    "answer": "The boy is not only clever but also very kind.",
+    "long": false
+   },
+   {
+    "ko": "내가 어제 본 것은 정말 놀라웠다.",
+    "hint": "What절 주어 + was",
+    "answer": "What I saw yesterday was really amazing.",
+    "long": false
+   },
+   {
+    "ko": "이 도시에는 방문할 가치가 있는 박물관이 많다.",
+    "hint": "worth + -ing",
+    "answer": "This city has many museums worth visiting.",
+    "long": false
+   },
+   {
+    "ko": "새로운 앱을 사용하는 학생들은 처음에는 그것이 도움이 된다고 느끼지만, 시간이 지나면 그것에 지나치게 의존하게 된다.",
+    "hint": "주어 + 관계절 / 동사 / 접속사절, but ~",
+    "answer": "Students who use a new app feel at first that it helps them, but over time they come to depend on it too much.",
+    "long": true
+   },
+   {
+    "ko": "우리는 서서히 일어나는 변화를 좀처럼 알아차리지 못하는데, 그것은 우리의 습관을 조용히 바꾼다.",
+    "hint": "Because절 / 주절, which ~",
+    "answer": "We seldom notice changes that happen slowly, which quietly reshape our daily habits over many years.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "However, a tool that becomes part of daily life rarely stays inside the limits of its original purpose, because people who carry it begin to see the world as a place full of problems it can solve.",
+    "chunks": [
+     {
+      "en": "However,",
+      "ko": "그러나"
+     },
+     {
+      "en": "a tool that becomes part of daily life",
+      "ko": "일상의 일부가 되는 도구는"
+     },
+     {
+      "en": "rarely stays inside the limits of its original purpose,",
+      "ko": "원래 목적의 한계 안에 좀처럼 머무르지 않는다"
+     },
+     {
+      "en": "because people who carry it",
+      "ko": "왜냐하면 그것을 지니고 다니는 사람들이"
+     },
+     {
+      "en": "begin to see the world",
+      "ko": "세상을 보기 시작하기 때문이다"
+     },
+     {
+      "en": "as a place full of problems",
+      "ko": "문제로 가득한 곳으로"
+     },
+     {
+      "en": "it can solve.",
+      "ko": "그것이 해결할 수 있는"
+     }
+    ],
+    "core": "주어 a tool (that becomes ~) / 동사 rarely stays / because절: 주어 people (who carry it) / 동사 begin to see / 목적어 the world as a place",
+    "tip": "that·who 관계절을 괄호로 묶으면 주어(a tool, people)와 동사(stays, begin)가 바로 보여요. 마지막 problems it can solve는 목적격 관계대명사가 생략된 구조예요."
+   },
+   {
+    "en": "In this sense, what a technology gives us is not only a new ability but also a new habit of attention, which quietly reinforces the very behavior that made the tool seem useful in the first place.",
+    "chunks": [
+     {
+      "en": "In this sense,",
+      "ko": "이런 의미에서"
+     },
+     {
+      "en": "what a technology gives us",
+      "ko": "기술이 우리에게 주는 것은"
+     },
+     {
+      "en": "is not only a new ability",
+      "ko": "새로운 능력일 뿐 아니라"
+     },
+     {
+      "en": "but also a new habit of attention,",
+      "ko": "새로운 주의의 습관이기도 하며"
+     },
+     {
+      "en": "which quietly reinforces the very behavior",
+      "ko": "그것은 바로 그 행동을 조용히 강화한다"
+     },
+     {
+      "en": "that made the tool seem useful",
+      "ko": "그 도구를 유용해 보이게 만든"
+     },
+     {
+      "en": "in the first place.",
+      "ko": "애초에"
+     }
+    ],
+    "core": "주어 what a technology gives us / 동사 is / 보어 not only a new ability but also a new habit / which절: 동사 reinforces / 목적어 the very behavior (that made the tool seem useful)",
+    "tip": "What절 전체(what a technology gives us)를 한 덩어리 주어로 묶고 is 뒤의 not only A but also B를 보어로 읽어요. 콤마 뒤 which는 앞의 habit을 설명해요."
+   },
+   {
+    "en": "Because this change happens slowly, we seldom notice it, and we tend to credit ourselves for the choices that were in fact encouraged by the devices we hold.",
+    "chunks": [
+     {
+      "en": "Because this change happens slowly,",
+      "ko": "이러한 변화는 서서히 일어나기 때문에"
+     },
+     {
+      "en": "we seldom notice it,",
+      "ko": "우리는 그것을 좀처럼 알아차리지 못하고"
+     },
+     {
+      "en": "and we tend to credit ourselves",
+      "ko": "우리는 스스로의 공으로 돌리는 경향이 있다"
+     },
+     {
+      "en": "for the choices",
+      "ko": "그 선택들에 대해"
+     },
+     {
+      "en": "that were in fact encouraged",
+      "ko": "사실은 부추겨진"
+     },
+     {
+      "en": "by the devices we hold.",
+      "ko": "우리가 손에 든 기기에 의해"
+     }
+    ],
+    "core": "종속절 Because this change happens slowly / 주어 we / 동사 seldom notice / 목적어 it / 주어 we / 동사 tend to credit / 목적어 ourselves",
+    "tip": "Because절이 앞에 오면 콤마까지 끊고 주절을 읽어요. the choices that were ~ encouraged by the devices (that) we hold는 관계절이 겹친 구조예요."
+   },
+   {
+    "en": "That is why thoughtful users judge a new device not only by what it can do for them but also by how it may change them, for every tool we adopt ends up ____________.",
+    "chunks": [
+     {
+      "en": "That is why",
+      "ko": "그것이 ~한 이유이다"
+     },
+     {
+      "en": "thoughtful users judge a new device",
+      "ko": "사려 깊은 사용자는 새 기기를 판단한다"
+     },
+     {
+      "en": "not only by what it can do for them",
+      "ko": "그것이 자신을 위해 무엇을 할 수 있는지뿐 아니라"
+     },
+     {
+      "en": "but also by how it may change them,",
+      "ko": "그것이 자신을 어떻게 변화시킬지로도"
+     },
+     {
+      "en": "for every tool we adopt",
+      "ko": "우리가 받아들이는 모든 도구는"
+     },
+     {
+      "en": "ends up ____________.",
+      "ko": "결국 ~하게 되기 때문이다"
+     }
+    ],
+    "core": "주어 That / 동사 is / 보어 why절 / 주어 thoughtful users / 동사 judge / 목적어 a new device / for절: 주어 every tool (we adopt) / 동사 ends up",
+    "tip": "not only by what ~ but also by how ~ 에서 by 뒤의 what절과 how절이 짝을 이뤄요. 마지막 for는 이유를 덧붙이는 접속사이고, 빈칸은 그 이유의 핵심이에요."
+   }
+  ],
+  "level": "고1",
+  "category": "기술·IT·공학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-31"
+ },
+ {
+  "title": "The Gorilla We Never Saw",
+  "passage": [
+   "In a famous experiment on attention, researchers asked volunteers to watch a short video of players passing a basketball and to count how many passes the players in white shirts made.",
+   "Halfway through the video, a person wearing a gorilla costume walked into the middle of the scene, beat its chest, and left, yet about half of the viewers, who were concentrating on the counting task, never noticed it.",
+   "This result surprises most people, because we assume that anything unusual enough to matter will automatically attract our eyes, and that our cognitive system records everything placed directly in front of us.",
+   "In reality, attention works less like a camera than like a flashlight, lighting up a small area while leaving the rest in darkness.",
+   "What we fail to see is therefore determined not by the quality of our eyes but by the goal we are pursuing at that moment, and anything that does not fit that goal is easily disregarded.",
+   "This does not mean that people are careless, but it does suggest that confidence in our own awareness deserves some caution, especially when we are busy, tired, or deeply focused on something else.",
+   "Knowing the limits of our attention, we can build habits, such as double-checking important details, that protect us from overlooking an anomalous detail that might turn out to matter most."
+  ],
+  "translation": [
+   "주의에 관한 한 유명한 실험에서, 연구자들은 자원자들에게 선수들이 농구공을 패스하는 짧은 영상을 보고 흰 셔츠를 입은 선수들이 몇 번 패스하는지 세어 보라고 요청했다.",
+   "영상 중반에 고릴라 의상을 입은 사람이 장면 한가운데로 걸어 들어와 가슴을 두드리고 떠났지만, 세는 과제에 집중하고 있던 시청자의 절반가량은 그것을 전혀 알아차리지 못했다.",
+   "이 결과는 대부분의 사람들을 놀라게 하는데, 우리는 중요할 만큼 특이한 것이라면 저절로 우리의 눈길을 끌 것이고, 우리의 인지 체계가 바로 눈앞에 놓인 모든 것을 기록한다고 가정하기 때문이다.",
+   "실제로 주의는 카메라보다는 손전등처럼 작동하여, 작은 영역을 밝히는 동시에 나머지는 어둠 속에 남겨 둔다.",
+   "따라서 우리가 보지 못하는 것은 눈의 성능이 아니라 그 순간 우리가 추구하는 목표에 의해 결정되며, 그 목표에 맞지 않는 것은 쉽게 무시된다.",
+   "이것은 사람들이 부주의하다는 뜻이 아니라, 특히 우리가 바쁘거나 피곤하거나 다른 일에 깊이 집중해 있을 때 자신의 인식에 대한 확신에 약간의 주의가 필요하다는 점을 시사한다.",
+   "주의의 한계를 알면, 우리는 중요한 세부 사항을 다시 확인하는 것과 같은 습관을 만들 수 있고, 그 습관은 결국 가장 중요한 것으로 드러날지도 모르는 이례적인 세부 사항을 놓치는 일로부터 우리를 보호해 준다."
+  ],
+  "vocab": [
+   {
+    "w": "cognitive",
+    "m": "인지의, 인지적인",
+    "adv": true,
+    "form": "cognitive",
+    "ex": "Reading every day improves your cognitive skills.",
+    "exKo": "매일 책을 읽으면 인지 능력이 좋아진다."
+   },
+   {
+    "w": "disregard",
+    "m": "무시하다",
+    "adv": true,
+    "form": "disregarded",
+    "ex": "Drivers should never disregard a red light.",
+    "exKo": "운전자는 빨간불을 절대 무시해서는 안 된다."
+   },
+   {
+    "w": "anomalous",
+    "m": "이례적인, 평소와 다른",
+    "adv": true,
+    "form": "anomalous",
+    "ex": "The scientist studied an anomalous result in her data.",
+    "exKo": "그 과학자는 자료에서 나온 이례적인 결과를 연구했다."
+   },
+   {
+    "w": "concentrate on ~",
+    "m": "~에 집중하다",
+    "ex": "I can't concentrate on homework with the TV on.",
+    "exKo": "나는 TV가 켜져 있으면 숙제에 집중할 수 없다."
+   },
+   {
+    "w": "turn out to V",
+    "m": "~로 드러나다, 판명되다",
+    "ex": "The test turned out to be easier than expected.",
+    "exKo": "그 시험은 예상보다 쉬운 것으로 드러났다."
+   },
+   {
+    "w": "in front of ~",
+    "m": "~의 앞에",
+    "ex": "Please wait in front of the school gate.",
+    "exKo": "학교 정문 앞에서 기다려 주세요."
+   },
+   {
+    "w": "in reality",
+    "m": "실제로는",
+    "ex": "In reality, the trip took much longer than planned.",
+    "exKo": "실제로는 여행이 계획보다 훨씬 오래 걸렸다."
+   },
+   {
+    "w": "not A but B",
+    "m": "A가 아니라 B",
+    "ex": "The problem is not time but money.",
+    "exKo": "문제는 시간이 아니라 돈이다."
+   },
+   {
+    "w": "protect A from B",
+    "m": "A를 B로부터 보호하다",
+    "ex": "A hat can protect you from the strong sun.",
+    "exKo": "모자는 강한 햇볕으로부터 너를 보호해 줄 수 있다."
+   },
+   {
+    "w": "be focused on ~",
+    "m": "~에 집중하다",
+    "ex": "She was focused on finishing her science project.",
+    "exKo": "그녀는 과학 프로젝트를 끝내는 데 집중했다."
+   },
+   {
+    "w": "light up ~",
+    "m": "~을 밝히다",
+    "ex": "The fireworks lit up the whole night sky.",
+    "exKo": "불꽃놀이가 밤하늘 전체를 환하게 밝혔다."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I enjoy sports such as soccer and tennis.",
+    "exKo": "나는 축구와 테니스 같은 운동을 즐긴다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "famous",
+    "m": "유명한"
+   },
+   {
+    "w": "experiment",
+    "m": "실험"
+   },
+   {
+    "w": "attention",
+    "m": "주의, 집중"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "volunteer",
+    "m": "자원자"
+   },
+   {
+    "w": "video",
+    "m": "영상"
+   },
+   {
+    "w": "player",
+    "m": "선수"
+   },
+   {
+    "w": "pass",
+    "m": "패스; 패스하다"
+   },
+   {
+    "w": "count",
+    "m": "세다"
+   },
+   {
+    "w": "shirt",
+    "m": "셔츠"
+   },
+   {
+    "w": "halfway",
+    "m": "중간에"
+   },
+   {
+    "w": "wear",
+    "m": "입다"
+   },
+   {
+    "w": "gorilla",
+    "m": "고릴라"
+   },
+   {
+    "w": "costume",
+    "m": "의상"
+   },
+   {
+    "w": "scene",
+    "m": "장면"
+   },
+   {
+    "w": "beat",
+    "m": "두드리다"
+   },
+   {
+    "w": "chest",
+    "m": "가슴"
+   },
+   {
+    "w": "viewer",
+    "m": "시청자"
+   },
+   {
+    "w": "task",
+    "m": "과제"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "surprise",
+    "m": "놀라게 하다"
+   },
+   {
+    "w": "assume",
+    "m": "가정하다"
+   },
+   {
+    "w": "unusual",
+    "m": "특이한"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "automatically",
+    "m": "저절로, 자동으로"
+   },
+   {
+    "w": "attract",
+    "m": "끌다"
+   },
+   {
+    "w": "system",
+    "m": "체계"
+   },
+   {
+    "w": "record",
+    "m": "기록하다"
+   },
+   {
+    "w": "directly",
+    "m": "곧바로, 바로"
+   },
+   {
+    "w": "camera",
+    "m": "카메라"
+   },
+   {
+    "w": "flashlight",
+    "m": "손전등"
+   },
+   {
+    "w": "area",
+    "m": "영역"
+   },
+   {
+    "w": "leave",
+    "m": "남겨 두다; 떠나다"
+   },
+   {
+    "w": "rest",
+    "m": "나머지"
+   },
+   {
+    "w": "darkness",
+    "m": "어둠"
+   },
+   {
+    "w": "fail",
+    "m": "~하지 못하다"
+   },
+   {
+    "w": "therefore",
+    "m": "따라서"
+   },
+   {
+    "w": "determine",
+    "m": "결정하다"
+   },
+   {
+    "w": "quality",
+    "m": "성능, 질"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "pursue",
+    "m": "추구하다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "fit",
+    "m": "들어맞다"
+   },
+   {
+    "w": "easily",
+    "m": "쉽게"
+   },
+   {
+    "w": "careless",
+    "m": "부주의한"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "confidence",
+    "m": "확신, 자신감"
+   },
+   {
+    "w": "awareness",
+    "m": "인식, 알아차림"
+   },
+   {
+    "w": "deserve",
+    "m": "~할 만하다"
+   },
+   {
+    "w": "caution",
+    "m": "주의, 조심"
+   },
+   {
+    "w": "especially",
+    "m": "특히"
+   },
+   {
+    "w": "deeply",
+    "m": "깊이"
+   },
+   {
+    "w": "limit",
+    "m": "한계"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "detail",
+    "m": "세부 사항"
+   },
+   {
+    "w": "overlook",
+    "m": "놓치다, 간과하다"
+   },
+   {
+    "w": "important",
+    "m": "중요한"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "분사구문",
+    "sentence": "Knowing the limits of our attention, we can build habits",
+    "explain": "Knowing ~ attention은 'If we know ~' 또는 'Because we know ~'를 줄인 분사구문이에요. 주절의 주어(we)와 분사구문의 주어가 같아서 접속사와 주어를 생략하고 동사를 -ing로 바꿨어요. 문맥상 '~을 알면'으로 해석해요.",
+    "ex": "Feeling tired, I went to bed early.",
+    "exKo": "피곤해서 나는 일찍 잠자리에 들었다."
+   },
+   {
+    "point": "not A but B",
+    "sentence": "is therefore determined not by the quality of our eyes but by the goal we are pursuing",
+    "explain": "'A가 아니라 B'라는 뜻이에요. A와 B에는 같은 형태가 오는데 여기서는 둘 다 'by + 명사구'예요. 글쓴이의 강조점은 B(목표)에 있고, the goal we are pursuing은 목적격 관계대명사가 생략된 구조예요.",
+    "ex": "Success comes not from luck but from effort.",
+    "exKo": "성공은 운이 아니라 노력에서 나온다."
+   },
+   {
+    "point": "형용사 + enough to V",
+    "sentence": "anything unusual enough to matter will automatically attract our eyes",
+    "explain": "enough는 형용사 뒤에 와서 '~할 만큼 충분히 …한'이라는 뜻이 돼요. unusual enough to matter는 anything을 뒤에서 꾸미며 '중요할 만큼 특이한 것'이라고 풀어요. 어순이 enough unusual이 아닌 점에 주의하세요.",
+    "ex": "The box is light enough to carry alone.",
+    "exKo": "그 상자는 혼자 들 수 있을 만큼 가볍다."
+   },
+   {
+    "point": "과거분사의 후치 수식",
+    "sentence": "records everything placed directly in front of us",
+    "explain": "placed ~ in front of us는 everything을 뒤에서 꾸미는 과거분사구예요. 'which is placed'에서 '관계대명사 + be동사'를 생략한 형태로 볼 수 있고, '놓인'으로 해석해요. 앞의 명사와 수동 관계일 때 쓰는 구조예요.",
+    "ex": "The photos taken last summer made us smile.",
+    "exKo": "지난여름에 찍은 사진들이 우리를 웃게 했다."
+   },
+   {
+    "point": "강조의 do",
+    "sentence": "it does suggest that confidence in our own awareness deserves some caution",
+    "explain": "일반동사 앞에 do/does/did를 쓰면 '정말로 ~하다'라는 강조가 돼요. 이 문장은 앞의 does not mean과 대비되어 '그런 뜻은 아니지만, 정말로 시사하는 바는 있다'는 흐름을 만들어요. 이때 동사는 원형(suggest)을 써요.",
+    "ex": "I do want to join your team this year.",
+    "exKo": "나는 올해 정말로 너희 팀에 들어가고 싶다."
+   }
+  ],
+  "question": {
+   "type": "내용 일치",
+   "prompt": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "실험 참가자들은 흰 셔츠를 입은 선수들의 패스 횟수를 세도록 요청받았다.",
+    "고릴라 의상을 입은 사람이 장면에 등장했지만 시청자의 절반 정도는 알아차리지 못했다.",
+    "주의는 카메라처럼 눈앞의 모든 것을 고르게 기록하는 방식으로 작동한다.",
+    "우리가 무엇을 보지 못하는지는 눈의 성능이 아니라 그 순간의 목표에 따라 정해진다.",
+    "바쁘거나 피곤할 때는 자신의 인식을 지나치게 믿지 않도록 조심할 필요가 있다."
+   ],
+   "answer": 2,
+   "explain": "넷째 문장에서 주의는 카메라보다는 손전등처럼 작동한다(works less like a camera than like a flashlight)고 했으므로 ③은 글의 내용과 반대예요. ①은 첫 문장, ②는 둘째 문장, ④는 다섯째 문장, ⑤는 여섯째 문장과 일치해요. ③은 카메라라는 지문 단어를 그대로 가져와 반대로 바꾼 함정이에요."
+  },
+  "writing": [
+   {
+    "ko": "그 문제는 시간이 아니라 돈이다.",
+    "hint": "not A but B",
+    "answer": "The problem is not time but money.",
+    "long": false
+   },
+   {
+    "ko": "이 상자는 혼자 옮길 수 있을 만큼 가볍다.",
+    "hint": "형용사 + enough to V",
+    "answer": "This box is light enough to carry alone.",
+    "long": false
+   },
+   {
+    "ko": "나는 정말로 이번 주말에 너를 보고 싶다.",
+    "hint": "강조의 do + 동사원형",
+    "answer": "I do want to see you this weekend.",
+    "long": false
+   },
+   {
+    "ko": "자신의 한계를 알면, 우리는 실수로부터 우리를 보호해 주는 습관을 만들 수 있다.",
+    "hint": "분사구문, 주어 + 동사 / 관계절 that ~",
+    "answer": "Knowing our own limits, we can build habits that protect us from careless mistakes.",
+    "long": true
+   },
+   {
+    "ko": "쓰레기통 옆에 놓인 가방은 시험 공부에 집중하고 있던 소년의 것이었다.",
+    "hint": "주어 + 과거분사구 / 동사 / 관계절 who ~",
+    "answer": "The bag placed beside the trash can belonged to a boy who was concentrating on studying for the exam.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Halfway through the video, a person wearing a gorilla costume walked into the middle of the scene, beat its chest, and left, yet about half of the viewers, who were concentrating on the counting task, never noticed it.",
+    "chunks": [
+     {
+      "en": "Halfway through the video,",
+      "ko": "영상 중반에"
+     },
+     {
+      "en": "a person wearing a gorilla costume",
+      "ko": "고릴라 의상을 입은 사람이"
+     },
+     {
+      "en": "walked into the middle of the scene, beat its chest, and left,",
+      "ko": "장면 한가운데로 걸어 들어와 가슴을 두드리고 떠났다"
+     },
+     {
+      "en": "yet about half of the viewers,",
+      "ko": "그러나 시청자의 절반가량은"
+     },
+     {
+      "en": "who were concentrating on the counting task,",
+      "ko": "세는 과제에 집중하고 있던"
+     },
+     {
+      "en": "never noticed it.",
+      "ko": "그것을 전혀 알아차리지 못했다"
+     }
+    ],
+    "core": "주어 a person (wearing ~) / 동사 walked, beat, left / yet 주어 about half of the viewers (who were concentrating ~) / 동사 never noticed / 목적어 it",
+    "tip": "앞 절은 동사 세 개(walked, beat, left)가 병렬이에요. 뒤 절은 주어 사이의 who절을 괄호로 묶으면 about half ~ never noticed가 바로 이어져요."
+   },
+   {
+    "en": "This result surprises most people, because we assume that anything unusual enough to matter will automatically attract our eyes, and that our cognitive system records everything placed directly in front of us.",
+    "chunks": [
+     {
+      "en": "This result surprises most people,",
+      "ko": "이 결과는 대부분의 사람들을 놀라게 한다"
+     },
+     {
+      "en": "because we assume",
+      "ko": "왜냐하면 우리는 가정하기 때문이다"
+     },
+     {
+      "en": "that anything unusual enough to matter",
+      "ko": "중요할 만큼 특이한 것이라면"
+     },
+     {
+      "en": "will automatically attract our eyes,",
+      "ko": "저절로 우리의 눈길을 끌 것이라고"
+     },
+     {
+      "en": "and that our cognitive system records",
+      "ko": "그리고 우리의 인지 체계가 기록한다고"
+     },
+     {
+      "en": "everything placed directly in front of us.",
+      "ko": "바로 눈앞에 놓인 모든 것을"
+     }
+    ],
+    "core": "주어 This result / 동사 surprises / 목적어 most people / because절: 주어 we / 동사 assume / 목적어 that절 두 개(anything ~ will attract our eyes / our cognitive system records everything)",
+    "tip": "assume 뒤에 that절이 and that으로 두 개 병렬돼 있다는 것을 먼저 잡으세요. unusual enough to matter와 placed ~ in front of us는 각각 앞 명사를 뒤에서 꾸며요."
+   },
+   {
+    "en": "What we fail to see is therefore determined not by the quality of our eyes but by the goal we are pursuing at that moment, and anything that does not fit that goal is easily disregarded.",
+    "chunks": [
+     {
+      "en": "What we fail to see",
+      "ko": "우리가 보지 못하는 것은"
+     },
+     {
+      "en": "is therefore determined",
+      "ko": "따라서 결정된다"
+     },
+     {
+      "en": "not by the quality of our eyes",
+      "ko": "우리 눈의 성능이 아니라"
+     },
+     {
+      "en": "but by the goal we are pursuing at that moment,",
+      "ko": "그 순간 우리가 추구하는 목표에 의해"
+     },
+     {
+      "en": "and anything that does not fit that goal",
+      "ko": "그리고 그 목표에 맞지 않는 것은"
+     },
+     {
+      "en": "is easily disregarded.",
+      "ko": "쉽게 무시된다"
+     }
+    ],
+    "core": "주어 What we fail to see / 동사 is determined / and 주어 anything (that does not fit that goal) / 동사 is disregarded",
+    "tip": "What절 전체가 첫 번째 절의 주어예요. is determined 뒤에 not A but B가 by로 이어지고, 접속사 and 뒤에는 새로운 절이 시작돼요."
+   },
+   {
+    "en": "This does not mean that people are careless, but it does suggest that confidence in our own awareness deserves some caution, especially when we are busy, tired, or deeply focused on something else.",
+    "chunks": [
+     {
+      "en": "This does not mean",
+      "ko": "이것은 의미하지 않는다"
+     },
+     {
+      "en": "that people are careless,",
+      "ko": "사람들이 부주의하다는 것을"
+     },
+     {
+      "en": "but it does suggest",
+      "ko": "그러나 정말로 시사한다"
+     },
+     {
+      "en": "that confidence in our own awareness",
+      "ko": "우리 자신의 인식에 대한 확신이"
+     },
+     {
+      "en": "deserves some caution,",
+      "ko": "약간의 주의가 필요하다는 것을"
+     },
+     {
+      "en": "especially when we are busy, tired, or deeply focused on something else.",
+      "ko": "특히 우리가 바쁘거나 피곤하거나 다른 일에 깊이 집중해 있을 때"
+     }
+    ],
+    "core": "This does not mean (that people are careless) / but it does suggest (that confidence ~ deserves some caution)",
+    "tip": "does not mean ~, but does suggest ~의 대비 구조를 먼저 보세요. suggest의 that절 안에서 주어는 confidence, 동사는 deserves예요."
+   }
+  ],
+  "level": "고2",
+  "category": "심리학·인지과학",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-31"
+ },
+ {
+  "title": "When a Measure Becomes the Target",
+  "passage": [
+   "Organizations that want to improve their performance almost always begin by choosing a number, such as sales per employee or test scores per class, that ostensibly captures what they truly care about.",
+   "The logic is appealing, since a figure that can be tracked every week allows managers to see at a glance whether their efforts are working, and rewards can then be tied to it without any endless argument.",
+   "The trouble begins the moment a measure becomes a target, for people are quick to find the cheapest way to move a number, even when that way has only a tenuous link to the goal it was meant to represent.",
+   "A hospital judged by how quickly it discharges patients may send them home before they are ready, and a school evaluated only on exam results may quietly stop teaching everything that the exam does not ask about.",
+   "In each case, the number improves while the reality it was supposed to describe deteriorates, a discrepancy that is easy to overlook because the report on the manager's desk looks so encouraging.",
+   "This does not mean that measurement is worthless; without it, we would be left to rely on impressions, which are no less biased and far harder to compare.",
+   "What matters is the attitude with which we treat a figure: we should regard it not as the goal itself but as an imperfect clue that must be read alongside the judgment of people closest to the work.",
+   "Only when a measure remains a servant of our judgment, never its master, can it keep telling us the truth about what we set out to achieve."
+  ],
+  "translation": [
+   "성과를 높이고자 하는 조직은 거의 언제나 직원당 매출이나 학급당 시험 점수와 같이, 그들이 진정으로 중요하게 여기는 바를 겉보기에는 잘 담아내는 것처럼 보이는 수치를 고르는 것으로 시작한다.",
+   "그 논리는 매력적인데, 매주 추적할 수 있는 수치는 관리자가 노력이 효과를 내고 있는지 한눈에 볼 수 있게 해 주고, 보상도 끝없는 논쟁 없이 그것에 연결할 수 있기 때문이다.",
+   "문제는 측정 지표가 목표가 되는 순간 시작되는데, 사람들은 그 수치가 나타내도록 되어 있던 목표와는 빈약한 연관성만 있는 방식이라 해도 수치를 움직이는 가장 값싼 방법을 재빨리 찾아내기 때문이다.",
+   "환자를 얼마나 빨리 퇴원시키는지로 평가받는 병원은 환자가 준비되기도 전에 집으로 보낼 수 있고, 시험 성적만으로 평가받는 학교는 시험이 묻지 않는 모든 것을 조용히 가르치지 않게 될 수 있다.",
+   "어느 경우든 수치는 좋아지는 반면 그것이 설명하기로 되어 있던 현실은 나빠지는데, 관리자의 책상 위 보고서가 너무나 고무적으로 보이기 때문에 이 불일치는 간과되기 쉽다.",
+   "이것은 측정이 쓸모없다는 뜻이 아니다. 측정이 없다면 우리는 인상에 의존하게 될 텐데, 인상은 그에 못지않게 편향되어 있고 비교하기는 훨씬 더 어렵다.",
+   "중요한 것은 우리가 수치를 대하는 태도이다. 우리는 그것을 목표 자체가 아니라 현장에 가장 가까운 사람들의 판단과 함께 읽혀야 하는 불완전한 단서로 여겨야 한다.",
+   "측정 지표가 우리 판단의 주인이 아니라 하인으로 남아 있을 때에만, 그것은 우리가 이루려고 나선 것에 관한 진실을 계속 알려 줄 수 있다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "표면상으로, 겉보기에는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly studying, but he was texting friends.",
+    "exKo": "그는 겉보기에는 공부하고 있었지만 친구들에게 문자를 보내고 있었다."
+   },
+   {
+    "w": "tenuous",
+    "m": "빈약한, 희박한",
+    "adv": true,
+    "form": "tenuous",
+    "ex": "The two stories have only a tenuous connection.",
+    "exKo": "그 두 이야기는 빈약한 연관성만 있다."
+   },
+   {
+    "w": "discrepancy",
+    "m": "불일치, 차이",
+    "adv": true,
+    "form": "discrepancy",
+    "ex": "There was a discrepancy between the two reports.",
+    "exKo": "두 보고서 사이에는 불일치가 있었다."
+   },
+   {
+    "w": "begin by -ing",
+    "m": "~하는 것으로 시작하다",
+    "ex": "Let's begin by reviewing yesterday's lesson.",
+    "exKo": "어제 수업을 복습하는 것으로 시작하자."
+   },
+   {
+    "w": "such as ~",
+    "m": "~와 같은",
+    "ex": "I like fruits such as apples and grapes.",
+    "exKo": "나는 사과와 포도 같은 과일을 좋아한다."
+   },
+   {
+    "w": "at a glance",
+    "m": "한눈에",
+    "ex": "You can read the whole menu at a glance.",
+    "exKo": "메뉴 전체를 한눈에 읽을 수 있다."
+   },
+   {
+    "w": "be tied to ~",
+    "m": "~와 연결되어 있다",
+    "ex": "His allowance is tied to his grades.",
+    "exKo": "그의 용돈은 성적과 연결되어 있다."
+   },
+   {
+    "w": "be supposed to V",
+    "m": "~하기로 되어 있다",
+    "ex": "We are supposed to meet at noon.",
+    "exKo": "우리는 정오에 만나기로 되어 있다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다",
+    "ex": "Many students rely on their phones for study.",
+    "exKo": "많은 학생들이 공부할 때 휴대폰에 의존한다."
+   },
+   {
+    "w": "set out to V",
+    "m": "~하려고 나서다, 착수하다",
+    "ex": "She set out to finish the book in a week.",
+    "exKo": "그녀는 일주일 안에 그 책을 끝내려고 나섰다."
+   },
+   {
+    "w": "in each case",
+    "m": "어느 경우든",
+    "ex": "In each case, the answer was the same.",
+    "exKo": "어느 경우든 답은 같았다."
+   },
+   {
+    "w": "be meant to V",
+    "m": "~하도록 의도되다",
+    "ex": "This room is meant to be used for studying.",
+    "exKo": "이 방은 공부하는 용도로 쓰이도록 만들어졌다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "organization",
+    "m": "조직"
+   },
+   {
+    "w": "improve",
+    "m": "향상시키다"
+   },
+   {
+    "w": "performance",
+    "m": "성과, 실적"
+   },
+   {
+    "w": "almost",
+    "m": "거의"
+   },
+   {
+    "w": "choose",
+    "m": "고르다"
+   },
+   {
+    "w": "sales",
+    "m": "매출"
+   },
+   {
+    "w": "employee",
+    "m": "직원"
+   },
+   {
+    "w": "score",
+    "m": "점수"
+   },
+   {
+    "w": "capture",
+    "m": "담아내다, 포착하다"
+   },
+   {
+    "w": "care about",
+    "m": "~를 중요하게 여기다"
+   },
+   {
+    "w": "truly",
+    "m": "진정으로"
+   },
+   {
+    "w": "logic",
+    "m": "논리"
+   },
+   {
+    "w": "appealing",
+    "m": "매력적인"
+   },
+   {
+    "w": "figure",
+    "m": "수치"
+   },
+   {
+    "w": "track",
+    "m": "추적하다"
+   },
+   {
+    "w": "allow",
+    "m": "가능하게 하다"
+   },
+   {
+    "w": "manager",
+    "m": "관리자"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "reward",
+    "m": "보상"
+   },
+   {
+    "w": "endless",
+    "m": "끝없는"
+   },
+   {
+    "w": "argument",
+    "m": "논쟁"
+   },
+   {
+    "w": "trouble",
+    "m": "문제"
+   },
+   {
+    "w": "measure",
+    "m": "측정 지표; 측정하다"
+   },
+   {
+    "w": "target",
+    "m": "목표 대상"
+   },
+   {
+    "w": "quick",
+    "m": "재빠른"
+   },
+   {
+    "w": "cheap",
+    "m": "값싼"
+   },
+   {
+    "w": "link",
+    "m": "연관성"
+   },
+   {
+    "w": "goal",
+    "m": "목표"
+   },
+   {
+    "w": "represent",
+    "m": "나타내다"
+   },
+   {
+    "w": "hospital",
+    "m": "병원"
+   },
+   {
+    "w": "judge",
+    "m": "평가하다"
+   },
+   {
+    "w": "discharge",
+    "m": "퇴원시키다"
+   },
+   {
+    "w": "patient",
+    "m": "환자"
+   },
+   {
+    "w": "evaluate",
+    "m": "평가하다"
+   },
+   {
+    "w": "result",
+    "m": "결과"
+   },
+   {
+    "w": "quietly",
+    "m": "조용히"
+   },
+   {
+    "w": "reality",
+    "m": "현실"
+   },
+   {
+    "w": "describe",
+    "m": "설명하다, 묘사하다"
+   },
+   {
+    "w": "deteriorate",
+    "m": "악화되다"
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다"
+   },
+   {
+    "w": "report",
+    "m": "보고서"
+   },
+   {
+    "w": "desk",
+    "m": "책상"
+   },
+   {
+    "w": "encouraging",
+    "m": "고무적인"
+   },
+   {
+    "w": "measurement",
+    "m": "측정"
+   },
+   {
+    "w": "worthless",
+    "m": "쓸모없는"
+   },
+   {
+    "w": "impression",
+    "m": "인상"
+   },
+   {
+    "w": "biased",
+    "m": "편향된"
+   },
+   {
+    "w": "compare",
+    "m": "비교하다"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "attitude",
+    "m": "태도"
+   },
+   {
+    "w": "treat",
+    "m": "대하다"
+   },
+   {
+    "w": "regard",
+    "m": "여기다"
+   },
+   {
+    "w": "imperfect",
+    "m": "불완전한"
+   },
+   {
+    "w": "clue",
+    "m": "단서"
+   },
+   {
+    "w": "interpret",
+    "m": "해석하다"
+   },
+   {
+    "w": "alongside",
+    "m": "~와 함께"
+   },
+   {
+    "w": "judgment",
+    "m": "판단"
+   },
+   {
+    "w": "servant",
+    "m": "하인"
+   },
+   {
+    "w": "master",
+    "m": "주인"
+   },
+   {
+    "w": "achieve",
+    "m": "이루다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "What matters is the attitude with which we treat a figure",
+    "explain": "with which는 '전치사 + 관계대명사'로, 뒤 절이 we treat a figure with the attitude에서 전치사 with가 which 앞으로 나온 형태예요. 전치사 뒤에는 which/whom만 올 수 있고 that은 쓸 수 없어요. 해석은 '우리가 수치를 대하는 태도'로 해요.",
+    "ex": "This is the pen with which she wrote the letter.",
+    "exKo": "이것은 그녀가 그 편지를 쓸 때 사용한 펜이다."
+   },
+   {
+    "point": "Only + 부사절 도치",
+    "sentence": "Only when a measure remains a servant of our judgment, never its master, can it keep telling us the truth",
+    "explain": "Only가 이끄는 부사절이 문장 맨 앞에 오면 주절은 '조동사 + 주어 + 동사원형'으로 도치돼요. 그래서 it can keep이 아니라 can it keep이 됐어요. '~할 때에만 …할 수 있다'로 해석해요.",
+    "ex": "Only when you try can you learn from mistakes.",
+    "exKo": "시도할 때에만 실수에서 배울 수 있다."
+   },
+   {
+    "point": "과거분사의 후치 수식",
+    "sentence": "A hospital judged by how quickly it discharges patients may send them home",
+    "explain": "judged by ~ patients는 주어 A hospital을 뒤에서 꾸미는 과거분사구예요. 병원이 '평가받는' 대상이므로 수동 관계이고, 본동사는 may send예요. 긴 수식어구를 괄호로 묶으면 주어와 동사가 보여요.",
+    "ex": "A student praised by the teacher smiled shyly.",
+    "exKo": "선생님께 칭찬받은 학생은 수줍게 미소 지었다."
+   },
+   {
+    "point": "What절 주어",
+    "sentence": "What matters is the attitude",
+    "explain": "What matters는 '중요한 것'이라는 명사절로 문장의 주어 역할을 하고, 동사는 is예요. what이 선행사를 포함하므로 앞에 명사가 없어요. 이어지는 콜론 뒤 문장이 그 태도를 구체적으로 설명해요.",
+    "ex": "What she needs is a little more time.",
+    "exKo": "그녀에게 필요한 것은 약간의 시간이다."
+   },
+   {
+    "point": "regard A as B + not A but B",
+    "sentence": "we should regard it not as the goal itself but as an imperfect clue",
+    "explain": "regard A as B는 'A를 B로 여기다'예요. 여기에 not A but B가 결합해 as the goal itself가 아니라 as an imperfect clue로 여기라는 뜻이 되는데, 필자의 주장이 but 뒤에 담겨 있어요.",
+    "ex": "Many people regard him not as a rival but as a friend.",
+    "exKo": "많은 사람들이 그를 경쟁자가 아니라 친구로 여긴다."
+   }
+  ],
+  "question": {
+   "type": "필자의 주장",
+   "prompt": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "성과 지표는 신뢰할 수 없으므로 조직은 모든 측정을 중단해야 한다.",
+    "보상을 수치에 연동할수록 구성원은 더 정직하게 성과를 낸다.",
+    "지표를 높이는 것을 최우선 목표로 삼아야 실제 성과도 함께 높아진다.",
+    "수치는 목표 그 자체가 아니라 현장의 판단과 함께 해석해야 할 불완전한 단서로 다루어야 한다.",
+    "정확한 수치를 얻으려면 더 많은 항목을 동시에 측정해야 한다."
+   ],
+   "answer": 3,
+   "explain": "필자는 지표가 목표가 되면 사람들이 수치만 움직이려 하여 현실이 나빠진다고 지적하면서도 측정 자체는 쓸모없지 않다고 한 뒤, 수치를 목표가 아니라 판단과 함께 읽어야 할 불완전한 단서로 여기라고 결론짓는다. 따라서 ④가 정답이에요. ①은 'This does not mean that measurement is worthless'와 정면으로 충돌해요. ②는 보상을 수치에 묶는 것의 문제를 간과한 반대 내용이고, ③은 지표가 목표가 될 때 생기는 부작용과 반대예요. ⑤는 측정 항목 수를 늘리자는 내용이 지문에 없어요."
+  },
+  "writing": [
+   {
+    "ko": "그것이 내가 이 책을 읽을 때 사용하는 방법이다.",
+    "hint": "전치사 + 관계대명사 (the way in which ~)",
+    "answer": "That is the way in which I read this book.",
+    "long": false
+   },
+   {
+    "ko": "중요한 것은 네가 얼마나 열심히 노력하느냐이다.",
+    "hint": "What절 주어 + is + how절",
+    "answer": "What matters is how hard you try.",
+    "long": false
+   },
+   {
+    "ko": "우리는 그를 영웅이 아니라 평범한 이웃으로 여긴다.",
+    "hint": "regard A as B + not A but B",
+    "answer": "We regard him not as a hero but as an ordinary neighbor.",
+    "long": false
+   },
+   {
+    "ko": "숙제로 평가받는 학생은 시험 직전에야 비로소 진짜 공부를 시작할 수도 있다.",
+    "hint": "주어 + 과거분사구 / may + 동사 / only when ~",
+    "answer": "A student judged only by homework may start real studying only when the exam is just around the corner.",
+    "long": true
+   },
+   {
+    "ko": "자신의 한계를 인정할 때에만 우리는 우리가 의존하는 사람들로부터 진정으로 배울 수 있다.",
+    "hint": "Only when ~ + 조동사 + 주어 + 동사원형 + 관계절",
+    "answer": "Only when we admit our limits can we truly learn from the people on whom we rely.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "The logic is appealing, since a figure that can be tracked every week allows managers to see at a glance whether their efforts are working, and rewards can then be tied to it without any endless argument.",
+    "chunks": [
+     {
+      "en": "The logic is appealing,",
+      "ko": "그 논리는 매력적이다"
+     },
+     {
+      "en": "since a figure that can be tracked every week",
+      "ko": "왜냐하면 매주 추적될 수 있는 수치는"
+     },
+     {
+      "en": "allows managers to see at a glance",
+      "ko": "관리자가 한눈에 볼 수 있게 해 주고"
+     },
+     {
+      "en": "whether their efforts are working,",
+      "ko": "그들의 노력이 효과를 내고 있는지"
+     },
+     {
+      "en": "and rewards can then be tied to it",
+      "ko": "보상도 그때 그것에 연결될 수 있기 때문이다"
+     },
+     {
+      "en": "without any endless argument.",
+      "ko": "끝없는 논쟁 없이"
+     }
+    ],
+    "core": "주어 The logic / 동사 is / 보어 appealing / since절: 주어 a figure (that can be tracked) / 동사 allows / 목적어 managers / 목적격보어 to see ~ / and 주어 rewards / 동사 can be tied",
+    "tip": "since 뒤의 a figure that can be tracked every week는 that절을 괄호로 묶으면 주어 a figure와 동사 allows가 바로 이어져요. allow A to V 구조 안에 whether절이 see의 목적어로 들어 있어요."
+   },
+   {
+    "en": "The trouble begins the moment a measure becomes a target, for people are quick to find the cheapest way to move a number, even when that way has only a tenuous link to the goal it was meant to represent.",
+    "chunks": [
+     {
+      "en": "The trouble begins the moment",
+      "ko": "문제는 ~하는 순간 시작된다"
+     },
+     {
+      "en": "a measure becomes a target,",
+      "ko": "측정 지표가 목표가 되는"
+     },
+     {
+      "en": "for people are quick to find",
+      "ko": "왜냐하면 사람들은 재빨리 찾아내기 때문이다"
+     },
+     {
+      "en": "the cheapest way to move a number,",
+      "ko": "수치를 움직이는 가장 값싼 방법을"
+     },
+     {
+      "en": "even when that way has only a tenuous link",
+      "ko": "그 방법이 빈약한 연관성만 있을 때조차"
+     },
+     {
+      "en": "to the goal",
+      "ko": "목표와"
+     },
+     {
+      "en": "it was meant to represent.",
+      "ko": "그 수치가 나타내도록 의도된"
+     }
+    ],
+    "core": "주어 The trouble / 동사 begins / the moment절 / for절: 주어 people / 동사 are quick to find / 목적어 the cheapest way / even when절: 주어 that way / 동사 has / 목적어 a tenuous link",
+    "tip": "the moment는 접속사처럼 '~하는 순간'으로 읽고, for는 이유를 덧붙이는 접속사예요. the goal it was meant to represent는 목적격 관계대명사가 생략돼 goal 뒤에서 수식해요."
+   },
+   {
+    "en": "In each case, the number improves while the reality it was supposed to describe deteriorates, a discrepancy that is easy to overlook because the report on the manager's desk looks so encouraging.",
+    "chunks": [
+     {
+      "en": "In each case,",
+      "ko": "어느 경우든"
+     },
+     {
+      "en": "the number improves",
+      "ko": "수치는 좋아지는 반면"
+     },
+     {
+      "en": "while the reality it was supposed to describe deteriorates,",
+      "ko": "그것이 설명하기로 되어 있던 현실은 나빠진다"
+     },
+     {
+      "en": "a discrepancy",
+      "ko": "이 불일치는"
+     },
+     {
+      "en": "that is easy to overlook",
+      "ko": "간과하기 쉽다"
+     },
+     {
+      "en": "because the report on the manager's desk",
+      "ko": "왜냐하면 관리자의 책상 위 보고서가"
+     },
+     {
+      "en": "looks so encouraging.",
+      "ko": "너무나 고무적으로 보이기 때문이다"
+     }
+    ],
+    "core": "주어 the number / 동사 improves / while절: 주어 the reality (it was supposed to describe) / 동사 deteriorates / 동격 a discrepancy (that is easy to overlook) / because절: 주어 the report / 동사 looks / 보어 encouraging",
+    "tip": "콤마 뒤의 a discrepancy는 앞 내용 전체를 받는 동격(보충 설명) 명사구예요. while은 '~인 반면'이라는 대조로 읽고, it was supposed to describe는 reality를 꾸며요."
+   },
+   {
+    "en": "What matters is the attitude with which we treat a figure: we should regard it not as the goal itself but as an imperfect clue that must be read alongside the judgment of people closest to the work.",
+    "chunks": [
+     {
+      "en": "What matters is the attitude",
+      "ko": "중요한 것은 태도이다"
+     },
+     {
+      "en": "with which we treat a figure:",
+      "ko": "우리가 수치를 대하는"
+     },
+     {
+      "en": "we should regard it",
+      "ko": "우리는 그것을 여겨야 한다"
+     },
+     {
+      "en": "not as the goal itself",
+      "ko": "목표 그 자체로가 아니라"
+     },
+     {
+      "en": "but as an imperfect clue",
+      "ko": "불완전한 단서로"
+     },
+     {
+      "en": "that must be read alongside the judgment",
+      "ko": "판단과 함께 읽혀야 하는"
+     },
+     {
+      "en": "of people closest to the work.",
+      "ko": "현장에 가장 가까운 사람들의"
+     }
+    ],
+    "core": "주어 What matters / 동사 is / 보어 the attitude (with which we treat a figure) / 주어 we / 동사 should regard / 목적어 it / not as A but as B",
+    "tip": "What matters가 주어 덩어리이고, with which ~는 the attitude를 꾸미는 관계절이에요. 콜론 뒤는 그 태도의 내용이며 regard A as B 안에 not A but B가 끼어 있어요."
+   }
+  ],
+  "level": "고3",
+  "category": "경제·경영",
+  "length": "long",
+  "auto": true,
+  "made": "2026-12-31"
  }
 ];
