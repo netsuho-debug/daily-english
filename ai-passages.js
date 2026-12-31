@@ -37361,5 +37361,1636 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2026-12-31"
+ },
+ {
+  "title": "Doubt as a Starting Point",
+  "passage": [
+   "When we hear a claim that sounds convincing, most of us tend to accept it at once, because the effort of questioning what everyone around us believes seems both unnecessary and a little rude.",
+   "( ① ) The philosopher René Descartes, however, chose a different path, deciding that he would set aside everything that could possibly be doubted and then see what, if anything, remained standing.",
+   "( ② ) His method was not a habit of denying everything but a careful tool that allowed him to separate knowledge that was solid from opinions that had merely been repeated for years.",
+   "( ③ ) Even the senses, which we usually trust without a second thought, sometimes mislead us, as when a straight stick looks bent the moment it is placed in water.",
+   "( ④ ) What he finally discovered was that the very act of doubting proved that someone must be there to doubt, and this single certainty became the foundation on which he rebuilt his understanding of the world.",
+   "( ⑤ ) Therefore, doubt used wisely does not destroy our beliefs; it strengthens them by ensuring that the ones we keep have survived honest scrutiny rather than simply being inherited."
+  ],
+  "translation": [
+   "우리는 그럴듯하게 들리는 주장을 들으면 대부분 곧바로 받아들이는 경향이 있는데, 이는 우리 주변의 모든 사람이 믿는 것에 의문을 제기하는 수고가 불필요하고 약간 무례해 보이기 때문이다.",
+   "그러나 철학자 르네 데카르트는 다른 길을 택하여, 조금이라도 의심할 수 있는 모든 것을 제쳐 두고 그러고 나서 무엇이, 만약 있다면, 여전히 남아 있는지 살펴보기로 결심했다.",
+   "그의 방법은 모든 것을 부정하는 습관이 아니라, 그가 단단한 지식과 단지 수년간 반복되어 온 의견을 구별할 수 있게 해 준 신중한 도구였다.",
+   "우리가 보통 별생각 없이 믿는 감각조차도 때때로 우리를 속이는데, 예를 들어 곧은 막대기가 물속에 넣는 순간 휘어 보이는 경우가 그렇다.",
+   "[이러한 지각의 오류는 그가 어떤 것도 믿음만으로 받아들이기를 거부한 이유를 보여 준다.] 그가 마침내 발견한 것은 의심하는 바로 그 행위가 의심하는 누군가가 반드시 존재함을 증명한다는 것이었고, 이 하나의 확실성이 그가 세계에 대한 이해를 다시 세운 토대가 되었다.",
+   "따라서 현명하게 사용된 의심은 우리의 믿음을 무너뜨리지 않고, 우리가 간직하는 믿음이 단지 물려받은 것이 아니라 정직한 면밀한 검토를 견뎌 낸 것임을 보장함으로써 믿음을 강화한다."
+  ],
+  "vocab": [
+   {
+    "w": "scrutiny",
+    "m": "면밀한 검토",
+    "adv": true,
+    "form": "scrutiny",
+    "ex": "Every answer on the test went through careful scrutiny.",
+    "exKo": "시험의 모든 답이 면밀한 검토를 거쳤다."
+   },
+   {
+    "w": "inherit",
+    "m": "물려받다",
+    "adv": true,
+    "form": "inherited",
+    "ex": "She inherited her love of music from her mother.",
+    "exKo": "그녀는 어머니에게서 음악에 대한 사랑을 물려받았다."
+   },
+   {
+    "w": "certainty",
+    "m": "확실성",
+    "adv": true,
+    "form": "certainty",
+    "ex": "Nobody can say with certainty who will win.",
+    "exKo": "누가 이길지 아무도 확실하게 말할 수 없다."
+   },
+   {
+    "w": "set aside ~",
+    "m": "~을 제쳐 두다",
+    "ex": "I set aside my phone to focus on homework.",
+    "exKo": "나는 숙제에 집중하려고 휴대폰을 제쳐 두었다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "My brother tends to forget his umbrella on rainy days.",
+    "exKo": "내 남동생은 비 오는 날 우산을 잊는 경향이 있다."
+   },
+   {
+    "w": "allow A to V",
+    "m": "A가 ~하게 해 주다",
+    "ex": "Our teacher allows students to choose their own topics.",
+    "exKo": "우리 선생님은 학생들이 자기 주제를 고르게 해 주신다."
+   },
+   {
+    "w": "separate A from B",
+    "m": "A를 B와 구별하다",
+    "ex": "It is hard to separate fact from rumor online.",
+    "exKo": "온라인에서 사실과 소문을 구별하기는 어렵다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~하기보다는",
+    "ex": "I walked to school rather than taking the bus.",
+    "exKo": "나는 버스를 타기보다는 학교까지 걸어갔다."
+   },
+   {
+    "w": "mislead",
+    "m": "오해하게 하다, 속이다",
+    "ex": "The old map misled us, so we got lost.",
+    "exKo": "그 오래된 지도가 우리를 오도해서 길을 잃었다."
+   },
+   {
+    "w": "claim",
+    "m": "주장",
+    "ex": "His claim about the game turned out to be false.",
+    "exKo": "그 경기에 대한 그의 주장은 거짓으로 밝혀졌다."
+   },
+   {
+    "w": "foundation",
+    "m": "토대, 기초",
+    "ex": "Good habits are the foundation of success in school.",
+    "exKo": "좋은 습관은 학교생활 성공의 토대이다."
+   },
+   {
+    "w": "take A for granted",
+    "m": "A를 당연하게 여기다",
+    "ex": "Don't take your friends' help for granted.",
+    "exKo": "친구들의 도움을 당연하게 여기지 마라."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "hear",
+    "m": "듣다"
+   },
+   {
+    "w": "claim",
+    "m": "주장"
+   },
+   {
+    "w": "sound",
+    "m": "~하게 들리다"
+   },
+   {
+    "w": "convincing",
+    "m": "설득력 있는"
+   },
+   {
+    "w": "most",
+    "m": "대부분"
+   },
+   {
+    "w": "tend",
+    "m": "경향이 있다"
+   },
+   {
+    "w": "accept",
+    "m": "받아들이다"
+   },
+   {
+    "w": "once",
+    "m": "한 번, 즉시"
+   },
+   {
+    "w": "effort",
+    "m": "노력"
+   },
+   {
+    "w": "question",
+    "m": "의문을 제기하다"
+   },
+   {
+    "w": "believe",
+    "m": "믿다"
+   },
+   {
+    "w": "around",
+    "m": "주변의"
+   },
+   {
+    "w": "seem",
+    "m": "~처럼 보이다"
+   },
+   {
+    "w": "unnecessary",
+    "m": "불필요한"
+   },
+   {
+    "w": "rude",
+    "m": "무례한"
+   },
+   {
+    "w": "philosopher",
+    "m": "철학자"
+   },
+   {
+    "w": "choose",
+    "m": "선택하다"
+   },
+   {
+    "w": "different",
+    "m": "다른"
+   },
+   {
+    "w": "path",
+    "m": "길"
+   },
+   {
+    "w": "decide",
+    "m": "결심하다"
+   },
+   {
+    "w": "set",
+    "m": "놓다"
+   },
+   {
+    "w": "aside",
+    "m": "옆으로"
+   },
+   {
+    "w": "everything",
+    "m": "모든 것"
+   },
+   {
+    "w": "possibly",
+    "m": "어쩌면, 가능한 한"
+   },
+   {
+    "w": "doubt",
+    "m": "의심(하다)"
+   },
+   {
+    "w": "remain",
+    "m": "남아 있다"
+   },
+   {
+    "w": "standing",
+    "m": "서 있는"
+   },
+   {
+    "w": "method",
+    "m": "방법"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "deny",
+    "m": "부정하다"
+   },
+   {
+    "w": "careful",
+    "m": "신중한"
+   },
+   {
+    "w": "tool",
+    "m": "도구"
+   },
+   {
+    "w": "allow",
+    "m": "허락하다, ~하게 해 주다"
+   },
+   {
+    "w": "separate",
+    "m": "분리하다, 구별하다"
+   },
+   {
+    "w": "knowledge",
+    "m": "지식"
+   },
+   {
+    "w": "solid",
+    "m": "단단한, 확실한"
+   },
+   {
+    "w": "opinion",
+    "m": "의견"
+   },
+   {
+    "w": "merely",
+    "m": "단지"
+   },
+   {
+    "w": "repeat",
+    "m": "반복하다"
+   },
+   {
+    "w": "sense",
+    "m": "감각"
+   },
+   {
+    "w": "usually",
+    "m": "보통"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰하다"
+   },
+   {
+    "w": "thought",
+    "m": "생각"
+   },
+   {
+    "w": "sometimes",
+    "m": "때때로"
+   },
+   {
+    "w": "mislead",
+    "m": "오도하다"
+   },
+   {
+    "w": "straight",
+    "m": "곧은"
+   },
+   {
+    "w": "stick",
+    "m": "막대기"
+   },
+   {
+    "w": "bent",
+    "m": "휘어진"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "place",
+    "m": "놓다"
+   },
+   {
+    "w": "finally",
+    "m": "마침내"
+   },
+   {
+    "w": "discover",
+    "m": "발견하다"
+   },
+   {
+    "w": "prove",
+    "m": "증명하다"
+   },
+   {
+    "w": "single",
+    "m": "단 하나의"
+   },
+   {
+    "w": "rebuild",
+    "m": "다시 세우다"
+   },
+   {
+    "w": "understanding",
+    "m": "이해"
+   },
+   {
+    "w": "destroy",
+    "m": "파괴하다"
+   },
+   {
+    "w": "strengthen",
+    "m": "강화하다"
+   },
+   {
+    "w": "ensure",
+    "m": "보장하다"
+   },
+   {
+    "w": "survive",
+    "m": "견뎌 내다"
+   },
+   {
+    "w": "honest",
+    "m": "정직한"
+   },
+   {
+    "w": "simply",
+    "m": "단순히"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "not A but B 병렬",
+    "sentence": "His method was not a habit of denying everything but a careful tool",
+    "explain": "'A가 아니라 B'를 뜻하는 not A but B는 A와 B에 같은 형태를 맞춥니다. 여기서는 a habit ... 와 a careful tool이 명사구로 대등하게 연결되어 있어요.",
+    "ex": "The goal is not winning the game but enjoying it.",
+    "exKo": "목표는 경기를 이기는 것이 아니라 즐기는 것이다."
+   },
+   {
+    "point": "관계대명사 계속적 용법 (which)",
+    "sentence": "Even the senses, which we usually trust without a second thought, sometimes mislead us",
+    "explain": "콤마 뒤 which는 앞의 the senses에 대한 보충 설명을 덧붙입니다. 삽입된 관계절을 괄호로 묶으면 주어(the senses)와 동사(mislead)가 바로 보여요.",
+    "ex": "My phone, which I bought last year, still works well.",
+    "exKo": "내 휴대폰은 작년에 샀는데 여전히 잘 작동한다."
+   },
+   {
+    "point": "What절 주어와 that절 보어",
+    "sentence": "What he finally discovered was that the very act of doubting proved that someone must be there to doubt",
+    "explain": "What절이 통째로 주어이고, was 뒤의 that절이 보어입니다. that절 안에 또 다른 that절(proved that ...)이 들어 있는 절 속의 절 구조예요.",
+    "ex": "What I learned was that practice makes me calmer.",
+    "exKo": "내가 배운 것은 연습이 나를 더 침착하게 만든다는 것이었다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "the foundation on which he rebuilt his understanding of the world",
+    "explain": "on which는 he rebuilt his understanding on the foundation의 on the foundation을 관계절로 만든 것입니다. 전치사 뒤에는 which를 쓰고 관계절은 완전한 문장이 됩니다.",
+    "ex": "This is the desk at which my grandfather worked.",
+    "exKo": "이것은 할아버지가 일하시던 책상이다."
+   },
+   {
+    "point": "by -ing와 ensure that",
+    "sentence": "it strengthens them by ensuring that the ones we keep have survived honest scrutiny",
+    "explain": "by -ing는 '~함으로써'라는 방법을 나타냅니다. ensuring 뒤의 that절 속 the ones는 beliefs를 대신하고, we keep은 the ones를 꾸미는 관계절입니다.",
+    "ex": "She improved her grades by reviewing every night.",
+    "exKo": "그녀는 매일 밤 복습함으로써 성적을 올렸다."
+   }
+  ],
+  "question": {
+   "type": "문장 삽입",
+   "prompt": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "given": "Such errors of perception show why he refused to accept anything on trust alone.",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "주어진 문장의 Such errors of perception은 바로 앞에 감각이 우리를 속이는 구체적 예(휘어 보이는 막대기)가 나와야 가리킬 대상이 생깁니다. ④ 앞은 막대기 예시이고, ④ 뒤 문장은 'What he finally discovered'로 이어져 그가 결국 발견한 것을 말하므로 자연스럽습니다. ①~③ 앞에는 아직 지각의 오류 사례가 없고, ⑤ 앞은 이미 결론(발견)이 나온 뒤라 어색합니다."
+  },
+  "writing": [
+   {
+    "ko": "그 결과는 우리가 예상한 것이 아니었다.",
+    "hint": "What절 주어 또는 The result was not what ~",
+    "answer": "The result was not what we had expected.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 휴대폰을 제쳐 두고 공부를 시작했다.",
+    "hint": "set aside ~ and 동사",
+    "answer": "She set aside her phone and started studying.",
+    "long": false
+   },
+   {
+    "ko": "내가 신뢰하는 친구는 항상 솔직하게 말해 준다.",
+    "hint": "주어 + 관계절 / 동사",
+    "answer": "The friend whom I trust always tells me honestly.",
+    "long": false
+   },
+   {
+    "ko": "우리가 어렸을 때 살았던 마을은 지금은 큰 도시가 되었고, 그곳에는 많은 건물이 들어섰다.",
+    "hint": "주어 + 관계부사절 / 동사 / , and ~",
+    "answer": "The town where we lived as children has now become a big city, and many buildings have been built there.",
+    "long": true
+   },
+   {
+    "ko": "그는 매일 아침 조금씩 달림으로써 자신이 생각하던 것보다 더 강해질 수 있다는 것을 깨달았다.",
+    "hint": "by -ing / realize that ~ / than절",
+    "answer": "By running a little every morning, he realized that he could become stronger than he had thought.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "When we hear a claim that sounds convincing, most of us tend to accept it at once, because the effort of questioning what everyone around us believes seems both unnecessary and a little rude.",
+    "chunks": [
+     {
+      "en": "When we hear a claim",
+      "ko": "우리가 주장을 들을 때"
+     },
+     {
+      "en": "that sounds convincing,",
+      "ko": "그럴듯하게 들리는"
+     },
+     {
+      "en": "most of us tend to accept it at once,",
+      "ko": "우리 대부분은 즉시 받아들이는 경향이 있다"
+     },
+     {
+      "en": "because the effort of questioning",
+      "ko": "왜냐하면 의문을 제기하는 수고가"
+     },
+     {
+      "en": "what everyone around us believes",
+      "ko": "우리 주변 모든 사람이 믿는 것에 대해"
+     },
+     {
+      "en": "seems both unnecessary and a little rude.",
+      "ko": "불필요하고 약간 무례해 보이기 때문이다"
+     }
+    ],
+    "core": "주어 most of us / 동사 tend to accept / 목적어 it ; (because절) 주어 the effort / 동사 seems / 보어 unnecessary and rude",
+    "tip": "문장 앞 When절을 먼저 괄호로 묶고, because절에서는 the effort of questioning이 주어, what everyone ... believes는 questioning의 목적어 역할을 하는 What절임을 파악하세요."
+   },
+   {
+    "en": "( ① ) The philosopher René Descartes, however, chose a different path, deciding that he would set aside everything that could possibly be doubted and then see what, if anything, remained standing.",
+    "chunks": [
+     {
+      "en": "The philosopher René Descartes, however,",
+      "ko": "그러나 철학자 르네 데카르트는"
+     },
+     {
+      "en": "chose a different path,",
+      "ko": "다른 길을 택했다"
+     },
+     {
+      "en": "deciding that he would set aside",
+      "ko": "~을 제쳐 두기로 결심하면서"
+     },
+     {
+      "en": "everything that could possibly be doubted",
+      "ko": "조금이라도 의심할 수 있는 모든 것을"
+     },
+     {
+      "en": "and then see",
+      "ko": "그러고 나서 살펴보기로"
+     },
+     {
+      "en": "what, if anything, remained standing.",
+      "ko": "무엇이, 만약 있다면, 남아 있는지를"
+     }
+    ],
+    "core": "주어 Descartes / 동사 chose / 목적어 a different path ; 분사구문 deciding that he would set aside ... and (would) see what ...",
+    "tip": "deciding 이하는 분사구문이고 그 안의 that절에서 set aside와 see가 and로 병렬됩니다. if anything은 삽입구이므로 괄호로 묶고 읽으세요."
+   },
+   {
+    "en": "( ④ ) What he finally discovered was that the very act of doubting proved that someone must be there to doubt, and this single certainty became the foundation on which he rebuilt his understanding of the world.",
+    "chunks": [
+     {
+      "en": "What he finally discovered",
+      "ko": "그가 마침내 발견한 것은"
+     },
+     {
+      "en": "was that the very act of doubting",
+      "ko": "바로 의심하는 행위가"
+     },
+     {
+      "en": "proved that someone must be there",
+      "ko": "누군가가 반드시 존재함을 증명한다는 것이었고"
+     },
+     {
+      "en": "to doubt,",
+      "ko": "의심하기 위해"
+     },
+     {
+      "en": "and this single certainty became the foundation",
+      "ko": "이 하나의 확실성이 토대가 되었다"
+     },
+     {
+      "en": "on which he rebuilt his understanding of the world.",
+      "ko": "그가 세계에 대한 이해를 다시 세운"
+     }
+    ],
+    "core": "주어 What he finally discovered / 동사 was / 보어 that절 ; 주어 this single certainty / 동사 became / 보어 the foundation",
+    "tip": "What절 전체를 하나의 주어로 묶고 was 뒤 that절을 보어로 읽습니다. 뒤쪽 on which 이하는 foundation을 꾸미는 관계절이에요."
+   },
+   {
+    "en": "( ⑤ ) Therefore, doubt used wisely does not destroy our beliefs; it strengthens them by ensuring that the ones we keep have survived honest scrutiny rather than simply being inherited.",
+    "chunks": [
+     {
+      "en": "Therefore, doubt used wisely",
+      "ko": "따라서 현명하게 사용된 의심은"
+     },
+     {
+      "en": "does not destroy our beliefs;",
+      "ko": "우리의 믿음을 무너뜨리지 않는다"
+     },
+     {
+      "en": "it strengthens them",
+      "ko": "오히려 그것을 강화한다"
+     },
+     {
+      "en": "by ensuring that the ones we keep",
+      "ko": "우리가 간직하는 믿음이"
+     },
+     {
+      "en": "have survived honest scrutiny",
+      "ko": "정직한 검토를 견뎌 냈음을 보장함으로써"
+     },
+     {
+      "en": "rather than simply being inherited.",
+      "ko": "단지 물려받는 것이 아니라"
+     }
+    ],
+    "core": "주어 doubt / 동사 does not destroy / 목적어 our beliefs ; 주어 it / 동사 strengthens / 목적어 them",
+    "tip": "used wisely는 doubt를 뒤에서 꾸미는 과거분사구입니다. by ensuring that ... 안에서 the ones we keep이 주어, have survived가 동사임을 찾으세요."
+   }
+  ],
+  "level": "고1",
+  "category": "철학·윤리",
+  "length": "long",
+  "auto": true,
+  "made": "2027-01-01"
+ },
+ {
+  "title": "Why Bridges Have Gaps",
+  "passage": [
+   "If you walk across a long steel bridge on a hot summer day, you may notice narrow metal gaps in the road.",
+   "( ① ) These gaps are not mistakes; they are carefully planned by engineers who understand how materials respond to heat.",
+   "( ② ) When a solid is heated, its particles vibrate more strongly and push slightly farther apart from one another.",
+   "( ③ ) As a result, the whole object expands, and a steel beam that is one hundred meters long can grow by several centimeters.",
+   "( ④ ) Steel is also widely used in cars, ships, and kitchen tools because it is strong and relatively cheap.",
+   "( ⑤ ) Without the gaps, the expanding sections would press against each other, causing the road to buckle or crack.",
+   "In winter, the opposite happens, and the beams contract, so the gaps become wider again.",
+   "Engineers therefore calculate the expected temperature range of each region before they design a bridge.",
+   "They then choose the width of every gap so that the structure can move freely without being damaged.",
+   "Some modern bridges use interlocking metal teeth that slide smoothly over each other as the road changes length.",
+   "Railway tracks, power lines, and even sidewalks follow the same principle for the same reason.",
+   "What looks like a flaw is actually a clever solution that protects the structure for decades."
+  ],
+  "translation": [
+   "더운 여름날 긴 강철 다리를 걸어서 건너다 보면, 도로에 좁은 금속 틈이 있는 것을 알아차릴지도 모른다.",
+   "이 틈들은 실수가 아니다. 그것들은 재료가 열에 어떻게 반응하는지 이해하는 기술자들에 의해 신중하게 계획된 것이다.",
+   "고체가 가열되면 그 입자들은 더 강하게 진동하고 서로에게서 약간 더 멀리 밀려난다.",
+   "그 결과 물체 전체가 팽창하며, 길이가 100미터인 강철 빔은 몇 센티미터나 늘어날 수 있다.",
+   "강철은 또한 튼튼하고 비교적 값이 싸기 때문에 자동차, 선박, 주방 도구에 널리 사용된다.",
+   "틈이 없다면 팽창하는 구간들이 서로를 밀어 도로가 휘거나 갈라지게 될 것이다.",
+   "겨울에는 반대 현상이 일어나 빔이 수축하고, 그래서 틈은 다시 넓어진다.",
+   "그래서 기술자들은 다리를 설계하기 전에 각 지역의 예상 기온 범위를 계산한다.",
+   "그런 다음 구조물이 손상되지 않고 자유롭게 움직일 수 있도록 각 틈의 너비를 정한다.",
+   "일부 현대식 다리는 도로의 길이가 변함에 따라 서로 위로 부드럽게 미끄러지는 맞물린 금속 이빨 모양 장치를 사용한다.",
+   "철로, 전선, 심지어 보도도 같은 이유로 같은 원리를 따른다.",
+   "결함처럼 보이는 것은 사실 수십 년 동안 구조물을 지켜 주는 영리한 해결책이다."
+  ],
+  "vocab": [
+   {
+    "w": "contract",
+    "m": "수축하다",
+    "adv": true,
+    "form": "contract",
+    "ex": "Metal contracts when the weather turns very cold.",
+    "exKo": "날씨가 매우 추워지면 금속은 수축한다."
+   },
+   {
+    "w": "buckle",
+    "m": "휘다, 구부러지다",
+    "adv": true,
+    "form": "buckle",
+    "ex": "The old shelf began to buckle under the heavy books.",
+    "exKo": "낡은 선반이 무거운 책들 아래에서 휘기 시작했다."
+   },
+   {
+    "w": "vibrate",
+    "m": "진동하다",
+    "adv": true,
+    "form": "vibrate",
+    "ex": "My phone started to vibrate during class.",
+    "exKo": "수업 중에 내 휴대폰이 진동하기 시작했다."
+   },
+   {
+    "w": "respond to ~",
+    "m": "~에 반응하다",
+    "ex": "Plants respond to light by growing toward it.",
+    "exKo": "식물은 빛에 반응하여 그쪽으로 자란다."
+   },
+   {
+    "w": "as a result",
+    "m": "그 결과",
+    "ex": "I studied hard, and as a result, I passed.",
+    "exKo": "나는 열심히 공부했고, 그 결과 합격했다."
+   },
+   {
+    "w": "push apart",
+    "m": "밀어서 떨어뜨리다",
+    "ex": "The teacher pushed the two desks apart.",
+    "exKo": "선생님은 두 책상을 밀어서 떨어뜨렸다."
+   },
+   {
+    "w": "press against ~",
+    "m": "~을 누르다, 밀다",
+    "ex": "He pressed against the door to open it.",
+    "exKo": "그는 문을 열려고 문을 밀었다."
+   },
+   {
+    "w": "so that ~",
+    "m": "~하도록, 그래서 ~하다",
+    "ex": "Speak slowly so that everyone can understand you.",
+    "exKo": "모두가 이해할 수 있도록 천천히 말해라."
+   },
+   {
+    "w": "expand",
+    "m": "팽창하다",
+    "ex": "A balloon expands when you blow air into it.",
+    "exKo": "풍선은 공기를 불어 넣으면 팽창한다."
+   },
+   {
+    "w": "calculate",
+    "m": "계산하다",
+    "ex": "Can you calculate the total cost for us?",
+    "exKo": "우리를 위해 총비용을 계산해 줄 수 있니?"
+   },
+   {
+    "w": "flaw",
+    "m": "결함",
+    "ex": "The test showed a small flaw in my plan.",
+    "exKo": "시험은 내 계획의 작은 결함을 보여 주었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "walk",
+    "m": "걷다"
+   },
+   {
+    "w": "across",
+    "m": "~을 가로질러"
+   },
+   {
+    "w": "steel",
+    "m": "강철"
+   },
+   {
+    "w": "bridge",
+    "m": "다리"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "narrow",
+    "m": "좁은"
+   },
+   {
+    "w": "metal",
+    "m": "금속"
+   },
+   {
+    "w": "gap",
+    "m": "틈"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "carefully",
+    "m": "신중하게"
+   },
+   {
+    "w": "plan",
+    "m": "계획하다"
+   },
+   {
+    "w": "engineer",
+    "m": "기술자"
+   },
+   {
+    "w": "understand",
+    "m": "이해하다"
+   },
+   {
+    "w": "material",
+    "m": "재료"
+   },
+   {
+    "w": "heat",
+    "m": "열, 가열하다"
+   },
+   {
+    "w": "solid",
+    "m": "고체"
+   },
+   {
+    "w": "particle",
+    "m": "입자"
+   },
+   {
+    "w": "strongly",
+    "m": "강하게"
+   },
+   {
+    "w": "slightly",
+    "m": "약간"
+   },
+   {
+    "w": "farther",
+    "m": "더 멀리"
+   },
+   {
+    "w": "object",
+    "m": "물체"
+   },
+   {
+    "w": "beam",
+    "m": "(건축용) 빔, 들보"
+   },
+   {
+    "w": "meter",
+    "m": "미터"
+   },
+   {
+    "w": "several",
+    "m": "몇몇의"
+   },
+   {
+    "w": "centimeter",
+    "m": "센티미터"
+   },
+   {
+    "w": "widely",
+    "m": "널리"
+   },
+   {
+    "w": "relatively",
+    "m": "비교적"
+   },
+   {
+    "w": "cheap",
+    "m": "값싼"
+   },
+   {
+    "w": "section",
+    "m": "구간"
+   },
+   {
+    "w": "crack",
+    "m": "갈라지다"
+   },
+   {
+    "w": "opposite",
+    "m": "반대"
+   },
+   {
+    "w": "wide",
+    "m": "넓은"
+   },
+   {
+    "w": "expected",
+    "m": "예상되는"
+   },
+   {
+    "w": "temperature",
+    "m": "기온"
+   },
+   {
+    "w": "range",
+    "m": "범위"
+   },
+   {
+    "w": "region",
+    "m": "지역"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "width",
+    "m": "너비"
+   },
+   {
+    "w": "structure",
+    "m": "구조물"
+   },
+   {
+    "w": "freely",
+    "m": "자유롭게"
+   },
+   {
+    "w": "damage",
+    "m": "손상시키다"
+   },
+   {
+    "w": "modern",
+    "m": "현대의"
+   },
+   {
+    "w": "interlocking",
+    "m": "맞물리는"
+   },
+   {
+    "w": "tooth",
+    "m": "이빨"
+   },
+   {
+    "w": "slide",
+    "m": "미끄러지다"
+   },
+   {
+    "w": "smoothly",
+    "m": "부드럽게"
+   },
+   {
+    "w": "length",
+    "m": "길이"
+   },
+   {
+    "w": "railway",
+    "m": "철도"
+   },
+   {
+    "w": "principle",
+    "m": "원리"
+   },
+   {
+    "w": "sidewalk",
+    "m": "보도"
+   },
+   {
+    "w": "clever",
+    "m": "영리한"
+   },
+   {
+    "w": "solution",
+    "m": "해결책"
+   },
+   {
+    "w": "protect",
+    "m": "보호하다"
+   },
+   {
+    "w": "decade",
+    "m": "10년"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "의문사절 (간접의문문)",
+    "sentence": "engineers who understand how materials respond to heat",
+    "explain": "how 이하는 understand의 목적어 역할을 하는 간접의문문으로, 'how + 주어 + 동사' 어순을 씁니다. 앞의 who는 engineers를 꾸미는 주격 관계대명사예요.",
+    "ex": "I don't know how this machine works.",
+    "exKo": "나는 이 기계가 어떻게 작동하는지 모른다."
+   },
+   {
+    "point": "분사구문 (결과)",
+    "sentence": "the expanding sections would press against each other, causing the road to buckle or crack",
+    "explain": "causing 이하는 앞 내용의 결과를 덧붙이는 분사구문('그래서 ~하게 된다')입니다. cause A to V는 'A가 ~하게 만들다'예요.",
+    "ex": "The storm hit the town, causing many trees to fall.",
+    "exKo": "폭풍이 마을을 강타해 많은 나무가 쓰러졌다."
+   },
+   {
+    "point": "so that 목적 구문",
+    "sentence": "choose the width of every gap so that the structure can move freely",
+    "explain": "so that + 주어 + can/will은 '~하도록'이라는 목적을 나타냅니다. 결과의 so ~ that(너무 ~해서 ...하다)과 구별하세요.",
+    "ex": "She wrote notes so that she could remember it.",
+    "exKo": "그녀는 기억할 수 있도록 메모를 했다."
+   },
+   {
+    "point": "관계대명사 what (선행사 포함)",
+    "sentence": "What looks like a flaw is actually a clever solution",
+    "explain": "What절은 '~하는 것'이라는 뜻의 명사절로 문장의 주어가 됩니다. 단수 취급해 동사가 is예요.",
+    "ex": "What seems easy may actually be difficult.",
+    "exKo": "쉬워 보이는 것이 사실은 어려울 수 있다."
+   },
+   {
+    "point": "관계대명사 that + 수식",
+    "sentence": "a steel beam that is one hundred meters long can grow by several centimeters",
+    "explain": "that is ... long은 주어 a steel beam을 뒤에서 꾸미는 관계절입니다. 주어와 동사(can grow) 사이에 관계절이 끼어 있어요.",
+    "ex": "A student who sits near me always smiles.",
+    "exKo": "내 근처에 앉는 학생은 항상 웃는다."
+   }
+  ],
+  "question": {
+   "type": "무관한 문장",
+   "prompt": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": "글의 초점은 열에 의한 팽창 때문에 다리에 틈이 필요하다는 것입니다. ④는 강철이 여러 곳에 널리 쓰이는 이유를 말하는 문장으로, 같은 소재(강철)이지만 열팽창과 틈이라는 초점에서 벗어납니다. ③은 팽창의 결과, ⑤는 틈이 없을 때의 문제를 설명하므로 흐름에 맞습니다."
+  },
+  "writing": [
+   {
+    "ko": "나는 그가 어디에 사는지 모른다.",
+    "hint": "간접의문문",
+    "answer": "I don't know where he lives.",
+    "long": false
+   },
+   {
+    "ko": "그녀는 모두가 들을 수 있도록 크게 말했다.",
+    "hint": "so that ~ can",
+    "answer": "She spoke loudly so that everyone could hear.",
+    "long": false
+   },
+   {
+    "ko": "내가 가장 필요로 하는 것은 충분한 휴식이다.",
+    "hint": "What절 주어",
+    "answer": "What I need most is enough rest.",
+    "long": false
+   },
+   {
+    "ko": "비가 오래 내려서 강물이 불어났고, 그 결과 몇몇 마을이 물에 잠기게 되었다.",
+    "hint": "접속사절 / 분사구문 causing ~",
+    "answer": "The rain lasted for days, making the river rise and causing several villages to be flooded.",
+    "long": true
+   },
+   {
+    "ko": "그 기술자는 다리가 안전하게 움직일 수 있도록 설계를 바꿨는데, 이것이 비용을 크게 줄였다.",
+    "hint": "so that ~ / , which ~",
+    "answer": "The engineer changed the design so that the bridge could move safely, which greatly reduced the cost.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "If you walk across a long steel bridge on a hot summer day, you may notice narrow metal gaps in the road.",
+    "chunks": [
+     {
+      "en": "If you walk across a long steel bridge",
+      "ko": "당신이 긴 강철 다리를 걸어서 건널 때"
+     },
+     {
+      "en": "on a hot summer day,",
+      "ko": "더운 여름날에"
+     },
+     {
+      "en": "you may notice",
+      "ko": "당신은 알아차릴지도 모른다"
+     },
+     {
+      "en": "narrow metal gaps",
+      "ko": "좁은 금속 틈을"
+     },
+     {
+      "en": "in the road.",
+      "ko": "도로에 있는"
+     }
+    ],
+    "core": "주어 you / 동사 may notice / 목적어 narrow metal gaps",
+    "tip": "If절을 먼저 괄호로 묶고 주절 you may notice를 찾으세요. 전치사구(on a hot summer day, in the road)는 수식어입니다."
+   },
+   {
+    "en": "( ③ ) As a result, the whole object expands, and a steel beam that is one hundred meters long can grow by several centimeters.",
+    "chunks": [
+     {
+      "en": "As a result,",
+      "ko": "그 결과"
+     },
+     {
+      "en": "the whole object expands,",
+      "ko": "물체 전체가 팽창한다"
+     },
+     {
+      "en": "and a steel beam",
+      "ko": "그리고 강철 빔은"
+     },
+     {
+      "en": "that is one hundred meters long",
+      "ko": "길이가 100미터인"
+     },
+     {
+      "en": "can grow by several centimeters.",
+      "ko": "몇 센티미터나 늘어날 수 있다"
+     }
+    ],
+    "core": "주어 the whole object / 동사 expands ; 주어 a steel beam / 동사 can grow",
+    "tip": "and 앞뒤로 두 절이 병렬입니다. 두 번째 절에서는 that 관계절을 괄호로 묶으면 a steel beam과 can grow가 바로 연결돼요."
+   }
+  ],
+  "level": "고2",
+  "category": "물리·화학·지구과학",
+  "length": "short",
+  "auto": true,
+  "made": "2027-01-01"
+ },
+ {
+  "title": "The Mask of the Crowd",
+  "passage": [
+   "Although the internet was ostensibly designed to bring people closer together, the ability to speak without revealing one's name has produced an environment in which the ordinary restraints that guide face-to-face conversation often weaken.",
+   "When individuals know that no one can trace a comment back to them, they tend to feel less responsible for its consequences, a psychological shift that researchers describe as a loss of personal accountability.",
+   "This effect is not limited to those who already hold hostile views; even people who consider themselves considerate may, once they are surrounded by an anonymous crowd, follow the aggressive tone that the loudest voices have set.",
+   "Platforms that reward the most shocking posts with the widest reach exacerbate the problem, because the behavior that attracts attention is gradually mistaken for the behavior that the community approves of.",
+   "Yet it would be a mistake to conclude that anonymity is itself the villain, since the same protection allows whistleblowers, abuse survivors, and citizens under strict governments to speak honestly without fear of punishment.",
+   "What matters, therefore, is not whether names are hidden but whether the design of a space makes people feel that their words carry weight and that someone is paying attention.",
+   "Communities that publish clear rules, let members rate one another's contributions, and make moderators visible have found that civility can be sustained even when identities remain private.",
+   "In other words, the tone of a digital conversation depends less on the mask people wear than on the signals of accountability that the environment sends them."
+  ],
+  "translation": [
+   "인터넷은 표면상 사람들을 더 가깝게 하려고 만들어졌지만, 이름을 밝히지 않고 말할 수 있는 능력은 대면 대화를 이끄는 일반적인 억제력이 자주 약해지는 환경을 만들어 냈다.",
+   "사람들은 누구도 자신의 댓글을 추적할 수 없다는 것을 알면 그 결과에 대해 책임을 덜 느끼는 경향이 있는데, 연구자들은 이러한 심리적 변화를 개인적 책임감의 상실이라고 설명한다.",
+   "이 효과는 이미 적대적인 견해를 가진 사람들에게만 국한되지 않는다. 스스로를 배려심 있다고 여기는 사람들조차도 익명의 군중에 둘러싸이면 가장 목소리 큰 사람들이 정해 놓은 공격적인 어조를 따를 수 있다.",
+   "가장 충격적인 게시물에 가장 넓은 도달 범위를 보상하는 플랫폼은 문제를 악화시키는데, 관심을 끄는 행동이 점차 공동체가 승인하는 행동으로 오인되기 때문이다.",
+   "그러나 익명성 자체가 악당이라고 결론짓는 것은 잘못일 것이다. 같은 보호 장치가 내부 고발자, 학대 생존자, 엄격한 정부 아래의 시민들이 처벌에 대한 두려움 없이 솔직하게 말할 수 있게 해 주기 때문이다.",
+   "따라서 중요한 것은 이름이 숨겨져 있는지가 아니라, 공간의 설계가 사람들로 하여금 자신의 말이 무게를 지니고 누군가가 주의를 기울이고 있다고 느끼게 하는지이다.",
+   "명확한 규칙을 공개하고, 구성원들이 서로의 기여를 평가하게 하며, 운영자를 눈에 보이게 하는 공동체들은 신원이 비공개로 남아 있어도 공손함이 유지될 수 있음을 발견했다.",
+   "다시 말해, 디지털 대화의 어조는 사람들이 쓰는 가면보다는 환경이 그들에게 보내는 책임의 신호에 더 좌우된다."
+  ],
+  "vocab": [
+   {
+    "w": "ostensibly",
+    "m": "표면상, 겉으로는",
+    "adv": true,
+    "form": "ostensibly",
+    "ex": "He was ostensibly sick, but he just wanted to rest.",
+    "exKo": "그는 겉으로는 아팠지만 사실은 쉬고 싶었을 뿐이다."
+   },
+   {
+    "w": "exacerbate",
+    "m": "악화시키다",
+    "adv": true,
+    "form": "exacerbate",
+    "ex": "Skipping breakfast can exacerbate your headache in the morning.",
+    "exKo": "아침을 거르면 두통이 악화될 수 있다."
+   },
+   {
+    "w": "restraint",
+    "m": "억제, 자제",
+    "adv": true,
+    "form": "restraints",
+    "ex": "Good drivers show restraint even when roads are crowded.",
+    "exKo": "좋은 운전자는 도로가 붐빌 때도 자제력을 보인다."
+   },
+   {
+    "w": "accountability",
+    "m": "책임(감)",
+    "ex": "A team needs accountability to reach its goals.",
+    "exKo": "팀이 목표에 도달하려면 책임감이 필요하다."
+   },
+   {
+    "w": "trace A back to B",
+    "m": "A의 근원을 B로 거슬러 올라가 찾다",
+    "ex": "Police traced the call back to a public phone.",
+    "exKo": "경찰은 그 전화를 공중전화까지 추적했다."
+   },
+   {
+    "w": "tend to V",
+    "m": "~하는 경향이 있다",
+    "ex": "I tend to stay up late on weekends.",
+    "exKo": "나는 주말에 늦게까지 깨어 있는 경향이 있다."
+   },
+   {
+    "w": "be limited to ~",
+    "m": "~에 국한되다",
+    "ex": "The offer is limited to students only.",
+    "exKo": "그 제안은 학생들에게만 국한된다."
+   },
+   {
+    "w": "be surrounded by ~",
+    "m": "~에 둘러싸이다",
+    "ex": "The school is surrounded by tall green trees.",
+    "exKo": "학교는 키 큰 푸른 나무들로 둘러싸여 있다."
+   },
+   {
+    "w": "approve of ~",
+    "m": "~을 승인하다, 좋게 여기다",
+    "ex": "My parents approve of my choice of major.",
+    "exKo": "부모님은 내 전공 선택을 찬성하신다."
+   },
+   {
+    "w": "allow A to V",
+    "m": "A가 ~하게 해 주다",
+    "ex": "The app allows users to share photos easily.",
+    "exKo": "그 앱은 사용자가 사진을 쉽게 공유하게 해 준다."
+   },
+   {
+    "w": "depend on ~",
+    "m": "~에 달려 있다",
+    "ex": "Your grade depends on how much you practice.",
+    "exKo": "네 성적은 얼마나 연습하느냐에 달려 있다."
+   },
+   {
+    "w": "civility",
+    "m": "공손함, 예의",
+    "ex": "Civility makes group chats more pleasant for everyone.",
+    "exKo": "공손함은 단체 채팅방을 모두에게 더 즐겁게 만든다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "internet",
+    "m": "인터넷"
+   },
+   {
+    "w": "design",
+    "m": "설계하다"
+   },
+   {
+    "w": "bring",
+    "m": "가져오다"
+   },
+   {
+    "w": "closer",
+    "m": "더 가까운"
+   },
+   {
+    "w": "ability",
+    "m": "능력"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "produce",
+    "m": "만들어 내다"
+   },
+   {
+    "w": "environment",
+    "m": "환경"
+   },
+   {
+    "w": "ordinary",
+    "m": "일반적인"
+   },
+   {
+    "w": "guide",
+    "m": "이끌다"
+   },
+   {
+    "w": "face-to-face",
+    "m": "대면의"
+   },
+   {
+    "w": "conversation",
+    "m": "대화"
+   },
+   {
+    "w": "weaken",
+    "m": "약해지다"
+   },
+   {
+    "w": "individual",
+    "m": "개인"
+   },
+   {
+    "w": "comment",
+    "m": "댓글"
+   },
+   {
+    "w": "responsible",
+    "m": "책임 있는"
+   },
+   {
+    "w": "consequence",
+    "m": "결과"
+   },
+   {
+    "w": "psychological",
+    "m": "심리적인"
+   },
+   {
+    "w": "shift",
+    "m": "변화"
+   },
+   {
+    "w": "researcher",
+    "m": "연구자"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다"
+   },
+   {
+    "w": "loss",
+    "m": "상실"
+   },
+   {
+    "w": "personal",
+    "m": "개인적인"
+   },
+   {
+    "w": "effect",
+    "m": "효과"
+   },
+   {
+    "w": "hold",
+    "m": "가지다"
+   },
+   {
+    "w": "hostile",
+    "m": "적대적인"
+   },
+   {
+    "w": "view",
+    "m": "견해"
+   },
+   {
+    "w": "consider",
+    "m": "~라고 여기다"
+   },
+   {
+    "w": "considerate",
+    "m": "배려하는"
+   },
+   {
+    "w": "anonymous",
+    "m": "익명의"
+   },
+   {
+    "w": "crowd",
+    "m": "군중"
+   },
+   {
+    "w": "follow",
+    "m": "따르다"
+   },
+   {
+    "w": "aggressive",
+    "m": "공격적인"
+   },
+   {
+    "w": "tone",
+    "m": "어조"
+   },
+   {
+    "w": "loud",
+    "m": "목소리가 큰"
+   },
+   {
+    "w": "platform",
+    "m": "플랫폼"
+   },
+   {
+    "w": "reward",
+    "m": "보상하다"
+   },
+   {
+    "w": "shocking",
+    "m": "충격적인"
+   },
+   {
+    "w": "reach",
+    "m": "도달 범위"
+   },
+   {
+    "w": "attract",
+    "m": "끌다"
+   },
+   {
+    "w": "gradually",
+    "m": "점차"
+   },
+   {
+    "w": "mistake",
+    "m": "오인하다, 실수"
+   },
+   {
+    "w": "community",
+    "m": "공동체"
+   },
+   {
+    "w": "conclude",
+    "m": "결론짓다"
+   },
+   {
+    "w": "anonymity",
+    "m": "익명성"
+   },
+   {
+    "w": "villain",
+    "m": "악당"
+   },
+   {
+    "w": "protection",
+    "m": "보호"
+   },
+   {
+    "w": "whistleblower",
+    "m": "내부 고발자"
+   },
+   {
+    "w": "abuse",
+    "m": "학대"
+   },
+   {
+    "w": "survivor",
+    "m": "생존자"
+   },
+   {
+    "w": "citizen",
+    "m": "시민"
+   },
+   {
+    "w": "strict",
+    "m": "엄격한"
+   },
+   {
+    "w": "government",
+    "m": "정부"
+   },
+   {
+    "w": "honestly",
+    "m": "솔직하게"
+   },
+   {
+    "w": "punishment",
+    "m": "처벌"
+   },
+   {
+    "w": "matter",
+    "m": "중요하다"
+   },
+   {
+    "w": "hide",
+    "m": "숨기다"
+   },
+   {
+    "w": "carry",
+    "m": "지니다"
+   },
+   {
+    "w": "weight",
+    "m": "무게"
+   },
+   {
+    "w": "attention",
+    "m": "주의"
+   },
+   {
+    "w": "publish",
+    "m": "공개하다"
+   },
+   {
+    "w": "rate",
+    "m": "평가하다"
+   },
+   {
+    "w": "contribution",
+    "m": "기여"
+   },
+   {
+    "w": "moderator",
+    "m": "운영자"
+   },
+   {
+    "w": "visible",
+    "m": "눈에 보이는"
+   },
+   {
+    "w": "sustain",
+    "m": "유지하다"
+   },
+   {
+    "w": "identity",
+    "m": "신원"
+   },
+   {
+    "w": "remain",
+    "m": "남아 있다"
+   },
+   {
+    "w": "private",
+    "m": "비공개의"
+   },
+   {
+    "w": "signal",
+    "m": "신호"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "주어와 동사 사이의 관계절",
+    "sentence": "Platforms that reward the most shocking posts with the widest reach exacerbate the problem",
+    "explain": "that 이하는 주어 Platforms를 꾸미는 관계절이라 주어가 길어집니다. 관계절을 괄호로 묶으면 주어(Platforms)와 동사(exacerbate)가 바로 보여요.",
+    "ex": "Students who practice daily usually improve much faster.",
+    "exKo": "매일 연습하는 학생들은 대개 훨씬 빨리 향상된다."
+   },
+   {
+    "point": "not A but B 병렬",
+    "sentence": "What matters, therefore, is not whether names are hidden but whether the design of a space makes people feel",
+    "explain": "not A but B는 'A가 아니라 B'이며, 여기서는 whether절 두 개가 대등하게 연결됩니다. 문장 전체의 주어는 What절이에요.",
+    "ex": "What counts is not how fast you run but how long.",
+    "exKo": "중요한 것은 얼마나 빨리 달리느냐가 아니라 얼마나 오래 달리느냐이다."
+   },
+   {
+    "point": "전치사 + 관계대명사",
+    "sentence": "an environment in which the ordinary restraints that guide face-to-face conversation often weaken",
+    "explain": "in which는 'in the environment'를 관계절로 바꾼 것이며 뒤에는 완전한 절이 옵니다. an environment를 선행사로 읽으세요.",
+    "ex": "This is a place in which people feel safe.",
+    "exKo": "이곳은 사람들이 안전하다고 느끼는 곳이다."
+   },
+   {
+    "point": "동격(콤마)과 분사 구문",
+    "sentence": "a psychological shift that researchers describe as a loss of personal accountability",
+    "explain": "앞 절 전체 내용을 a psychological shift라는 명사구가 콤마로 바꿔 설명하는 동격 표현입니다. describe A as B는 'A를 B라고 묘사하다'예요.",
+    "ex": "He quit his job, a decision that surprised everyone.",
+    "exKo": "그는 직장을 그만두었는데, 그 결정은 모두를 놀라게 했다."
+   },
+   {
+    "point": "가주어 it ~ to V와 since절",
+    "sentence": "it would be a mistake to conclude that anonymity is itself the villain, since the same protection allows ... to speak",
+    "explain": "it은 가주어, to conclude 이하가 진주어입니다. since는 이유를 나타내고, allow A to V 구문이 그 안에 쓰였어요.",
+    "ex": "It is wrong to judge people by their looks.",
+    "exKo": "외모로 사람을 판단하는 것은 잘못이다."
+   }
+  ],
+  "question": {
+   "type": "글의 주제",
+   "prompt": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "Why anonymous online platforms should be banned for safety",
+    "The psychological harm hostile comments cause their victims",
+    "How well-designed online spaces can sustain accountability despite anonymity",
+    "The way advertising algorithms spread shocking posts widely",
+    "The legal rights of whistleblowers living under strict governments"
+   ],
+   "answer": 2,
+   "explain": "글은 익명성이 책임감을 약화시키지만 그 자체가 악은 아니며(5문장), 중요한 것은 공간의 설계가 책임의 신호를 주는지(6~8문장)라고 결론짓습니다. 따라서 ③이 주제입니다. ①은 글쓴이가 익명성을 악당으로 보는 것을 부정하므로 반대이고, ②는 피해자 이야기가 없으며, ④는 일부 근거(4문장)일 뿐이고, ⑤는 예시 하나에 불과합니다."
+  },
+  "writing": [
+   {
+    "ko": "중요한 것은 네가 무엇을 말하느냐가 아니라 어떻게 말하느냐이다.",
+    "hint": "What절 주어 / not A but B",
+    "answer": "What matters is not what you say but how you say it.",
+    "long": false
+   },
+   {
+    "ko": "학생들이 자신의 의견을 자유롭게 말하게 해 주는 교실은 좋은 교실이다.",
+    "hint": "allow A to V",
+    "answer": "A classroom that allows students to speak freely is a good one.",
+    "long": false
+   },
+   {
+    "ko": "시험을 포기하는 것은 큰 실수일 것이다.",
+    "hint": "가주어 it ~ to V",
+    "answer": "It would be a big mistake to give up the exam.",
+    "long": false
+   },
+   {
+    "ko": "사람들이 서로를 신뢰하는 마을에서는 작은 문제가 쉽게 해결되는 경향이 있다.",
+    "hint": "in which / tend to V",
+    "answer": "In a town in which people trust one another, small problems tend to be solved easily.",
+    "long": true
+   },
+   {
+    "ko": "그 학생은 선생님이 자신의 노력을 알아봐 준다고 느끼자, 포기하지 않고 끝까지 과제를 마쳤다.",
+    "hint": "접속사절 / that절 / not A but B 또는 without -ing",
+    "answer": "Once the student felt that the teacher noticed his effort, he finished the task without giving up.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although the internet was ostensibly designed to bring people closer together, the ability to speak without revealing one's name has produced an environment in which the ordinary restraints that guide face-to-face conversation often weaken.",
+    "chunks": [
+     {
+      "en": "Although the internet was ostensibly designed",
+      "ko": "인터넷이 표면상 설계되었지만"
+     },
+     {
+      "en": "to bring people closer together,",
+      "ko": "사람들을 더 가깝게 하려고"
+     },
+     {
+      "en": "the ability to speak without revealing one's name",
+      "ko": "이름을 밝히지 않고 말할 수 있는 능력은"
+     },
+     {
+      "en": "has produced an environment",
+      "ko": "환경을 만들어 냈다"
+     },
+     {
+      "en": "in which the ordinary restraints",
+      "ko": "그 안에서 일반적인 억제력이"
+     },
+     {
+      "en": "that guide face-to-face conversation",
+      "ko": "대면 대화를 이끄는"
+     },
+     {
+      "en": "often weaken.",
+      "ko": "자주 약해지는"
+     }
+    ],
+    "core": "주어 the ability / 동사 has produced / 목적어 an environment ; (관계절) 주어 the ordinary restraints / 동사 weaken",
+    "tip": "Although절을 먼저 괄호로 닫고, 주어 the ability to speak ... 에서 동사 has produced를 찾으세요. in which 이하는 environment를 꾸미는 완전한 절입니다."
+   },
+   {
+    "en": "This effect is not limited to those who already hold hostile views; even people who consider themselves considerate may, once they are surrounded by an anonymous crowd, follow the aggressive tone that the loudest voices have set.",
+    "chunks": [
+     {
+      "en": "This effect is not limited to those",
+      "ko": "이 효과는 사람들에게만 국한되지 않는다"
+     },
+     {
+      "en": "who already hold hostile views;",
+      "ko": "이미 적대적인 견해를 가진"
+     },
+     {
+      "en": "even people who consider themselves considerate",
+      "ko": "스스로를 배려심 있다고 여기는 사람들조차"
+     },
+     {
+      "en": "may, once they are surrounded by an anonymous crowd,",
+      "ko": "일단 익명의 군중에 둘러싸이면"
+     },
+     {
+      "en": "follow the aggressive tone",
+      "ko": "공격적인 어조를 따를 수 있다"
+     },
+     {
+      "en": "that the loudest voices have set.",
+      "ko": "가장 목소리 큰 사람들이 정해 놓은"
+     }
+    ],
+    "core": "주어 This effect / 동사 is limited ; 주어 people / 동사 may follow / 목적어 the aggressive tone",
+    "tip": "세미콜론 앞뒤의 두 절을 나누고, 뒤 절에서는 may와 follow 사이의 once절을 삽입구로 괄호 치세요."
+   },
+   {
+    "en": "Yet it would be a mistake to conclude that anonymity is itself the villain, since the same protection allows whistleblowers, abuse survivors, and citizens under strict governments to speak honestly without fear of punishment.",
+    "chunks": [
+     {
+      "en": "Yet it would be a mistake",
+      "ko": "그러나 잘못일 것이다"
+     },
+     {
+      "en": "to conclude that anonymity is itself the villain,",
+      "ko": "익명성 자체가 악당이라고 결론짓는 것은"
+     },
+     {
+      "en": "since the same protection allows",
+      "ko": "같은 보호 장치가 ~하게 해 주기 때문이다"
+     },
+     {
+      "en": "whistleblowers, abuse survivors, and citizens",
+      "ko": "내부 고발자, 학대 생존자, 시민들이"
+     },
+     {
+      "en": "under strict governments",
+      "ko": "엄격한 정부 아래의"
+     },
+     {
+      "en": "to speak honestly without fear of punishment.",
+      "ko": "처벌의 두려움 없이 솔직하게 말하도록"
+     }
+    ],
+    "core": "가주어 it / 동사 would be / 보어 a mistake / 진주어 to conclude ... ; 주어 the same protection / 동사 allows / 목적어 A, B, and C / 목적격보어 to speak",
+    "tip": "it은 가주어이므로 to conclude 이하를 진주어로 읽습니다. since절에서는 allow A to V의 A가 세 명사(and로 병렬)임을 확인하세요."
+   },
+   {
+    "en": "What matters, therefore, is not whether names are hidden but whether the design of a space makes people feel that their words carry weight and that someone is paying attention.",
+    "chunks": [
+     {
+      "en": "What matters, therefore,",
+      "ko": "따라서 중요한 것은"
+     },
+     {
+      "en": "is not whether names are hidden",
+      "ko": "이름이 숨겨져 있는지가 아니라"
+     },
+     {
+      "en": "but whether the design of a space",
+      "ko": "공간의 설계가 ~하는지이다"
+     },
+     {
+      "en": "makes people feel",
+      "ko": "사람들이 느끼게 만드는지"
+     },
+     {
+      "en": "that their words carry weight",
+      "ko": "자신의 말이 무게를 지닌다고"
+     },
+     {
+      "en": "and that someone is paying attention.",
+      "ko": "그리고 누군가가 주의를 기울이고 있다고"
+     }
+    ],
+    "core": "주어 What matters / 동사 is / 보어 not whether A but whether B ; B절: 주어 the design / 동사 makes / 목적어 people / 보어 feel that절 2개",
+    "tip": "What절 전체가 주어이고, not A but B로 whether절 두 개가 보어로 병렬됩니다. 마지막 두 that절은 and로 연결된 feel의 목적절이에요."
+   }
+  ],
+  "level": "고3",
+  "category": "사회·법·미디어",
+  "length": "long",
+  "auto": true,
+  "made": "2027-01-01"
  }
 ];
