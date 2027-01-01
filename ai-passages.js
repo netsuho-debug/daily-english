@@ -38992,5 +38992,1291 @@ window.AUTO_BANK = [
   "length": "long",
   "auto": true,
   "made": "2027-01-01"
+ },
+ {
+  "title": "Why Keeping Promises Matters",
+  "passage": [
+   "A promise is a strange kind of statement, because it tries to control something that has not happened yet. Yet people make promises every day, and most of us take them very seriously.",
+   "(A) Without such trust, a promise would be nothing more than a guess about our own future. This is why a broken promise hurts more than a simple mistake: the other person relied on our words and built plans around them. In this sense, keeping a promise is a way of respecting another person's freedom to plan.",
+   "(B) Suppose a friend says, \"I will help you move on Saturday.\" At that moment, the friend is not merely describing a plan. He or she is giving you a substantial reason to stop looking for other helpers, and you may even turn down another offer.",
+   "(C) What makes this kind of commitment possible is trust. When we say \"I promise,\" we invite others to treat our future behavior as something they can safely anticipate, even if our feelings change by then."
+  ],
+  "translation": [
+   "약속은 이상한 종류의 말인데, 아직 일어나지 않은 일을 통제하려 하기 때문이다. 그런데도 사람들은 매일 약속을 하고, 우리 대부분은 그것을 매우 진지하게 받아들인다.",
+   "(A) 그런 신뢰가 없다면 약속은 우리 자신의 미래에 대한 추측에 불과할 것이다. 이것이 깨진 약속이 단순한 실수보다 더 큰 상처를 주는 이유이다. 상대방은 우리의 말을 믿고 그것을 중심으로 계획을 세웠기 때문이다. 이런 의미에서 약속을 지키는 것은 다른 사람이 계획할 자유를 존중하는 방법이다.",
+   "(B) 한 친구가 \"토요일에 네 이사를 도와줄게.\"라고 말한다고 가정해 보자. 그 순간 친구는 단지 계획을 설명하는 것이 아니다. 그 친구는 너에게 다른 도우미를 찾는 일을 그만둘 상당한 이유를 주고 있으며, 너는 다른 제안을 거절할 수도 있다.",
+   "(C) 이런 종류의 약속을 가능하게 하는 것은 신뢰이다. \"약속할게.\"라고 말할 때, 우리는 다른 사람들에게 우리의 미래 행동을, 그때 우리의 감정이 바뀌더라도 안심하고 예상할 수 있는 것으로 여겨 달라고 청하는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "substantial",
+    "m": "상당한, 충분한",
+    "adv": true,
+    "form": "substantial",
+    "ex": "She made a substantial effort to pass the exam.",
+    "exKo": "그녀는 시험에 합격하려고 상당한 노력을 했다."
+   },
+   {
+    "w": "anticipate",
+    "m": "예상하다, 기대하다",
+    "adv": true,
+    "form": "anticipate",
+    "ex": "We anticipate heavy traffic on Friday evening.",
+    "exKo": "우리는 금요일 저녁에 교통 체증이 심할 것으로 예상한다."
+   },
+   {
+    "w": "commitment",
+    "m": "약속, 헌신",
+    "adv": true,
+    "form": "commitment",
+    "ex": "Joining the club is a commitment of time.",
+    "exKo": "동아리에 가입하는 것은 시간을 들이겠다는 약속이다."
+   },
+   {
+    "w": "turn down ~",
+    "m": "~을 거절하다",
+    "ex": "He turned down the invitation because he was busy.",
+    "exKo": "그는 바빠서 초대를 거절했다."
+   },
+   {
+    "w": "rely on ~",
+    "m": "~에 의존하다, ~을 믿다",
+    "ex": "You can rely on me for help with math.",
+    "exKo": "수학 공부는 나에게 도움을 청해도 된다."
+   },
+   {
+    "w": "nothing more than ~",
+    "m": "~에 불과한",
+    "ex": "The rumor was nothing more than a joke.",
+    "exKo": "그 소문은 농담에 불과했다."
+   },
+   {
+    "w": "treat A as B",
+    "m": "A를 B로 여기다",
+    "ex": "Teachers treat every student as an individual.",
+    "exKo": "선생님들은 모든 학생을 한 명의 개인으로 대한다."
+   },
+   {
+    "w": "stop -ing",
+    "m": "~하는 것을 멈추다",
+    "ex": "Please stop talking during the movie.",
+    "exKo": "영화 보는 동안에는 말을 멈춰 주세요."
+   },
+   {
+    "w": "merely",
+    "m": "단지, 그저",
+    "ex": "It was merely a small misunderstanding.",
+    "exKo": "그것은 단지 작은 오해였을 뿐이다."
+   },
+   {
+    "w": "invite",
+    "m": "청하다, 초대하다",
+    "ex": "Let's invite her to join our team.",
+    "exKo": "그녀에게 우리 팀에 들어오라고 청하자."
+   },
+   {
+    "w": "behavior",
+    "m": "행동",
+    "ex": "His polite behavior impressed the teacher.",
+    "exKo": "그의 공손한 행동은 선생님에게 깊은 인상을 주었다."
+   },
+   {
+    "w": "statement",
+    "m": "진술, 말",
+    "ex": "The statement in the report was not true.",
+    "exKo": "보고서의 그 진술은 사실이 아니었다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "promise",
+    "m": "약속(하다)"
+   },
+   {
+    "w": "strange",
+    "m": "이상한"
+   },
+   {
+    "w": "kind",
+    "m": "종류"
+   },
+   {
+    "w": "control",
+    "m": "통제하다"
+   },
+   {
+    "w": "happen",
+    "m": "일어나다"
+   },
+   {
+    "w": "yet",
+    "m": "아직; 그런데도"
+   },
+   {
+    "w": "people",
+    "m": "사람들"
+   },
+   {
+    "w": "every",
+    "m": "모든, 매~"
+   },
+   {
+    "w": "most",
+    "m": "대부분의"
+   },
+   {
+    "w": "seriously",
+    "m": "진지하게"
+   },
+   {
+    "w": "without",
+    "m": "~ 없이"
+   },
+   {
+    "w": "trust",
+    "m": "신뢰"
+   },
+   {
+    "w": "guess",
+    "m": "추측"
+   },
+   {
+    "w": "own",
+    "m": "자신의"
+   },
+   {
+    "w": "future",
+    "m": "미래"
+   },
+   {
+    "w": "broken",
+    "m": "깨진"
+   },
+   {
+    "w": "hurt",
+    "m": "아프게 하다"
+   },
+   {
+    "w": "simple",
+    "m": "단순한"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "person",
+    "m": "사람"
+   },
+   {
+    "w": "word",
+    "m": "말, 단어"
+   },
+   {
+    "w": "build",
+    "m": "세우다, 짓다"
+   },
+   {
+    "w": "sense",
+    "m": "의미, 감각"
+   },
+   {
+    "w": "keep",
+    "m": "지키다"
+   },
+   {
+    "w": "respect",
+    "m": "존중하다"
+   },
+   {
+    "w": "freedom",
+    "m": "자유"
+   },
+   {
+    "w": "plan",
+    "m": "계획(하다)"
+   },
+   {
+    "w": "suppose",
+    "m": "가정하다"
+   },
+   {
+    "w": "friend",
+    "m": "친구"
+   },
+   {
+    "w": "help",
+    "m": "돕다"
+   },
+   {
+    "w": "move",
+    "m": "이사하다"
+   },
+   {
+    "w": "moment",
+    "m": "순간"
+   },
+   {
+    "w": "describe",
+    "m": "설명하다, 묘사하다"
+   },
+   {
+    "w": "give",
+    "m": "주다"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "look for",
+    "m": "~을 찾다"
+   },
+   {
+    "w": "helper",
+    "m": "돕는 사람"
+   },
+   {
+    "w": "even",
+    "m": "심지어"
+   },
+   {
+    "w": "offer",
+    "m": "제안"
+   },
+   {
+    "w": "possible",
+    "m": "가능한"
+   },
+   {
+    "w": "safely",
+    "m": "안심하고, 안전하게"
+   },
+   {
+    "w": "feeling",
+    "m": "감정"
+   },
+   {
+    "w": "change",
+    "m": "바뀌다"
+   },
+   {
+    "w": "future",
+    "m": "미래"
+   },
+   {
+    "w": "another",
+    "m": "또 다른"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "관계대명사 that (선행사 something)",
+    "sentence": "it tries to control something that has not happened yet",
+    "explain": "something을 that이 이끄는 관계절이 뒤에서 꾸며 줍니다. that 이하는 '아직 일어나지 않은'이라는 뜻이고, has not happened yet은 현재완료(부정)로 '지금까지 아직 ~하지 않았다'를 나타냅니다.",
+    "ex": "I want something that makes me feel calm.",
+    "exKo": "나는 마음을 차분하게 해 주는 것을 원한다."
+   },
+   {
+    "point": "관계대명사 what이 이끄는 명사절 주어",
+    "sentence": "What makes this kind of commitment possible is trust.",
+    "explain": "What은 '~하는 것'이라는 뜻으로 선행사를 품고 있으며, What ~ possible 전체가 문장의 주어입니다. 동사는 is이고 보어는 trust입니다. 이 문장의 this는 앞 글의 '이유를 주는 약속'을 받으므로 순서 배열의 단서가 됩니다.",
+    "ex": "What matters most is your honest effort.",
+    "exKo": "가장 중요한 것은 너의 정직한 노력이다."
+   },
+   {
+    "point": "관계부사 why (이유)",
+    "sentence": "This is why a broken promise hurts more than a simple mistake",
+    "explain": "This is why ~는 '이것이 ~하는 이유이다'라는 뜻입니다. why 뒤에는 완전한 절이 오며, 앞의 내용이 원인이고 뒤의 내용이 결과입니다.",
+    "ex": "This is why I always bring an umbrella.",
+    "exKo": "이것이 내가 항상 우산을 가지고 다니는 이유이다."
+   },
+   {
+    "point": "nothing more than ~ (~에 불과하다)",
+    "sentence": "a promise would be nothing more than a guess about our own future",
+    "explain": "nothing more than ~은 '~에 불과한, 단지 ~일 뿐인'이라는 뜻의 관용 표현입니다. would be는 신뢰가 없다는 가정(Without ~)에 따른 가정법 과거의 결과입니다.",
+    "ex": "Without practice, talent is nothing more than a hope.",
+    "exKo": "연습이 없다면 재능은 희망에 불과하다."
+   },
+   {
+    "point": "stop + -ing와 treat A as B",
+    "sentence": "a substantial reason to stop looking for other helpers / treat our future behavior as something they can safely anticipate",
+    "explain": "stop -ing는 '~하는 것을 멈추다'이고, stop to V(~하려고 멈추다)와 구별해야 합니다. treat A as B는 'A를 B로 여기다'입니다.",
+    "ex": "Please treat this message as a reminder and stop worrying.",
+    "exKo": "이 메시지를 알림으로 여기고 걱정하는 것을 멈추세요."
+   }
+  ],
+  "question": {
+   "type": "순서 배열",
+   "prompt": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+   "choices": [
+    "(A) - (C) - (B)",
+    "(B) - (A) - (C)",
+    "(B) - (C) - (A)",
+    "(C) - (A) - (B)",
+    "(C) - (B) - (A)"
+   ],
+   "answer": 2,
+   "explain": "주어진 글은 약속이 아직 일어나지 않은 미래를 통제하려는 말이라고 소개합니다. (B)는 친구의 약속이라는 구체적 예를 들어 그 의미를 보여 주므로 가장 먼저 옵니다. (C)는 'this kind of commitment(이런 종류의 약속)'라며 (B)의 예를 받아 그것을 가능하게 하는 신뢰를 설명합니다. (A)는 'Without such trust(그런 신뢰가 없다면)'로 (C)의 trust를 받아 결론을 맺습니다. 따라서 (B)-(C)-(A)입니다. (A)가 먼저 오면 such trust가 가리키는 말이 없고, (C)가 먼저 오면 this kind of commitment가 가리키는 예가 없어서 오답입니다."
+  },
+  "writing": [
+   {
+    "ko": "그는 내가 믿을 수 있는 사람이다.",
+    "hint": "관계대명사 that (선행사 someone) + rely on",
+    "answer": "He is someone that I can rely on.",
+    "long": false
+   },
+   {
+    "ko": "이것이 내가 일찍 일어나는 이유이다.",
+    "hint": "This is why + 주어 + 동사",
+    "answer": "This is why I get up early.",
+    "long": false
+   },
+   {
+    "ko": "그 이야기는 소문에 불과했다.",
+    "hint": "nothing more than ~",
+    "answer": "The story was nothing more than a rumor.",
+    "long": false
+   },
+   {
+    "ko": "친구가 한 말을 믿고 계획을 세운 사람은 약속이 깨지면 크게 실망한다.",
+    "hint": "주어 + 관계절(who ~) / 동사 / 부사절(when ~)",
+    "answer": "A person who builds plans around a friend's words feels deeply disappointed when the promise is broken.",
+    "long": true
+   },
+   {
+    "ko": "우리를 서로 믿게 하는 것은 작은 약속을 꾸준히 지키는 일이다, 그것이 신뢰를 쌓기 때문이다.",
+    "hint": "What + 동사 ~ + is + 보어 / because ~",
+    "answer": "What makes us trust each other is keeping small promises steadily, because it builds trust over time.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고1",
+  "category": "철학·윤리",
+  "length": "short",
+  "auto": true,
+  "made": "2027-01-02"
+ },
+ {
+  "title": "The Workout You Will Repeat",
+  "passage": [
+   "Although fitness trackers, which have proliferated over the past decade, promise to turn vague good intentions into measurable progress, the number of steps on a screen is not what keeps most people moving month after month.",
+   "Studies that follow new gym members over the course of a year repeatedly suggest that those who describe their workouts as enjoyable are far more likely to return than those who simply set ambitious targets for themselves.",
+   "This is because a target, however motivating it seems at first, turns exercise into a debt to be paid, whereas enjoyment gives people a reason to come back without being forced.",
+   "It would be a mistake, however, to disregard data altogether, for the intricate patterns a tracker reveals, such as changes in heart rate, can help beginners avoid overtraining and notice progress they would otherwise overlook.",
+   "The point is not that numbers are harmful but that they should serve the activity rather than replace the pleasure that made someone start it.",
+   "Anyone hoping to build a lasting habit would do well to find a form of movement, whether dancing, swimming, or a simple walk with friends, that feels rewarding in itself, since a habit we enjoy rarely needs to be forced.",
+   "In the end, the best program is not the one that looks most impressive on paper, but the one that a person is still willing to follow when motivation has faded and the novelty has worn off."
+  ],
+  "translation": [
+   "지난 십 년 사이에 급증한 피트니스 트래커는 막연한 좋은 의도를 측정 가능한 진전으로 바꿔 주겠다고 약속하지만, 화면 속 걸음 수가 대부분의 사람들을 몇 달이고 계속 움직이게 하는 것은 아니다.",
+   "신입 헬스장 회원들을 일 년에 걸쳐 추적한 연구들은 자신의 운동이 즐겁다고 말하는 사람들이 단지 야심 찬 목표만 세운 사람들보다 다시 찾아올 가능성이 훨씬 더 높다고 거듭 시사한다.",
+   "이는 목표가 처음에는 아무리 의욕을 북돋우는 것처럼 보여도 운동을 갚아야 할 빚으로 바꿔 놓는 반면, 즐거움은 사람들에게 억지로 하지 않아도 다시 오고 싶은 이유를 주기 때문이다.",
+   "그러나 데이터를 아예 무시하는 것은 실수일 것이다. 트래커가 보여 주는 심박수 변화 같은 복잡한 패턴은 초보자가 과도한 훈련을 피하고 그렇지 않았다면 지나쳤을 발전을 알아차리도록 도울 수 있기 때문이다.",
+   "핵심은 숫자가 해롭다는 것이 아니라, 숫자는 그 활동에 봉사해야 하며 누군가 그것을 시작하게 만든 즐거움을 대체해서는 안 된다는 것이다.",
+   "오래가는 습관을 만들고 싶은 사람은 춤이든 수영이든 친구들과 하는 간단한 산책이든, 그 자체로 보람이 느껴지는 움직임의 형태를 찾는 것이 좋다. 우리가 즐기는 습관은 억지로 할 필요가 거의 없기 때문이다.",
+   "결국 가장 좋은 프로그램은 서류상으로 가장 인상적으로 보이는 것이 아니라, 동기가 약해지고 새로움이 사라졌을 때에도 사람이 여전히 기꺼이 따르려는 것이다."
+  ],
+  "vocab": [
+   {
+    "w": "proliferate",
+    "m": "급증하다, 확산되다",
+    "adv": true,
+    "form": "proliferated",
+    "ex": "Coffee shops have proliferated near our school.",
+    "exKo": "우리 학교 근처에 커피숍이 급증했다."
+   },
+   {
+    "w": "disregard",
+    "m": "무시하다",
+    "adv": true,
+    "form": "disregard",
+    "ex": "Don't disregard the teacher's advice about the test.",
+    "exKo": "시험에 관한 선생님의 조언을 무시하지 마라."
+   },
+   {
+    "w": "intricate",
+    "m": "복잡한, 정교한",
+    "adv": true,
+    "form": "intricate",
+    "ex": "The watch has an intricate design inside.",
+    "exKo": "그 시계는 안쪽에 정교한 구조를 가지고 있다."
+   },
+   {
+    "w": "turn A into B",
+    "m": "A를 B로 바꾸다",
+    "ex": "Heat can turn ice into water.",
+    "exKo": "열은 얼음을 물로 바꿀 수 있다."
+   },
+   {
+    "w": "be likely to V",
+    "m": "~할 가능성이 높다",
+    "ex": "She is likely to win the speech contest.",
+    "exKo": "그녀는 말하기 대회에서 우승할 가능성이 높다."
+   },
+   {
+    "w": "rather than ~",
+    "m": "~라기보다, ~ 대신에",
+    "ex": "I chose tea rather than coffee tonight.",
+    "exKo": "나는 오늘 밤 커피 대신 차를 골랐다."
+   },
+   {
+    "w": "do well to V",
+    "m": "~하는 것이 좋다",
+    "ex": "You would do well to review your notes today.",
+    "exKo": "오늘 필기를 복습하는 것이 좋다."
+   },
+   {
+    "w": "be willing to V",
+    "m": "기꺼이 ~하다",
+    "ex": "He is willing to share his notes with us.",
+    "exKo": "그는 기꺼이 우리와 필기를 나눈다."
+   },
+   {
+    "w": "wear off",
+    "m": "서서히 사라지다",
+    "ex": "The excitement will wear off after a few days.",
+    "exKo": "그 흥분은 며칠 뒤에 서서히 사라질 것이다."
+   },
+   {
+    "w": "over the course of ~",
+    "m": "~ 동안에 걸쳐",
+    "ex": "Plants grow slowly over the course of the spring.",
+    "exKo": "식물은 봄 동안에 걸쳐 천천히 자란다."
+   },
+   {
+    "w": "overlook",
+    "m": "간과하다, 놓치다",
+    "ex": "It is easy to overlook a small spelling error.",
+    "exKo": "작은 철자 오류는 놓치기 쉽다."
+   },
+   {
+    "w": "novelty",
+    "m": "새로움, 참신함",
+    "ex": "The novelty of the new phone faded quickly.",
+    "exKo": "새 휴대폰의 참신함은 금방 사라졌다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "fitness",
+    "m": "체력 단련"
+   },
+   {
+    "w": "tracker",
+    "m": "추적 장치, 기록기"
+   },
+   {
+    "w": "decade",
+    "m": "십 년"
+   },
+   {
+    "w": "promise",
+    "m": "약속하다"
+   },
+   {
+    "w": "vague",
+    "m": "막연한"
+   },
+   {
+    "w": "intention",
+    "m": "의도"
+   },
+   {
+    "w": "measurable",
+    "m": "측정 가능한"
+   },
+   {
+    "w": "progress",
+    "m": "진전, 발전"
+   },
+   {
+    "w": "step",
+    "m": "걸음"
+   },
+   {
+    "w": "screen",
+    "m": "화면"
+   },
+   {
+    "w": "month",
+    "m": "달, 월"
+   },
+   {
+    "w": "study",
+    "m": "연구"
+   },
+   {
+    "w": "follow",
+    "m": "추적하다; 따르다"
+   },
+   {
+    "w": "member",
+    "m": "회원"
+   },
+   {
+    "w": "repeatedly",
+    "m": "거듭, 반복해서"
+   },
+   {
+    "w": "suggest",
+    "m": "시사하다"
+   },
+   {
+    "w": "describe",
+    "m": "묘사하다, 말하다"
+   },
+   {
+    "w": "workout",
+    "m": "운동"
+   },
+   {
+    "w": "enjoyable",
+    "m": "즐거운"
+   },
+   {
+    "w": "simply",
+    "m": "단지"
+   },
+   {
+    "w": "ambitious",
+    "m": "야심 찬"
+   },
+   {
+    "w": "target",
+    "m": "목표"
+   },
+   {
+    "w": "motivating",
+    "m": "동기를 부여하는"
+   },
+   {
+    "w": "exercise",
+    "m": "운동"
+   },
+   {
+    "w": "debt",
+    "m": "빚"
+   },
+   {
+    "w": "whereas",
+    "m": "반면에"
+   },
+   {
+    "w": "enjoyment",
+    "m": "즐거움"
+   },
+   {
+    "w": "reason",
+    "m": "이유"
+   },
+   {
+    "w": "force",
+    "m": "강요하다"
+   },
+   {
+    "w": "mistake",
+    "m": "실수"
+   },
+   {
+    "w": "data",
+    "m": "자료, 데이터"
+   },
+   {
+    "w": "altogether",
+    "m": "전적으로, 아예"
+   },
+   {
+    "w": "pattern",
+    "m": "패턴, 양식"
+   },
+   {
+    "w": "reveal",
+    "m": "드러내다"
+   },
+   {
+    "w": "heart",
+    "m": "심장"
+   },
+   {
+    "w": "beginner",
+    "m": "초보자"
+   },
+   {
+    "w": "overtraining",
+    "m": "과도한 훈련"
+   },
+   {
+    "w": "notice",
+    "m": "알아차리다"
+   },
+   {
+    "w": "otherwise",
+    "m": "그렇지 않으면"
+   },
+   {
+    "w": "harmful",
+    "m": "해로운"
+   },
+   {
+    "w": "serve",
+    "m": "봉사하다, 기여하다"
+   },
+   {
+    "w": "activity",
+    "m": "활동"
+   },
+   {
+    "w": "replace",
+    "m": "대체하다"
+   },
+   {
+    "w": "pleasure",
+    "m": "즐거움"
+   },
+   {
+    "w": "lasting",
+    "m": "오래 지속되는"
+   },
+   {
+    "w": "habit",
+    "m": "습관"
+   },
+   {
+    "w": "movement",
+    "m": "움직임"
+   },
+   {
+    "w": "rewarding",
+    "m": "보람 있는"
+   },
+   {
+    "w": "rarely",
+    "m": "거의 ~ 않는"
+   },
+   {
+    "w": "impressive",
+    "m": "인상적인"
+   },
+   {
+    "w": "motivation",
+    "m": "동기"
+   },
+   {
+    "w": "fade",
+    "m": "약해지다, 사라지다"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "양보 접속사 Although + 삽입 관계절 + what절",
+    "sentence": "Although fitness trackers, which have proliferated over the past decade, promise to turn ... the number of steps on a screen is not what keeps most people moving month after month.",
+    "explain": "Although절이 주절 앞에 길게 오고, 그 안에 which가 이끄는 계속적 용법의 관계절이 끼어 있습니다. 주절은 the number ~ is not what ~이며, what keeps most people moving은 '~하게 하는 것'이라는 보어 역할의 명사절입니다. Although절의 끝(progress)까지 묶은 뒤 주절의 주어를 찾으세요.",
+    "ex": "Although the test, which was long, ended late, I felt fine.",
+    "exKo": "시험은 길어서 늦게 끝났지만, 나는 괜찮았다."
+   },
+   {
+    "point": "those who ~ than those who ~ (비교 대상의 일치)",
+    "sentence": "those who describe their workouts as enjoyable are far more likely to return than those who simply set ambitious targets for themselves",
+    "explain": "those who는 '~하는 사람들'이라는 뜻으로, 두 집단을 more likely ~ than으로 비교합니다. far는 비교급 more를 강조하는 부사(훨씬)입니다. describe A as B는 'A를 B라고 말하다'입니다.",
+    "ex": "Students who sleep well are more focused than those who don't.",
+    "exKo": "잘 자는 학생들은 그렇지 않은 학생들보다 더 집중한다."
+   },
+   {
+    "point": "however + 형용사 + 주어 + 동사 (양보)",
+    "sentence": "a target, however motivating it seems at first, turns exercise into a debt to be paid",
+    "explain": "however 뒤에 형용사가 오면 '아무리 ~해도'라는 양보의 뜻입니다. 주절의 주어 a target과 동사 turns 사이에 이 양보절이 삽입되어 주어와 동사가 멀어졌으니 삽입 부분을 괄호로 묶고 읽으세요. to be paid는 debt를 꾸미는 to부정사의 수동형입니다.",
+    "ex": "The trip, however tiring it was, taught us a lot.",
+    "exKo": "그 여행은 아무리 피곤했어도 우리에게 많은 것을 가르쳐 주었다."
+   },
+   {
+    "point": "가주어 It ~ to V와 for(이유)",
+    "sentence": "It would be a mistake, however, to disregard data altogether, for the intricate patterns a tracker reveals ... can help beginners avoid overtraining",
+    "explain": "It이 가주어이고 to disregard data altogether가 진주어입니다. 문장 중간의 for는 '왜냐하면'이라는 접속사로 이유를 덧붙입니다. the intricate patterns (that) a tracker reveals처럼 목적격 관계대명사가 생략된 것도 확인하세요.",
+    "ex": "It is wise to save money, for prices can rise suddenly.",
+    "exKo": "돈을 모으는 것이 현명하다. 가격이 갑자기 오를 수 있기 때문이다."
+   },
+   {
+    "point": "not A but B 병렬과 rather than",
+    "sentence": "The point is not that numbers are harmful but that they should serve the activity rather than replace the pleasure",
+    "explain": "not that A but that B는 'A가 아니라 B이다'라는 병렬 구조입니다. 두 that절이 같은 자격으로 연결되며, rather than 뒤의 replace는 앞의 serve와 같은 원형 동사로 맞춘 병렬입니다.",
+    "ex": "The problem is not that he is late but that he never apologizes.",
+    "exKo": "문제는 그가 늦는다는 것이 아니라 결코 사과하지 않는다는 것이다."
+   }
+  ],
+  "question": {
+   "type": "글의 요지",
+   "prompt": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "운동 기록 장치는 동기를 떨어뜨리므로 사용하지 않는 것이 좋다.",
+    "운동 목표는 높게 세울수록 꾸준한 운동 습관으로 이어진다.",
+    "초보자는 혼자 운동하기보다 전문가의 프로그램을 따라야 한다.",
+    "운동을 오래 지속하게 하는 것은 수치 목표보다 즐거움이며, 기록은 그 보조 수단이어야 한다.",
+    "친구와 함께 운동하면 항상 더 좋은 운동 효과를 얻을 수 있다."
+   ],
+   "answer": 3,
+   "explain": "글쓴이는 트래커의 숫자나 야심 찬 목표보다 운동을 즐기는 것이 지속성의 핵심이라고 주장하며, 데이터는 활동에 봉사해야 한다(The point is not that numbers are harmful but that they should serve the activity ...)고 정리합니다. 따라서 ④가 정답입니다. ①은 데이터를 아예 무시하는 것이 실수라고 했으므로 과장된 오답, ②는 목표가 오히려 운동을 빚처럼 만든다고 했으므로 반대, ③은 전문가 프로그램이 언급되지 않았고, ⑤는 친구와의 산책이 예시로만 나왔을 뿐 항상 효과가 크다는 내용이 없습니다."
+  },
+  "writing": [
+   {
+    "ko": "내가 원하는 것은 약간의 휴식이다.",
+    "hint": "관계대명사 What이 이끄는 주어절",
+    "answer": "What I want is some rest.",
+    "long": false
+   },
+   {
+    "ko": "그 문제가 아무리 어려워 보여도 포기하지 마라.",
+    "hint": "However + 형용사 + 주어 + 동사",
+    "answer": "However difficult the problem seems, don't give up.",
+    "long": false
+   },
+   {
+    "ko": "문제는 날씨가 아니라 우리의 계획이다.",
+    "hint": "not A but B",
+    "answer": "The problem is not the weather but our plan.",
+    "long": false
+   },
+   {
+    "ko": "내 친구들이 추천해 준 새 앱은 단순해 보이지만, 내가 매일 공부하게 만드는 것은 그 디자인이 아니라 보상이다.",
+    "hint": "Although절 + 주어 + 관계절 / 동사 / what절 보어 + not A but B",
+    "answer": "Although the new app that my friends recommended looks simple, what keeps me studying every day is not its design but its rewards.",
+    "long": true
+   },
+   {
+    "ko": "몸이 보내는 신호를 무시하는 것은 실수일 것이다. 경고가 없었다면 당신을 운동에서 멀어지게 했을 부상을 피하도록 도와주기 때문이다.",
+    "hint": "가주어 It ~ to V / for + 주어 + can help + 목적어 + 원형 / 관계대명사 that",
+    "answer": "It would be a mistake to ignore your body's signals, for warnings can help you avoid injuries that would otherwise keep you away from sports.",
+    "long": true
+   }
+  ],
+  "analysis": [
+   {
+    "en": "Although fitness trackers, which have proliferated over the past decade, promise to turn vague good intentions into measurable progress, the number of steps on a screen is not what keeps most people moving month after month.",
+    "chunks": [
+     {
+      "en": "Although fitness trackers,",
+      "ko": "비록 피트니스 트래커가"
+     },
+     {
+      "en": "which have proliferated over the past decade,",
+      "ko": "지난 십 년간 급증해 온"
+     },
+     {
+      "en": "promise to turn vague good intentions into measurable progress,",
+      "ko": "막연한 좋은 의도를 측정 가능한 진전으로 바꿔 주겠다고 약속하지만"
+     },
+     {
+      "en": "the number of steps on a screen",
+      "ko": "화면 속 걸음 수가"
+     },
+     {
+      "en": "is not what keeps most people moving",
+      "ko": "대부분의 사람을 계속 움직이게 하는 것은 아니다"
+     },
+     {
+      "en": "month after month.",
+      "ko": "몇 달이고 계속해서."
+     }
+    ],
+    "core": "Although절: 주어 fitness trackers / 동사 promise / 목적어 to turn ~ ; 주절: 주어 the number of steps / 동사 is not / 보어 what keeps most people moving",
+    "tip": "Although절 안의 which절(계속적 용법)을 쉼표 사이에서 괄호로 묶고 promise까지 읽은 다음, 두 번째 쉼표 뒤의 주절 주어를 찾으세요. what keeps ~는 '~하게 하는 것'으로 해석합니다."
+   },
+   {
+    "en": "Studies that follow new gym members over the course of a year repeatedly suggest that those who describe their workouts as enjoyable are far more likely to return than those who simply set ambitious targets for themselves.",
+    "chunks": [
+     {
+      "en": "Studies that follow new gym members",
+      "ko": "신입 헬스장 회원들을 추적하는 연구들은"
+     },
+     {
+      "en": "over the course of a year",
+      "ko": "일 년에 걸쳐"
+     },
+     {
+      "en": "repeatedly suggest",
+      "ko": "거듭 시사한다"
+     },
+     {
+      "en": "that those who describe their workouts as enjoyable",
+      "ko": "자신의 운동이 즐겁다고 말하는 사람들이"
+     },
+     {
+      "en": "are far more likely to return",
+      "ko": "다시 올 가능성이 훨씬 더 높다고"
+     },
+     {
+      "en": "than those who simply set ambitious targets for themselves.",
+      "ko": "단지 야심 찬 목표만 세우는 사람들보다"
+     }
+    ],
+    "core": "주어 Studies (that follow ~) / 동사 suggest / 목적어 that절: 주어 those who ~ / 동사 are / 보어 far more likely to return",
+    "tip": "Studies를 꾸미는 that절과 suggest 뒤의 that절(명사절)을 구별하세요. than 뒤의 those who는 앞의 those who와 같은 종류(사람들)를 비교합니다."
+   },
+   {
+    "en": "It would be a mistake, however, to disregard data altogether, for the intricate patterns a tracker reveals, such as changes in heart rate, can help beginners avoid overtraining and notice progress they would otherwise overlook.",
+    "chunks": [
+     {
+      "en": "It would be a mistake, however,",
+      "ko": "그러나 ~은 실수일 것이다"
+     },
+     {
+      "en": "to disregard data altogether,",
+      "ko": "데이터를 아예 무시하는 것은"
+     },
+     {
+      "en": "for the intricate patterns",
+      "ko": "왜냐하면 복잡한 패턴이"
+     },
+     {
+      "en": "a tracker reveals,",
+      "ko": "트래커가 보여 주는"
+     },
+     {
+      "en": "such as changes in heart rate,",
+      "ko": "심박수 변화 같은"
+     },
+     {
+      "en": "can help beginners avoid overtraining",
+      "ko": "초보자가 과도한 훈련을 피하도록 도울 수 있기 때문이다"
+     },
+     {
+      "en": "and notice progress they would otherwise overlook.",
+      "ko": "그리고 그렇지 않았다면 놓쳤을 발전을 알아차리도록"
+     }
+    ],
+    "core": "주어 It(가주어) / 동사 would be / 보어 a mistake / 진주어 to disregard data ; for절: 주어 the intricate patterns / 동사 can help / 목적어 beginners + 원형 avoid, notice",
+    "tip": "for 뒤의 주어는 the intricate patterns이고 a tracker reveals는 목적격 관계대명사가 생략된 수식어입니다. such as ~ 삽입구는 괄호로 묶고 동사 can help를 찾으세요."
+   },
+   {
+    "en": "Anyone hoping to build a lasting habit would do well to find a form of movement, whether dancing, swimming, or a simple walk with friends, that feels rewarding in itself, since a habit we enjoy rarely needs to be forced.",
+    "chunks": [
+     {
+      "en": "Anyone hoping to build a lasting habit",
+      "ko": "오래가는 습관을 만들고 싶어 하는 사람은 누구든"
+     },
+     {
+      "en": "would do well to find a form of movement,",
+      "ko": "움직임의 형태를 찾는 것이 좋다"
+     },
+     {
+      "en": "whether dancing, swimming, or a simple walk with friends,",
+      "ko": "춤이든 수영이든 친구들과의 간단한 산책이든"
+     },
+     {
+      "en": "that feels rewarding in itself,",
+      "ko": "그 자체로 보람이 느껴지는"
+     },
+     {
+      "en": "since a habit we enjoy",
+      "ko": "왜냐하면 우리가 즐기는 습관은"
+     },
+     {
+      "en": "rarely needs to be forced.",
+      "ko": "억지로 할 필요가 거의 없기 때문이다."
+     }
+    ],
+    "core": "주어 Anyone (hoping ~) / 동사 would do well to find / 목적어 a form of movement (that feels rewarding) ; since절: 주어 a habit (we enjoy) / 동사 needs",
+    "tip": "a form of movement 뒤의 whether ~ 삽입구를 괄호로 묶으면 that feels ~가 movement를 꾸민다는 것이 보입니다. a habit we enjoy는 목적격 관계대명사 생략입니다."
+   }
+  ],
+  "level": "고2",
+  "category": "스포츠·건강",
+  "length": "long",
+  "auto": true,
+  "made": "2027-01-02"
+ },
+ {
+  "title": "Judges Wanted for the Science Fair",
+  "passage": [
+   "Dear Members of the Westfield Parents' Association,",
+   "I am writing on behalf of the Westfield High School Science Fair committee to ask for your help.",
+   "This year's fair will be held in the school gymnasium on Saturday, March 15, and more than eighty students have registered their projects.",
+   "Although the students have worked hard for months, we still need adult volunteers to serve as judges in either the morning or the afternoon session.",
+   "You do not need a scientific background, because our judging sheet is simple.",
+   "The committee will explain every step in a short meeting beforehand.",
+   "Some parents assume that judging is a mundane task, but in fact the feedback you give can make a lasting difference to a young scientist.",
+   "A thoughtful comment from an adult is often conducive to a student's confidence, and many former participants still remember the advice they received.",
+   "Please note that there is a discrepancy between the date on our earlier flyer and the correct date above, so kindly ignore the flyer.",
+   "If you are able to help, please reply to this email by Friday, February 28, and tell us which session you prefer.",
+   "Your time would mean a great deal to them.",
+   "Thank you for considering our request.",
+   "Sincerely,",
+   "Hana Kim, Chair, Science Fair Committee"
+  ],
+  "translation": [
+   "웨스트필드 학부모회 회원 여러분께,",
+   "저는 웨스트필드 고등학교 과학 박람회 위원회를 대표하여 여러분께 도움을 요청드리려고 이 글을 씁니다.",
+   "올해 박람회는 3월 15일 토요일에 학교 체육관에서 열리며, 80명이 넘는 학생들이 자신의 프로젝트를 등록했습니다.",
+   "학생들이 몇 달 동안 열심히 준비해 왔지만, 우리는 오전 또는 오후 시간대에 심사위원으로 활동해 줄 성인 자원봉사자가 여전히 필요합니다.",
+   "과학 배경지식은 필요하지 않습니다. 우리의 심사표가 간단하기 때문입니다.",
+   "위원회가 사전에 짧은 모임에서 모든 단계를 설명해 드릴 것입니다.",
+   "일부 학부모님들은 심사가 평범하고 지루한 일이라고 생각하시지만, 사실 여러분이 주시는 피드백은 어린 과학자에게 오래 남는 변화를 만들 수 있습니다.",
+   "어른의 사려 깊은 한마디는 종종 학생의 자신감에 도움이 되며, 많은 이전 참가자들은 자신이 들었던 조언을 지금도 기억합니다.",
+   "우리의 이전 안내문에 적힌 날짜와 위에 적은 정확한 날짜 사이에 차이가 있으니, 그 안내문은 무시해 주시기 바랍니다.",
+   "도와주실 수 있다면 2월 28일 금요일까지 이 이메일에 답장하시고, 어느 시간대를 선호하시는지 알려 주세요.",
+   "여러분의 시간은 학생들에게 매우 큰 의미가 될 것입니다.",
+   "저희의 요청을 고려해 주셔서 감사합니다.",
+   "감사합니다.",
+   "한나 김, 과학 박람회 위원회 위원장"
+  ],
+  "vocab": [
+   {
+    "w": "conducive",
+    "m": "도움이 되는, 이로운",
+    "adv": true,
+    "form": "conducive",
+    "ex": "A quiet room is conducive to deep study.",
+    "exKo": "조용한 방은 깊이 있는 공부에 도움이 된다."
+   },
+   {
+    "w": "discrepancy",
+    "m": "불일치, 차이",
+    "adv": true,
+    "form": "discrepancy",
+    "ex": "There is a discrepancy between the two scores.",
+    "exKo": "두 점수 사이에 불일치가 있다."
+   },
+   {
+    "w": "mundane",
+    "m": "평범한, 따분한",
+    "adv": true,
+    "form": "mundane",
+    "ex": "Washing dishes is a mundane daily chore.",
+    "exKo": "설거지는 평범한 일상의 집안일이다."
+   },
+   {
+    "w": "on behalf of ~",
+    "m": "~을 대표하여, ~을 대신하여",
+    "ex": "I accepted the prize on behalf of my team.",
+    "exKo": "나는 우리 팀을 대표해 상을 받았다."
+   },
+   {
+    "w": "serve as ~",
+    "m": "~로서 역할을 하다",
+    "ex": "This old box can serve as a small table.",
+    "exKo": "이 낡은 상자는 작은 탁자로 쓰일 수 있다."
+   },
+   {
+    "w": "make a difference to ~",
+    "m": "~에 변화를 일으키다",
+    "ex": "Your kind words made a difference to her day.",
+    "exKo": "너의 친절한 말이 그녀의 하루에 변화를 일으켰다."
+   },
+   {
+    "w": "in fact",
+    "m": "사실은",
+    "ex": "In fact, I have never been to Busan.",
+    "exKo": "사실 나는 부산에 가 본 적이 없다."
+   },
+   {
+    "w": "be able to V",
+    "m": "~할 수 있다",
+    "ex": "Will you be able to join us tonight?",
+    "exKo": "오늘 밤 우리와 함께할 수 있겠니?"
+   },
+   {
+    "w": "reply to ~",
+    "m": "~에 답장하다",
+    "ex": "Please reply to my message before noon.",
+    "exKo": "정오 전에 내 메시지에 답장해 줘."
+   },
+   {
+    "w": "assume",
+    "m": "가정하다, 생각하다",
+    "ex": "Many people assume the test will be easy.",
+    "exKo": "많은 사람들이 시험이 쉬울 것이라고 생각한다."
+   },
+   {
+    "w": "register",
+    "m": "등록하다",
+    "ex": "You must register for the class by Monday.",
+    "exKo": "월요일까지 수업에 등록해야 한다."
+   },
+   {
+    "w": "participant",
+    "m": "참가자",
+    "ex": "Each participant received a small gift.",
+    "exKo": "참가자 각자가 작은 선물을 받았다."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "member",
+    "m": "회원"
+   },
+   {
+    "w": "association",
+    "m": "협회"
+   },
+   {
+    "w": "committee",
+    "m": "위원회"
+   },
+   {
+    "w": "science",
+    "m": "과학"
+   },
+   {
+    "w": "fair",
+    "m": "박람회"
+   },
+   {
+    "w": "gymnasium",
+    "m": "체육관"
+   },
+   {
+    "w": "project",
+    "m": "프로젝트, 과제"
+   },
+   {
+    "w": "hard",
+    "m": "열심히"
+   },
+   {
+    "w": "adult",
+    "m": "성인"
+   },
+   {
+    "w": "volunteer",
+    "m": "자원봉사자"
+   },
+   {
+    "w": "judge",
+    "m": "심사위원"
+   },
+   {
+    "w": "session",
+    "m": "시간대, 회기"
+   },
+   {
+    "w": "scientific",
+    "m": "과학의"
+   },
+   {
+    "w": "background",
+    "m": "배경지식, 배경"
+   },
+   {
+    "w": "judging",
+    "m": "심사"
+   },
+   {
+    "w": "sheet",
+    "m": "용지, 표"
+   },
+   {
+    "w": "simple",
+    "m": "간단한"
+   },
+   {
+    "w": "explain",
+    "m": "설명하다"
+   },
+   {
+    "w": "step",
+    "m": "단계"
+   },
+   {
+    "w": "meeting",
+    "m": "모임"
+   },
+   {
+    "w": "beforehand",
+    "m": "사전에"
+   },
+   {
+    "w": "parent",
+    "m": "학부모"
+   },
+   {
+    "w": "task",
+    "m": "일, 과제"
+   },
+   {
+    "w": "feedback",
+    "m": "피드백, 의견"
+   },
+   {
+    "w": "lasting",
+    "m": "오래 지속되는"
+   },
+   {
+    "w": "young",
+    "m": "어린, 젊은"
+   },
+   {
+    "w": "scientist",
+    "m": "과학자"
+   },
+   {
+    "w": "thoughtful",
+    "m": "사려 깊은"
+   },
+   {
+    "w": "comment",
+    "m": "의견, 한마디"
+   },
+   {
+    "w": "confidence",
+    "m": "자신감"
+   },
+   {
+    "w": "former",
+    "m": "이전의"
+   },
+   {
+    "w": "remember",
+    "m": "기억하다"
+   },
+   {
+    "w": "advice",
+    "m": "조언"
+   },
+   {
+    "w": "receive",
+    "m": "받다"
+   },
+   {
+    "w": "note",
+    "m": "유의하다"
+   },
+   {
+    "w": "date",
+    "m": "날짜"
+   },
+   {
+    "w": "earlier",
+    "m": "이전의"
+   },
+   {
+    "w": "flyer",
+    "m": "전단, 안내문"
+   },
+   {
+    "w": "correct",
+    "m": "정확한"
+   },
+   {
+    "w": "kindly",
+    "m": "부디, 친절하게"
+   },
+   {
+    "w": "ignore",
+    "m": "무시하다"
+   },
+   {
+    "w": "prefer",
+    "m": "선호하다"
+   },
+   {
+    "w": "mean",
+    "m": "의미하다"
+   },
+   {
+    "w": "request",
+    "m": "요청"
+   },
+   {
+    "w": "consider",
+    "m": "고려하다"
+   },
+   {
+    "w": "chair",
+    "m": "위원장, 의장"
+   },
+   {
+    "w": "sincerely",
+    "m": "진심을 담아"
+   }
+  ],
+  "grammar": [
+   {
+    "point": "부사적 to부정사 (목적)",
+    "sentence": "I am writing on behalf of the Westfield High School Science Fair committee to ask for your help.",
+    "explain": "to ask for your help는 '~하려고'라는 목적을 나타내는 부사적 용법입니다. 글의 첫머리에서 'I am writing to ~' 형태는 글의 목적을 직접 밝히는 대표적 단서이므로, 글의 목적 문제에서는 이 부분부터 확인하세요.",
+    "ex": "I am calling to confirm my reservation.",
+    "exKo": "나는 예약을 확인하려고 전화하고 있다."
+   },
+   {
+    "point": "양보 접속사 Although",
+    "sentence": "Although the students have worked hard for months, we still need adult volunteers to serve as judges",
+    "explain": "Although는 '~이지만'이라는 양보의 접속사로, 뒤의 절과 대조됩니다. 앞에는 학생들의 노력이, 뒤에는 '그래도 자원봉사자가 필요하다'는 요청이 옵니다. 글쓴이가 진짜 하고 싶은 말은 주절에 있습니다.",
+    "ex": "Although it rained all day, we enjoyed the trip.",
+    "exKo": "하루 종일 비가 왔지만 우리는 여행을 즐겼다."
+   },
+   {
+    "point": "동사 + that절 (명사절), 그리고 but in fact",
+    "sentence": "Some parents assume that judging is a mundane task, but in fact the feedback you give can make a lasting difference",
+    "explain": "assume 뒤의 that절은 목적어 역할을 하는 명사절입니다. but in fact는 앞의 흔한 생각을 뒤집고 글쓴이의 주장을 내세우는 신호라서 핵심 문장 표시가 됩니다. the feedback (that) you give에서 목적격 관계대명사가 생략되었습니다.",
+    "ex": "Many students think that math is boring, but in fact it is useful.",
+    "exKo": "많은 학생들이 수학이 지루하다고 생각하지만 사실 수학은 유용하다."
+   },
+   {
+    "point": "관계대명사 생략",
+    "sentence": "many former participants still remember the advice they received",
+    "explain": "the advice 뒤에 목적격 관계대명사 that(which)이 생략되어 있습니다. they received의 received는 목적어가 없으므로 앞의 the advice가 그 목적어라는 것을 알 수 있습니다.",
+    "ex": "The pizza we ordered arrived late.",
+    "exKo": "우리가 주문한 피자가 늦게 도착했다."
+   },
+   {
+    "point": "간접의문문 (의문사 + 주어 + 동사)",
+    "sentence": "tell us which session you prefer",
+    "explain": "의문문이 다른 문장 안에 들어가면 '의문사 + 주어 + 동사' 순서가 됩니다. which session이 prefer의 목적어이며 you prefer는 평서문 어순입니다. tell us 뒤에 'which session you prefer'라는 명사절이 옵니다.",
+    "ex": "Please tell me where you bought the shoes.",
+    "exKo": "그 신발을 어디서 샀는지 내게 말해 줘."
+   }
+  ],
+  "question": {
+   "type": "글의 목적",
+   "prompt": "다음 글의 목적으로 가장 적절한 것은?",
+   "choices": [
+    "행사 날짜 변경을 학부모에게 공지하려고",
+    "과학 박람회의 심사를 도울 자원봉사자를 모집하려고",
+    "학생 프로젝트의 등록 방법을 안내하려고",
+    "지난 박람회에 참여한 학부모에게 감사를 전하려고",
+    "학부모회 신규 회원 가입을 권유하려고"
+   ],
+   "answer": 1,
+   "explain": "글쓴이는 첫 문단에서 도움을 요청한다고 밝히고, 학생들은 준비를 마쳤지만 심사위원으로 일할 성인 자원봉사자가 필요하다고 말하며, 마지막에 도울 수 있으면 답장하라고 요청합니다. 따라서 ②가 정답입니다. ①은 날짜 차이를 언급하지만 이전 안내문을 무시해 달라는 부수적 내용이고 글의 핵심이 아닙니다. ③은 학생들이 이미 등록했다고 했으므로 틀리고, ④는 마지막의 감사 표현은 형식적 인사일 뿐 지난 행사와 관련이 없으며, ⑤는 학부모회 가입에 대한 언급이 없습니다."
+  },
+  "writing": [
+   {
+    "ko": "나는 너의 도움을 요청하려고 이메일을 쓰고 있다.",
+    "hint": "to부정사의 부사적 용법(목적)",
+    "answer": "I am writing an email to ask for your help.",
+    "long": false
+   },
+   {
+    "ko": "비록 피곤했지만 그는 숙제를 끝냈다.",
+    "hint": "Although + 주어 + 동사",
+    "answer": "Although he was tired, he finished his homework.",
+    "long": false
+   },
+   {
+    "ko": "어느 시간대가 좋은지 내게 말해 줘.",
+    "hint": "간접의문문: tell + 목적어 + which + 주어 + 동사",
+    "answer": "Tell me which time you prefer.",
+    "long": false
+   },
+   {
+    "ko": "어떤 학생들은 청소가 따분한 일이라고 생각하지만, 사실 깨끗한 교실은 집중에 도움이 된다.",
+    "hint": "주어 + assume that절 / but in fact + 주어 + 동사",
+    "answer": "Some students assume that cleaning is a boring task, but in fact a clean classroom helps us focus.",
+    "long": true
+   },
+   {
+    "ko": "우리가 어제 본 영화는 비록 길었지만, 많은 관객이 여전히 그 결말을 기억한다.",
+    "hint": "주어 + 관계절(생략) / Although절 / 동사",
+    "answer": "Although the movie we watched yesterday was long, many viewers still remember its ending.",
+    "long": true
+   }
+  ],
+  "analysis": [],
+  "level": "고3",
+  "category": "실용문(안내문·이메일)",
+  "length": "short",
+  "auto": true,
+  "made": "2027-01-02"
  }
 ];
